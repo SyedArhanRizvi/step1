@@ -17,24 +17,12 @@ export default function S3() {
           <div className="lg:col-span-6 w-full relative">
             <div className="relative w-full h-[380px] sm:h-[480px] lg:h-[560px] rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 group">
               <img
-                src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
+                src="/ai-solutions/Custom LLMs, Secure Data Flow.png"
                 alt="Custom AI Brand Models and Enterprise Fine-Tuning"
                 className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/80 via-[#011120]/20 to-transparent pointer-events-none" />
-              
-              {/* Overlay Stat Badge */}
-              <div className="absolute bottom-6 left-6 right-6 p-5 sm:p-6 bg-[#011120]/80 backdrop-blur-xl rounded-2xl border border-white/10 text-white flex items-center justify-between shadow-lg">
-                <div>
-                  <p className="text-2xl sm:text-3xl font-bold font-inter-tight theme-text-secondary">10x Speed</p>
-                  <p className="text-xs sm:text-sm text-white/80">Faster On-Brand Content Deployment</p>
-                </div>
-                <div className="h-10 w-[1px] bg-white/20" />
-                <div>
-                  <p className="text-2xl sm:text-3xl font-bold font-inter-tight theme-text-secondary">100%</p>
-                  <p className="text-xs sm:text-sm text-white/80">Brand Consistency & Safety</p>
-                </div>
-              </div>
+       
             </div>
           </div>
 
@@ -131,7 +119,7 @@ export default function S3() {
           {/* Bento Card 1: Visual Showcase */}
           <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden min-h-[300px] lg:min-h-[400px] border border-[#011120]/10 shadow-lg group">
             <img
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
+              src="/ai-solutions/Futuristic AI Knowledge Assistant.png"
               alt="AI Chatbots and Knowledge Base Integration"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
@@ -261,14 +249,11 @@ export default function S3() {
           <div className="relative w-full rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 bg-white/60 p-4 sm:p-6 space-y-4">
             <div className="relative w-full h-[280px] sm:h-[340px] rounded-2xl overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000&auto=format&fit=crop"
+                src="/ai-solutions/AI-Powered Collaboration in a Neon Office.png"
                 alt="Marketing Potter AI Integration Strategy"
                 className="w-full h-full object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/70 via-transparent to-transparent" />
-              <div className="absolute top-4 left-4 bg-[#011120]/80 backdrop-blur-md px-3 py-1 rounded-full border border-white/20 text-xs font-semibold text-white flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#fa9756] animate-pulse" /> Business Transformation Engine
-              </div>
+            
             </div>
 
             {/* Console Output Simulation */}

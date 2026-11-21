@@ -67,7 +67,7 @@ export default function S2({
   titleItalic = "With AI Integration.",
   titleSuffix = "",
   storyProblem = "Looking to automate business processes, improve operational efficiency, and accelerate growth? Our AI solutions help businesses to integrate intelligent technologies into there existing systems, streamline complex workflows, and reduce repetitive tasks. From AI integration and workflow automation to custom AI development, Marketing Potter delivers end-to-end AI services that help business to work smarter, adapt faster, and scale with confidence.",
-  imageSrc = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=1200&auto=format&fit=crop",
+  imageSrc = "/ai-solutions/Futuristic AI Automation Growth Workspace.png",
   services = DEFAULT_AI_SERVICES,
   highlights = DEFAULT_HIGHLIGHT_POINTS,
 }) {

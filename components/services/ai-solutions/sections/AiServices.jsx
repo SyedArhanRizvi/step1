@@ -17,7 +17,7 @@ const AI_SERVICES = [
       "Reduce Repetitive Work With Intelligent AI Workflow Automation",
     href: "/services/ai/ai-automation",
     image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",
+      "/ai-solutions/Neon AI Assistant Multitasking Hub.png",
     pill: "AI Workflow Automation",
   },
   {
@@ -26,8 +26,8 @@ const AI_SERVICES = [
     title:
       "Build Custom AI Agents to Handle Multi-Step Business Workflows",
     href: "/services/ai/ai-agents",
-    image:
-      "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=800&auto=format&fit=crop",
+    image: 
+      "/ai-solutions/Futuristic Multitasking Robot Assistant.png",
     pill: "Custom AI Agents",
   },
   {
@@ -37,7 +37,7 @@ const AI_SERVICES = [
       "Turn Business Documents Into Context-Aware AI Answers With RAG",
     href: "/services/ai/rag-development",
     image:
-      "https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=800&auto=format&fit=crop",
+      "/ai-solutions/Neon AI Knowledge Hub.png",
     pill: "RAG Development",
   },
   {
@@ -47,7 +47,7 @@ const AI_SERVICES = [
       "Answer Customer Questions Faster With AI-Powered Chatbots",
     href: "/services/ai/chatbots",
     image:
-      "https://images.unsplash.com/photo-1714079761488-e0c9b9ac4138?q=80&w=800&auto=format&fit=crop",
+      "/ai-solutions/Neon 24_7 AI Chatbot Assistant.png",
     pill: "AI Chatbot Development",
   },
   {
@@ -57,7 +57,7 @@ const AI_SERVICES = [
       "Connect LLMs to Your Business Applications, Data, and Workflows",
     href: "/services/ai/llm-integration",
     image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop",
+      "/ai-solutions/Neon AI Ecosystem Brain.png",
     pill: "LLM Integration",
   },
 ];

@@ -11,7 +11,7 @@ export default function S1({
   titleSuffix = "",
   description = "Turn time-consuming tasks into intelligent, automated workflows with AI solutions built around your business needs. AI agents work around the clock, AI workflow automation streamlines complex operations, and machine learning models transform business data into actionable insights. With custom AI development, predictive analytics, and seamless AI integration, Marketing Potter helps businesses to reduce manual effort, improve productivity, and unlock new opportunities for growth.",
   primaryCtaText = "Explore AI Capabilities",
-  primaryCtaHref = "#ai-demo",
+  primaryCtaHref = "/contact-us",
   badgeText = "AI AUTOMATION & DEVELOPMENT",
   bgImage = "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1600&auto=format&fit=crop",
 }) {
@@ -77,13 +77,13 @@ export default function S1({
               <FiArrowUpRight className="h-5 w-5" />
             </Link>
 
-            <a
+            {/* <a
               href="#ai-use-cases"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-7 py-4 text-sm sm:text-base font-medium text-white transition-all duration-300 hover:border-[#ad459e]/50 hover:bg-white/5"
             >
               <FiCpu className="h-4 w-4 theme-text-secondary" />
               <span>See AI Use Cases</span>
-            </a>
+            </a> */}
           </div>
         </div>
 
