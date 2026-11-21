@@ -37,7 +37,7 @@ const mobileDevelopmentServices = [
         "API Integration",
       ],
       heroImage:
-        "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?q=80&w=1200&auto=format&fit=crop",
+        "/app-development/Neon Android Development Showcase.jpg",
       heroFeatures: [
         {
           title: "Native Android Development",
@@ -545,7 +545,7 @@ const mobileDevelopmentServices = [
       ],
 
       heroImage:
-        "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?q=80&w=1200&auto=format&fit=crop",
+        "/app-development/Neon iOS Development Workspace.jpg",
       heroFeatures: [
         {
           title: "Native UI",
@@ -1118,7 +1118,7 @@ const mobileDevelopmentServices = [
       ],
 
       heroImage:
-        "https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1200&auto=format&fit=crop",
+        "/app-development/Build Once, Run Everywhere.jpg",
 
       techBadges: [
         "Flutter",

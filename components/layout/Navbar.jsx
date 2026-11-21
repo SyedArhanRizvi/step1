@@ -319,7 +319,7 @@ const LATEST_MEDIA = [
 
 const SIMPLE_LINKS = [
   { label: "Our work", href: "/our-work" },
-  { label: "Pricing", href: "/pricing" },
+  // { label: "Pricing", href: "/pricing" }, 
   { label: "About Us", href: "/about-us" },
 ];
 
@@ -558,7 +558,7 @@ function ResourcesMegaMenu({ onClose }) {
 const MENUS = {
   services: { label: "Services", Panel: ServicesMegaMenu },
   whyus: { label: "Why us", Panel: WhyUsMegaMenu },
-  resources: { label: "Resources", Panel: ResourcesMegaMenu },
+  // resources: { label: "Resources", Panel: ResourcesMegaMenu }, 
 };
 
 // ---------------------------------------------------------------------------

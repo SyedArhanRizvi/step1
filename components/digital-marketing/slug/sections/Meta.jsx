@@ -1,15 +1,33 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
   FiArrowUpRight,
   FiPhoneCall,
   FiFacebook,
   FiInstagram,
+  FiShoppingBag,
+  FiHome,
+  FiActivity,
+  FiBookOpen,
+  FiBriefcase,
+  FiShield,
+  FiTool,
+  FiCompass,
+  FiTarget,
 } from "react-icons/fi";
+
+const INDUSTRY_ICONS = {
+  "01": FiShoppingBag,
+  "02": FiHome,
+  "03": FiActivity,
+  "04": FiBookOpen,
+  "05": FiBriefcase,
+  "06": FiShield,
+  "07": FiTool,
+  "08": FiCompass,
+};
 
 const DEFAULT_META_DATA = {
   eyebrow: "Industries we help grow",
@@ -22,8 +40,6 @@ const DEFAULT_META_DATA = {
       slug: "ecommerce-retail",
       tag: "E-commerce & Retail",
       title: "E-commerce & Retail Meta Ads Campaigns",
-      image:
-        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=1000",
       bg: "#F7F7EF",
       accent: "#fa9756",
       businesses: [
@@ -57,8 +73,6 @@ const DEFAULT_META_DATA = {
       slug: "real-estate",
       tag: "Real Estate & Property",
       title: "Real Estate & Property Lead Generation",
-      image:
-        "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1000",
       bg: "#F8EAF6",
       accent: "#ad459e",
       businesses: [
@@ -89,8 +103,6 @@ const DEFAULT_META_DATA = {
       slug: "healthcare",
       tag: "Healthcare & Clinics",
       title: "Healthcare & Clinic Meta Advertising",
-      image:
-        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=1000",
       bg: "#E6F6F2",
       accent: "#0d9488",
       businesses: [
@@ -122,8 +134,6 @@ const DEFAULT_META_DATA = {
       slug: "education",
       tag: "Education & Coaching",
       title: "Education & Coaching Meta Lead Generation",
-      image:
-        "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
       bg: "#E8F0FD",
       accent: "#2563eb",
       businesses: [
@@ -154,8 +164,6 @@ const DEFAULT_META_DATA = {
       slug: "b2b-saas",
       tag: "B2B, SaaS & Industrial",
       title: "B2B, SaaS & Industrial Meta Advertising",
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000",
       bg: "#F0EBFB",
       accent: "#7c3aed",
       businesses: [
@@ -186,8 +194,6 @@ const DEFAULT_META_DATA = {
       slug: "professional-services",
       tag: "Professional, Legal & Financial",
       title: "Professional, Legal & Financial Services Advertising",
-      image:
-        "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1000",
       bg: "#FDF3E1",
       accent: "#d97706",
       businesses: [
@@ -218,8 +224,6 @@ const DEFAULT_META_DATA = {
       slug: "home-local-services",
       tag: "Home & Local Services",
       title: "Home & Local Service Meta Ads",
-      image:
-        "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=1000",
       bg: "#E9F7EC",
       accent: "#16a34a",
       businesses: [
@@ -257,8 +261,6 @@ const DEFAULT_META_DATA = {
       slug: "hospitality-travel-food",
       tag: "Hospitality, Travel & Food",
       title: "Hospitality, Travel & Food Meta Ads",
-      image:
-        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1000",
       bg: "#FDEAEE",
       accent: "#e11d48",
       businesses: [
@@ -291,26 +293,28 @@ const DEFAULT_META_DATA = {
   ],
 };
 
+const VISIBLE_CHIPS = 5;
 const MARK_COLORS = ["#ad459e", "#fa9756", "#0ea5e9", "#16a34a", "#e11d48"];
 
-const focusRing =
-  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#011120]";
-
-/* Bold keywords with a thick, colourful underline */
 function Highlight({ text, keywords = [], color }) {
   if (!text) return null;
   if (!keywords.length) return text;
+
   const escaped = [...keywords]
     .sort((a, b) => b.length - a.length)
     .map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   const re = new RegExp(`(${escaped.join("|")})`, "gi");
+
   return text.split(re).map((part, i) =>
     i % 2 === 1 ? (
       <strong
         key={i}
         className="font-bold text-[#011120] underline decoration-[3px] underline-offset-[5px]"
         style={{
-          textDecorationColor: color && i % 4 === 1 ? color : MARK_COLORS[(i >> 1) % MARK_COLORS.length],
+          textDecorationColor:
+            color && i % 4 === 1
+              ? color
+              : MARK_COLORS[(i >> 1) % MARK_COLORS.length],
         }}
       >
         {part}
@@ -321,142 +325,124 @@ function Highlight({ text, keywords = [], color }) {
   );
 }
 
-function IndustryPanel({ item, index, total, ctaLabel }) {
-  const reverse = index % 2 === 1; // even: content left, image right
-  const progress = ((index + 1) / total) * 100;
+function IndustryCard({ item, ctaLabel }) {
+  const [showAll, setShowAll] = useState(false);
+
+  const bg = item.bg || "#F7F7EF";
+  const accent = item.accent || "#ad459e";
+  const Icon = INDUSTRY_ICONS[item.number] || FiTarget;
+  const chips = showAll
+    ? item.businesses
+    : item.businesses.slice(0, VISIBLE_CHIPS);
+  const hidden = item.businesses.length - VISIBLE_CHIPS;
 
   return (
-    <div
-      className="meta-panel relative w-full"
-      style={{ zIndex: index + 1 }}
+    <article
+      style={{ backgroundColor: bg }}
+      className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-[#011120]/10 p-5 text-[#011120] shadow-[0_24px_48px_-32px_rgba(1,17,32,0.3)] transition-transform duration-300 hover:-translate-y-1 sm:rounded-[2rem] sm:p-7 lg:p-8"
     >
-      <div
-        className="relative flex w-full items-center "
-        style={{ backgroundColor: item.bg, minHeight: "100svh" }}
-      >
-        {/* top strip */}
-        <span className="absolute inset-x-0 top-0 h-[0px] overflow-hidden">
-          <span
-            className="block h-full"
-            style={{
-              width: `${progress}%`,
-            }}
-          />
-        </span>
+      {/* Top animated border strip */}
+      <span
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-1 bg-[#011120]/10"
+      />
+      <span
+        aria-hidden="true"
+        className="absolute left-0 top-0 h-1 w-1/3 transition-all duration-500 group-hover:w-full"
+        style={{ background: `linear-gradient(90deg, ${accent}, #fa9756)` }}
+      />
 
-        {/* depth shade (animated by GSAP when next panel covers this one) */}
-        <div className="meta-shade pointer-events-none absolute inset-0 z-20 bg-[#011120] opacity-0" />
-
-        <div className="meta-inner mx-auto w-full max-w-[1400px] px-5 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
-          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-14">
-            {/* IMAGE */}
-            <div
-              className={`lg:col-span-5 ${reverse ? "lg:order-2" : "lg:order-1"}`}
-              data-reveal
-            >
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.75rem] border border-[#011120]/10 shadow-[0_30px_60px_-30px_rgba(1,17,32,0.5)] sm:aspect-[16/10] sm:rounded-[2rem] lg:aspect-auto lg:h-[min(68svh,580px)]">
-                <img
-                  src={item.image}
-                  alt={item.tag}
-                  loading={index === 0 ? "eager" : "lazy"}
-                  className="meta-img absolute inset-0 h-full w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/70 via-[#011120]/10 to-transparent" />
-
-                <span className="absolute left-5 top-4 font-instrument-serif text-5xl italic leading-none text-white drop-shadow-[0_2px_10px_rgba(1,17,32,0.5)] sm:left-7 sm:top-6 sm:text-6xl">
-                  {item.number}
-                </span>
-
-                <div className="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 sm:inset-x-6 sm:bottom-6">
-                  <span className="rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-[#011120] shadow-md">
-                    {item.tag}
-                  </span>
-                  <span className="flex items-center gap-2 rounded-full border border-white/30 bg-white/15 px-3 py-1.5 text-white backdrop-blur-md">
-                    <FiFacebook className="h-3.5 w-3.5" />
-                    <FiInstagram className="h-3.5 w-3.5" />
-                    <span className="text-[11px] font-semibold">Meta Ads</span>
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* CONTENT */}
-            <div
-              className={`flex flex-col text-[#011120] lg:col-span-7 ${
-                reverse ? "lg:order-1" : "lg:order-2"
-              }`}
-            >
-              {/* counter */}
-              <div className="mb-5 flex items-center gap-3" data-reveal>
-                <span
-                  className="text-[11px] font-bold tracking-[0.14em]"
-                  style={{ color: item.accent }}
-                >
-                  INDUSTRY {item.number} / {String(total).padStart(2, "0")}
-                </span>
-                <span className="h-px flex-1 bg-[#011120]/15" />
-              </div>
-
-              <h3
-                className="mb-6 text-[1.5rem] font-semibold leading-[1.2] tracking-[-0.02em] sm:text-3xl lg:text-[2.1rem]"
-                data-reveal
-              >
-                {item.title}
-              </h3>
-
-              {/* Businesses covered */}
-              <div className="mb-6" data-reveal>
-                <p className="mb-2.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#011120]/50">
-                  Businesses covered
-                </p>
-                <div className="flex flex-wrap gap-1.5">
-                  {item.businesses.map((b) => (
-                    <span
-                      key={b}
-                      className="rounded-full border border-[#011120]/10 bg-white px-2.5 py-1 text-[11px] font-medium text-[#011120]/80 sm:text-xs"
-                    >
-                      {b}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <p
-                className="mb-8 max-w-3xl text-[0.92rem] leading-[1.85] text-[#011120]/75 sm:text-base"
-                data-reveal
-              >
-                <Highlight text={item.description} keywords={item.keywords} color={item.accent} />
-              </p>
-
-              {/* CTAs */}
-              <div className="flex flex-wrap items-center gap-3" data-reveal>
-                <Link
-                  href={`/contact-us?service=meta-ads&industry=${item.slug}`}
-                  className={`group inline-flex items-center gap-3 whitespace-nowrap rounded-full bg-[#011120] py-2 pl-6 pr-2 text-sm font-semibold text-white shadow-lg transition-all hover:gap-4 ${focusRing}`}
-                >
-                  <span>{ctaLabel}</span>
-                  <span
-                    className="flex h-8 w-8 items-center justify-center rounded-full text-white transition-transform duration-300 group-hover:rotate-45"
-                    style={{ backgroundColor: item.accent }}
-                  >
-                    <FiArrowUpRight className="h-4 w-4" />
-                  </span>
-                </Link>
-
-                <Link
-                  href="/contact-us"
-                  className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full border-2 bg-white/60 px-5 py-2.5 text-sm font-bold text-[#011120] transition-colors hover:bg-white ${focusRing}`}
-                  style={{ borderColor: item.accent }}
-                >
-                  <FiPhoneCall className="h-4 w-4" style={{ color: item.accent }} />
-                  <span>Contact Us</span>
-                </Link>
-              </div>
-            </div>
+      {/* Card Header: Icon + Tag + Meta Badge + Number */}
+      <header className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <div
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white shadow-xs sm:h-12 sm:w-12"
+            style={{ color: accent }}
+          >
+            <Icon className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
           </div>
+          <span className="rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-[#011120] shadow-xs">
+            {item.tag}
+          </span>
+          <span
+            aria-hidden="true"
+            className="hidden items-center gap-1.5 rounded-full border border-[#011120]/10 bg-white/60 px-2.5 py-1 text-[11px] font-semibold text-[#011120]/70 sm:inline-flex"
+          >
+            <FiFacebook className="h-3 w-3" />
+            <FiInstagram className="h-3 w-3" />
+            <span>Meta Ads</span>
+          </span>
+        </div>
+
+        <span
+          aria-hidden="true"
+          className="font-instrument-serif text-3xl italic leading-none text-[#011120]/25 sm:text-4xl"
+        >
+          {item.number}
+        </span>
+      </header>
+
+      {/* Title */}
+      <h3 className="mb-5 text-lg font-semibold leading-snug tracking-[-0.015em] sm:text-xl lg:text-[1.35rem]">
+        {item.title}
+      </h3>
+
+      {/* Businesses Covered */}
+      <div className="mb-5">
+        <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#011120]/55">
+          Businesses covered
+        </p>
+        <div className="flex flex-wrap gap-1.5">
+          {chips.map((business) => (
+            <span
+              key={business}
+              className="rounded-full border border-[#011120]/10 bg-white px-2.5 py-1 text-[11px] font-medium text-[#011120]/80"
+            >
+              {business}
+            </span>
+          ))}
+          {hidden > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowAll((prev) => !prev)}
+              aria-expanded={showAll}
+              style={{ color: accent, borderColor: accent }}
+              className="rounded-full border bg-white/70 px-2.5 py-1 text-[11px] font-bold transition-colors hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120]"
+            >
+              {showAll ? "Show less" : `+${hidden} more`}
+            </button>
+          )}
         </div>
       </div>
-    </div>
+
+      {/* Description */}
+      <p className="mb-6 flex-1 text-[13px] leading-[1.8] text-[#011120]/80 sm:text-sm">
+        <Highlight
+          text={item.description}
+          keywords={item.keywords}
+          color={accent}
+        />
+      </p>
+
+      {/* CTAs */}
+      <div className="mt-auto flex flex-wrap items-center gap-2.5 pt-2">
+     
+
+        <Link
+          href="/contact-us"
+          aria-label={`Contact us about ${item.tag} Meta Ads`}
+          style={{ borderColor: accent }}
+          className="inline-flex items-center justify-center gap-2 rounded-full border-2 bg-white/70 px-4 py-2 text-xs font-bold text-[#011120] transition-colors hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120] focus-visible:ring-offset-2 sm:py-2.5 sm:text-sm"
+        >
+          <FiPhoneCall
+            aria-hidden="true"
+            className="h-3.5 w-3.5 sm:h-4 sm:w-4"
+            style={{ color: accent }}
+          />
+          <span>Contact Us</span>
+        </Link>
+      </div>
+    </article>
   );
 }
 
@@ -466,126 +452,58 @@ export default function Meta({ metaData }) {
     ...metaData,
     industries: metaData?.industries || DEFAULT_META_DATA.industries,
   };
-  const rootRef = useRef(null);
-
-  useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
-    ScrollTrigger.config({ ignoreMobileResize: true });
-
-    const mm = gsap.matchMedia();
-
-    mm.add(
-      "(prefers-reduced-motion: no-preference)",
-      () => {
-        const panels = gsap.utils.toArray(".meta-panel", rootRef.current);
-
-        panels.forEach((panel, i) => {
-          const next = panels[i + 1];
-          const inner = panel.querySelector(".meta-inner");
-          const shade = panel.querySelector(".meta-shade");
-          const img = panel.querySelector(".meta-img");
-          const reveals = panel.querySelectorAll("[data-reveal]");
-
-          // Entrance: content rises in, image settles
-          gsap.from(reveals, {
-            y: 40,
-            opacity: 0,
-            duration: 0.9,
-            ease: "power3.out",
-            stagger: 0.08,
-            scrollTrigger: { trigger: panel, start: "top 75%", once: true },
-          });
-          gsap.fromTo(
-            img,
-            { scale: 1.2 },
-            {
-              scale: 1,
-              duration: 1.6,
-              ease: "power3.out",
-              scrollTrigger: { trigger: panel, start: "top 80%", once: true },
-            }
-          );
-
-          if (!next) return;
-
-          // Stack: pin this panel; the next one slides over it.
-          // Panels taller than the screen (phones) pin when their bottom is reached.
-          ScrollTrigger.create({
-            trigger: panel,
-            start: () => (panel.offsetHeight > window.innerHeight + 2 ? "bottom bottom" : "top top"),
-            endTrigger: next,
-            end: "top top",
-            pin: true,
-            pinSpacing: false,
-            anticipatePin: 1,
-            invalidateOnRefresh: true,
-          });
-
-          // Depth: previous panel recedes while the next covers it
-          const depth = {
-            trigger: next,
-            start: "top bottom",
-            end: "top top",
-            scrub: true,
-            invalidateOnRefresh: true,
-          };
-          gsap.to(inner, {
-            scale: 0.94,
-            transformOrigin: "50% 0%",
-            ease: "none",
-            scrollTrigger: depth,
-          });
-          gsap.to(shade, { opacity: 0.4, ease: "none", scrollTrigger: depth });
-        });
-
-        // Layout settles after web fonts load
-        if (document.fonts?.ready) document.fonts.ready.then(() => ScrollTrigger.refresh());
-      },
-      rootRef.current
-    );
-
-    return () => mm.revert();
-  }, []);
 
   return (
     <section
-      ref={rootRef}
-      className="normal-text font-inter-tight relative w-full overflow-x-clip bg-[#F7F7EF] text-[#011120]"
+      aria-labelledby="meta-industries-heading"
+      className="normal-text font-inter-tight relative w-full border-b border-b-[#9c9a9a6f] overflow-hidden bg-[#F7F7EF] px-4 py-14 text-[#011120] sm:px-8 sm:py-20 lg:px-12 lg:py-24"
     >
-      {/* HEADER */}
-      <div className="relative px-5 pb-12 pt-14 sm:px-8 sm:pb-16 sm:pt-20 lg:px-12 lg:pb-20 lg:pt-24">
-        <div className="absolute inset-x-0 top-0 h-[4px] bg-gradient-to-r from-[#ad459e] via-[#fa9756] to-[#ad459e]" />
-        <div className="pointer-events-none absolute -left-24 top-10 h-[22rem] w-[22rem] rounded-full bg-[#ad459e]/10 blur-[120px]" />
-        <div className="pointer-events-none absolute -right-24 top-20 h-[22rem] w-[22rem] rounded-full bg-[#fa9756]/15 blur-[120px]" />
+     
 
-        <div className="relative mx-auto flex max-w-3xl flex-col items-center text-center">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#011120]/15 bg-white/90 px-3.5 py-1.5 shadow-sm backdrop-blur">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#fa9756]" />
+      {/* Ambient decorative blurs */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-24 top-10 h-[22rem] w-[22rem] rounded-full bg-[#ad459e]/10 blur-[120px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 top-20 h-[22rem] w-[22rem] rounded-full bg-[#fa9756]/15 blur-[120px]"
+      />
+
+      <div className="relative z-10 mx-auto w-full max-w-[1400px]">
+        {/* Section Heading */}
+        <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#011120]/15 bg-white/90 px-3.5 py-1.5 shadow-xs backdrop-blur">
+            <span
+              aria-hidden="true"
+              className="h-1.5 w-1.5 rounded-full bg-[#fa9756]"
+            />
             <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#011120]/80">
               {data.eyebrow}
             </span>
           </div>
 
-          <h2 className="text-[1.6rem] font-semibold leading-[1.2] tracking-[-0.025em] sm:text-4xl lg:text-[2.5rem]">
+          <h2
+            id="meta-industries-heading"
+            className="text-[1.6rem] font-semibold leading-[1.2] tracking-[-0.025em] sm:text-4xl lg:text-[2.5rem]"
+          >
             {data.titlePrefix}{" "}
             <span className="bg-gradient-to-r from-[#fa9756] via-[#f07fa8] to-[#ad459e] bg-clip-text font-instrument-serif font-normal italic tracking-normal text-transparent">
               {data.titleHighlight}
             </span>
           </h2>
         </div>
-      </div>
 
-      {/* STACKING PANELS */}
-      <div className="relative">
-        {data.industries.map((item, index) => (
-          <IndustryPanel
-            key={item.number}
-            item={item}
-            index={index}
-            total={data.industries.length}
-            ctaLabel={data.ctaLabel}
-          />
-        ))}
+        {/* Responsive 2-Column Industry Grid */}
+        <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
+          {data.industries.map((item) => (
+            <IndustryCard
+              key={item.number}
+              item={item}
+              ctaLabel={data.ctaLabel}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -155,33 +155,6 @@ export default function AndroidAppDevelopmentHero({
               {/* Subtle Gradient Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-dark)]/80 via-transparent to-transparent pointer-events-none" />
 
-              {/* Top Floating Tag */}
-              <div className="absolute top-4 left-4 px-3 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-white/50 text-[10px] font-mono font-semibold theme-text-dark flex items-center gap-1.5 shadow-sm">
-                <FiCheckCircle className="theme-text-primary w-3.5 h-3.5" />
-                <span>TESTED ON 500+ ANDROID DEVICES</span>
-              </div>
-
-              {/* Bottom Floating Card */}
-              <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 theme-text-dark shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="space-y-0.5">
-                  <p className="text-[10px] font-mono font-bold uppercase tracking-wider theme-text-primary">
-                    NATIVE PERFORMANCE
-                  </p>
-                  <p className="text-xs sm:text-sm font-semibold theme-text-dark leading-tight">
-                    Kotlin & Jetpack Compose Architecture
-                  </p>
-                </div>
-
-                {primaryCtaHref && (
-                  <Link
-                    href={primaryCtaHref}
-                    className="group/cardbtn inline-flex items-center justify-center gap-1.5 theme-bg-dark hover:bg-[var(--color-primary)] text-white text-[11px] font-mono font-medium py-2 px-3.5 rounded-lg transition-all duration-300 shrink-0"
-                  >
-                    <span>Talk to Us</span>
-                    <FiArrowUpRight className="w-3 h-3 group-hover/cardbtn:translate-x-0.5 group-hover/cardbtn:-translate-y-0.5 transition-transform duration-200" />
-                  </Link>
-                )}
-              </div>
             </div>
           )}
         </div>

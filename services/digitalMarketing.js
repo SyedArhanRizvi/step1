@@ -24,14 +24,14 @@ const digitalMarketingServices = [
   {
     slug: "seo-services",
     section1: {
-      badge: "SEO · AEO · GEO — THE FUTURE OF SEARCH VISIBILITY",
+      badge: "SEO · AEO · GEO - THE FUTURE OF SEARCH VISIBILITY",
       titlePrefix: "SEO Services in Delhi NCR to Get Your Brand Found on",
       titleHighlight: "Google and AI Search",
       tagline:
         "Integrated SEO, Answer Engine & Generative Engine Optimization for Maximum Visibility",
       description:
         "Our comprehensive SEO services include on-page SEO, off-page SEO, technical SEO, local SEO and detailed SEO audits. We offer integrated SEO strategies to help you rank higher in Google Search, gain targeted organic traffic, establish your brand as an authority and convert website visitors to quality leads. We also offer Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) to make your brand more visible on answer engines. Our SEO services combine traditional SEO services with modern search optimisation techniques to help your business develop a stronger online presence and create long-term opportunities.",
-      ctaPrimaryText: "Get a Free SEO Audit →",
+      ctaPrimaryText: "Get a Free SEO Audit ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Our SEO Case Studies",
       ctaSecondaryLink: "/case-studies",
@@ -44,7 +44,7 @@ const digitalMarketingServices = [
         { value: "360° Search", label: "Optimise for Google, AEO and GEO." },
       ],
       heroImages: {
-        main: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800",
+        main: "/digital-marketing/seo-services/SEO, AEO and GEO Visibility Revolution.png",
         secondary:
           "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600",
         tertiary:
@@ -72,7 +72,7 @@ const digitalMarketingServices = [
       ctaText: "Book a Free SEO Strategy Call",
       ctaLink: "/contact-us",
       imageSrc:
-        "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&q=80&w=1200",
+              "/digital-marketing/seo-services/Neon SEO Race to Number One.png",
       imageAlt: "SEO Strategy and Search Visibility Analysis",
     },
 
@@ -164,7 +164,7 @@ const digitalMarketingServices = [
         },
       ],
       imageSrc:
-        "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/seo-services/Neon SEO Growth Strategy Dashboard.png",
       imageAlt: "Complete SEO Services Business Impact",
       roiTag: "BUSINESS ROI IMPACT",
       roiImpactText:
@@ -341,7 +341,7 @@ const digitalMarketingServices = [
         },
       ],
       heroImages: {
-        main: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&q=80&w=800",
+        main: "/digital-marketing/google-ads-services/Neon Google Ads Growth Dashboard.png",
         secondary:
           "https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&q=80&w=600",
         tertiary:
@@ -370,7 +370,7 @@ const digitalMarketingServices = [
       ctaText: "Book a Google Ads Strategy Call",
       ctaLink: "/contact-us",
       imageSrc:
-        "https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/google-ads-services/Futuristic Google Ads Growth Strategy.png",
       imageAlt: "Google Ads Campaign Strategy Session",
       highlights: [
         "Strategic Campaign Management",
@@ -445,7 +445,7 @@ const digitalMarketingServices = [
         { label: "A/B Testing & Campaign Refinement", tag: "OPTIMISATION" },
       ],
       imageSrc:
-        "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/google-ads-services/Neon Google Ads ROI Strategy Dashboard.png",
       imageAlt: "Google Ads Complete Campaign Strategy & Execution",
       roiTag: "BUSINESS ROI IMPACT",
       roiImpactText:
@@ -593,7 +593,7 @@ const digitalMarketingServices = [
         "Strategic Meta Ads, Creative Campaigns & Conversion Optimisation",
       description:
         "Your potential customers are already spending time across Facebook, Instagram and WhatsApp. In India alone, Meta's advertising data indicates a potential ad reach of approximately 515 million on Instagram and 400 million on Facebook, while WhatsApp has more than 500 million users in the country. Worldwide, Meta reported 3.64 billion daily active people across its family of apps in September 2026. That's an enormous opportunity for businesses to build brand awareness, connect with precisely targeted audiences, showcase products and services through compelling creatives, generate qualified leads and turn customer interest into sales. At Marketing Potter, our Meta Ads management combines strategic audience targeting, engaging ad creatives, conversion-focused campaigns and continuous optimisation to help businesses reach the right people through Facebook and Instagram advertising while creating meaningful customer conversations through WhatsApp.",
-      ctaPrimaryText: "Get a Free Social Media Audit →",
+      ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Social Media Case Studies",
       ctaSecondaryLink: "/case-studies",
@@ -612,7 +612,7 @@ const digitalMarketingServices = [
         },
       ],
       heroImages: {
-        main: "https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&q=80&w=800",
+        main: "/digital-marketing/meta-ads/Neon Meta Marketing Growth Workflow.png",
         secondary:
           "https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&q=80&w=600",
         tertiary:
@@ -640,10 +640,10 @@ const digitalMarketingServices = [
         "Make Facebook & Instagram Advertising a Powerful Channel for Qualified Leads, More Sales, and Business Growth.",
       description:
         "Facebook and Instagram are more than social networking platforms - they are powerful channels for discovering brands, exploring products and connecting with businesses. With strategic Meta Ads management, businesses can reach relevant audiences, build brand awareness and attract potential customers through engaging image, video, Stories and Reels advertisements. However, simply launching ads is not enough to generate meaningful results. At Marketing Potter, we begin by understanding your business goals, target audience, competitors and market opportunities. We develop a customised Facebook and Instagram advertising strategy with in-depth audience research, compelling ad copy, scroll-stopping creatives, structured campaign planning and carefully allocated budgets. From lead generation and customer engagement to product promotion and online sales, we select campaign objectives aligned with your business goals. We also implement conversion tracking, monitor campaign performance, test different audiences and creatives, and continuously optimise targeting and budgets to improve campaign efficiency. Our goal is to turn social media attention into qualified leads, valuable customer interactions and measurable business opportunities.",
-      ctaText: "Book a Free Social Media Strategy Call →",
+      ctaText: "Consulting For Meta Ads",
       ctaLink: "/contact-us",
       imageSrc:
-        "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=1200",
+          "/digital-marketing/meta-ads/Neon Meta Marketing Funnel Growth.png",
       imageAlt: "Meta Ads Campaign Strategy Session",
       highlights: [
         "Strategic Meta Campaign Management",
@@ -864,7 +864,7 @@ const digitalMarketingServices = [
       tagline: "Brand Awareness, Audience Engagement & Community Growth",
       description:
         "Social Media is an effective marketing tool that helps your brand gain visibility. Marketing Potter provide professional social media marketing service that helps you strengthen your business and increase brand visibility. With our technology driven Social Media Marketing Services in Delhi NCR, we can help your business grow by increasing brand awareness. We also offer great services like social media marketing that helps you create meaningful relationships with your customers.",
-      ctaPrimaryText: "Get a Free Social Media Audit →",
+      ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Social Media Case Studies",
       ctaSecondaryLink: "/case-studies",
@@ -883,7 +883,7 @@ const digitalMarketingServices = [
         },
       ],
       heroImages: {
-        main: "https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&q=80&w=800",
+        main: "/digital-marketing/social-media-marketing/Social Media Growth Strategy.png",
         secondary:
           "https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&q=80&w=600",
         tertiary:
@@ -916,10 +916,10 @@ const digitalMarketingServices = [
         "A strong social media presence helps businesses stay visible, relevant, and connected. Build brand awareness, earn customer trust, and create opportunities for growth.",
       description:
         "Social media is now a key tool for finding brands, learning about products and making purchase decisions. It provides us with millions of potential customers who are using sites such as Instagram, Facebook, LinkedIn and YouTube. By using a social media marketing strategy you can increase brand awareness and create great relationships with your customers. Simply having a social media account and posting every so often won’t get you the results you need. By using social media marketing strategies, you can provide your audience with relevant content, engage with the right people, increase brand authority and stand out from your competitors. At Marketing Potter we provide strategic content, creative and regular social media management to ensure your brand has a strong online presence and turn engagement into business opportunities.",
-      ctaText: "Book a Free Social Media Strategy Call →",
+      ctaText: "Book a Free Social Media Strategy Call  ",
       ctaLink: "/contact-us",
       imageSrc:
-        "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/social-media-marketing/Connected City at Dusk.png",
       imageAlt: "Social Media Marketing Strategy Session",
       highlights: [
         "Strategic Social Media Management",
@@ -976,7 +976,7 @@ const digitalMarketingServices = [
         },
       ],
       imageSrc:
-        "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/social-media-marketing/Holographic Social Media Strategy Meeting.png",
       imageAlt: "Complete Social Media Management Solutions",
       roiTag: "OUR APPROACH",
       roiImpactText:
@@ -1117,7 +1117,7 @@ const digitalMarketingServices = [
       tagline: "Right Prospects, Right Audience & More Business Opportunities",
       description:
         "Marketing Potter is a technology driven digital marketing agency. Our aim is to help you overcome any business challenge you face. Our main goal is to help attract potential customers by making sure they are reaching the correct target market. We develop lead generating strategies by using strategic thinking and our digital knowledge. Whether it's developing your online presence with a professional website and keyword focussed SEO strategy or targeted pay per click campaigns we can help you attract the right prospects. This means we can provide your business with all the necessary information such as names, email addresses and phone numbers to improve your overall sales pipeline.",
-      ctaPrimaryText: "Get a Free Social Media Audit →",
+      ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Social Media Case Studies",
       ctaSecondaryLink: "/case-studies",
@@ -1139,7 +1139,7 @@ const digitalMarketingServices = [
         },
       ],
       heroImages: {
-        main: "https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&q=80&w=800",
+        main: "/digital-marketing/leads-generation/Neon Marketing Funnel Hub.png",
         secondary:
           "https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&q=80&w=600",
         tertiary:
@@ -1165,10 +1165,10 @@ const digitalMarketingServices = [
         "In a crowded digital marketplace, choosing a trustworthy agency that can consistently attract the right customers is not easy.",
       description:
         "With countless agencies promising more leads and faster growth, finding a reliable lead generation agency that truly understands your business can be challenging. Effective lead generation is not just about increasing enquiries; it's about reaching the right audience, attracting relevant prospects, and creating opportunities that align with your business goals. At Marketing Potter, we combine digital marketing strategies with technical expertise to build a stronger customer acquisition process. From audience research and keyword-focused SEO to high-performance website development and targeted paid advertising, our lead generation services focus on connecting your business with potential customers across the right digital channels. We go beyond generating clicks and traffic by helping capture valuable enquiries, improve lead quality, and build a consistent sales pipeline that supports long-term business growth.",
-      ctaText: "Book a Free Social Media Strategy Call →",
+      ctaText: "Book a Free Social Media Strategy Call  ",
       ctaLink: "/contact-us",
       imageSrc:
-        "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/leads-generation/Neon Marketing Magnet and Growth Dashboard.png",
       imageAlt: "Lead Generation Strategy Session",
       highlights: [
         "Audience Research & Targeting",
@@ -1257,7 +1257,7 @@ const digitalMarketingServices = [
         },
       ],
       imageSrc:
-        "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&fit=crop&q=80&w=1200",
+        "/digital-marketing/leads-generation/Teamwork Fuelling the Marketing Funnel.png",
       imageAlt: "Multi-Channel Lead Generation Strategy",
       roiTag: "OUR APPROACH",
       roiImpactText:

@@ -50,26 +50,13 @@ export default function S3() {
           <div className="lg:col-span-5 w-full lg:sticky lg:top-12 z-10 self-start">
             <div className="w-full aspect-[4/5] max-h-[520px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent relative group mx-auto">
               <img
-                src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1200&auto=format&fit=crop"
+                src="/app-development/Neon App Strategy Roadmap.jpg"
                 alt="Mobile Development Architecture Showcase"
                 onLoad={() => ScrollTrigger.refresh()}
                 className="w-full h-full object-cover object-center filter brightness-[0.95] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 
-              {/* Overlay Badge */}
-              <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md border border-white/50 text-[10px] font-mono font-semibold theme-text-dark flex items-center gap-1.5 shadow-sm">
-                <FiCheckCircle className="theme-text-primary w-3.5 h-3.5" />
-                <span>STRUCTURED ROADMAP</span>
-              </div>
-
-              <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 theme-text-dark shadow-lg">
-                <p className="text-[10px] font-mono font-bold uppercase tracking-wider theme-text-primary">
-                  DEVELOPMENT STRATEGY
-                </p>
-                <p className="text-xs sm:text-sm font-semibold">
-                  From initial planning through successful launch
-                </p>
-              </div>
+        
             </div>
           </div>
 
@@ -78,7 +65,7 @@ export default function S3() {
             ref={rightContentRef}
             className="lg:col-span-7 space-y-8 sm:space-y-10"
           >
-            {/* Card 1 — Product Strategy and Roadmap */}
+            {/* Card 1 - Product Strategy and Roadmap */}
             <div className="p-6 rounded-2xl bg-white/70 border theme-border-accent space-y-3 shadow-sm hover:border-[var(--color-primary)] transition-colors">
               <span className="text-[10px] font-mono font-semibold uppercase tracking-wider theme-text-primary">
                 CRAFT A WINNING PRODUCT STRATEGY AND ROADMAP
@@ -94,7 +81,7 @@ export default function S3() {
               </p>
             </div>
 
-            {/* Card 2 — User Experience and Adoption */}
+            {/* Card 2 - User Experience and Adoption */}
             <div className="p-6 rounded-2xl bg-white/70 border theme-border-accent space-y-3 shadow-sm hover:border-[var(--color-primary)] transition-colors">
               <span className="text-[10px] font-mono font-semibold uppercase tracking-wider theme-text-primary">
                 ENHANCING MOBILE UX FOR INCREASED ADOPTION
@@ -110,7 +97,7 @@ export default function S3() {
               </p>
             </div>
 
-            {/* Card 3 — Engineering and Scalability */}
+            {/* Card 3 - Engineering and Scalability */}
             <div className="p-6 rounded-2xl bg-white/70 border theme-border-accent space-y-3 shadow-sm hover:border-[var(--color-primary)] transition-colors">
               <span className="text-[10px] font-mono font-semibold uppercase tracking-wider theme-text-primary">
                 BUILDING FOR ENGINEERING EXCELLENCE AND SCALABILITY
@@ -126,7 +113,7 @@ export default function S3() {
               </p>
             </div>
 
-            {/* Card 4 — Measurement and Improvement */}
+            {/* Card 4 - Measurement and Improvement */}
             <div className="p-6 rounded-2xl bg-white/70 border theme-border-accent space-y-3 shadow-sm hover:border-[var(--color-primary)] transition-colors">
               <span className="text-[10px] font-mono font-semibold uppercase tracking-wider theme-text-primary">
                 DRIVING SUCCESS THROUGH MEASUREMENT AND ITERATION

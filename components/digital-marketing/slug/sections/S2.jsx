@@ -93,26 +93,11 @@ export default function S2({ introData = DEFAULT_S2_DATA }) {
                 <img
                   src={data.imageSrc}
                   alt={data.imageAlt}
+                  title={data.imageAlt}
                   className="w-full h-full object-cover object-center filter brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
                 />
 
-                {/* SUBTLE GRADIENT OVERLAY */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/80 via-transparent to-transparent pointer-events-none" />
-
-                {/* OVERLAY FEATURE BADGE CARD */}
-                <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-xl bg-white/90 backdrop-blur-md border border-[#011120]/10 shadow-lg theme-text-dark flex items-center justify-between">
-                  <div>
-                    <p className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#fa9756]">
-                      HIGH-TIER AUTHORITY
-                    </p>
-                    <p className="text-xs sm:text-sm font-bold theme-text-dark mt-0.5">
-                      Contextual Backlink Acquisition
-                    </p>
-                  </div>
-                  <div className="p-2 rounded-lg theme-bg-dark theme-text-secondary shrink-0">
-                    <FiTrendingUp className="h-4 w-4" />
-                  </div>
-                </div>
+              
               </div>
             </div>
           </div>

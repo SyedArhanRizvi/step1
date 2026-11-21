@@ -21,7 +21,7 @@ const APPROACH_CARDS = [
     detailParagraph:
       "Depending on your project requirements, Marketing Potter develops cross-platform apps with React Native or Flutter, native iOS apps with Swift, and native Android apps with Kotlin. Backend services use suitable technologies such as Node.js, PostgreSQL, or MongoDB.",
     interlinkHref: "/services/mobile/tech-stack",
-    interlinkLabel: "Find Your Perfect Tech Stack Here →",
+    interlinkLabel: "Find Your Perfect Tech Stack Here ",
   },
   {
     step: "02",
@@ -32,7 +32,7 @@ const APPROACH_CARDS = [
     detailParagraph:
       "Marketing Potter tests your application across key user journeys and under the expected workload. This helps improve the app's responsiveness and usability.",
     interlinkHref: "/services/mobile/performance-optimization",
-    interlinkLabel: "Improve Your App Performance Here →",
+    interlinkLabel: "Improve Your App Performance Here ",
   },
   {
     step: "03",
@@ -43,7 +43,7 @@ const APPROACH_CARDS = [
     detailParagraph:
       "After deployment, Marketing Potter provides support for your application under the agreed support arrangement. This includes bug fixes, dependency updates, security improvements, performance reviews, and feature enhancements based on agreed requirements. Marketing Potter clearly outlines the key milestones and support services included in the project.",
     interlinkHref: "/contact-us",
-    interlinkLabel: "Talk to Us About Development Support Here →",
+    interlinkLabel: "Talk to Us About Development Support Here ",
   },
   {
     step: "04",
@@ -54,7 +54,7 @@ const APPROACH_CARDS = [
     detailParagraph:
       "Marketing Potter provides an app visibility strategy supported by digital marketing. App Store Optimisation (ASO) improves your app store listing through its description, images, keywords, and other relevant elements. Marketing Potter also provides SEO, Answer Engine Optimisation (AEO), and Generative Engine Optimisation (GEO) to improve the discoverability of related landing pages, product pages, and helpful content. Marketing Potter tailors the marketing strategy to your audience, business model, and launch goals.",
     interlinkHref: "/services/mobile/app-marketing",
-    interlinkLabel: "Plan Your App Launch Strategy Here →",
+    interlinkLabel: "Plan Your App Launch Strategy Here ",
   },
 ];
 
@@ -69,7 +69,7 @@ export default function S4() {
         
         {/* Top Header Section */}
         <div className="text-center max-w-4xl mx-auto space-y-4">
-          <span className="text-xs sm:text-sm font-mono font-semibold tracking-[0.25em] uppercase theme-text-secondary">
+          <span className="text-xs sm:text-sm font-semibold tracking-[0.25em] uppercase theme-text-secondary">
             UNIQUE PROBLEM-SOLVING APPROACH FOR MOBILE APPS
           </span>
 
@@ -105,7 +105,7 @@ export default function S4() {
                     <div className="w-11 h-11 rounded-lg bg-[var(--color-primary)]/20 border border-[var(--color-primary)]/30 flex items-center justify-center theme-text-secondary group-hover:bg-[var(--color-primary)] group-hover:text-white transition-all duration-300">
                       <IconComponent className="w-5 h-5" />
                     </div>
-                    <span className="text-xs font-mono font-bold tracking-widest theme-text-secondary px-2.5 py-1 rounded-full border border-white/10 bg-white/5">
+                    <span className="text-xs font-bold tracking-widest theme-text-secondary px-2.5 py-1 rounded-full border border-white/10 bg-white/5">
                       {card.step}
                     </span>
                   </div>
@@ -127,15 +127,15 @@ export default function S4() {
                 </div>
 
                 {/* Interlink Footer */}
-                <div className="pt-3 border-t border-white/10">
+                {/* <div className="pt-3 border-t border-white/10">
                   <Link
                     href={card.interlinkHref}
-                    className="inline-flex items-center gap-1.5 text-xs font-mono font-bold theme-text-secondary hover:text-white transition-colors"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold theme-text-secondary hover:text-white transition-colors"
                   >
                     <span>{card.interlinkLabel}</span>
                     <FiArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </Link>
-                </div>
+                </div> */}
               </div>
             );
           })}
@@ -144,7 +144,7 @@ export default function S4() {
         {/* Bottom Call-To-Action Banner */}
         <div className="p-8 sm:p-10 rounded-2xl bg-gradient-to-r from-[var(--color-primary)]/20 via-white/[0.03] to-[var(--color-secondary)]/20 border border-white/15 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-xl">
           <div className="space-y-2 max-w-xl">
-            <span className="text-xs font-mono font-bold uppercase tracking-wider theme-text-secondary">
+            <span className="text-xs font-bold uppercase tracking-wider theme-text-secondary">
               GET EXPERT GUIDANCE
             </span>
             <h4 className="text-xl sm:text-2xl font-semibold text-white">
@@ -157,7 +157,7 @@ export default function S4() {
 
           <Link
             href="/contact-us"
-            className="inline-flex items-center gap-3 theme-gradient-btn px-7 py-3.5 rounded-full text-xs sm:text-sm font-mono font-bold uppercase tracking-wider transition-all duration-300 shrink-0 shadow-lg"
+            className="inline-flex items-center gap-3 theme-gradient-btn px-7 py-3.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-300 shrink-0 shadow-lg"
           >
             <FiPhoneCall className="w-4 h-4" />
             <span>Book a Meeting Here</span>

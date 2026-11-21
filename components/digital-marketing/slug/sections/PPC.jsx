@@ -2,7 +2,31 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { FiArrowUpRight, FiAlertCircle, FiTarget, FiInfo } from "react-icons/fi";
+import {
+  FiArrowUpRight,
+  FiAlertCircle,
+  FiTarget,
+  FiInfo,
+  FiShoppingBag,
+  FiHome,
+  FiActivity,
+  FiBookOpen,
+  FiBriefcase,
+  FiShield,
+  FiTool,
+  FiCompass,
+} from "react-icons/fi";
+
+const INDUSTRY_ICONS = {
+  "01": FiShoppingBag,
+  "02": FiHome,
+  "03": FiActivity,
+  "04": FiBookOpen,
+  "05": FiBriefcase,
+  "06": FiShield,
+  "07": FiTool,
+  "08": FiCompass,
+};
 
 const DEFAULT_S5_DATA = {
   eyebrow: "Industries we help grow",
@@ -15,11 +39,20 @@ const DEFAULT_S5_DATA = {
       number: "01",
       bg: "#FFF1E6",
       accent: "#fa9756",
-      keywords: ["marketplaces", "purchases", "product feed", "Performance Max", "Shopping", "conversion tracking", "return on ad spend", "profitable returns", "product titles", "ratings"],
+      keywords: [
+        "marketplaces",
+        "purchases",
+        "product feed",
+        "Performance Max",
+        "Shopping",
+        "conversion tracking",
+        "return on ad spend",
+        "profitable returns",
+        "product titles",
+        "ratings",
+      ],
       tag: "E-commerce & Retail",
       title: "E-commerce & Retail Google Ads Campaigns",
-      image:
-        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Online stores",
         "D2C brands",
@@ -49,11 +82,20 @@ const DEFAULT_S5_DATA = {
       number: "02",
       bg: "#F8EAF6",
       accent: "#ad459e",
-      keywords: ["serious buyers", "property portals", "high-intent searches", "location-specific", "landing pages", "call tracking", "site-visit conversion tracking", "qualified prospects", "site visits", "builder reputation"],
+      keywords: [
+        "serious buyers",
+        "property portals",
+        "high-intent searches",
+        "location-specific",
+        "landing pages",
+        "call tracking",
+        "site-visit conversion tracking",
+        "qualified prospects",
+        "site visits",
+        "builder reputation",
+      ],
       tag: "Real Estate & Property",
       title: "Real Estate & Property Lead Generation",
-      image:
-        "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Real estate developers",
         "Residential builders",
@@ -80,11 +122,18 @@ const DEFAULT_S5_DATA = {
       number: "03",
       bg: "#E6F6F2",
       accent: "#0d9488",
-      keywords: ["patient searches", "Search campaigns", "location-focused", "landing pages", "appointment", "conversion tracking", "compliant messaging", "policy"],
+      keywords: [
+        "patient searches",
+        "Search campaigns",
+        "location-focused",
+        "landing pages",
+        "appointment",
+        "conversion tracking",
+        "compliant messaging",
+        "policy",
+      ],
       tag: "Healthcare & Wellness",
       title: "Healthcare & Clinic Advertising Campaigns",
-      image:
-        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Hospitals",
         "Private clinics",
@@ -112,11 +161,19 @@ const DEFAULT_S5_DATA = {
       number: "04",
       bg: "#E8F0FD",
       accent: "#2563eb",
-      keywords: ["genuinely interested", "admissions", "counselling", "confirmed admissions", "location and admission-period targeting", "landing pages", "62%", "digital channels", "student search intent"],
+      keywords: [
+        "genuinely interested",
+        "admissions",
+        "counselling",
+        "confirmed admissions",
+        "location and admission-period targeting",
+        "landing pages",
+        "62%",
+        "digital channels",
+        "student search intent",
+      ],
       tag: "Education & Coaching",
       title: "Education & Coaching Lead Generation",
-      image:
-        "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Schools",
         "Colleges",
@@ -144,11 +201,18 @@ const DEFAULT_S5_DATA = {
       number: "05",
       bg: "#F0EBFB",
       accent: "#7c3aed",
-      keywords: ["decision-makers", "demo requests", "commercial search intent", "conversion tracking", "qualified leads", "converted customers", "qualified-lead", "converted-lead"],
+      keywords: [
+        "decision-makers",
+        "demo requests",
+        "commercial search intent",
+        "conversion tracking",
+        "qualified leads",
+        "converted customers",
+        "qualified-lead",
+        "converted-lead",
+      ],
       tag: "B2B, SaaS & Industrial",
       title: "B2B, SaaS & Industrial Advertising",
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "SaaS companies",
         "Software businesses",
@@ -175,11 +239,17 @@ const DEFAULT_S5_DATA = {
       number: "06",
       bg: "#FDF3E1",
       accent: "#d97706",
-      keywords: ["credibility", "trust", "landing pages", "call and enquiry tracking", "lead quality", "Google verification", "regulatory authorisation"],
+      keywords: [
+        "credibility",
+        "trust",
+        "landing pages",
+        "call and enquiry tracking",
+        "lead quality",
+        "Google verification",
+        "regulatory authorisation",
+      ],
       tag: "Professional, Legal & Financial",
       title: "Professional, Legal & Financial Services Ads",
-      image:
-        "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Law firms",
         "Legal consultants",
@@ -207,11 +277,18 @@ const DEFAULT_S5_DATA = {
       number: "07",
       bg: "#E9F7EC",
       accent: "#16a34a",
-      keywords: ["local search", "service area", "negative keyword", "call-focused ad assets", "qualified calls", "bookings", "52%", "answered by a person"],
+      keywords: [
+        "local search",
+        "service area",
+        "negative keyword",
+        "call-focused ad assets",
+        "qualified calls",
+        "bookings",
+        "52%",
+        "answered by a person",
+      ],
       tag: "Home & Local Services",
       title: "Home & Local Service Lead Generation",
-      image:
-        "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Plumbing",
         "Electrical services",
@@ -245,11 +322,18 @@ const DEFAULT_S5_DATA = {
       number: "08",
       bg: "#FDEAEE",
       accent: "#e11d48",
-      keywords: ["booking platforms", "direct bookings", "table reservations", "Search campaigns", "YouTube and Display", "booking-focused landing pages", "confirmed reservations", "seasonal"],
+      keywords: [
+        "booking platforms",
+        "direct bookings",
+        "table reservations",
+        "Search campaigns",
+        "YouTube and Display",
+        "booking-focused landing pages",
+        "confirmed reservations",
+        "seasonal",
+      ],
       tag: "Hospitality, Travel & Food",
       title: "Hospitality, Travel & Restaurant Advertising",
-      image:
-        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=900",
       businesses: [
         "Hotels",
         "Resorts",
@@ -281,20 +365,23 @@ const DEFAULT_S5_DATA = {
 const VISIBLE_CHIPS = 5;
 const MARK_COLORS = ["#ad459e", "#fa9756", "#0ea5e9", "#16a34a", "#e11d48"];
 
-/* Wraps keywords in bold text with a thick coloured underline */
 function Highlight({ text, keywords = [] }) {
   if (!text) return null;
   if (!keywords.length) return text;
+
   const escaped = [...keywords]
     .sort((a, b) => b.length - a.length)
     .map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   const re = new RegExp(`(${escaped.join("|")})`, "gi");
+
   return text.split(re).map((part, i) =>
     i % 2 === 1 ? (
       <strong
         key={i}
         className="font-bold text-[#011120] underline decoration-[3px] underline-offset-[5px]"
-        style={{ textDecorationColor: MARK_COLORS[(i >> 1) % MARK_COLORS.length] }}
+        style={{
+          textDecorationColor: MARK_COLORS[(i >> 1) % MARK_COLORS.length],
+        }}
       >
         {part}
       </strong>
@@ -304,14 +391,16 @@ function Highlight({ text, keywords = [] }) {
   );
 }
 
-function IndustryCard({ item, index }) {
-  const reverse = index % 2 === 1; // even rows: content left, image right
+function IndustryCard({ item }) {
   const [tab, setTab] = useState("challenges");
   const [showAll, setShowAll] = useState(false);
 
   const bg = item.bg || "#FFF1E6";
   const accent = item.accent || "#ad459e";
-  const chips = showAll ? item.businesses : item.businesses.slice(0, VISIBLE_CHIPS);
+  const Icon = INDUSTRY_ICONS[item.number] || FiTarget;
+  const chips = showAll
+    ? item.businesses
+    : item.businesses.slice(0, VISIBLE_CHIPS);
   const hidden = item.businesses.length - VISIBLE_CHIPS;
   const isImportant = item.noteLabel?.toLowerCase().includes("important");
   const NoteIcon = isImportant ? FiAlertCircle : FiInfo;
@@ -320,167 +409,167 @@ function IndustryCard({ item, index }) {
   return (
     <article
       style={{ backgroundColor: bg }}
-      className={`group relative flex w-full flex-col overflow-hidden rounded-[1.75rem] border border-[#011120]/10 shadow-[0_30px_60px_-35px_rgba(1,17,32,0.35)] sm:rounded-[2rem] lg:min-h-[520px] ${
-        reverse ? "lg:flex-row-reverse" : "lg:flex-row"
-      }`}
+      className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-[#011120]/10 p-5 text-[#011120] shadow-[0_24px_48px_-32px_rgba(1,17,32,0.3)] transition-transform duration-300 hover:-translate-y-1 sm:rounded-[2rem] sm:p-7 lg:p-8"
     >
-      {/* Top border strip */}
-      <span className="absolute inset-x-0 top-0 z-20 h-[4px] bg-[#011120]/10" />
+      {/* Top animated border strip */}
       <span
-        className="absolute left-0 top-0 z-20 h-[4px] w-1/3 transition-all duration-500 group-hover:w-full"
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-1 bg-[#011120]/10"
+      />
+      <span
+        aria-hidden="true"
+        className="absolute left-0 top-0 h-1 w-1/3 transition-all duration-500 group-hover:w-full"
         style={{ background: `linear-gradient(90deg, ${accent}, #fa9756)` }}
       />
 
-      {/* IMAGE */}
-      <div className="relative h-56 w-full shrink-0 overflow-hidden sm:h-72 lg:h-auto lg:w-[44%]">
-        <img
-          src={item.image}
-          alt={item.tag}
-          loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-        />
-        {/* mobile fade (bottom) */}
-        <div
-          className="absolute inset-0 lg:hidden"
-          style={{ background: `linear-gradient(to top, ${bg} 0%, transparent 45%)` }}
-        />
-        {/* desktop fade (toward content side) */}
-        <div
-          className="absolute inset-0 hidden lg:block"
-          style={{
-            background: `linear-gradient(${reverse ? "to left" : "to right"}, transparent 60%, ${bg} 100%)`,
-          }}
-        />
-        <div className="absolute inset-0 bg-[#011120]/10" />
+      {/* Card Header: Icon + Tag + Number */}
+      <header className="mb-4 flex items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
+          <div
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white shadow-sm sm:h-12 sm:w-12"
+            style={{ color: accent }}
+          >
+            <Icon className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
+          </div>
+          <span className="rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-[#011120] shadow-xs">
+            {item.tag}
+          </span>
+        </div>
 
-        <span className="absolute left-5 top-6 font-instrument-serif text-5xl italic leading-none text-white drop-shadow-[0_2px_10px_rgba(1,17,32,0.5)] sm:left-7 sm:top-7 sm:text-6xl lg:text-7xl">
+        <span
+          aria-hidden="true"
+          className="font-instrument-serif text-3xl italic leading-none text-[#011120]/25 sm:text-4xl"
+        >
           {item.number}
         </span>
-        <span className="absolute bottom-5 left-5 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-[#011120] shadow-md sm:bottom-7 sm:left-7">
-          {item.tag}
-        </span>
-      </div>
+      </header>
 
-      {/* CONTENT */}
-      <div className="flex flex-1 flex-col justify-center p-5 text-[#011120] sm:p-8 lg:p-10 xl:p-12">
-        <h3 className="mb-5 text-xl font-semibold leading-snug tracking-[-0.015em] sm:text-2xl lg:text-[1.65rem]">
-          {item.title}
-        </h3>
+      {/* Title */}
+      <h3 className="mb-5 text-lg font-semibold leading-snug tracking-[-0.015em] sm:text-xl lg:text-[1.35rem]">
+        {item.title}
+      </h3>
 
-        {/* Businesses covered */}
-        <div className="mb-5">
-          <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#011120]/50">
-            Businesses covered
-          </p>
-          <div className="flex flex-wrap gap-1.5">
-            {chips.map((b) => (
-              <span
-                key={b}
-                className="rounded-full border border-[#011120]/10 bg-white px-2.5 py-1 text-[11px] font-medium text-[#011120]/80"
-              >
-                {b}
-              </span>
-            ))}
-            {hidden > 0 && (
-              <button
-                type="button"
-                onClick={() => setShowAll((v) => !v)}
-                aria-expanded={showAll}
-                style={{ color: accent, borderColor: accent }}
-                className="rounded-full border bg-white/60 px-2.5 py-1 text-[11px] font-bold transition-colors hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120]"
-              >
-                {showAll ? "Show less" : `+${hidden} more`}
-              </button>
-            )}
-          </div>
-        </div>
-
-        {/* Tabs */}
-        <div
-          role="tablist"
-          aria-label={`${item.tag} details`}
-          className="mb-4 inline-flex w-full rounded-full border border-[#011120]/10 bg-white/70 p-1 sm:w-auto sm:self-start"
-        >
-          {[
-            { key: "challenges", label: "Pain points", Icon: FiAlertCircle },
-            { key: "approach", label: "Our approach", Icon: FiTarget },
-          ].map(({ key, label, Icon }) => {
-            const active = tab === key;
-            return (
-              <button
-                key={key}
-                type="button"
-                role="tab"
-                id={`${idBase}-tab-${key}`}
-                aria-selected={active}
-                aria-controls={`${idBase}-panel`}
-                onClick={() => setTab(key)}
-                className={`flex flex-1 items-center justify-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120] sm:flex-none ${
-                  active ? "bg-[#011120] text-white shadow-md" : "text-[#011120]/60 hover:text-[#011120]"
-                }`}
-              >
-                <Icon className="h-3.5 w-3.5" />
-                {label}
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Panel */}
-        <div
-          role="tabpanel"
-          id={`${idBase}-panel`}
-          aria-labelledby={`${idBase}-tab-${tab}`}
-          className="flex-1"
-        >
-          {tab === "challenges" ? (
-            <ul className="space-y-2.5">
-              {item.painPoints.map((p, i) => (
-                <li key={i} className="flex gap-2.5 text-[13px] leading-[1.7] text-[#011120]/75 sm:text-sm">
-                  <span
-                    className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full"
-                    style={{ backgroundColor: accent }}
-                  />
-                  <span>
-                    <Highlight text={p} keywords={item.keywords} />
-                  </span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="text-[13px] leading-[1.8] text-[#011120]/75 sm:text-sm">
-              <Highlight text={item.approach} keywords={item.keywords} />
-            </p>
+      {/* Businesses Covered */}
+      <div className="mb-5">
+        <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#011120]/55">
+          Businesses covered
+        </p>
+        <div className="flex flex-wrap gap-1.5">
+          {chips.map((business) => (
+            <span
+              key={business}
+              className="rounded-full border border-[#011120]/10 bg-white px-2.5 py-1 text-[11px] font-medium text-[#011120]/80"
+            >
+              {business}
+            </span>
+          ))}
+          {hidden > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowAll((prev) => !prev)}
+              aria-expanded={showAll}
+              style={{ color: accent, borderColor: accent }}
+              className="rounded-full border bg-white/70 px-2.5 py-1 text-[11px] font-bold transition-colors hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120]"
+            >
+              {showAll ? "Show less" : `+${hidden} more`}
+            </button>
           )}
         </div>
+      </div>
 
-        {/* Research note / important consideration */}
-        {item.note && (
-          <div
-            className={`mt-5 flex gap-3 rounded-2xl border p-3.5 ${
-              isImportant
-                ? "border-[#fa9756]/50 bg-[#fa9756]/10"
-                : "border-[#011120]/10 bg-white/70"
-            }`}
-          >
-            <NoteIcon
-              className="mt-0.5 h-4 w-4 shrink-0"
-              style={{ color: isImportant ? "#d97706" : accent }}
-            />
-            <div>
-              <p
-                className="mb-1 text-[10px] font-bold uppercase tracking-[0.14em]"
-                style={{ color: isImportant ? "#d97706" : accent }}
+      {/* Tabs */}
+      <div
+        role="tablist"
+        aria-label={`${item.tag} strategy details`}
+        className="mb-4 inline-flex w-full rounded-full border border-[#011120]/10 bg-white/75 p-1 sm:w-auto sm:self-start"
+      >
+        {[
+          { key: "challenges", label: "Pain points", TabIcon: FiAlertCircle },
+          { key: "approach", label: "Our approach", TabIcon: FiTarget },
+        ].map(({ key, label, TabIcon }) => {
+          const active = tab === key;
+          return (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              id={`${idBase}-tab-${key}`}
+              aria-selected={active}
+              aria-controls={`${idBase}-panel`}
+              onClick={() => setTab(key)}
+              className={`flex flex-1 items-center justify-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120] sm:flex-none ${
+                active
+                  ? "bg-[#011120] text-white shadow-sm"
+                  : "text-[#011120]/65 hover:text-[#011120]"
+              }`}
+            >
+              <TabIcon className="h-3.5 w-3.5" aria-hidden="true" />
+              {label}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Tab Panel */}
+      <div
+        role="tabpanel"
+        id={`${idBase}-panel`}
+        aria-labelledby={`${idBase}-tab-${tab}`}
+        className="flex-1"
+      >
+        {tab === "challenges" ? (
+          <ul className="space-y-2.5">
+            {item.painPoints.map((point, idx) => (
+              <li
+                key={idx}
+                className="flex gap-2.5 text-[13px] leading-[1.7] text-[#011120]/80 sm:text-sm"
               >
-                {item.noteLabel}
-              </p>
-              <p className="text-xs leading-[1.65] text-[#011120]/70">
-                <Highlight text={item.note} keywords={item.keywords} />
-              </p>
-            </div>
-          </div>
+                <span
+                  aria-hidden="true"
+                  className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: accent }}
+                />
+                <span>
+                  <Highlight text={point} keywords={item.keywords} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="text-[13px] leading-[1.8] text-[#011120]/80 sm:text-sm">
+            <Highlight text={item.approach} keywords={item.keywords} />
+          </p>
         )}
       </div>
+
+      {/* Research Note / Important Consideration */}
+      {item.note && (
+        <aside
+          aria-label={item.noteLabel || "Note"}
+          className={`mt-5 flex gap-3 rounded-2xl border p-3.5 ${
+            isImportant
+              ? "border-[#fa9756]/50 bg-[#fa9756]/10"
+              : "border-[#011120]/10 bg-white/75"
+          }`}
+        >
+          <NoteIcon
+            aria-hidden="true"
+            className="mt-0.5 h-4 w-4 shrink-0"
+            style={{ color: isImportant ? "#d97706" : accent }}
+          />
+          <div>
+            <p
+              className="mb-1 text-[10px] font-bold uppercase tracking-[0.14em]"
+              style={{ color: isImportant ? "#d97706" : accent }}
+            >
+              {item.noteLabel}
+            </p>
+            <p className="text-xs leading-[1.65] text-[#011120]/75">
+              <Highlight text={item.note} keywords={item.keywords} />
+            </p>
+          </div>
+        </aside>
+      )}
     </article>
   );
 }
@@ -493,20 +582,28 @@ export default function PPC({ industriesData }) {
   };
 
   return (
-    <section className="background-color2 normal-text font-inter-tight relative w-full overflow-hidden px-5 py-14 text-[#011120] sm:px-8 sm:py-20 lg:px-12 lg:py-24">
-      {/* Section top strip */}
-      <div className="absolute inset-x-0 top-0 h-[4px] bg-gradient-to-r from-[#ad459e] via-[#fa9756] to-[#ad459e]" />
+    <section
+      aria-labelledby="industries-section-heading"
+      className="background-color2 border-t border-b border-b-[#9c9a9a6f]  border-t-[#9c9a9a6f] normal-text font-inter-tight relative w-full overflow-hidden px-4 py-14 text-[#011120] sm:px-8 sm:py-20 lg:px-12 lg:py-24"
+    >
+    
 
       <div className="relative z-10 mx-auto w-full max-w-[1400px]">
-        {/* HEADING */}
-        <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-16">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#011120]/15 bg-white/90 px-3.5 py-1.5 shadow-sm backdrop-blur">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#fa9756]" />
+        {/* Section Heading */}
+        <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#011120]/15 bg-white/90 px-3.5 py-1.5 shadow-xs backdrop-blur">
+            <span
+              aria-hidden="true"
+              className="h-1.5 w-1.5 rounded-full bg-[#fa9756]"
+            />
             <span className="text-[11px] font-semibold tracking-wide text-[#011120]/80">
               {data.eyebrow}
             </span>
           </div>
-          <h2 className="text-[1.6rem] font-semibold leading-[1.2] tracking-[-0.025em] sm:text-4xl lg:text-[2.5rem]">
+          <h2
+            id="industries-section-heading"
+            className="text-[1.6rem] font-semibold leading-[1.2] tracking-[-0.025em] sm:text-4xl lg:text-[2.5rem]"
+          >
             {data.titlePrefix}{" "}
             <span className="bg-gradient-to-r from-[#fa9756] via-[#f07fa8] to-[#ad459e] bg-clip-text font-instrument-serif font-normal italic tracking-normal text-transparent">
               {data.titleHighlight}
@@ -514,10 +611,10 @@ export default function PPC({ industriesData }) {
           </h2>
         </div>
 
-        {/* ROWS */}
-        <div className="flex flex-col gap-8 sm:gap-10 lg:gap-14">
-          {data.industries.map((item, index) => (
-            <IndustryCard key={item.number} item={item} index={index} />
+        {/* Responsive 2-Column Industry Grid */}
+        <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
+          {data.industries.map((item) => (
+            <IndustryCard key={item.number} item={item} />
           ))}
         </div>
 
@@ -529,7 +626,10 @@ export default function PPC({ industriesData }) {
               className="theme-gradient-btn group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold shadow-lg shadow-[#ad459e]/30 transition-all hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#011120] focus-visible:ring-offset-2 sm:w-auto"
             >
               <span>{data.ctaText}</span>
-              <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              <FiArrowUpRight
+                aria-hidden="true"
+                className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
             </Link>
           </div>
         )}

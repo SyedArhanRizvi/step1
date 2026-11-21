@@ -18,14 +18,14 @@ const DEFAULT_CONTENT = {
     "Visuals Built for Audience Engagement",
   ],
   imageSrc:
-    "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&q=80&w=1200",
+    "/creative-services/Modern Branding Studio Moodboard.jpg",
   ctaText: "Explore Creative Services",
-  ctaHref: "/services/creatives",
+  ctaHref: "/contact-us",
 };
 
 export default function S3() {
   return (
-    <section className="w-full theme-bg-light theme-text-dark font-inter-tight pb-20 lg:pb-32 px-5 sm:px-10 lg:px-16 border-b theme-border-accent relative overflow-hidden">
+    <section className="w-full theme-bg-light theme-text-dark font-inter-tight py-20 lg:py-32 px-5 sm:px-10 lg:px-16 border-b theme-border-accent relative overflow-hidden">
       
       {/* Background Atmosphere */}
       <div className="absolute top-1/2 left-0 -translate-y-1/2 w-[500px] h-[500px] theme-hero-radial pointer-events-none -z-0" />
@@ -94,24 +94,9 @@ export default function S3() {
               <img
                 src={DEFAULT_CONTENT.imageSrc}
                 alt="Brand Identity Design Showcase"
+                title="Brand Identity Design Showcase"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
-
-              {/* Floating Glassmorphism Badge */}
-              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 p-4 sm:p-6 rounded-2xl theme-bg-light/90 backdrop-blur-md border theme-border-accent shadow-xl flex items-center justify-between">
-                <div>
-                  <span className="text-[10px] sm:text-xs font-mono font-bold  uppercase tracking-widest block text-white">
-                    BRAND ELEVATION
-                  </span>
-                  <h4 className="text-base sm:text-lg font-bold text-[#ffffff]">
-                    Visual Impact Driven by Purpose
-                  </h4>
-                </div>
-
-                <div className="w-10 h-10 rounded-full theme-bg-dark theme-text-secondary flex items-center justify-center shrink-0">
-                  <FiArrowUpRight className="w-5 h-5" />
-                </div>
-              </div>
 
             </div>
 

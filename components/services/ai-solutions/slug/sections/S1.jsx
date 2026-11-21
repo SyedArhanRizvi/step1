@@ -385,7 +385,7 @@ export default function S1({
         <div className="mx-auto w-full max-w-[1366px] px-4 sm:px-8 lg:px-16 mb-3 flex items-center justify-between gap-4">
           <Link
             href={AI_SOLUTIONS_DATA.link}
-            title={`${AI_SOLUTIONS_DATA.title} — ${AI_SOLUTIONS_DATA.subtitle}`}
+            title={`${AI_SOLUTIONS_DATA.title} - ${AI_SOLUTIONS_DATA.subtitle}`}
             className="text-xs font-semibold uppercase tracking-widest text-[#fa9756] hover:underline underline-offset-4"
           >
             {AI_SOLUTIONS_DATA.title}
@@ -412,7 +412,7 @@ export default function S1({
           >
             {duplicatedMarquee.map((item, idx) => {
               const IconComponent = item.icon || FiCpu;
-              const linkTitle = `${item.label} — ${item.subtitle}`;
+              const linkTitle = `${item.label} - ${item.subtitle}`;
               const isClone = item.copy > 0;
 
               return (

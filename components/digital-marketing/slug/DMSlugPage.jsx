@@ -24,12 +24,11 @@ function DMSlugPage({ data, slug }) {
       ) : (
         <S4 teamImpactData={section4}></S4>
       )}
-      {(slug === "google-ads-services") && <S5></S5>}
 
       {(slug === "meta-ads-agency") && <Meta />}
       <S6></S6>
       <S8 faqData={section8}></S8>
-      <S9></S9>
+      {/* <S9></S9> */}
     </>
   );
 }

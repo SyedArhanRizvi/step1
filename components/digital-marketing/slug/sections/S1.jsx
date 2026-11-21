@@ -2,7 +2,13 @@
 
 import React from "react";
 import Link from "next/link";
-import { FiArrowUpRight, FiCheckCircle, FiAward, FiTrendingUp, FiZap } from "react-icons/fi";
+import {
+  FiArrowUpRight,
+  FiCheckCircle,
+  FiAward,
+  FiTrendingUp,
+  FiZap,
+} from "react-icons/fi";
 
 const DEFAULT_SERVICE_DATA = {
   badge: "COMPLETE SEO ARCHITECTURE",
@@ -21,7 +27,8 @@ const DEFAULT_SERVICE_DATA = {
   ],
   heroImages: {
     main: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800",
-    secondary: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600",
+    secondary:
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600",
   },
   keyHighlights: [
     "On-Page SEO Services",
@@ -37,19 +44,15 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
 
   return (
     <section className="bg-[#0a0f18] text-white relative w-full overflow-hidden px-5 sm:px-8 lg:px-12 py-12 lg:py-20 font-inter-tight border-b border-white/10">
-      
       {/* AMBIENT GLOW BACKDROPS */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#ad459e]/15 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[450px] h-[450px] bg-[#fa9756]/15 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="mx-auto w-full max-w-[1400px] relative z-10">
-        
         {/* HERO MAIN GRID */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          
           {/* LEFT CONTENT COLUMN (COL 7) */}
           <div className="lg:col-span-7 flex flex-col items-start space-y-6">
-            
             {/* TOP CREATIVE BADGE */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md shadow-2xs">
               <span className="p-1 rounded-full bg-[#fa9756] text-[#0a0f18]">
@@ -95,15 +98,26 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
                 <span>{data.ctaPrimaryText}</span>
                 <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
-              <Link
-                href={data.ctaSecondaryLink}
-                className="px-7 py-3 font-semibold text-xs sm:text-sm transition-all duration-300 border border-white/20 rounded-full hover:bg-white/10 text-white backdrop-blur-xs"
-              >
-                {data.ctaSecondaryText}
-              </Link>
+              
             </div>
 
-            {/* STATS STRIP */}
+        
+          </div>
+
+          {/* RIGHT VISUAL COLUMN (2-IMAGE DARK COMPOSITION) (COL 5) */}
+          <div className="lg:col-span-5 relative w-full flex-col flex items-center justify-center lg:justify-end">
+            <div className="relative w-full max-w-[420px] lg:max-w-none">
+              {/* IMAGE 1: PRIMARY PORTRAIT CARD WITH GLOW BORDER */}
+              <div className="relative w-full h-[320px] xs:h-[380px] sm:h-[420px] lg:h-[460px] rounded-2xl overflow-hidden shadow-2xl border border-white/15 group">
+                <img
+                  src={data.heroImages.main}
+                  alt={data.titlePrefix + " " + data.titleHighlight}
+                  title={data.titlePrefix + " " + data.titleHighlight}
+                  className="w-full h-full object-cover object-center filter brightness-[0.9] transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
+            </div>
+                {/* STATS STRIP */}
             <div className="w-full max-w-xl pt-6 border-t border-white/10 grid grid-cols-3 gap-4">
               {data.stats.map((stat, idx) => (
                 <div key={idx} className="space-y-0.5">
@@ -116,33 +130,8 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
                 </div>
               ))}
             </div>
-
           </div>
-
-          {/* RIGHT VISUAL COLUMN (2-IMAGE DARK COMPOSITION) (COL 5) */}
-          <div className="lg:col-span-5 relative w-full flex items-center justify-center lg:justify-end">
-            <div className="relative w-full max-w-[420px] lg:max-w-none">
-              
-              {/* IMAGE 1: PRIMARY PORTRAIT CARD WITH GLOW BORDER */}
-              <div className="relative w-full h-[320px] xs:h-[380px] sm:h-[420px] lg:h-[460px] rounded-2xl overflow-hidden shadow-2xl border border-white/15 group">
-                <img
-                  src={data.heroImages.main}
-                  alt={data.titleHighlight}
-                  className="w-full h-full object-cover object-center filter brightness-[0.9] transition-transform duration-700 group-hover:scale-105"
-                />
-                
-                {/* DARK GRADIENT OVERLAY */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f18] via-[#0a0f18]/30 to-transparent pointer-events-none" />
-
-              
-              </div>
-
-
-            </div>
-          </div>
-
         </div>
-
       </div>
     </section>
   );

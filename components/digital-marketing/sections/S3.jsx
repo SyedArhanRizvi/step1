@@ -94,7 +94,7 @@ export default function S3() {
           </p>
         </div>
 
-        {/* ---------------- MOBILE (1 col) & TABLET (2x2 grid) — below lg ---------------- */}
+        {/* ---------------- MOBILE (1 col) & TABLET (2x2 grid) - below lg ---------------- */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 lg:hidden mb-12">
           {GROWTH_PILLARS.map((pillar) => {
             const Icon = pillar.icon;

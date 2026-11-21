@@ -62,7 +62,7 @@ const DEFAULT_HIGHLIGHT_POINTS = [
 ];
 
 export default function S2({
-  eyebrow = "AI SOLUTIONS — INTEGRATE GENERATIVE AI, SMART AGENTS & WORKFLOW AUTOMATIONS",
+  eyebrow = "AI SOLUTIONS - INTEGRATE GENERATIVE AI, SMART AGENTS & WORKFLOW AUTOMATIONS",
   titlePrefix = "Transform Everyday Business Operations",
   titleItalic = "With AI Integration.",
   titleSuffix = "",
@@ -157,7 +157,7 @@ export default function S2({
                 {services.map((item, idx) => {
                   const Icon = item.icon;
                   const linkTitle = item.subtitle
-                    ? `${item.label} — ${item.subtitle}`
+                    ? `${item.label} - ${item.subtitle}`
                     : item.label;
 
                   return (

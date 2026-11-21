@@ -114,8 +114,9 @@ export default function S6() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img
-                src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=1000"
-                alt="Brand Guidelines & Identity Design"
+                src="/creative-services/Modern Brand Identity Workspace.jpg"
+                alt="BRANDING & IDENTITY DESIGN Service In Delhi NCR - India"
+                title="BRANDING & IDENTITY DESIGN Service In Delhi NCR - India"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/80 via-transparent to-transparent" />
@@ -136,8 +137,9 @@ export default function S6() {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden border border-[#fa9756]/30 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img
-                src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80&w=1000"
-                alt="Digital Graphic & Visual Design Artwork"
+                src="/creative-services/Vibrant Graphic Design Workspace Illustration.jpg"
+                alt="BEST GRAPHIC DESIGN SERVICES IN DELHI NCR - INDIA"
+                title="BEST GRAPHIC DESIGN SERVICES IN DELHI NCR - INDIA"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
@@ -305,8 +307,9 @@ export default function S6() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img
-                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1000"
-                alt="Logo Sketching & Precision Grid Blueprint"
+                src="/creative-services/Modern Logo Branding Workspace.jpg"
+                alt="BEST LOGO & BRAND MARK DESIGN SERVICES IN DELHI NCR - INDIA"
+                title="BEST LOGO & BRAND MARK DESIGN SERVICES IN DELHI NCR - INDIA"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/80 via-transparent to-transparent" />
@@ -327,8 +330,9 @@ export default function S6() {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden border border-[#1E3A8A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img
-                src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=1000"
-                alt="Editorial Brochure & Print Advertising Design"
+                src="/creative-services/Vibrant Print Advertising Studio Mockup.jpg"
+                alt="BEST PRINT ADVERTISING DESIGN SERVICES IN DELHI NCR - INDIA"
+                title="BEST PRINT ADVERTISING DESIGN SERVICES IN DELHI NCR - INDIA"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
@@ -422,8 +426,9 @@ export default function S6() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-[#0D5C3A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img
-                src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&q=80&w=1000"
-                alt="Luxury Packaging & Product Box System Design"
+                src="/creative-services/Eco-Friendly Packaging Design Studio.jpg"
+                alt="BEST PACKAGING & SYSTEM DESIGN SERVICES IN DELHI NCR - INDIA"
+                title="BEST PACKAGING & SYSTEM DESIGN SERVICES IN DELHI NCR - INDIA"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>

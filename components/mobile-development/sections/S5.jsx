@@ -17,15 +17,14 @@ import {
   FiArrowUpRight,
   FiCheck,
   FiPhoneCall,
+  FiChevronDown,
+  FiChevronUp,
 } from "react-icons/fi";
 
 const INDUSTRIES = [
   {
     id: "ecommerce",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1200&auto=format&fit=crop",
     category: "E-Commerce Mobile Apps",
-    navLabel: "E-Commerce",
     icon: FiShoppingCart,
     title: "E-Commerce App Development",
     subtitle: "Create An E-Commerce App",
@@ -44,15 +43,24 @@ const INDUSTRIES = [
       "Coupons, Loyalty & Promotions",
       "Sales Analytics & Admin Dashboard",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "Next.js", "MongoDB", "PostgreSQL", "MySQL", "Razorpay", "Stripe", "Firebase Cloud Messaging", "REST APIs"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "Next.js",
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "Razorpay",
+      "Stripe",
+      "Firebase Cloud Messaging",
+      "REST APIs",
+    ],
     cta: "Build Your E-Commerce App",
   },
   {
     id: "healthcare",
-    image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1200&auto=format&fit=crop",
     category: "Medical Apps",
-    navLabel: "Healthcare",
     icon: FiActivity,
     title: "Healthcare App Development",
     subtitle: "Improve Patient Experience",
@@ -71,15 +79,23 @@ const INDUSTRIES = [
       "Prescription & Report Management",
       "Access Based On Role & Admin Dashboard",
     ],
-    tech: ["React Native", "Flutter", "Swift", "Kotlin", "Node.js", "PostgreSQL", "MongoDB", "WebRTC", "Firebase Cloud Messaging", "Secure REST APIs"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Swift",
+      "Kotlin",
+      "Node.js",
+      "PostgreSQL",
+      "MongoDB",
+      "WebRTC",
+      "Firebase Cloud Messaging",
+      "Secure REST APIs",
+    ],
     cta: "Build Your Healthcare App",
   },
   {
     id: "real-estate",
-    image:
-      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1200&auto=format&fit=crop",
     category: "Real Estate Apps",
-    navLabel: "Real Estate",
     icon: FiHome,
     title: "Real Estate Application Development",
     subtitle: "Simplify your property searches and lead generation.",
@@ -98,15 +114,23 @@ const INDUSTRIES = [
       "Schedule site visits",
       "Agent interfaces & CRM Integration",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "PostgreSQL", "MongoDB", "Google Maps Platform", "Mapbox", "Cloud Storage APIs", "REST APIs", "CRM Integrations"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Google Maps Platform",
+      "Mapbox",
+      "Cloud Storage APIs",
+      "REST APIs",
+      "CRM Integrations",
+    ],
     cta: "Create Your Real Estate App",
   },
   {
     id: "communication",
-    image:
-      "https://images.unsplash.com/photo-1611606063065-ee7946f0787a?q=80&w=1200&auto=format&fit=crop",
     category: "Communication Apps",
-    navLabel: "Communication",
     icon: FiMessageCircle,
     title: "Communication Application Development",
     subtitle: "Create Real-Time Communication Apps.",
@@ -125,15 +149,23 @@ const INDUSTRIES = [
       "Online Presence",
       "Reports, Moderation, Admin",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "WebSockets", "Socket.IO", "WebRTC", "Redis", "PostgreSQL", "MongoDB", "Firebase Cloud Messaging"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "WebSockets",
+      "Socket.IO",
+      "WebRTC",
+      "Redis",
+      "PostgreSQL",
+      "MongoDB",
+      "Firebase Cloud Messaging",
+    ],
     cta: "Discuss Your Communication App",
   },
   {
     id: "food",
-    image:
-      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop",
     category: "Food Ordering & Restaurant Booking Apps",
-    navLabel: "Food & Restaurants",
     icon: FiCoffee,
     title: "Food Delivery & Restaurant Booking Application Development",
     subtitle: "Simplify restaurant bookings and food ordering.",
@@ -152,15 +184,24 @@ const INDUSTRIES = [
       "Restaurant and delivery management",
       "Promotions, notifications, and customer feedback",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "PostgreSQL", "MongoDB", "Google Maps Platform", "Mapbox", "WebSockets", "Razorpay", "Stripe", "Firebase Cloud Messaging"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Google Maps Platform",
+      "Mapbox",
+      "WebSockets",
+      "Razorpay",
+      "Stripe",
+      "Firebase Cloud Messaging",
+    ],
     cta: "Build Your Food Ordering App",
   },
   {
     id: "cab",
-    image:
-      "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1200&auto=format&fit=crop",
     category: "Cab Booking Apps",
-    navLabel: "Cab Booking",
     icon: FiNavigation,
     title: "Cab Booking Application Development",
     subtitle: "Connect Passengers with Drivers.",
@@ -179,17 +220,25 @@ const INDUSTRIES = [
       "Ride updates and notifications",
       "Driver availability and admin interface",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "PostgreSQL", "Redis", "Google Maps Platform", "Mapbox", "WebSockets", "Firebase Cloud Messaging", "Payment Gateway APIs"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "PostgreSQL",
+      "Redis",
+      "Google Maps Platform",
+      "Mapbox",
+      "WebSockets",
+      "Firebase Cloud Messaging",
+      "Payment Gateway APIs",
+    ],
     cta: "Discuss Your Cab Booking App",
   },
   {
     id: "local-business",
-    image:
-      "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1200&auto=format&fit=crop",
     category: "Local Business Apps",
-    navLabel: "Local Business",
     icon: FiMapPin,
-    title: "Mobile Application Development",
+    title: "Local Business Application Development",
     subtitle: "Manage Your Relationships with Local Customers.",
     short:
       "Many local service providers need an app to showcase their services, manage appointments, and receive enquiries.",
@@ -206,15 +255,23 @@ const INDUSTRIES = [
       "Loyalty schemes and promotions",
       "Payment integration and business dashboard",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "Next.js", "MongoDB", "PostgreSQL", "Google Maps Platform", "Razorpay", "Stripe", "Firebase Cloud Messaging"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "Next.js",
+      "MongoDB",
+      "PostgreSQL",
+      "Google Maps Platform",
+      "Razorpay",
+      "Stripe",
+      "Firebase Cloud Messaging",
+    ],
     cta: "Build Your Business App",
   },
   {
     id: "trading",
-    image:
-      "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop",
     category: "Trading Apps",
-    navLabel: "Trading",
     icon: FiTrendingUp,
     title: "Trading Application Development",
     subtitle: "Give Your Users Access to Market Data, Portfolio Summaries, Watchlists, and Notifications.",
@@ -233,15 +290,23 @@ const INDUSTRIES = [
       "Live data integration",
       "Broker and financial service API integration",
     ],
-    tech: ["React Native", "Swift", "Kotlin", "Node.js", "PostgreSQL", "Redis", "WebSockets", "Financial Data APIs", "Charting Libraries", "Multi-Factor Authentication"],
+    tech: [
+      "React Native",
+      "Swift",
+      "Kotlin",
+      "Node.js",
+      "PostgreSQL",
+      "Redis",
+      "WebSockets",
+      "Financial Data APIs",
+      "Charting Libraries",
+      "Multi-Factor Authentication",
+    ],
     cta: "Discuss Your Trading App",
   },
   {
     id: "crm",
-    image:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop",
     category: "Customer Relationship Management (CRM)",
-    navLabel: "CRM",
     icon: FiUsers,
     title: "CRM Application Development",
     subtitle: "Managing Leads, Sales, and Customer Interactions",
@@ -260,15 +325,23 @@ const INDUSTRIES = [
       "Role-based access",
       "Email, communication, and third-party integrations",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "PostgreSQL", "MongoDB", "Redis", "REST APIs", "Webhooks", "Firebase Cloud Messaging", "Analytics Integrations"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "REST APIs",
+      "Webhooks",
+      "Firebase Cloud Messaging",
+      "Analytics Integrations",
+    ],
     cta: "Build Your CRM App",
   },
   {
     id: "hrms",
-    image:
-      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop",
     category: "Human Resource Management (HRMS)",
-    navLabel: "HRMS",
     icon: FiUserCheck,
     title: "Human Resource Management Application Development",
     subtitle: "Manage Employees Easily",
@@ -287,73 +360,44 @@ const INDUSTRIES = [
       "HR Reports",
       "Payroll and attendance integration",
     ],
-    tech: ["React Native", "Flutter", "Node.js", "PostgreSQL", "MongoDB", "REST APIs", "Role-Based Access Control", "Firebase Cloud Messaging", "Cloud Storage APIs", "Identity & Authentication"],
+    tech: [
+      "React Native",
+      "Flutter",
+      "Node.js",
+      "PostgreSQL",
+      "MongoDB",
+      "REST APIs",
+      "Role-Based Access Control",
+      "Firebase Cloud Messaging",
+      "Cloud Storage APIs",
+      "Identity & Authentication",
+    ],
     cta: "Talk About Your HRMS App",
-  },
-  {
-    id: "business-management",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
-    category: "Business and Management Applications",
-    navLabel: "Business Management",
-    icon: FiLayers,
-    title: "Business Management Application Development",
-    subtitle: "Manage Your Processes, Teams, and Information",
-    short:
-      "Marketing Potter builds bespoke business management applications to help manage projects, tasks, approvals, business data, and day-to-day operations.",
-    long: [
-      "Many businesses use multiple tools to manage teams, projects, stock, service requests, and internal approvals. Marketing Potter builds solutions that bring these processes together in one place, giving your team clear access to relevant workflows, well-organised information, and useful analytics.",
-      "Features include task allocation, project tracking, employee workflows, stock management, document sharing, approvals, timesheets, and bespoke dashboards. The application integrates with existing software through APIs, helping reduce duplicate data entry.",
-    ],
-    features: [
-      "Tasks and Projects",
-      "Team allocation",
-      "Approvals and notifications",
-      "Stock and business data",
-      "Timesheets",
-      "Bespoke reports and dashboards",
-      "Document storage and business integration",
-    ],
-    tech: ["React Native", "Flutter", "Node.js", "Next.js", "PostgreSQL", "MongoDB", "Redis", "REST APIs", "Webhooks", "Cloud Storage APIs", "Firebase Cloud Messaging"],
-    cta: "Build Your Management Application",
   },
 ];
 
-/* Image with a branded gradient fallback if the photo fails to load */
-function IndustryImage({ src, alt, Icon, className = "", children }) {
-  const [failed, setFailed] = useState(false);
-
-  return (
-    <div
-      className={`group relative overflow-hidden ${className}`}
-      style={{ background: "var(--gradient-primary)" }}
-    >
-      {!failed ? (
-        <img
-          src={src}
-          alt={alt}
-          loading="lazy"
-          onError={() => setFailed(true)}
-          className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-        />
-      ) : (
-        <div className="absolute inset-0 flex items-center justify-center text-white/70">
-          <Icon className="h-20 w-20" />
-        </div>
-      )}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/75 via-[#011120]/10 to-transparent" />
-      {children}
-    </div>
-  );
-}
-
 export default function S5() {
+  const [openCards, setOpenCards] = useState({});
+
+  const toggleReadMore = (id) => {
+    setOpenCards((prev) => ({
+      ...prev,
+      [id]: !prev[id],
+    }));
+  };
+
+  // Pair cards into rows of 2 so both cards in a row match height and expand together cleanly without cutting text
+  const rows = [];
+  for (let i = 0; i < INDUSTRIES.length; i += 2) {
+    rows.push(INDUSTRIES.slice(i, i + 2));
+  }
+
   return (
-    <section className="relative w-full theme-bg-light theme-hero-radial py-16 sm:py-24 lg:py-32 px-4 sm:px-8 lg:px-16 font-inter-tight theme-text-dark overflow-clip">
-      <div className="mx-auto w-full max-w-[1366px] space-y-12 sm:space-y-16 lg:space-y-24">
-        {/* ---------------- Header ---------------- */}
-        <div className="text-center max-w-4xl mx-auto space-y-5">
-          <span className="inline-flex items-center gap-2 rounded-full theme-badge bg-white/60 px-4 py-1.5 text-[10px] sm:text-xs font-mono font-semibold tracking-[0.2em] sm:tracking-[0.25em] uppercase">
+    <section className="relative w-full theme-bg-light theme-hero-radial py-14 sm:py-20 lg:py-28 px-4 sm:px-8 lg:px-16 font-inter-tight theme-text-dark overflow-x-clip">
+      <div className="mx-auto w-full max-w-[1366px] space-y-10 sm:space-y-14 lg:space-y-16">
+        {/* Header */}
+        <div className="text-center max-w-4xl mx-auto space-y-4 sm:space-y-5">
+          <span className="inline-flex items-center gap-2 rounded-full theme-badge bg-white/75 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] uppercase">
             <span className="h-1.5 w-1.5 rounded-full theme-badge-dot" />
             Mobile App Development For Various Industries
           </span>
@@ -367,171 +411,153 @@ export default function S5() {
 
           <div className="space-y-3 text-sm sm:text-base lg:text-lg leading-relaxed theme-text-muted max-w-3xl mx-auto">
             <p>
-              Marketing Potter provides mobile application development services for various industries, including e-commerce, healthcare, real estate, communication, food ordering, mobility, local services, trading, CRM, HRMS, and business management. Marketing Potter plans each application around the features and workflows required by your industry.
+              Marketing Potter provides mobile application development services for various industries, including e-commerce, healthcare, real estate, communication, food ordering, mobility, local services, trading, CRM, HRMS, and business management.
             </p>
             <p className="font-medium theme-text-dark">
-              Each application—whether customer-facing, internal, or complex—gets the right features, an easy-to-use interface, secure data handling, and a suitable technology stack.
+              Each application-whether customer-facing, internal, or complex-gets the right features, an easy-to-use interface, secure data handling, and a suitable technology stack.
             </p>
           </div>
         </div>
 
-        {/* ---------------- Jump Nav (scrolls sideways on small screens) ---------------- */}
-        <nav
-          aria-label="Industries"
-          className="-mx-4 sm:mx-0 px-4 sm:px-0 overflow-x-auto sm:overflow-visible"
-        >
-          <ul className="flex sm:flex-wrap sm:justify-center gap-2 sm:gap-3 w-max sm:w-auto mx-auto">
-            {INDUSTRIES.map((item) => (
-              <li key={item.id} className="shrink-0">
-                <a
-                  href={`#industry-${item.id}`}
-                  className="inline-block rounded-full border theme-border-accent bg-white/70 px-4 py-2 text-xs sm:text-sm font-medium theme-text-dark transition-colors hover:bg-white hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
-                >
-                  {item.navLabel}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {/* 2 Cards Per Row - Equal Height Per Row, Full Text Visible (No Cutting) */}
+        <div className="space-y-6 lg:space-y-8">
+          {rows.map((pair, rowIndex) => (
+            <div
+              key={rowIndex}
+              className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch"
+            >
+              {pair.map((item) => {
+                const Icon = item.icon;
+                const index = INDUSTRIES.findIndex((x) => x.id === item.id);
+                const number = String(index + 1).padStart(2, "0");
+                const isOpen = Boolean(openCards[item.id]);
 
-        {/* ---------------- Alternating Industry Rows ---------------- */}
-        <div className="space-y-14 sm:space-y-20 lg:space-y-28">
-          {INDUSTRIES.map((item, index) => {
-            const Icon = item.icon;
-            const number = String(index + 1).padStart(2, "0");
-            // 1st, 3rd, 5th... => image left / content right
-            // 2nd, 4th, 6th... => content left / image right
-            const imageOnLeft = index % 2 === 0;
-
-            return (
-              <article
-                key={item.id}
-                id={`industry-${item.id}`}
-                className="scroll-mt-8 grid grid-cols-1 lg:grid-cols-12 items-start gap-6 lg:gap-12"
-              >
-                {/* Image side */}
-                <div
-                  className={`lg:col-span-4 lg:sticky lg:top-24 ${
-                    imageOnLeft ? "lg:order-1" : "lg:order-2"
-                  }`}
-                >
-                  <IndustryImage
-                    src={item.image}
-                    alt={`${item.navLabel} mobile app development`}
-                    Icon={Icon}
-                    className="aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/5] max-h-[260px] sm:max-h-[300px] lg:max-h-[380px] w-full rounded-[20px] sm:rounded-[28px] border border-white/60 shadow-lg"
+                return (
+                  <article
+                    key={item.id}
+                    className="h-full rounded-[24px] border theme-border-accent bg-white/90 p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-6"
                   >
-                    <span className="absolute left-3 top-3 sm:left-4 sm:top-4 rounded-full bg-white/90 px-3 py-1 text-[11px] font-mono font-bold theme-text-dark backdrop-blur">
-                      {number}
-                    </span>
-
-                    <div className="absolute inset-x-3 bottom-3 sm:inset-x-4 sm:bottom-4 flex items-center gap-2.5 rounded-xl border border-white/30 bg-white/15 p-2.5 sm:p-3 backdrop-blur-md">
-                      <span
-                        className="flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-lg text-white shadow-lg"
-                        style={{ background: "var(--gradient-primary)" }}
-                      >
-                        <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
-                      </span>
-                      <span className="text-[10px] sm:text-[11px] font-mono font-semibold uppercase tracking-wider text-white leading-snug">
-                        {item.category}
-                      </span>
-                    </div>
-                  </IndustryImage>
-                </div>
-
-                {/* Content side */}
-                <div
-                  className={`lg:col-span-8 rounded-[24px] sm:rounded-[32px] border theme-border-accent bg-white/80 p-5 sm:p-8 lg:p-10 shadow-sm space-y-7 ${
-                    imageOnLeft ? "lg:order-2" : "lg:order-1"
-                  }`}
-                >
-                  {/* Title block */}
-                  <div className="space-y-3">
-                    <h3 className="text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight leading-tight theme-text-dark">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm sm:text-base font-medium theme-text-secondary">
-                      {item.subtitle}
-                    </p>
-                  </div>
-
-                  {/* Summary */}
-                  <div className="rounded-2xl border-l-4 border-[var(--color-primary)] bg-[var(--bg-light)] px-4 py-3 sm:px-5 sm:py-4">
-                    <p className="text-sm sm:text-base font-medium leading-relaxed theme-text-dark">
-                      {item.short}
-                    </p>
-                  </div>
-
-                  {/* Description */}
-                  <div className="space-y-3 text-sm sm:text-base leading-relaxed theme-text-muted">
-                    {item.long.map((paragraph, i) => (
-                      <p key={i}>{paragraph}</p>
-                    ))}
-                  </div>
-
-                  {/* Features */}
-                  <div className="space-y-4 border-t theme-border-accent pt-6">
-                    <h4 className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.2em] theme-text-primary">
-                      Key Features &amp; Integrations
-                    </h4>
-                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
-                      {item.features.map((feature) => (
-                        <li
-                          key={feature}
-                          className="flex items-start gap-3 text-sm theme-text-dark"
-                        >
+                    <div className="space-y-4">
+                      {/* Top Icon & Number */}
+                      <div className="flex items-center justify-between gap-3">
+                        <div className="flex items-center gap-3 min-w-0">
                           <span
-                            className="mt-0.5 flex shrink-0 items-center justify-center rounded-full text-white"
-                            style={{
-                              background: "var(--gradient-primary)",
-                              width: 20,
-                              height: 20,
-                            }}
+                            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl text-white shadow-sm"
+                            style={{ background: "var(--gradient-primary)" }}
                           >
-                            <FiCheck className="h-3 w-3" />
+                            <Icon className="h-5 w-5" />
                           </span>
-                          <span className="leading-snug">{feature}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                          <span className="text-xs font-semibold uppercase tracking-wider theme-text-primary truncate">
+                            {item.category}
+                          </span>
+                        </div>
 
-                  {/* Technology */}
-                  <div className="space-y-4 border-t theme-border-accent pt-6">
-                    <h4 className="text-[11px] sm:text-xs font-mono font-bold uppercase tracking-[0.2em] theme-text-primary">
-                      Technology Used
-                    </h4>
-                    <div className="flex flex-wrap gap-2">
-                      {item.tech.map((tech) => (
-                        <span
-                          key={tech}
-                          className="rounded-full border theme-border-accent bg-[var(--bg-light)] px-3 py-1.5 text-[11px] sm:text-xs font-mono theme-text-muted"
-                        >
-                          {tech}
+                        <span className="shrink-0 rounded-full border theme-border-accent bg-[var(--bg-light)] px-3 py-1 text-xs font-semibold theme-text-muted">
+                          {number}
                         </span>
-                      ))}
-                    </div>
-                  </div>
+                      </div>
 
-                  {/* CTA */}
-                  <div className="pt-1">
-                    <Link
-                      href="/contact-us"
-                      className="theme-gradient-btn group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3.5 text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all duration-300"
-                    >
-                      <span>{item.cta}</span>
-                      <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </Link>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
+                      {/* Title & Subtitle */}
+                      <div className="space-y-1">
+                        <h3 className="text-xl sm:text-2xl font-semibold tracking-tight leading-snug theme-text-dark">
+                          {item.title}
+                        </h3>
+                        <p className="text-xs sm:text-sm font-medium theme-text-secondary">
+                          {item.subtitle}
+                        </p>
+                      </div>
+
+                      {/* Summary & Overview */}
+                      <p className="text-sm sm:text-base leading-relaxed theme-text-muted">
+                        {item.short}
+                      </p>
+
+                      <div className="space-y-2.5 text-xs sm:text-sm leading-relaxed theme-text-muted">
+                        {item.long.map((paragraph, i) => (
+                          <p key={i}>{paragraph}</p>
+                        ))}
+                      </div>
+
+                      {/* Key Features & Technology Stack (Full content shown on Read More without clipping) */}
+                      {isOpen && (
+                        <div className="space-y-5 pt-4 border-t theme-border-accent">
+                          <div className="space-y-2.5">
+                            <h4 className="text-xs font-bold uppercase tracking-[0.14em] theme-text-primary">
+                              Key Features &amp; Integrations
+                            </h4>
+                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                              {item.features.map((feature) => (
+                                <li
+                                  key={feature}
+                                  className="flex items-start gap-2.5 text-xs sm:text-sm theme-text-dark"
+                                >
+                                  <span
+                                    className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-white"
+                                    style={{
+                                      background: "var(--gradient-primary)",
+                                    }}
+                                  >
+                                    <FiCheck className="h-2.5 w-2.5" />
+                                  </span>
+                                  <span className="leading-snug">{feature}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+
+                          <div className="space-y-2.5 pt-4 border-t theme-border-accent">
+                            <h4 className="text-xs font-bold uppercase tracking-[0.14em] theme-text-primary">
+                              Technology Stack
+                            </h4>
+                            <div className="flex flex-wrap gap-2">
+                              {item.tech.map((tech) => (
+                                <span
+                                  key={tech}
+                                  className="rounded-full border theme-border-accent bg-[var(--bg-light)] px-3 py-1 text-xs font-medium theme-text-muted"
+                                >
+                                  {tech}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Read More Toggle + CTA pinned cleanly at bottom of equal-height card */}
+                    <div className="pt-4 border-t theme-border-accent flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                      <button
+                        type="button"
+                        onClick={() => toggleReadMore(item.id)}
+                        aria-expanded={isOpen}
+                        className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold theme-text-primary hover:opacity-80 transition-opacity cursor-pointer shrink-0"
+                      >
+                        <span>{isOpen ? "Read Less" : "Read More"}</span>
+                        {isOpen ? (
+                          <FiChevronUp className="h-4 w-4" />
+                        ) : (
+                          <FiChevronDown className="h-4 w-4" />
+                        )}
+                      </button>
+
+                      <Link
+                        href="/contact-us"
+                        className="theme-gradient-btn group inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all duration-300"
+                      >
+                        <span>{item.cta}</span>
+                        <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                      </Link>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          ))}
         </div>
 
-        {/* ---------------- Final CTA ---------------- */}
+        {/* Final CTA */}
         <div className="relative rounded-[24px] sm:rounded-[32px] border theme-border-accent bg-white p-6 sm:p-10 lg:p-14 text-center shadow-lg">
-          <div className="mx-auto max-w-6xl space-y-4">
+          <div className="mx-auto max-w-4xl space-y-4">
             <h3 className="text-2xl sm:text-4xl font-light tracking-tight leading-tight theme-text-dark">
               Ready to build your{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
@@ -555,11 +581,11 @@ export default function S5() {
               <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
             <Link
-              href="/contact-us"
+              href="tel:9354628900"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--color-primary)] px-7 py-3.5 text-xs sm:text-sm font-semibold uppercase tracking-wider text-[var(--color-primary)] transition-colors hover:bg-[var(--color-primary)] hover:text-white"
             >
               <FiPhoneCall className="h-4 w-4" />
-              <span>Get a Call Back</span>
+              <span>Call Now</span>
             </Link>
           </div>
         </div>

@@ -20,8 +20,7 @@ const SERVICES_ITEMS = [
       "Marketing Potter offers Android app development services to help startups, businesses, and companies build applications for Android. Marketing Potter uses modern tools for native Android development, such as Kotlin and Jetpack Compose, to create intuitive apps with efficient data management, integrations, push notifications, and a reliable backend. Android apps are built with functionality, device compatibility, performance, and future development in mind.",
     href: "/services/mobile/android-apps",
     icon: FiSmartphone,
-    image:
-      "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?q=80&w=800&auto=format&fit=crop",
+    image: "/app-development/Neon Android Development Showcase.jpg",
   },
   {
     id: "ios",
@@ -31,8 +30,7 @@ const SERVICES_ITEMS = [
       "Marketing Potter provides iOS app development services to help you create applications for iPhone and other supported Apple devices. Marketing Potter develops clean applications using Swift, SwiftUI, and other native frameworks to deliver secure experiences, smooth interactions, and reliable API integrations. The applications follow Apple's platform guidelines and are developed for the supported devices and operating system versions.",
     href: "/services/mobile/ios-apps",
     icon: FiSmartphone,
-    image:
-      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop",
+    image: "/app-development/Neon iOS Development Workspace.jpg",
   },
   {
     id: "cross-platform",
@@ -42,20 +40,7 @@ const SERVICES_ITEMS = [
       "Marketing Potter develops cross-platform mobile applications using frameworks such as React Native and Flutter, allowing your business to build applications for both Android and iOS. This approach reduces duplicated development work and simplifies feature maintenance. Marketing Potter selects the appropriate technology according to your product requirements, application complexity, budget, and future development plans.",
     href: "/services/mobile/cross-platform-apps",
     icon: FiRepeat,
-    image:
-      "https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=800&auto=format&fit=crop",
-  },
-  {
-    id: "react-native",
-    label: "React Native Apps",
-    subtitle: "React Native App Development",
-    description:
-      "Marketing Potter specializes in React Native app development to help you build maintainable mobile applications for Android and iOS. Marketing Potter uses React Native with JavaScript or TypeScript to create fast, responsive applications. Reusable React components support maintainable development, while native modules provide access to platform-specific features when required. The applications include API integrations, device capabilities, and efficient data handling. Performance profiling, optimization, and platform testing help deliver a consistent user experience.",
-    href: "/services/mobile/react-native-apps",
-    icon: FiPhone,
-    badge: "Top Pick",
-    image:
-      "https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=800&auto=format&fit=crop",
+    image: "/app-development/Build Once, Run Everywhere.jpg",
   },
 ];
 

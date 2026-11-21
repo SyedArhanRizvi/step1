@@ -96,25 +96,11 @@ export default function S3({ serviceImpactData = DEFAULT_S3_DATA }) {
                 <img
                   src={data.imageSrc}
                   alt={data.imageAlt}
+                  title={data.imageAlt}
                   className="w-full h-full object-cover object-center filter brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 
-              {/* IMAGE GRADIENT OVERLAY */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/90 via-[#011120]/20 to-transparent pointer-events-none" />
-
-              {/* FLOATING ROI IMPACT BANNER */}
-              <div className="absolute bottom-4 sm:bottom-5 left-4 sm:left-5 right-4 sm:right-5 p-4 rounded-xl bg-white/95 backdrop-blur-md border border-[#011120]/10 shadow-lg text-[#011120] flex items-center justify-between gap-3">
-                <div>
-                  <p className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#fa9756]">
-                    {data.roiTag}
-                  </p>
-                  <p className="text-xs sm:text-sm font-bold text-[#011120] mt-0.5 leading-snug">
-                    {data.roiImpactText}
-                  </p>
-                </div>
-                <div className="h-2.5 w-2.5 rounded-full bg-[#fa9756] shrink-0 animate-ping" />
-              </div>
             </div>
           </div>
 

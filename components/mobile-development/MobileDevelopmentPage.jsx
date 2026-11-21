@@ -21,7 +21,7 @@ function MobileDevelopmentPage() {
       <S4></S4>
       <S5></S5>
       <S7></S7>
-      <S9></S9>
+      {/* <S9></S9> */}
       <S10></S10>
       <Faq></Faq>
     </>

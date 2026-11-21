@@ -9,27 +9,27 @@ const CREATIVE_SERVICES_ITEMS = [
   {
     label: "Branding & Identity Development",
     subtitle: "Complete brand guidelines, voice, and assets",
-    href: "/services/creatives/branding-identity-development",
+    href: "/creative-services#branding-identity",
   },
   {
     label: "Graphic Design",
     subtitle: "Eye-catching graphic production across all mediums",
-    href: "/services/creatives/graphic-design",
+    href: "/creative-services#graphic-design",
   },
   {
     label: "Logo Design",
     subtitle: "Distinctive, iconic vector logo designs",
-    href: "/services/creatives/logo-design",
+    href: "/creative-services#logo-design",
   },
   {
     label: "Print Advertising Design",
     subtitle: "High-impact visual collateral for print publications",
-    href: "/services/creatives/print-advertising-design",
+    href: "/creative-services#print-advertising-design",
   },
   {
     label: "Packaging Design",
     subtitle: "Unforgettable physical product packaging systems",
-    href: "/services/creatives/packaging-design",
+    href: "/creative-services#packaging-design",
   },
 ];
 
@@ -95,8 +95,9 @@ export default function S1() {
       {/* BACKGROUND IMAGE WITH THEME RADIAL OVERLAY */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img
-          src="ctv_bg.jpg"
-          alt="Creative Services Background"
+          src="/creative-services/Neon-lit graphic design studio.jpg"
+          alt="Best Creative Agency In Delhi NCR"
+          title="Best Creative Agency In Delhi NCR"
           className="w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 theme-hero-radial bg-black/40" />
@@ -135,13 +136,12 @@ export default function S1() {
                 <span>Book a Creative Demo</span>
                 <FiArrowUpRight className="w-3.5 h-3.5" />
               </Link>
-
-              <Link
-                href="/services/creatives"
-                className="theme-bg-light theme-text-dark font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-md border theme-border-accent hover:opacity-90 transition-all duration-300"
-              >
-                <span>Explore All Services</span>
-              </Link>
+<Link
+  href="tel:9354628900"
+  className="theme-bg-light theme-text-dark font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-md border theme-border-accent hover:opacity-90 transition-all duration-300"
+>
+  <span>Call Now</span>
+</Link>
             </div>
           </div>
         </div>

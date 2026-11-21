@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { GoArrowUpRight } from "react-icons/go";
 import {
@@ -16,15 +16,17 @@ const SERVICE_CATEGORIES = [
   {
     id: "website",
     title: "Website Development",
-    link: "/website-development",
+    link: "/website-devlopment",
     items: [
-      { label: "Business Website", href: "/website-development/business-website" },
-      { label: "Corporate Website", href: "/website-development/corporate-website" },
-      { label: "Portfolio Website", href: "/website-development/portfolio-website" },
-      { label: "E-Commerce Website", href: "/website-development/ecommerce-website" },
-      { label: "Landing Pages", href: "/website-development/landing-pages" },
-      { label: "Custom Web Applications", href: "/website-development/custom-web-applications" },
-      { label: "SaaS Platforms", href: "/website-development/saas-platforms" },
+      { label: "Business Website", href: "/website-devlopment/business-website" },
+      { label: "Portfolio Website", href: "/website-devlopment/portfolio-website" },
+      { label: "E-Commerce Website", href: "/website-devlopment/ecommerce-website" },
+      { label: "Landing Pages", href: "/website-devlopment/landing-pages" },
+      {
+        label: "Custom Web Applications",
+        href: "/website-devlopment/custom-web-applications",
+      },
+      { label: "SaaS Platforms", href: "/website-devlopment/saas-platforms" },
     ],
   },
   {
@@ -34,8 +36,10 @@ const SERVICE_CATEGORIES = [
     items: [
       { label: "Android Apps", href: "/mobile-development/android-apps" },
       { label: "iOS Apps", href: "/mobile-development/ios-apps" },
-      { label: "Cross Platform Apps", href: "/mobile-development/cross-platform-apps" },
-      { label: "React Native Apps", href: "/mobile-development/react-native-apps" },
+      {
+        label: "Cross Platform Apps",
+        href: "/mobile-development/cross-platform-apps",
+      },
     ],
   },
   {
@@ -48,7 +52,6 @@ const SERVICE_CATEGORIES = [
       { label: "RAG Development", href: "/ai-solutions/rag-development" },
       { label: "Chatbots", href: "/ai-solutions/chatbots" },
       { label: "LLM Integration", href: "/ai-solutions/llm-integration" },
-      { label: "GenAI Applications", href: "/ai-solutions/genai-applications" },
     ],
   },
   {
@@ -56,27 +59,14 @@ const SERVICE_CATEGORIES = [
     title: "Digital Marketing",
     link: "/digital-marketing",
     items: [
-      { label: "On Page SEO", href: "/digital-marketing/seo-services" },
-      { label: "Off Page SEO", href: "/digital-marketing/seo-services" },
-      { label: "Technical SEO", href: "/digital-marketing/seo-services" },
-      { label: "Local SEO", href: "/digital-marketing/seo-services" },
-      { label: "SEO Audit", href: "/digital-marketing/seo-services" },
+      { label: "SEO", href: "/digital-marketing/seo-services" },
       { label: "Google Ads", href: "/digital-marketing/google-ads-services" },
       { label: "Meta Ads", href: "/digital-marketing/meta-ads-agency" },
-      { label: "Social Media Marketing", href: "/digital-marketing/social-media-marketing" },
+      {
+        label: "Social Media Marketing",
+        href: "/digital-marketing/social-media-marketing",
+      },
       { label: "Lead Generation", href: "/digital-marketing/lead-generation" },
-      { label: "Conversion Optimisation", href: "/digital-marketing/conversion-optimisation" },
-    ],
-  },
-  {
-    id: "software",
-    title: "Custom Software",
-    link: "/custom-software",
-    items: [
-      { label: "CRM Development", href: "/custom-software/crm-development" },
-      { label: "ERP Development", href: "/custom-software/erp-development" },
-      { label: "Business Automation", href: "/custom-software/business-automation" },
-      { label: "Dashboard Development", href: "/custom-software/dashboard-development" },
     ],
   },
   {
@@ -84,11 +74,20 @@ const SERVICE_CATEGORIES = [
     title: "Creative Services",
     link: "/creative-services",
     items: [
-      { label: "Branding & Identity", href: "/creative-services/branding-identity" },
-      { label: "Graphic Design", href: "/creative-services/graphic-design" },
-      { label: "Logo Design", href: "/creative-services/logo-design" },
-      { label: "Print Advertising Design", href: "/creative-services/print-advertising-design" },
-      { label: "Packaging Design", href: "/creative-services/packaging-design" },
+      {
+        label: "Branding & Identity",
+        href: "/creative-services#branding-identity",
+      },
+      { label: "Graphic Design", href: "/creative-services#graphic-design" },
+      { label: "Logo Design", href: "/creative-services#logo-design" },
+      {
+        label: "Print Advertising Design",
+        href: "/creative-services#print-advertising-design",
+      },
+      {
+        label: "Packaging Design",
+        href: "/creative-services#packaging-design",
+      },
     ],
   },
 ];
@@ -106,29 +105,48 @@ const MAIN_NAV = [
   { label: "Our Work", href: "/our-work" },
   { label: "About Us", href: "/about-us" },
   { label: "Contact Us", href: "/contact-us" },
-  { label: "Pricing", href: "/pricing" },
   { label: "Careers", href: "/careers" },
 ];
 
 export default function Footer({
-  backgroundImage = "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2000&auto=format&fit=crop",
+  backgroundImage = "/creative-services/Purple-Lit Creative Studio Workspace.jpg",
+  backgroundImageAlt = "Purple-lit creative studio workspace background",
+  backgroundImageTitle = "Creative Studio Workspace",
 }) {
+  const safeBgUrl = encodeURI(backgroundImage);
+  const [email, setEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
+
+  const handleSubscribe = (e) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+    setSubscribed(true);
+    setEmail("");
+  };
+
   return (
-    <footer className="relative w-full theme-text-light overflow-hidden theme-bg-dark">
+    <footer className="relative w-full theme-text-light overflow-hidden bg-[#011120]">
       {/* Background Image Layer */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${backgroundImage})` }}
+      <Image
+        src={safeBgUrl}
+        alt={backgroundImageAlt}
+        title={backgroundImageTitle}
+        fill
+        sizes="100vw"
+        className="pointer-events-none absolute inset-0 z-0 object-cover object-center"
       />
 
       {/* Theme Blue Overlay Layer */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[#011120]/90 via-[#011120]/95 to-[#011120]/98" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-b from-[#011120]/80 via-[#011120]/88 to-[#011120]/95"
+      />
 
       {/* Main Content Container */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1366px] flex-col px-6 pt-20 pb-10 sm:px-10 lg:px-14">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1366px] flex-col px-6 pt-12 pb-8 sm:px-10 lg:px-14">
         {/* Top Hero Section */}
-        <div className="flex flex-col items-center justify-center text-center pb-20 border-b border-white/10">
-          <h2 className="text-[2.5rem] sm:text-[3.8rem] md:text-[4.5rem] lg:text-[5.2rem] font-inter-tight leading-[1.05] tracking-tight text-white max-w-4xl">
+        <div className="flex flex-col items-center justify-center text-center ">
+          <h2 className="text-[2.25rem] sm:text-[3.2rem] md:text-[3.8rem] lg:text-[4.4rem] font-inter-tight leading-[1.05] tracking-tight text-white max-w-4xl">
             Your{" "}
             <em className="font-instrument-serif font-normal italic theme-gradient-text">
               digital growth
@@ -137,10 +155,10 @@ export default function Footer({
             partner™
           </h2>
 
-          <div className="mt-8">
+          <div className="mt-5">
             <Link
               href="/contact-us"
-              className="theme-gradient-btn inline-block rounded-full px-8 py-3.5 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95"
+              className="theme-gradient-btn inline-block rounded-full px-7 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95"
             >
               Get Started
             </Link>
@@ -148,30 +166,30 @@ export default function Footer({
         </div>
 
         {/* Link Columns Layout */}
-        <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 border-b border-white/10">
+        <div className="py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 border-b border-white/15">
           {/* Services Column */}
-          <div className="lg:col-span-7 flex flex-col gap-8">
-            <span className="text-[11px] font-mono font-bold uppercase tracking-[0.2em] theme-text-secondary border-b border-white/10 pb-2">
+          <div className="lg:col-span-7 flex flex-col gap-5">
+            <span className="text-[11px] font-mono font-bold uppercase tracking-[0.2em] theme-text-secondary border-b border-white/15 pb-2">
               Services
             </span>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {SERVICE_CATEGORIES.map((category) => (
-                <div key={category.id} className="flex flex-col gap-3">
+                <div key={category.id} className="flex flex-col gap-2">
                   <Link
                     href={category.link}
                     className="group flex items-center gap-1 text-sm font-semibold text-white hover:theme-text-secondary transition-colors"
                   >
                     <span>{category.title}</span>
-                    <GoArrowUpRight className="h-3.5 w-3.5 text-white/60 group-hover:theme-text-secondary transition-colors" />
+                    <GoArrowUpRight className="h-3.5 w-3.5 text-white/70 group-hover:theme-text-secondary transition-colors" />
                   </Link>
 
-                  <ul className="flex flex-col gap-2">
-                    {category.items.map((item, idx) => (
-                      <li key={idx}>
+                  <ul className="flex flex-col gap-1.5">
+                    {category.items.map((item) => (
+                      <li key={`${category.id}-${item.label}`}>
                         <Link
                           href={item.href}
-                          className="text-xs text-white/70 hover:theme-text-secondary transition-colors block py-0.5"
+                          className="text-xs text-white/80 hover:theme-text-secondary transition-colors block py-0.5"
                         >
                           {item.label}
                         </Link>
@@ -183,22 +201,22 @@ export default function Footer({
             </div>
           </div>
 
-          {/* Navigation & Resources Column */}
-          <div className="lg:col-span-5 flex flex-col gap-8">
-            <span className="text-[11px] font-mono font-bold uppercase tracking-[0.2em] theme-text-secondary border-b border-white/10 pb-2">
+          {/* Navigation, Resources & Subscribe Column */}
+          <div className="lg:col-span-5 flex flex-col gap-5">
+            <span className="text-[11px] font-mono font-bold uppercase tracking-[0.2em] theme-text-secondary border-b border-white/15 pb-2">
               Navigation
             </span>
 
-            <div className="grid grid-cols-2 gap-8">
+            <div className="grid grid-cols-2 gap-6">
               {/* Main Navigation Links */}
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2">
                 <span className="text-xs font-semibold text-white">Main</span>
-                <ul className="flex flex-col gap-2">
-                  {MAIN_NAV.map((link, idx) => (
-                    <li key={idx}>
+                <ul className="flex flex-col gap-1.5">
+                  {MAIN_NAV.map((link) => (
+                    <li key={link.label}>
                       <Link
                         href={link.href}
-                        className="text-xs text-white/70 hover:theme-text-secondary transition-colors block py-0.5"
+                        className="text-xs text-white/80 hover:theme-text-secondary transition-colors block py-0.5"
                       >
                         {link.label}
                       </Link>
@@ -208,14 +226,14 @@ export default function Footer({
               </div>
 
               {/* Resource Links */}
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2">
                 <span className="text-xs font-semibold text-white">Learn</span>
-                <ul className="flex flex-col gap-2">
+                <ul className="flex flex-col gap-1.5">
                   {RESOURCE_LINKS.map((res) => (
                     <li key={res.id}>
                       <Link
                         href={res.href}
-                        className="text-xs text-white/70 hover:theme-text-secondary transition-colors block py-0.5"
+                        className="text-xs text-white/80 hover:theme-text-secondary transition-colors block py-0.5"
                       >
                         {res.label}
                       </Link>
@@ -224,44 +242,94 @@ export default function Footer({
                 </ul>
               </div>
             </div>
+
+            {/* Small Subscribe Notification Form */}
+            <div className="mt-2 pt-4 border-t border-white/15 flex flex-col gap-2">
+              <label
+                htmlFor="footer-subscribe-email"
+                className="text-xs font-semibold text-white"
+              >
+                Subscribe for updates
+              </label>
+              <form
+                onSubmit={handleSubscribe}
+                className="flex items-center gap-2 max-w-sm"
+              >
+                <input
+                  id="footer-subscribe-email"
+                  type="email"
+                  required
+                  value={email}
+                  onChange={(e) => {
+                    setEmail(e.target.value);
+                    if (subscribed) setSubscribed(false);
+                  }}
+                  placeholder="Enter your email"
+                  className="h-9 flex-1 rounded-md border border-white/20 bg-[#011120]/80 px-3 text-xs text-white placeholder:text-white/50 focus:border-[#fa9756] focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  className="h-9 shrink-0 rounded-[50px] cursor-pointer theme-gradient-btn px-3.5 text-xs font-semibold"
+                >
+                  Notify Me
+                </button>
+              </form>
+              {subscribed && (
+                <p className="text-[11px] text-[#fa9756]">
+                  Subscribed for notifications.
+                </p>
+              )}
+            </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-white/60">
+        <div className="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/70">
           {/* Logo & Copyright */}
-          <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-               <Image
-                       src="/logo/marketing-potter.jpg"
-                       alt="Logo"
-                       width={140}
-                       height={40}
-                       className="h-14 w-auto object-contain"
-                       priority
-                     />
-            <span className="text-[11px] text-white/50">
+          <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
+            <Image
+              src="/logo/marketing-potter.jpg"
+              alt="Logo"
+              width={140}
+              height={40}
+              className="h-11 w-auto object-contain"
+              priority
+            />
+            <span className="text-[11px] text-white/60">
               © {new Date().getFullYear()} TMB. All rights reserved.
             </span>
           </div>
 
           {/* Legal Links */}
           <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6 text-[11px]">
-            <Link href="/contact-us" className="hover:theme-text-secondary transition-colors">
+            <Link
+              href="/contact-us"
+              className="hover:theme-text-secondary transition-colors"
+            >
               Privacy Policy
             </Link>
-            <Link href="/contact-us" className="hover:theme-text-secondary transition-colors">
+            <Link
+              href="/contact-us"
+              className="hover:theme-text-secondary transition-colors"
+            >
               Terms of Use
             </Link>
-            <Link href="/contact-us" className="hover:theme-text-secondary transition-colors">
+            <Link
+              href="/contact-us"
+              className="hover:theme-text-secondary transition-colors"
+            >
               Status Page
             </Link>
-            <Link href="/contact-us" className="hover:theme-text-secondary transition-colors">
+            <Link
+              href="/contact-us"
+              className="hover:theme-text-secondary transition-colors"
+            >
               DMCA
             </Link>
           </div>
 
           {/* Social Icons */}
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2">
             {[
               { Icon: FaLinkedinIn, href: "https://linkedin.com" },
               { Icon: FaFacebookF, href: "https://facebook.com" },
