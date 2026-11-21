@@ -60,53 +60,16 @@ export default function S1() {
               {/* PRIMARY COMPACT IMAGE CONTAINER */}
               <div className="relative w-full h-[280px] xs:h-[320px] sm:h-[360px] lg:h-[400px] rounded-[24px] overflow-hidden shadow-2xl border border-white/15 group">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800"
+                  src="/digital-marketing/Digital Marketing Growth in a Modern Office.jpg"
                   alt="Top Digital Marketing Strategist in India"
+                  title="Top Digital Marketing Strategist in India"
                   className="w-full h-full object-cover object-center filter brightness-[0.95] transition-transform duration-700 group-hover:scale-105"
                 />
                 
-                {/* Subtle Dark Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/90 via-[#011120]/20 to-transparent pointer-events-none" />
+               
 
-                {/* BOTTOM FLOATING BRAND BADGE */}
-                <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-xl bg-[#011120]/90 backdrop-blur-md border border-white/15 text-white shadow-lg flex items-center justify-between">
-                  <div>
-                    <p className="text-[10px] font-semibold uppercase tracking-wider text-[#fa9756]">
-                      Marketing Potter
-                    </p>
-                    <p className="text-xs font-medium text-white/90">
-                      Performance & Growth Studio
-                    </p>
-                  </div>
-                  <div className="w-8 h-8 rounded-full bg-[#ad459e]/20 border border-[#ad459e]/40 flex items-center justify-center text-[#fa9756]">
-                    <FiTrendingUp className="w-4 h-4" />
-                  </div>
-                </div>
               </div>
 
-              {/* FLOATING TEAM BADGE (Overlapping) */}
-              <div className="hidden sm:flex absolute -bottom-4 -left-4 p-2.5 bg-[#011120]/90 backdrop-blur-md rounded-xl border border-white/15 shadow-xl items-center gap-2.5">
-                <div className="flex -space-x-2.5 shrink-0">
-                  <div className="w-8 h-8 rounded-lg overflow-hidden border-2 border-[#011120] shadow-2xs">
-                    <img
-                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600"
-                      alt="SEO Expert and Growth Lead"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="w-8 h-8 rounded-lg overflow-hidden border-2 border-[#011120] shadow-2xs">
-                    <img
-                      src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600"
-                      alt="Performance Marketing Strategist"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                </div>
-                <div className="pr-1">
-                  <p className="text-xs font-bold text-white leading-none">Growth Leads</p>
-                  <p className="text-[9px] text-white/70 mt-0.5">SEO & Performance</p>
-                </div>
-              </div>
 
             </div>
           </div>

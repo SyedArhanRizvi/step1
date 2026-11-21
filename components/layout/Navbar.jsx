@@ -630,129 +630,136 @@ export default function Navbar() {
   }, [mobileOpen]);
 
   return (
-    <header
-      className={`sticky top-0 z-50 w-full bg-[#011120] border-b border-white/10 transition-transform duration-300 ease-in-out motion-reduce:transition-none ${
-        isHidden ? "-translate-y-full" : "translate-y-0"
-      }`}
-    >
-      <div className="mx-auto flex w-full max-w-[1366px] items-center justify-between px-5 py-4 sm:px-8 md:px-12">
-        {/* Logo */}
-        <Link href="/" className="flex items-center cursor-pointer">
-          <Image
-            src="/logo/marketing-potter.jpg"
-            alt="Logo"
-            width={140}
-            height={40}
-            className="h-14 w-auto object-contain"
-            priority
-          />
-        </Link>
-
-        {/* Desktop Nav */}
-        <nav className="hidden items-center gap-8 lg:flex">
-          {Object.entries(MENUS).map(([key, menu]) => (
-            <div
-              key={key}
-              className="relative"
-              onMouseEnter={() => openNow(key)}
-              onMouseLeave={scheduleClose}
-            >
-              <button
-                type="button"
-                className="flex items-center gap-1.5 text-[15px] text-white/85 transition-colors duration-150 hover:text-white cursor-pointer"
-                aria-expanded={openMenu === key}
-              >
-                {menu.label}
-                <FiChevronDown
-                  className={`h-4 w-4 transition-transform duration-150 ${
-                    openMenu === key ? "rotate-180 text-[#fa9756]" : ""
-                  }`}
-                />
-              </button>
-
-              <div
-                className={`fixed inset-x-0 top-[88px] z-40 w-full bg-[#011120]/95 backdrop-blur-xl border-b border-white/10 shadow-2xl transition-all duration-150 ease-out ${
-                  openMenu === key && !isHidden
-                    ? "pointer-events-auto translate-y-0 opacity-100"
-                    : "pointer-events-none -translate-y-2 opacity-0"
-                }`}
-              >
-                <div className="mx-auto w-full max-w-[1366px]">
-                  <menu.Panel onClose={handleCloseMenu} />
-                </div>
-              </div>
-            </div>
-          ))}
-
-          {SIMPLE_LINKS.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-[15px] text-white/85 transition-colors duration-150 hover:text-white cursor-pointer"
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-
-        {/* Desktop CTA Buttons */}
-        <div className="hidden items-center gap-3 lg:flex">
-          <Link
-            href="/contact-us"
-            className="rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-150 hover:opacity-95 hover:shadow-lg hover:scale-105 cursor-pointer"
-          >
-            Contact Us
-          </Link>
-          <Link
-            href="/blogs"
-            className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:border-white cursor-pointer"
-          >
-            Blogs
-          </Link>
-        </div>
-
-        {/* Mobile/Tablet Hamburger Icon */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen(true)}
-          className="flex h-10 w-10 items-center justify-center text-white lg:hidden cursor-pointer"
-          aria-label="Open menu"
-        >
-          <FiMenu className="h-6 w-6" />
-        </button>
-      </div>
-
-      {/* Mobile Drawer */}
-      <div
-        className={`fixed inset-0 z-[60] bg-[#011120] transition-transform duration-300 lg:hidden ${
-          mobileOpen ? "translate-x-0" : "translate-x-full"
+    <>
+      <header
+        className={`fixed inset-x-0 top-0 z-50 w-full bg-[#011120] border-b border-white/10 transition-transform duration-300 ease-in-out motion-reduce:transition-none ${
+          isHidden && !mobileOpen ? "-translate-y-full" : "translate-y-0"
         }`}
       >
-        <div className="flex items-center justify-between px-5 py-4 border-b border-white/10">
+        <div className="mx-auto flex w-full max-w-[1366px] items-center justify-between px-4 py-3 sm:px-6 md:px-10 lg:px-12 lg:py-4">
+          {/* Logo */}
+          <Link href="/" className="flex shrink-0 items-center cursor-pointer">
+            <Image
+              src="/logo/marketing-potter.jpg"
+              alt="Logo"
+              width={140}
+              height={40}
+              className="h-10 w-auto object-contain sm:h-12 lg:h-14"
+              priority
+            />
+          </Link>
+
+          {/* Desktop Nav */}
+          <nav className="hidden items-center gap-8 lg:flex">
+            {Object.entries(MENUS).map(([key, menu]) => (
+              <div
+                key={key}
+                className="relative"
+                onMouseEnter={() => openNow(key)}
+                onMouseLeave={scheduleClose}
+              >
+                <button
+                  type="button"
+                  className="flex items-center gap-1.5 text-[15px] text-white/85 transition-colors duration-150 hover:text-white cursor-pointer"
+                  aria-expanded={openMenu === key}
+                >
+                  {menu.label}
+                  <FiChevronDown
+                    className={`h-4 w-4 transition-transform duration-150 ${
+                      openMenu === key ? "rotate-180 text-[#fa9756]" : ""
+                    }`}
+                  />
+                </button>
+
+                <div
+                  className={`fixed inset-x-0 top-[88px] z-40 w-full bg-[#011120]/95 backdrop-blur-xl border-b border-white/10 shadow-2xl transition-all duration-150 ease-out ${
+                    openMenu === key && !isHidden
+                      ? "pointer-events-auto translate-y-0 opacity-100"
+                      : "pointer-events-none -translate-y-2 opacity-0"
+                  }`}
+                >
+                  <div className="mx-auto w-full max-w-[1366px]">
+                    <menu.Panel onClose={handleCloseMenu} />
+                  </div>
+                </div>
+              </div>
+            ))}
+
+            {SIMPLE_LINKS.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="text-[15px] text-white/85 transition-colors duration-150 hover:text-white cursor-pointer"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+
+          {/* Desktop CTA Buttons */}
+          <div className="hidden items-center gap-3 lg:flex">
+            <Link
+              href="/contact-us"
+              className="rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-150 hover:opacity-95 hover:shadow-lg hover:scale-105 cursor-pointer"
+            >
+              Contact Us
+            </Link>
+            <Link
+              href="/blogs"
+              className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:border-white cursor-pointer"
+            >
+              Blogs
+            </Link>
+          </div>
+
+          {/* Mobile/Tablet Hamburger Icon */}
+          <button
+            type="button"
+            onClick={() => setMobileOpen(true)}
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-white lg:hidden cursor-pointer"
+            aria-label="Open menu"
+          >
+            <FiMenu className="h-6 w-6" />
+          </button>
+        </div>
+      </header>
+
+      {/* Spacer for fixed header */}
+      <div aria-hidden="true" className="h-[65px] sm:h-[73px] lg:h-[89px]" />
+
+      {/* Mobile & Tablet Drawer */}
+      <div
+        className={`fixed inset-0 z-[60] flex flex-col overflow-x-hidden bg-[#011120] transition-transform duration-300 lg:hidden ${
+          mobileOpen
+            ? "visible translate-x-0 pointer-events-auto"
+            : "invisible translate-x-full pointer-events-none"
+        }`}
+      >
+        <div className="flex shrink-0 items-center justify-between px-4 py-3.5 sm:px-6 border-b border-white/10">
           <Link
             href="/"
             onClick={() => setMobileOpen(false)}
-            className="cursor-pointer"
+            className="flex shrink-0 items-center cursor-pointer"
           >
             <Image
               src="/logo/marketing-potter.jpg"
               alt="Logo"
               width={120}
               height={36}
-              className="h-8 w-auto object-contain"
+              className="h-8 w-auto object-contain sm:h-9"
             />
           </Link>
           <button
             type="button"
             onClick={() => setMobileOpen(false)}
-            className="flex h-10 w-10 items-center justify-center text-white cursor-pointer"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-white cursor-pointer"
             aria-label="Close menu"
           >
             <FiX className="h-6 w-6" />
           </button>
         </div>
 
-        <div className="flex h-[calc(100%-72px)] flex-col gap-1 overflow-y-auto px-5 pb-8">
+        <div className="flex flex-1 min-h-0 flex-col gap-1 overflow-y-auto px-4 pb-8 sm:px-6">
           {Object.entries(MENUS).map(([key, menu]) => (
             <div key={key} className="border-b border-white/10">
               <button
@@ -764,14 +771,14 @@ export default function Navbar() {
               >
                 {menu.label}
                 <FiChevronDown
-                  className={`h-4 w-4 transition-transform duration-150 ${
+                  className={`h-4 w-4 shrink-0 transition-transform duration-150 ${
                     mobileSection === key ? "rotate-180 text-[#fa9756]" : ""
                   }`}
                 />
               </button>
 
               {mobileSection === key && (
-                <div className="rounded-2xl bg-white/[0.04] p-2 pb-4">
+                <div className="mb-3 rounded-2xl bg-white/[0.04] p-2 pb-4">
                   <MobileMenuBody
                     menuKey={key}
                     onNavigate={() => setMobileOpen(false)}
@@ -810,7 +817,7 @@ export default function Navbar() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 }
 
@@ -828,7 +835,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
                 onClick={onNavigate}
                 className="flex items-center cursor-pointer gap-2 border-b border-white/10 pb-1.5"
               >
-                <CategoryIcon className="h-4 w-4 text-[#fa9756]" />
+                <CategoryIcon className="h-4 w-4 shrink-0 text-[#fa9756]" />
                 <span className="text-xs font-semibold uppercase tracking-wider text-[#fa9756]">
                   {category.title}
                 </span>

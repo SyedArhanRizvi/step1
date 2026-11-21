@@ -10,7 +10,7 @@ export default function S7({
   titleItalic = "tangible, not theoretical",
   description = "You've seen how our end-to-end AI architecture transforms workflows, agents, and data models. Now, let's talk about building your AI advantage.",
   ctaText = "Book a demo",
-  ctaHref = "/book-a-demo",
+  ctaHref = "/contact-us",
   bgImageSrc = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=1600&auto=format&fit=crop",
 }) {
   return (

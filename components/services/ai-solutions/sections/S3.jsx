@@ -65,7 +65,7 @@ export default function S3() {
 
             {/* Internal Blog Links & CTA */}
             <div className="pt-4 space-y-4 border-t border-[#ad459e]/20">
-              <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm theme-text-muted">
+              {/* <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm theme-text-muted">
                 <FiBookOpen className="w-4 h-4 theme-text-primary" />
                 <span>Related Insights:</span>
                 <Link href="/blog/why-generic-ai-fails-brands" className="underline hover:theme-text-primary font-medium transition-colors">
@@ -75,11 +75,12 @@ export default function S3() {
                 <Link href="/blog/fine-tuning-vs-prompt-engineering" className="underline hover:theme-text-primary font-medium transition-colors">
                   Fine-Tuning vs. Prompting
                 </Link>
-              </div>
+              </div> */}
 
               <div>
                 <Link
-                  href="/services/ai/llm-integration"
+                  href="/ai-solutions/llm-integration"
+                  title="Custom LLM Integration Service"
                   className="theme-gradient-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-sm sm:text-base font-medium transition-all duration-300"
                 >
                   <span>Explore Custom LLMs</span>
@@ -167,7 +168,8 @@ export default function S3() {
             {/* Action Button */}
             <div className="pt-4 border-t border-[#011120]/10 space-y-4">
               <Link
-                href="/services/ai/rag-development"
+                href="/ai-solutions/rag-development"
+                title="Ai RAG Development Service"
                 className="theme-gradient-btn inline-flex items-center justify-center w-full gap-2 px-6 py-3 rounded-full text-sm font-medium transition-all duration-300"
               >
                 <span>Discover Chatbots & RAG</span>
@@ -234,7 +236,7 @@ export default function S3() {
           <div className="pt-4 border-t border-[#ad459e]/20">
             <div>
               <Link
-                href="/book-a-demo"
+                href="/contact-us"
                 className="theme-gradient-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-sm sm:text-base font-medium transition-all duration-300"
               >
                 <span>Partner With Marketing Potter</span>

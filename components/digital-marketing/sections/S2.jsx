@@ -130,7 +130,7 @@ export default function S2() {
             {/* IMAGE CARD 1: MAIN FEATURE IMAGE */}
             <div className="sm:col-span-2 relative h-[220px] sm:h-[280px] lg:h-[300px] rounded-2xl overflow-hidden border border-[#011120]/10 shadow-md group">
               <img
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1200"
+                src="/digital-marketing/SEO Team Driving Business Growth.jpg"
                 alt="Digital Marketing Strategy Team Collaboration & Lead Generation Planning Session"
                 title="Digital Marketing Strategy & Lead Generation Planning"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -155,7 +155,7 @@ export default function S2() {
             {/* IMAGE CARD 2: LEAD GENERATION DASHBOARD */}
             <div className="relative h-[180px] sm:h-[220px] rounded-2xl overflow-hidden border border-[#011120]/10 shadow-sm group">
               <img
-                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
+                src="/digital-marketing/Smiling Developer at a Holographic Workspace.jpg"
                 alt="Analytics Dashboard displaying SEO ranking graphs and lead generation metrics"
                 title="Organic Growth Analytics & SEO Performance Tracking"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -163,19 +163,15 @@ export default function S2() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/85 via-transparent to-transparent" />
 
               <div className="absolute bottom-3.5 left-3.5 right-3.5 text-white">
-                <span className="text-[10px] font-mono text-[#fa9756] font-semibold block mb-0.5">
-                  01 / DATA-DRIVEN MARKETING
-                </span>
-                <p className="text-xs sm:text-sm font-bold leading-snug text-white">
-                  Search rankings & audience growth optimization.
-                </p>
+             
+              
               </div>
             </div>
 
             {/* IMAGE CARD 3: GLOBAL CONNECTIVITY & TEAM */}
             <div className="relative h-[180px] sm:h-[220px] rounded-2xl overflow-hidden border border-[#011120]/10 shadow-sm group">
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800"
+                src="/digital-marketing/Lead Generation Analytics Workspace.jpg"
                 alt="Creative Marketing Team working on client brand expansion and content systems"
                 title="Creative Content & Lead Generation Integration"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -183,12 +179,8 @@ export default function S2() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/85 via-transparent to-transparent" />
 
               <div className="absolute bottom-3.5 left-3.5 right-3.5 text-white">
-                <span className="text-[10px] font-mono text-[#fa9756] font-semibold block mb-0.5">
-                  02 / CREATIVE + LEAD SYSTEMS
-                </span>
-                <p className="text-xs sm:text-sm font-bold leading-snug text-white">
-                  Content strategy that accelerates brand reach.
-                </p>
+              
+                
               </div>
             </div>
 

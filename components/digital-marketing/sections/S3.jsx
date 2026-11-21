@@ -16,7 +16,7 @@ import {
 const GROWTH_PILLARS = [
   {
     id: "seo-visibility",
-    tag: "SEARCH VISIBILITY #1",
+    tag: "SEARCH VISIBILITY",
     title: "1. Search Engine Optimization (SEO)",
     subtitle: "Get discovered by customers actively searching for your products and services.",
     description:
@@ -24,25 +24,12 @@ const GROWTH_PILLARS = [
     icon: FiTarget,
     stat: "SEARCH INTENT",
     statLabel: "QUALIFIED ORGANIC TRAFFIC",
-    image:
-      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800",
+    image: "/digital-marketing/Modern SEO Strategy at Work.jpg",
   },
-  {
-    id: "conversion-webdev",
-    tag: "CONVERSION-FOCUSED WEB DESIGN #2",
-    title: "2. Conversion-Focused Website Development",
-    subtitle: "Turn website visitors into enquiries, customers, and paying clients.",
-    description:
-      "Ensuring people actually visit your website will help you generate new business opportunities. With our conversion-led web development we develop fast loading, mobile friendly and highly structured websites with a focus on providing an excellent user experience. We design easy to navigate menus, engaging landing pages, and strategically placed calls to action and enquiry forms to help your customers understand what you offer and make the next move. This, combined with search engine optimisation friendly website structure, ensure you get great results from your website.",
-    icon: FiZap,
-    stat: "UX & SPEED",
-    statLabel: "HIGHER CONVERSION POTENTIAL",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
-  },
+ 
   {
     id: "performance-marketing",
-    tag: "DATA-DRIVEN PERFORMANCE #3",
+    tag: "DATA-DRIVEN PERFORMANCE",
     title: "3. Performance Marketing & Measurable ROI",
     subtitle: "Understand what drives clicks, qualified leads, and business results.",
     description:
@@ -50,12 +37,11 @@ const GROWTH_PILLARS = [
     icon: FiBarChart2,
     stat: "ATTRIBUTION",
     statLabel: "DATA-DRIVEN DECISIONS",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+    image: "/digital-marketing/Data-Driven Marketing Dashboard-2.jpg",
   },
   {
     id: "market-expansion",
-    tag: "MARKET EXPANSION #4",
+    tag: "MARKET EXPANSION",
     title: "4. Scalable Digital Growth & Market Expansion",
     subtitle: "Reach new audiences across India and connect with customers beyond borders.",
     description:
@@ -63,16 +49,28 @@ const GROWTH_PILLARS = [
     icon: FiGlobe,
     stat: "ORGANIC & PAID",
     statLabel: "MARKET EXPANSION POTENTIAL",
-    image:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800",
+    image: "/digital-marketing/Data-Driven Attribution Workspace-1.jpg",
+  },
+   {
+    id: "conversion-webdev",
+    tag: "CONVERSION-FOCUSED WEB DESIGN",
+    title: "2. Conversion-Focused Website Development",
+    subtitle: "Turn website visitors into enquiries, customers, and paying clients.",
+    description:
+      "Ensuring people actually visit your website will help you generate new business opportunities. With our conversion-led web development we develop fast loading, mobile friendly and highly structured websites with a focus on providing an excellent user experience. We design easy to navigate menus, engaging landing pages, and strategically placed calls to action and enquiry forms to help your customers understand what you offer and make the next move. This, combined with search engine optimisation friendly website structure, ensure you get great results from your website.",
+    icon: FiZap,
+    stat: "UX & SPEED",
+    statLabel: "HIGHER CONVERSION POTENTIAL",
+    image: "/digital-marketing/NovaTech_ Smarter Websites, Faster Growth.jpg",
   },
 ];
 
 export default function S3() {
   const [activePillar, setActivePillar] = useState(0);
+  const active = GROWTH_PILLARS[activePillar];
 
   return (
-    <section className="background-color2 relative w-full overflow-hidden border-t border-[#011120]/10 py-12 sm:py-16 lg:py-20 px-5 sm:px-8 lg:px-12 font-inter-tight theme-text-dark">
+    <section  className="background-color2 relative w-full overflow-hidden border-t border-b border-[#011120]/10 py-12 sm:py-16 lg:py-20 px-5 sm:px-8 lg:px-12 font-inter-tight theme-text-dark">
       {/* 1400px CONTAINER WRAPPER */}
       <div className="mx-auto w-full max-w-[1400px]">
         {/* HEADER SECTION */}
@@ -96,19 +94,19 @@ export default function S3() {
           </p>
         </div>
 
-        {/* ---------------- MOBILE & TABLET LAYOUT (< lg) ---------------- */}
-        <div className="flex flex-col gap-5 lg:hidden mb-12">
+        {/* ---------------- MOBILE (1 col) & TABLET (2x2 grid) — below lg ---------------- */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 lg:hidden mb-12">
           {GROWTH_PILLARS.map((pillar) => {
             const Icon = pillar.icon;
             return (
               <div
                 key={pillar.id}
-                className="bg-white/80 backdrop-blur-md border border-[#011120]/10 p-5 rounded-2xl shadow-2xs flex flex-col gap-4"
+                className="bg-white/80 backdrop-blur-md border border-[#011120]/10 p-5 rounded-2xl shadow-2xs flex flex-col gap-4 h-full min-w-0"
               >
                 {/* Header Badge & Title */}
                 <div>
-                  <div className="flex items-center gap-2.5 mb-2.5">
-                    <div className="p-2 rounded-lg theme-bg-dark theme-text-secondary">
+                  <div className="flex flex-wrap items-center gap-2.5 mb-2.5">
+                    <div className="p-2 rounded-lg theme-bg-dark theme-text-secondary shrink-0">
                       <Icon className="h-4 w-4" />
                     </div>
                     <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#011120]/5 border border-[#011120]/10 font-mono text-[10px] uppercase font-bold theme-text-primary">
@@ -124,17 +122,19 @@ export default function S3() {
                   </p>
                 </div>
 
-                {/* Description */}
-                <p className="text-xs sm:text-sm theme-text-muted leading-relaxed font-normal">
+                {/* Description (flex-1 keeps image + stat aligned across the row) */}
+                <p className="flex-1 text-xs sm:text-sm theme-text-muted leading-relaxed font-normal">
                   {pillar.description}
                 </p>
 
-                {/* Image */}
-                <div className="h-[180px] w-full rounded-xl overflow-hidden border border-[#011120]/10">
+                {/* Image: natural aspect ratio, never cropped */}
+                <div className="w-full rounded-xl overflow-hidden border border-[#011120]/10 bg-[#011120]/5">
                   <img
-                    src={pillar.image}
+                    src={encodeURI(pillar.image)}
                     alt={pillar.title}
-                    className="w-full h-full object-cover"
+                    loading="lazy"
+                    decoding="async"
+                    className="block w-full h-auto"
                   />
                 </div>
 
@@ -204,34 +204,36 @@ export default function S3() {
               <div className="sm:col-span-7 flex flex-col justify-between h-full space-y-4">
                 <div>
                   <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#011120]/5 border border-[#011120]/10 font-mono text-[10px] uppercase font-bold theme-text-primary mb-3">
-                    {GROWTH_PILLARS[activePillar].tag}
+                    {active.tag}
                   </span>
 
                   <h3 className="text-lg sm:text-xl font-bold mb-2 theme-text-dark">
-                    {GROWTH_PILLARS[activePillar].title.split(". ")[1]}
+                    {active.title.split(". ")[1]}
                   </h3>
 
                   <p className="text-xs sm:text-sm leading-relaxed theme-text-muted font-normal">
-                    {GROWTH_PILLARS[activePillar].description}
+                    {active.description}
                   </p>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-[#011120]/5 border border-[#011120]/10 flex items-center gap-3">
                   <div className="font-instrument-serif text-lg sm:text-xl font-bold theme-text-primary shrink-0">
-                    {GROWTH_PILLARS[activePillar].stat}
+                    {active.stat}
                   </div>
                   <div className="text-[10px] font-semibold theme-text-muted uppercase font-mono">
-                    {GROWTH_PILLARS[activePillar].statLabel}
+                    {active.statLabel}
                   </div>
                 </div>
               </div>
 
-              {/* IMAGE PREVIEW (COL 5) */}
-              <div className="sm:col-span-5 h-[220px] sm:h-[260px] rounded-xl overflow-hidden border border-[#011120]/10 shadow-sm">
+              {/* IMAGE PREVIEW (COL 5): natural aspect ratio, never cropped */}
+              <div className="sm:col-span-5 self-center w-full rounded-xl overflow-hidden border border-[#011120]/10 shadow-sm bg-[#011120]/5">
                 <img
-                  src={GROWTH_PILLARS[activePillar].image}
-                  alt={GROWTH_PILLARS[activePillar].title}
-                  className="w-full h-full object-cover object-center transition-all duration-500"
+                  key={active.id}
+                  src={encodeURI(active.image)}
+                  alt={active.title}
+                  decoding="async"
+                  className="block w-full h-auto animate-[fadeIn_0.5s_ease]"
                 />
               </div>
             </div>
@@ -248,7 +250,7 @@ export default function S3() {
             {/* TEXT CONTENT */}
             <div className="lg:col-span-8 space-y-3">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-[#fa9756] font-mono text-[10px] uppercase font-semibold border border-white/10">
-                <FiZap className="h-3 w-3" />
+                <FiZap className="h-3 w-3 shrink-0" />
                 <span>YOUR NEXT STAGE OF DIGITAL GROWTH STARTS HERE</span>
               </div>
 
@@ -261,7 +263,7 @@ export default function S3() {
                 Take your marketing to the next level. We offer 30-min free growth consultations with our digital marketing experts. During this session we will help you understand where your current marketing is falling short. We will look at your website and campaign in detail and provide you with tangible opportunities to increase your visibility, attract quality leads and boost your conversion rates.
               </p>
 
-              <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-medium text-white/90">
+              <div className="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-medium text-white/90">
                 <span className="flex items-center gap-1.5">
                   <FiCheckCircle className="text-[#fa9756] h-3.5 w-3.5 shrink-0" /> Complimentary Growth Consultation
                 </span>
@@ -286,12 +288,7 @@ export default function S3() {
                 <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
 
-              <Link
-                href="#services"
-                className="py-3.5 px-6 font-semibold text-center text-xs sm:text-sm rounded-full border border-white/20 text-white hover:bg-white hover:text-[#011120] transition-all flex items-center justify-center gap-2"
-              >
-                <span>Explore Our Growth Solutions</span>
-              </Link>
+            
             </div>
           </div>
         </div>

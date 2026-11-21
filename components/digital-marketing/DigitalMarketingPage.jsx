@@ -130,7 +130,7 @@ function DigitalMarketingPage() {
       <S4></S4>
       <CampaignServices />
       <S5></S5>
-      <div className="pt-20 sm:pt-28 background-color2">
+      <div className="">
         <S6></S6>
       </div>
       <S8 faqs={DIGITAL_MARKETING_FAQS} para="Everything you need to know about our growth architecture, digital marketing, and conversion strategy."></S8>
