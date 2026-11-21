@@ -1,0 +1,107 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+
+export default function S11() {
+  const [blogs] = useState([
+    {
+      id: "blog-1",
+      category: "WORK WITH THE BEST",
+      titlePrefix: "World-class talent ",
+      titleItalic: "setting a higher standard",
+      subheading:
+        "Work with elite designers, strategists, motion artists, copywriters, AI-trained creatives and more.",
+      description:
+        "Recruited from the world's leading brands and agencies, they bring deep craft, sharp judgment, and AI-first fluency to every project. A dedicated project manager ensures alignment, continuity, and momentum from brief to final delivery.",
+      href: "/blog/world-class-talent",
+      bgColor: "bg-[#1d1918]",
+      textColor: "text-[#f8a58d]",
+      descColor: "text-[#d88975]",
+      dividerColor: "border-[#f8a58d]/30",
+      img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop",
+      reverse: false, // Text Left, Image Right
+    },
+    {
+      id: "blog-2",
+      category: "SPEED AND SCALE ON SPEED DIAL",
+      titlePrefix: "Your creative team ",
+      titleItalic: "deserves better than burnout",
+      subheading:
+        "In-house creative teams are the beating heart of enterprise brands, but with endless demands and limited bandwidth even the best teams need a hand.",
+      description:
+        "There's a better way to ease your team's stress, and it's not another agency or more freelancers.",
+      href: "/blog/creative-team-burnout",
+      bgColor: "bg-[#1a3832]",
+      textColor: "text-[#8dfdba]",
+      descColor: "text-[#62b988]",
+      dividerColor: "border-[#8dfdba]/30",
+      img: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=1200&auto=format&fit=crop",
+      reverse: true, // Image Left, Text Right
+    },
+  ]);
+
+  return (
+    <section className="w-full flex flex-col">
+      {blogs.map((blog) => (
+        <div
+          key={blog.id}
+          className={`w-full flex flex-col lg:flex-row ${
+            blog.reverse ? "lg:flex-row-reverse" : ""
+          } ${blog.bgColor}`}
+        >
+          {/* Content Side */}
+          <div className="w-full lg:w-1/2 flex flex-col justify-between px-6 sm:px-12 md:px-16 lg:px-20 py-16 sm:py-20 lg:py-24">
+            <div className="flex flex-col gap-6 max-w-xl">
+              {/* Category Subtag */}
+              <div className="flex flex-col gap-3">
+                <span className={`text-[11px] font-semibold uppercase tracking-[0.2em] ${blog.textColor}`}>
+                  {blog.category}
+                </span>
+                <div className={`w-full border-b ${blog.dividerColor}`} />
+              </div>
+
+              {/* Main Heading */}
+              <h2 className={`text-[2.2rem] sm:text-[3.2rem] lg:text-[3.8rem] font-inter-tight leading-[1.08] tracking-tight ${blog.textColor}`}>
+                {blog.titlePrefix}
+                <em className="font-instrument-serif font-normal italic">
+                  {blog.titleItalic}
+                </em>
+              </h2>
+
+              {/* Subheading Highlight */}
+              <p className={`text-lg sm:text-xl md:text-2xl font-inter-tight font-medium leading-snug ${blog.textColor}`}>
+                {blog.subheading}
+              </p>
+
+              {/* Description Paragraph */}
+              <p className={`text-xs sm:text-sm font-inter-tight leading-relaxed ${blog.descColor}`}>
+                {blog.description}
+              </p>
+            </div>
+
+            {/* Read Blog Button */}
+            <div className="pt-8 sm:pt-12">
+              <Link
+                href={blog.href}
+                className="inline-block theme-gradient-btn rounded-full px-6 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300"
+              >
+                Read blog
+              </Link>
+            </div>
+          </div>
+
+          {/* Image Side */}
+          <div className="w-full lg:w-1/2 min-h-[350px] sm:min-h-[450px] lg:min-h-[650px] relative overflow-hidden">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={blog.img}
+              alt={blog.titlePrefix}
+              className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105"
+            />
+          </div>
+        </div>
+      ))}
+    </section>
+  );
+}
