@@ -68,7 +68,7 @@ export default function AndroidAppDevelopmentHero({
   ];
 
   return (
-    <section className="relative w-full theme-bg-light py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 font-inter-tight theme-text-dark overflow-hidden">
+    <section className="relative w-full theme-bg-light pt-16 sm:pt-24 lg:pt-32 px-5 sm:px-10 lg:px-16 theme-text-dark overflow-hidden">
       <div className="mx-auto w-full max-w-[1366px] space-y-16 lg:space-y-24">
         
         {/* TOP HERO GRID SECTION WITH IMAGE */}
@@ -78,7 +78,7 @@ export default function AndroidAppDevelopmentHero({
           <div className="lg:col-span-7 space-y-6">
             {eyebrow && (
               <div className="flex items-center gap-3">
-                <span className="text-xs sm:text-sm font-mono font-semibold tracking-[0.2em] uppercase theme-text-primary">
+                <span className="text-xs sm:text-sm  font-semibold tracking-[0.2em] uppercase theme-text-primary">
                   {eyebrow}
                 </span>
                 <span className="h-[1px] w-12 theme-border-accent border-t inline-block" />
@@ -105,35 +105,27 @@ export default function AndroidAppDevelopmentHero({
               {primaryCtaText && (
                 <Link
                   href={primaryCtaHref}
-                  className="group/btn inline-flex items-center justify-center gap-2 theme-gradient-btn px-7 py-3.5 rounded-full text-xs sm:text-sm font-mono font-bold uppercase tracking-wider transition-all duration-300"
+                  className="group/btn inline-flex items-center justify-center gap-2 theme-gradient-btn px-7 py-3.5 rounded-full text-xs sm:text-sm  font-bold uppercase tracking-wider transition-all duration-300"
                 >
                   <span>{primaryCtaText}</span>
                   <FiArrowUpRight className="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform duration-200" />
                 </Link>
               )}
 
-              {secondaryCtaText && (
-                <Link
-                  href={secondaryCtaHref}
-                  className="group/sec inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border theme-border-accent bg-white/70 hover:bg-white hover:border-[var(--color-primary)] text-xs sm:text-sm font-mono font-medium theme-text-dark transition-all duration-300 hover:shadow-sm"
-                >
-                  <span>{secondaryCtaText}</span>
-                  <FiArrowUpRight className="w-4 h-4 group-hover/sec:translate-x-0.5 group-hover/sec:-translate-y-0.5 transition-transform duration-200" />
-                </Link>
-              )}
+           
             </div>
 
             {/* Technologies Pills */}
             {technologies && technologies.length > 0 && (
               <div className="pt-6 border-t theme-border-accent space-y-2">
-                <span className="text-[10px] font-mono font-bold uppercase tracking-wider theme-text-muted block">
+                <span className="text-[10px]  font-bold uppercase tracking-wider theme-text-muted block">
                   CORE ANDROID TECHNOLOGIES USED:
                 </span>
                 <div className="flex flex-wrap gap-2">
                   {technologies.map((tech, idx) => (
                     <span
                       key={idx}
-                      className="px-3 py-1 rounded-lg text-xs font-mono bg-white border theme-border-accent theme-text-dark font-medium shadow-sm hover:border-[var(--color-primary)] transition-colors duration-200"
+                      className="px-3 py-1 rounded-lg text-xs  bg-white border theme-border-accent theme-text-dark font-medium shadow-sm hover:border-[var(--color-primary)] transition-colors duration-200"
                     >
                       {tech}
                     </span>
@@ -151,62 +143,9 @@ export default function AndroidAppDevelopmentHero({
                 alt="Native Android App Development Showcase"
                 className="w-full h-full object-cover object-center filter brightness-[0.96] contrast-[1.02] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
-
-              {/* Subtle Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-dark)]/80 via-transparent to-transparent pointer-events-none" />
-
             </div>
           )}
         </div>
-
-        {/* MIDDLE ARCHITECTURE & BENEFITS GRID */}
-        {benefitsList && benefitsList.length > 0 && (
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-10 border-t theme-border-accent">
-            {benefitsList.map((benefit, bIdx) => {
-              const IconComponent = benefit.icon || (bIdx === 0 ? FiShield : bIdx === 1 ? FiTrendingUp : FiTool);
-              return (
-                <div
-                  key={bIdx}
-                  className="p-7 rounded-2xl bg-white/70 border theme-border-accent space-y-3 shadow-sm hover:border-[var(--color-primary)] transition-all duration-300"
-                >
-                  <div className="w-9 h-9 rounded-lg bg-[var(--color-secondary)]/15 flex items-center justify-center theme-text-secondary">
-                    <IconComponent className="w-4 h-4" />
-                  </div>
-                  <h3 className="text-lg font-semibold theme-text-dark">
-                    {benefit.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm theme-text-muted leading-relaxed">
-                    {benefit.description}
-                  </p>
-                </div>
-              );
-            })}
-          </div>
-        )}
-
-        {/* BOTTOM HERO SUMMARY CTA BANNER */}
-        {heroSummaryTitle && (
-          <div className="p-8 sm:p-12 rounded-[32px] bg-white border theme-border-accent flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left shadow-lg hover:shadow-xl transition-shadow duration-300">
-            <div className="space-y-3 max-w-2xl">
-              <span className="text-xs font-mono uppercase tracking-[0.2em] theme-text-primary font-semibold">
-                READY TO LAUNCH?
-              </span>
-              <h3 className="text-2xl sm:text-3xl font-light tracking-tight theme-text-dark">
-                {heroSummaryTitle}
-              </h3>
-            </div>
-
-            {summaryCtaText && (
-              <Link
-                href={summaryCtaHref}
-                className="group/botbtn inline-flex items-center justify-center gap-3 theme-gradient-btn py-4 px-8 rounded-full text-xs sm:text-sm uppercase tracking-wider font-bold transition-all duration-300 shadow-md shrink-0"
-              >
-                <span>{summaryCtaText}</span>
-                <FiArrowUpRight className="w-4 h-4 group-hover/botbtn:translate-x-0.5 group-hover/botbtn:-translate-y-0.5 transition-transform duration-200" />
-              </Link>
-            )}
-          </div>
-        )}
       </div>
     </section>
   );

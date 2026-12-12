@@ -89,7 +89,7 @@ export default function S6({
               </span>
               <div className="flex flex-wrap gap-2.5">
                 <a
-                  href="tel:+910000000000"
+                  href="tel:+917668362967"
                   className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-[var(--color-primary)] border theme-border-accent hover:!border-[var(--color-primary)] px-4 py-2 rounded-[14px] text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
                 >
                   <FiPhone className="h-4 w-4 text-[var(--color-primary)] group-hover:!text-white transition-colors duration-200" />

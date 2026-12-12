@@ -120,22 +120,22 @@ const ROW_2_ITEMS = [
   // Mobile Development
   {
     title: "Mobile Development",
-    link: "/mobile-development",
+    link: "/app-development",
     alt: "Mobile app development services in Delhi NCR for modern Android and iOS applications.",
   },
   {
     title: "Android Apps",
-    link: "/mobile-development/android-apps",
+    link: "/app-development/android-app",
     alt: "Android app development for responsive, user-friendly mobile applications.",
   },
   {
     title: "iOS Apps",
-    link: "/mobile-development/ios-apps",
+    link: "/app-development/ios-apps",
     alt: "iOS app development for iPhone applications and Apple device experiences.",
   },
   {
     title: "Cross Platform Apps",
-    link: "/mobile-development/cross-platform-apps",
+    link: "/app-development/cross-platform-apps",
     alt: "Cross-platform mobile app development for Android and iOS using a shared codebase.",
   },
 

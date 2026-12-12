@@ -337,7 +337,7 @@ export default function S1({
                           type="tel"
                           autoComplete="tel"
                           required
-                          placeholder="+91 98765 43210"
+                          placeholder="+91 76683 62967"
                           value={formData.phone}
                           onChange={(e) =>
                             setFormData({ ...formData, phone: e.target.value })

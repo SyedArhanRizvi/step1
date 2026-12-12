@@ -106,7 +106,7 @@ const COLUMNS = [
       {
         id: "mobile-app-development",
         title: "Mobile App Development",
-        link: "/mobile-development",
+        link: "/app-development",
         tag: "Mobile Engineering",
         img: "/home/s1/marketing-potter-mobile-app-development-service.jpg",
         alt: "Mobile app development services by Marketing Potter for businesses in Delhi NCR",

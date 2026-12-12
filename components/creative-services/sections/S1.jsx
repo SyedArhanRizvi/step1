@@ -137,7 +137,7 @@ export default function S1() {
                 <FiArrowUpRight className="w-3.5 h-3.5" />
               </Link>
 <Link
-  href="tel:9354628900"
+  href="tel:7668362967"
   className="theme-bg-light theme-text-dark font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-md border theme-border-accent hover:opacity-90 transition-all duration-300"
 >
   <span>Call Now</span>

@@ -87,15 +87,9 @@ const DEFAULT_S2_DATA = {
     },
   ],
   relatedServices: [
-    { name: "iOS Swift App Development", href: "/mobile-development/ios-apps" },
-    {
-      name: "Cross-Platform React Native",
-      href: "/mobile-development/react-native-apps",
-    },
-    {
-      name: "Enterprise SDK & SDK Modules",
-      href: "/mobile-development/enterprise-sdks",
-    },
+    { name: "iOS Swift App Development", href: "/app-development/ios-apps" },
+  
+   
   ],
 };
 
@@ -144,10 +138,10 @@ export default function S2({ serviceData }) {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full theme-bg-light py-16 sm:py-24 lg:py-32 font-inter-tight theme-text-dark border-t theme-border-accent overflow-visible"
+      className="relative w-full theme-bg-light py-16 sm:py-24  font-inter-tight theme-text-dark overflow-visible"
     >
       {/* 1400px MAX CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto w-full max-w-[1366px] ">
         {/* SECTION EYEBROW ROW */}
         <div className="mb-12 sm:mb-16 flex flex-wrap items-center justify-between gap-4 pb-5 border-b theme-border-accent">
           <span className="text-[11px] sm:text-xs font-mono font-semibold tracking-[0.2em] uppercase theme-text-primary">
@@ -187,24 +181,20 @@ export default function S2({ serviceData }) {
                   Need a multi-platform solution? Compare Android with our other
                   mobile stacks:
                 </p>
-                <div className="flex flex-col gap-2">
-                  {relatedServices.map((rel, idx) => (
-                    <Link
-                      key={idx}
-                      href={rel.href || "#"}
-                      className="group flex items-center justify-between rounded-xl bg-black/5 hover:bg-[var(--color-primary)] px-4 py-3 text-sm font-medium theme-text-dark hover:text-white transition-all duration-300"
-                    >
-                      <span>{rel.name}</span>
-                      <FiArrowUpRight className="h-3.5 w-3.5 opacity-60 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
-                    </Link>
-                  ))}
-                </div>
-              </div>
-
-              {/* QUICK HIGHLIGHT METRIC */}
-              <div className="mt-6 flex items-center gap-2.5 text-sm theme-text-muted font-mono">
-                <FiShield className="h-4 w-4 theme-text-primary" />
-                <span>100% Android V15 (API 35) compatibility</span>
+             <div className="flex flex-col gap-2">
+  {relatedServices.map((rel, idx) => (
+    <Link
+      key={idx}
+      href={rel.href || "#"}
+      className="group flex items-center justify-between rounded-xl bg-black/5 px-4 py-3 text-sm font-medium theme-text-dark transition-colors duration-300 hover:bg-[var(--color-primary)] hover:!text-white"
+    >
+      <span className="text-inherit transition-colors duration-300">
+        {rel.name}
+      </span>
+      <FiArrowUpRight className="h-3.5 w-3.5 text-inherit opacity-60 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
+    </Link>
+  ))}
+</div>
               </div>
             </div>
           </div>

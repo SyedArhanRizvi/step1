@@ -23,7 +23,7 @@ export default function S7() {
         {
           id: "t2",
           title: "Mobile Development",
-          href: "/mobile-development",
+          href: "/app-development",
           bg: "bg-[#bbf7d0]",
           textColor: "text-[#14532d]",
           avatar: "/home/s8/app-deve.jpg",
@@ -143,7 +143,7 @@ export default function S7() {
     {
       id: 4,
       title: "Mobile Development",
-      href: "/mobile-development",
+      href: "/app-development",
       bg: "bg-[#e8ebdc]",
       textColor: "text-[#111111]",
       img: "/home/s8/app-deve3.jpg",
@@ -151,7 +151,7 @@ export default function S7() {
     {
       id: 5,
       title: "React Native Apps",
-      href: "/mobile-development/react-native-apps",
+      href: "/app-development/react-native-apps",
       bg: "bg-[#e2e2d0]",
       textColor: "text-[#111111]",
       img:  "/home/s8/app-deve.jpg",

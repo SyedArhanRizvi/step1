@@ -47,7 +47,7 @@ const SERVICES = [
     category: "iOS & Android",
     description:
       "Cross-platform native mobile applications crafted with React Native and Flutter for intuitive UX and rapid app store scaling.",
-    link: "/services/mobile-development",
+    link: "/app-development",
     icon: FiSmartphone,
     bgClass: "bg-white/80 border border-[#0a211f]/15 text-[#0a211f]",
     image:

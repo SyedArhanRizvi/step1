@@ -4,7 +4,7 @@ export const mobileAppInnerServiceMeta = [
   {
     slug: "android-apps",
 
-    path: "/mobile-development/android-apps",
+    path: "/app-development/android-apps",
 
     // SEO metadata
     metaTitle: "Android App Development Company in India | Marketing Potter",
@@ -178,7 +178,7 @@ export const mobileAppInnerServiceMeta = [
   {
     slug: "ios-apps",
 
-    path: "/mobile-development/ios-apps",
+    path: "/app-development/ios-apps",
 
     // SEO metadata
     metaTitle: "iOS App Development Company in India | Marketing Potter",
@@ -324,7 +324,7 @@ export const mobileAppInnerServiceMeta = [
   {
   slug: "cross-platform-apps",
 
-  path: "/mobile-development/cross-platform-apps",
+  path: "/app-development/cross-platform-apps",
 
   // SEO metadata
   metaTitle:

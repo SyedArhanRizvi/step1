@@ -12,16 +12,16 @@ import S5 from "./sections/S5";
 function OurWorkPage() {
   return (
     <>
-      <S1></S1>
-      <S2></S2>
-      <S5></S5>
-      <S3></S3>
-      <S4></S4>
+      <S1></S1> {/* OK */} 
+      <S2></S2> {/* OK */} 
+      <S5></S5> {/* OK */} 
+      <S3></S3> {/* OK */} 
+      {/* <S4></S4>  */}
       <S6></S6>
       <S8></S8>
       <S7></S7>
 
-      <S9></S9>
+      {/* <S9></S9> */}
     </>
   );
 }

@@ -91,27 +91,27 @@ const SERVICE_CATEGORIES = [
   },
   {
     id: "mobile",
-    title: "Mobile Development",
+    title: "App Development",
     subtitle: "Intuitive native and cross-platform apps for iOS and Android.",
-    link: "/mobile-development",
+    link: "/app-development",
     icon: FiSmartphone,
     items: [
       {
         label: "Android Apps",
         subtitle: "Native Android applications engineered for performance",
-        href: "/mobile-development/android-apps",
+        href: "/app-development/android-apps",
         icon: FiSmartphone,
       },
       {
         label: "iOS Apps",
         subtitle: "Sleek iOS applications built for Apple ecosystems",
-        href: "/mobile-development/ios-apps",
+        href: "/app-development/ios-apps",
         icon: FiSmartphone,
       },
       {
         label: "Cross Platform Apps",
         subtitle: "Single codebase solutions for maximum efficiency",
-        href: "/mobile-development/cross-platform-apps",
+        href: "/app-development/cross-platform-apps",
         icon: FiRepeat,
       },
     ],

@@ -55,7 +55,7 @@ const TECHNOLOGIES = [
     whyWeUse:
       "Marketing Potter chooses to use Kotlin and Android Jetpack to create native Android applications. These technologies allow us to utilise device specific features, device integration, reliable background processes and an easily maintained code base. We choose to use these technologies based on the complexity of the application, what devices the application will run on and how easily it can be maintained in the future.",
     tag: "Native Android",
-    href: "/services/mobile/android-apps",
+    href: "/app-development/cross-platform-apps",
   },
   {
     id: "swift",
@@ -73,7 +73,7 @@ const TECHNOLOGIES = [
     whyWeUse:
       "Marketing Potter uses Swift and SwiftUI to create iOS applications that require integration with native Apple platforms. Using native development allows us to create a tailored experience for users with precise control over the application. This is ideal for products that rely on device specific features, complex interactions or have specific performance requirements.",
     tag: "Native iOS",
-    href: "/services/mobile/ios-apps",
+    href: "/app-development/cross-platform-apps",
   },
   {
     id: "java",
@@ -91,7 +91,7 @@ const TECHNOLOGIES = [
     whyWeUse:
       "Marketing Potter will use Java and Android SDK for upgrading traditional applications, enterprise integration and projects that require existing Java based components. However for new native android applications we will look into using Kotlin depending on the requirements of the project and existing tech stack.",
     tag: "Enterprise Language",
-    href: "/services/mobile/android-apps",
+    href: "/app-development/cross-platform-apps",
   },
   {
     id: "aws",
@@ -297,14 +297,14 @@ export default function S9() {
                   <FiArrowRight className="h-3 w-3" />
                 </Link>
                 <Link
-                  href="/services/mobile/ios-apps"
+                  href="/app-development/cross-platform-apps"
                   className="inline-flex items-center gap-1.5 border-b border-white/30 pb-0.5 text-white/90 transition-colors hover:border-[var(--color-secondary)] hover:text-[var(--color-secondary)]"
                 >
                   iOS Engineering
                   <FiArrowRight className="h-3 w-3" />
                 </Link>
                 <Link
-                  href="/services/mobile/android-apps"
+                  href="/app-development/cross-platform-apps"
                   className="inline-flex items-center gap-1.5 border-b border-white/30 pb-0.5 text-white/90 transition-colors hover:border-[var(--color-secondary)] hover:text-[var(--color-secondary)]"
                 >
                   Android Native

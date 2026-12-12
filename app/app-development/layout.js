@@ -1,5 +1,5 @@
 const SITE_URL = "https://marketingpotter.com";
-const PAGE_PATH = "/mobile-development";
+const PAGE_PATH = "/app-development";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 // Open Graph and Twitter sharing image.

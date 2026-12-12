@@ -69,7 +69,7 @@ export default function S7({ faqs = DEFAULT_FAQ_DATA }) {
   return (
     <section className="relative w-full theme-bg-light theme-text-dark py-20 sm:py-28 px-4 sm:px-8 lg:px-12 font-inter-tight border-t theme-border-accent overflow-hidden">
       {/* 1400px MAX CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full max-w-[1366px]">
         
         {/* EDITORIAL HEADING */}
         <div className="text-center mb-16 sm:mb-20">

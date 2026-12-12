@@ -359,7 +359,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Book Your Free Website Audit</h3>
       <p>Get a detailed breakdown of your current site speed, SEO health, and conversion roadblocks. We identify exactly where you are losing money and provide a roadmap to fix it.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -762,19 +762,19 @@ const blogsData = [
       <div class="service-card">
         <h4>1. Android App Development</h4>
         <p>Android dominates the global smartphone market with over 70% share, especially in India. If you want to reach the masses, Android is non-negotiable.</p>
-        <p>Our <a href="/mobile-development/android-apps">Android Apps</a> development service focuses on native Kotlin and Java engineering. We build apps that perform flawlessly across the fragmented Android ecosystem, from budget devices to premium flagships.</p>
+        <p>Our <a href="/app-development/cross-platform-apps">Android Apps</a> development service focuses on native Kotlin and Java engineering. We build apps that perform flawlessly across the fragmented Android ecosystem, from budget devices to premium flagships.</p>
         <p><strong>Key Features:</strong> Material Design 3, offline-first architecture, background services, deep linking, and Google Play optimization.</p>
       </div>
       <div class="service-card">
         <h4>2. iOS App Development</h4>
         <p>iOS users are known for higher engagement, higher spending power, and stronger brand loyalty. If your target audience includes premium consumers or business decision-makers, iOS is essential.</p>
-        <p>Our <a href="/mobile-development/ios-apps">iOS Apps</a> development team builds native applications using Swift and SwiftUI. We follow Apple's Human Interface Guidelines strictly to deliver the polished experience iOS users expect.</p>
+        <p>Our <a href="/app-development/cross-platform-apps">iOS Apps</a> development team builds native applications using Swift and SwiftUI. We follow Apple's Human Interface Guidelines strictly to deliver the polished experience iOS users expect.</p>
         <p><strong>Key Features:</strong> Face ID integration, iCloud sync, Widget support, Apple Pay, and App Store optimization.</p>
       </div>
       <div class="service-card">
         <h4>3. Cross-Platform App Development</h4>
         <p>Why choose between Android and iOS when you can have both? Cross-platform development allows you to launch on multiple platforms with a single codebase, saving time and budget.</p>
-        <p>Our <a href="/mobile-development/cross-platform-apps">Cross Platform Apps</a> service uses Flutter and modern frameworks to deliver native-quality experiences without the native price tag. This is perfect for startups and businesses testing product-market fit.</p>
+        <p>Our <a href="/app-development/cross-platform-apps">Cross Platform Apps</a> service uses Flutter and modern frameworks to deliver native-quality experiences without the native price tag. This is perfect for startups and businesses testing product-market fit.</p>
         <p><strong>Key Features:</strong> Single codebase, faster time to market, consistent UI across platforms, and reduced maintenance costs.</p>
       </div>
       <div class="service-card">
@@ -966,7 +966,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Ready to Build Your Mobile App?</h3>
       <p>Get a free consultation with our mobile app architects. We will analyze your requirements, suggest the right platform, and provide a detailed project roadmap with transparent pricing.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -1453,7 +1453,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Get a Free AI Readiness Assessment</h3>
       <p>We will analyze your current workflows and identify the top 3 areas where AI can deliver the highest ROI for your business. No obligation, just actionable insights.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 24px;">
@@ -1866,7 +1866,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Get a Free Digital Marketing Audit</h3>
       <p>We will analyze your current marketing efforts, identify gaps and opportunities, and provide a detailed roadmap for improvement. No obligation, just actionable insights.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -2286,7 +2286,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Ready to Build Your Custom Software?</h3>
       <p>Get a free consultation with our software architects. We will analyze your requirements, suggest the right solution, and provide a detailed project roadmap with transparent pricing.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -2711,7 +2711,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Ready to Transform Your Brand?</h3>
       <p>Get a free brand consultation with our creative team. We will analyze your current brand presence, identify opportunities for improvement, and provide actionable recommendations.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -3112,7 +3112,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Experience the Difference Yourself</h3>
       <p>Don't take our word for it. Schedule a free consultation and experience the difference of working with a team that treats you like family. No pressure. No obligation. Just a conversation about your goals.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -3561,7 +3561,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Ready to Boost Your Business Reach?</h3>
       <p>Get a free consultation with our growth experts. We will analyze your current reach, identify gaps and opportunities, and provide a detailed roadmap for expansion.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">
@@ -4007,7 +4007,7 @@ const blogsData = [
     <div class="highlight-box">
       <h3>Hungry for Better Enquiries?</h3>
       <p>Get a free consultation with our enquiry generation experts. We will analyze your current lead sources, identify gaps, and provide a roadmap for generating fresh, organic enquiries that actually convert.</p>
-      <p><strong>Call Us Directly:</strong> <a href="tel:+919717675034">+91 97176 75034</a></p>
+      <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
       <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
       <p><strong>Visit Our Office:</strong> Surajpur, Greater Noida, Delhi NCR</p>
       <div style="margin-top: 20px;">

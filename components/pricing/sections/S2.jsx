@@ -670,7 +670,7 @@ User Notes: ${formData.message || "N/A"}
                           <input
                             type="tel"
                             required
-                            placeholder="e.g. +91 98765 43210"
+                            placeholder="e.g. +91 76683 62967"
                             value={formData.phone}
                             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                             className="w-full px-4 py-3 bg-transparent border-2 border-[#0a211f]/20 rounded-xl focus:outline-none focus:border-[#0a211f] transition-colors text-sm"

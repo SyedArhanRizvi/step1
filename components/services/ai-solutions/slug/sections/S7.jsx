@@ -107,7 +107,7 @@ export default function S7({
               </span>
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="tel:+910000000000"
+                  href="tel:+917668362967"
                   className="inline-flex items-center gap-2 border border-[#091e1c]/20 hover:bg-[#091e1c] hover:text-white px-5 py-3 rounded-full text-xs font-mono font-medium transition-all"
                 >
                   <FiPhone className="h-3.5 w-3.5" />

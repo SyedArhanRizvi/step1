@@ -155,15 +155,7 @@ const mobileDevelopmentServices = [
       relatedServices: [
         {
           name: "iOS Swift App Development",
-          href: "/mobile-development/ios-apps",
-        },
-        {
-          name: "Cross-Platform Flutter Development",
-          href: "/mobile-development/cross-platform-apps",
-        },
-        {
-          name: "React Native Hybrid Development",
-          href: "/mobile-development/react-native-apps",
+          href: "/app-development/ios-apps",
         },
       ],
     },
@@ -371,11 +363,8 @@ const mobileDevelopmentServices = [
         { label: "Support Model", value: "End-to-End" },
       ],
       relatedLinks: [
-        { name: "iOS App Development", href: "/mobile-development/ios-apps" },
-        {
-          name: "SDK & Third-Party Integrations",
-          href: "/mobile-development/enterprise-sdks",
-        },
+        { name: "iOS App Development", href: "/app-development/ios-apps" },
+    
       ],
     },
 
@@ -683,15 +672,11 @@ const mobileDevelopmentServices = [
       relatedServices: [
         {
           name: "Android App Development",
-          href: "/mobile-development/android-apps",
+          href: "/app-development/android-apps",
         },
         {
           name: "Cross Platform Flutter Development",
-          href: "/mobile-development/cross-platform-apps",
-        },
-        {
-          name: "React Native App Development",
-          href: "/mobile-development/react-native-apps",
+          href: "/app-development/cross-platform-apps",
         },
       ],
     },
@@ -971,16 +956,13 @@ const mobileDevelopmentServices = [
       relatedLinks: [
         {
           name: "Android App Development",
-          href: "/mobile-development/android-apps",
+          href: "/app-development/android-apps",
         },
         {
           name: "Cross-Platform App Development",
-          href: "/mobile-development/cross-platform-apps",
+          href: "/app-development/ios-apps",
         },
-        {
-          name: "Enterprise SDK & API Integrations",
-          href: "/mobile-development/enterprise-sdks",
-        },
+      
       ],
     },
     section7: [
@@ -1235,28 +1217,20 @@ const mobileDevelopmentServices = [
       ],
 
       relatedServices: [
-        {
-          name: "Flutter App Development",
-
-          href: "/mobile-development/flutter-development",
-        },
+  
 
         {
           name: "Native iOS Swift Development",
 
-          href: "/mobile-development/ios-apps",
+          href: "/app-development/ios-apps",
         },
 
-        {
-          name: "React Native Hybrid Development",
-
-          href: "/mobile-development/react-native-apps",
-        },
+    
 
         {
           name: "Android App Development",
 
-          href: "/mobile-development/android-apps",
+          href: "/app-development/android-apps",
         },
       ],
     },
@@ -1537,7 +1511,7 @@ const mobileDevelopmentServices = [
         },
         {
           name: "Android App Development",
-          href: "/mobile-development/android-apps",
+          href: "/app-development/android-apps",
         },
         {
           name: "iOS App Development",

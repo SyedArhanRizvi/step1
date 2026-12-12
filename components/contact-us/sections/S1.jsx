@@ -132,7 +132,7 @@ export default function ContactPage() {
                   CALL NOW
                 </span>
                 <span className="text-sm font-bold text-[#0a211f]">
-                  +91 98765 43210
+                  +91 76683 62967
                 </span>
               </div>
             </div>
@@ -261,7 +261,7 @@ export default function ContactPage() {
                     <input
                       type="tel"
                       required
-                      placeholder="e.g. +91 98765 43210"
+                      placeholder="e.g. +91 76683 62967"
                       value={formData.phone}
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })

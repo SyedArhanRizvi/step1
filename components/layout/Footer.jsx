@@ -31,14 +31,14 @@ const SERVICE_CATEGORIES = [
   },
   {
     id: "mobile",
-    title: "Mobile Development",
-    link: "/mobile-development",
+    title: "App Development",
+    link: "/app-development",
     items: [
-      { label: "Android Apps", href: "/mobile-development/android-apps" },
-      { label: "iOS Apps", href: "/mobile-development/ios-apps" },
+      { label: "Android Apps", href: "/app-development/android-apps" },
+      { label: "iOS Apps", href: "/app-development/ios-apps" },
       {
         label: "Cross Platform Apps",
-        href: "/mobile-development/cross-platform-apps",
+        href: "/app-development/cross-platform-apps",
       },
     ],
   },

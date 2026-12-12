@@ -49,7 +49,7 @@ const FAQS = [
     question: "Should we build native apps (iOS/Android) or opt for a Cross-Platform React Native app?",
     answer:
       "If you need rapid time-to-market, shared business logic, and lower maintenance overhead, React Native or Cross-Platform development is ideal. However, if your application requires heavy compute, complex Bluetooth/hardware interaction, or strict Apple/Android platform UI specs, native Swift or Kotlin is recommended.",
-    linkHref: "/services/mobile/cross-platform-apps",
+    linkHref: "/app-development/cross-platform-apps",
     linkLabel: "Compare Cross-Platform vs Native",
   },
   {
@@ -63,14 +63,14 @@ const FAQS = [
     question: "Do you assist with the Apple App Store and Google Play Store deployment?",
     answer:
       "Yes. We handle the entire submission lifecycle-including provisioning profiles, TestFlight beta distribution, metadata optimization, compliance verification, and post-launch app monitoring.",
-    linkHref: "/services/mobile/ios-apps",
+    linkHref: "/app-development/ios-apps",
     linkLabel: "View iOS Launch Process",
   },
   {
     question: "How do you handle backend API integration and security?",
     answer:
       "We design mobile backends with encrypted JWT tokens, SSL pinning, biometrics (Face ID / Fingerprint), and scalable cloud architectures (AWS AppSync / GraphQL / REST) to protect your user data.",
-    linkHref: "/services/mobile/android-apps",
+    linkHref: "/app-development/cross-platform-apps",
     linkLabel: "Check Enterprise Security Standards",
   },
 ];
@@ -79,28 +79,22 @@ const MOBILE_SERVICES_LINKS = [
   {
     label: "Android Apps",
     subtitle: "Native Android applications engineered for performance",
-    href: "/services/mobile/android-apps",
+    href: "/app-development/android-apps",
     icon: FiSmartphone,
   },
   {
     label: "iOS Apps",
     subtitle: "Sleek iOS applications built for Apple ecosystems",
-    href: "/services/mobile/ios-apps",
+    href: "/app-development/ios-apps",
     icon: FiSmartphone,
   },
   {
     label: "Cross Platform Apps",
     subtitle: "Single codebase solutions for maximum efficiency",
-    href: "/services/mobile/cross-platform-apps",
+    href: "/app-development/cross-platform-apps",
     icon: FiRepeat,
   },
-  {
-    label: "React Native Apps",
-    subtitle: "Fast, reliable hybrid apps with native quality",
-    href: "/services/mobile/react-native-apps",
-    icon: FiPhone,
-    badge: "Top Pick",
-  },
+
 ];
 
 export default function S11() {
@@ -315,7 +309,7 @@ export default function S11() {
               </Link>
 
               <Link
-                href="/services/mobile/cross-platform-apps"
+                href="/app-development/cross-platform-apps"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-8 py-4 font-mono text-xs uppercase tracking-wider text-white hover:bg-white hover:text-[#0a211f] transition-all duration-300"
               >
                 View App Portfolio

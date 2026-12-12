@@ -58,9 +58,9 @@ const GRADIENT = "linear-gradient(to right, #ad459e, #fa9756)";
 
 // ---- YOUR CONTACT DETAILS: replace every placeholder below ----------------
 const CONTACT = {
-  phone: "+91 00000 00000",
+  phone: "+91 76683 62967",
   email: "hello@yourdomain.com",
-  whatsapp: "910000000000", // country code + number, digits only
+  whatsapp: "917668362967", // country code + number, digits only
   instagram: "https://www.instagram.com/your-handle",
   linkedin: "https://www.linkedin.com/company/your-handle",
   facebook: "https://www.facebook.com/your-handle",
@@ -551,7 +551,7 @@ function PopupForm({ onClose, onSubmit }) {
                               inputMode={emailMode ? "email" : "tel"}
                               autoComplete={emailMode ? "email" : "tel"}
                               placeholder={
-                                emailMode ? "you@company.com" : "98765 43210"
+                                emailMode ? "you@company.com" : "76683 62967"
                               }
                               value={emailMode ? values.email : values.phone}
                               onChange={setField(

@@ -75,7 +75,7 @@ const DEFAULT_S5_DATA = {
     { label: "Code Reusability", value: "Modular Core" },
   ],
   relatedLinks: [
-    { name: "iOS Engineering Difference", href: "/mobile-development/ios-apps" },
+    { name: "iOS Engineering Difference", href: "/app-development/cross-platform-apps" },
     { name: "Enterprise Modular SDKs", href: "/mobile-development/enterprise-sdks" },
   ],
 };

@@ -278,23 +278,23 @@ export default function BlogDetail({
             </h3>
 
             <div className="space-y-2.5 text-xs font-medium">
-              <a href="https://wa.me/919717675034" target="_blank" rel="noreferrer" className="flex items-center gap-3 p-2.5 rounded-2xl bg-[#25D366]/10 text-[#128C7E] hover:bg-[#25D366]/20 transition-colors">
+              <a href="https://wa.me/917668362967" target="_blank" rel="noreferrer" className="flex items-center gap-3 p-2.5 rounded-2xl bg-[#25D366]/10 text-[#128C7E] hover:bg-[#25D366]/20 transition-colors">
                 <div className="p-2 bg-[#25D366] text-white rounded-xl">
                   <FaWhatsapp className="w-4 h-4" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10px] text-[#128C7E]/70 uppercase font-mono">Chat on WhatsApp</span>
-                  <span className="font-bold">+91 97176 75034</span>
+                  <span className="font-bold">+91 76683 62967</span>
                 </div>
               </a>
 
-              <a href="tel:+919717675034" className="flex items-center gap-3 p-2.5 rounded-2xl bg-[#0a211f]/5 text-[#0a211f] hover:bg-[#0a211f]/10 transition-colors">
+              <a href="tel:+917668362967" className="flex items-center gap-3 p-2.5 rounded-2xl bg-[#0a211f]/5 text-[#0a211f] hover:bg-[#0a211f]/10 transition-colors">
                 <div className="p-2 bg-[#0a211f] text-white rounded-xl">
                   <FiPhone className="w-3.5 h-3.5" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10px] text-[#0a211f]/60 uppercase font-mono">Phone Call</span>
-                  <span className="font-semibold">+91 97176 75034</span>
+                  <span className="font-semibold">+91 76683 62967</span>
                 </div>
               </a>
 

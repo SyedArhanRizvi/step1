@@ -112,7 +112,7 @@ const DEFAULT_S4_DATA = {
     { label: "Memory Overhead", value: "< 45MB Footprint" },
   ],
   relatedLinks: [
-    { name: "iOS Engineering Workflow", href: "/mobile-development/ios-apps" },
+    { name: "iOS Engineering Workflow", href: "/app-development/ios-apps" },
     { name: "Enterprise SDK Modules", href: "/mobile-development/enterprise-sdks" },
   ],
 };

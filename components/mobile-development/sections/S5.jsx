@@ -581,7 +581,7 @@ export default function S5() {
               <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
             <Link
-              href="tel:9354628900"
+              href="tel:7668362967"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--color-primary)] px-7 py-3.5 text-xs sm:text-sm font-semibold uppercase tracking-wider text-[var(--color-primary)] transition-colors hover:bg-[var(--color-primary)] hover:text-white"
             >
               <FiPhoneCall className="h-4 w-4" />
