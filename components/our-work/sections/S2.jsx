@@ -16,31 +16,15 @@ export default function S2() {
           <div className="group relative aspect-[4/5] w-full overflow-hidden rounded-3xl border border-[#011120]/10 theme-bg-dark shadow-lg transition-[border-color,box-shadow] duration-500 ease-out hover:border-[#ad459e]/50 hover:shadow-[0_24px_48px_-16px_rgba(1,17,32,0.35)]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="https://picsum.photos/seed/marketingbutchers/800/1000"
+              src="/portfolio/Marketing Potter_ Neon Digital Agency Hub.jpg"
               alt="Marketing Potter at work"
               decoding="async"
               className="h-full w-full object-cover transform-gpu [backface-visibility:hidden] will-change-transform transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
             />
 
             {/* Locked Dark Gradient Overlay (Zero Jitter) */}
-            <div className="pointer-events-none absolute -inset-x-px -bottom-px top-0 bg-gradient-to-t from-[#011120]/90 via-[#011120]/20 to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-65 transform-gpu" />
-
-            {/* Floating Glassmorphism Badge */}
-            <div className="absolute inset-x-4 bottom-4 sm:inset-x-6 sm:bottom-6 rounded-2xl border border-white/15 bg-[#011120]/80 p-4 text-white shadow-xl backdrop-blur-md">
-              <div className="flex items-center justify-between gap-3">
-                <div>
-                  <p className="font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] theme-text-secondary">
-                    Proven Impact
-                  </p>
-                  <p className="mt-0.5 text-base sm:text-lg font-semibold tracking-tight text-white">
-                    Precision Marketing &amp; Growth
-                  </p>
-                </div>
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full theme-gradient-btn text-xs sm:text-sm font-bold text-white shadow-md">
-                  98%
-                </span>
-              </div>
-            </div>
+            
+           
           </div>
 
           {/* Subtle Theme Accent Glow */}
@@ -134,10 +118,10 @@ export default function S2() {
           {/* CTA & Interlink Buttons */}
           <div className="mt-2 flex flex-wrap items-center gap-4 sm:gap-5">
             <Link
-              href="/our-work"
+              href="/contact-us"
               className="group theme-gradient-btn inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-all duration-300 sm:px-7 sm:py-3.5 sm:text-[15px]"
             >
-              <span>Explore Our Case Studies</span>
+              <span>Connect With Us</span>
               <FiArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
 

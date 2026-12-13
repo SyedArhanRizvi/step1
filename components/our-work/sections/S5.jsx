@@ -197,7 +197,7 @@ export default function S5() {
 
             <div className="pt-6">
               <Link
-                href="/services/marketing/meta-ads"
+                href="/digital-marketing/meta-ads-agency"
                 className="group theme-gradient-btn inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-medium transition-all duration-300"
               >
                 <span>Scale Meta Ads Funnel</span>
@@ -250,7 +250,7 @@ export default function S5() {
 
             <div className="pt-6">
               <Link
-                href="/services/marketing/google-ads"
+                href="/digital-marketing/google-ads-services"
                 className="group theme-gradient-btn inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-medium transition-all duration-300"
               >
                 <span>Launch Google PPC Campaign</span>

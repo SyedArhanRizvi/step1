@@ -11,7 +11,7 @@ const SERVICES_ITEMS = [
     label: "Android Apps",
     subtitle: "Native Android Development",
     description:
-      "Intuitive, high-performance Android applications built with Kotlin and Jetpack Compose—featuring smooth data sync, push notifications, and scalable backends.",
+      "Intuitive, high-performance Android applications built with Kotlin and Jetpack Compose-featuring smooth data sync, push notifications, and scalable backends.",
     tags: ["Kotlin", "Jetpack Compose", "Android SDK"],
     href: "/app-development/android-apps",
     icon: FiSmartphone,
@@ -35,7 +35,7 @@ const SERVICES_ITEMS = [
     label: "Cross-Platform",
     subtitle: "iOS & Android from One Codebase",
     description:
-      "Cost-effective mobile apps built with React Native and Flutter—cutting duplicate effort and speeding up updates without compromising native feel.",
+      "Cost-effective mobile apps built with React Native and Flutter-cutting duplicate effort and speeding up updates without compromising native feel.",
     tags: ["React Native", "Flutter", "Unified API"],
     href: "/app-development/cross-platform-apps",
     icon: FiRepeat,
