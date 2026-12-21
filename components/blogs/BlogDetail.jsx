@@ -7,6 +7,7 @@ import {
   FiShare2,
   FiTwitter,
   FiLinkedin,
+  FiInstagram,
   FiPhone,
   FiMail,
   FiChevronRight,
@@ -320,6 +321,9 @@ export default function BlogDetail({
                 </a>
                 <a href="https://www.linkedin.com/in/the-marketing-potter" target="_blank" rel="noreferrer" aria-label="Marketing Potter on LinkedIn" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
                   <FiLinkedin className="w-4 h-4" />
+                </a>
+                <a href="https://www.instagram.com/marketingpotter/" target="_blank" rel="noreferrer" aria-label="Marketing Potter on Instagram" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FiInstagram className="w-4 h-4" />
                 </a>
               </div>
             </div>

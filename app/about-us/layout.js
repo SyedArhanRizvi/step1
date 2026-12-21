@@ -56,7 +56,10 @@ const jsonLd = {
       addressCountry: "IN",
     },
     areaServed: ["Greater Noida", "Noida", "Delhi NCR", "India"],
-    sameAs: ["https://www.linkedin.com/in/the-marketing-potter"],
+    sameAs: [
+      "https://www.linkedin.com/in/the-marketing-potter",
+      "https://www.instagram.com/marketingpotter/",
+    ],
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+91-76683-62967",

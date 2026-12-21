@@ -13,6 +13,7 @@ import {
   FiCheckCircle,
   FiClock,
   FiLinkedin,
+  FiInstagram,
   FiStar,
 } from "react-icons/fi";
 
@@ -35,6 +36,7 @@ const DIRECT_CONTACT = [
     icon: FiMail,
   },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/the-marketing-potter", icon: FiLinkedin },
+  { name: "Instagram", url: "https://www.instagram.com/marketingpotter/", icon: FiInstagram },
 ];
 
 export default function ContactPage() {

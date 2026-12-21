@@ -327,6 +327,14 @@ export default function Footer({
               LinkedIn
             </a>
             <a
+              href="https://www.instagram.com/marketingpotter/"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:theme-text-secondary transition-colors"
+            >
+              Instagram
+            </a>
+            <a
               href="https://wa.me/917668362967"
               target="_blank"
               rel="noreferrer"

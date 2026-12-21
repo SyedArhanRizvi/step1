@@ -137,6 +137,7 @@ export default function S6({
                   { name: "Call Us", icon: FiPhone, href: "tel:+917668362967" },
                   { name: "Email Us", icon: FiSend, href: "mailto:contact.marketingpotter@gmail.com" },
                   { name: "LinkedIn", icon: FiLinkedin, href: "https://www.linkedin.com/in/the-marketing-potter" },
+                  { name: "Instagram", icon: FiInstagram, href: "https://www.instagram.com/marketingpotter/" },
                 ].map((social) => {
                   const SocialIcon = social.icon;
                   return (
