@@ -19,7 +19,7 @@ const SOFTWARE_SERVICES = [
     title: "Customized CRM Solutions",
     description:
       "Engineered to match your exact sales cycle. Manage pipelines, automate lead tracking, and generate real-time customer intelligence.",
-    href: "/services/software/crm-development",
+    href: "/custom-software/crm-development",
     icon: FiTrello,
     badge: "Sales & Leads",
     image:
@@ -31,7 +31,7 @@ const SOFTWARE_SERVICES = [
     title: "Unified ERP Systems",
     description:
       "Connect inventory, HR, payroll, supply chain, and procurement into a single unified high-performance cloud backbone.",
-    href: "/services/software/erp-development",
+    href: "/custom-software/erp-development",
     icon: FiDatabase,
     badge: "Core Operations",
     image:
@@ -43,7 +43,7 @@ const SOFTWARE_SERVICES = [
     title: "End-to-End Automation",
     description:
       "Eliminate manual data entry, connect disconnected software platforms, and run automated operational workflows 24/7.",
-    href: "/services/software/business-automation",
+    href: "/custom-software/business-automation",
     icon: FiZap,
     badge: "Efficiency Engine",
     image:
@@ -55,7 +55,7 @@ const SOFTWARE_SERVICES = [
     title: "Real-Time Data Analytics",
     description:
       "Turn complex data streams into high-speed, interactive visual dashboards for rapid executive decision-making.",
-    href: "/services/software/dashboard-development",
+    href: "/custom-software/dashboard-development",
     icon: FiActivity,
     badge: "Real-Time BI",
     image:
@@ -67,7 +67,7 @@ const SOFTWARE_SERVICES = [
     title: "Enterprise Cloud Systems",
     description:
       "Cloud architecture planned for reliability, backups and scaling as your usage grows.",
-    href: "/services/software/cloud-architecture",
+    href: "/custom-software",
     icon: FiCpu,
     badge: "Scalable Infra",
     image:
@@ -200,7 +200,7 @@ export default function S3() {
 
                   {/* Image Container with Smooth Scaling */}
                   <div className="w-full h-[190px] rounded-[16px] overflow-hidden relative my-5 border border-[#0a211f]/10 bg-[#0a211f]/5">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={service.image}
                       alt={service.label}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"

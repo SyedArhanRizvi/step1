@@ -49,7 +49,7 @@ export default function S3() {
           {/* sticky + items-start on the grid = pinned until the right column finishes */}
           <div className="lg:col-span-5 w-full lg:sticky lg:top-12 z-10 self-start">
             <div className="w-full aspect-[4/5] max-h-[520px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent relative group mx-auto">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/app-development/Neon App Strategy Roadmap.jpg"
                 alt="Mobile Development Architecture Showcase"
                 onLoad={() => ScrollTrigger.refresh()}

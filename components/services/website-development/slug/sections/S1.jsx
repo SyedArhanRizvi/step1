@@ -150,7 +150,7 @@ export default function S1({
               {/* Main Visual Frame */}
               <div className="relative w-full h-full rounded-[18px] overflow-hidden border theme-border-accent shadow-2xl theme-bg-dark transform rotate-2 transition-transform duration-500 hover:rotate-0">
                 {heroVisualImage && (
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={heroVisualImage}
                     alt={titlePrefix || "Hero visual dynamic image"}
                     className="w-full h-full object-cover"

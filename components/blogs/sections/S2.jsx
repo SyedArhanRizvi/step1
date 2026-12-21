@@ -72,7 +72,7 @@ export default function S2({
               href={featuredArticle.slug}
               className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-white/5 border border-white/10"
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src={featuredArticle.image}
                 alt={featuredArticle.titlePrefix || "Featured AI Article"}
                 className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
@@ -98,7 +98,7 @@ export default function S2({
 
               {featuredArticle.author && (
                 <div className="flex items-center gap-3 pt-3">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={featuredArticle.author.avatar}
                     alt={featuredArticle.author.name}
                     className="w-9 h-9 rounded-full object-cover border border-white/20"
@@ -125,7 +125,7 @@ export default function S2({
                   href={article.slug}
                   className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-white/5 border border-white/10"
                 >
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={article.image}
                     alt={article.title}
                     className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"

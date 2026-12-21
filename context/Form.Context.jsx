@@ -11,8 +11,18 @@ export function PopupFProvider({ children }) {
     setShowFPopup((pr) => !pr);
   }
 
+  function openPopup() {
+    setShowFPopup(true);
+  }
+
+  function closePopup() {
+    setShowFPopup(false);
+  }
+
   return (
-    <PopupFormContext.Provider value={{ showFPopup, handleShow }}>
+    <PopupFormContext.Provider
+      value={{ showFPopup, handleShow, openPopup, closePopup }}
+    >
       {children}
     </PopupFormContext.Provider>
   );

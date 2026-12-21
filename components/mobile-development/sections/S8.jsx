@@ -257,21 +257,21 @@ export default function S8() {
               {/* INTERLINKS */}
               <div className="mt-6 flex flex-wrap gap-4 font-mono text-xs">
                 <Link
-                  href="/services/mobile"
+                  href="/app-development"
                   className="inline-flex items-center gap-1.5 border-b border-white/30 pb-0.5 text-white/80 transition-colors hover:border-[#d8ff85] hover:text-[#d8ff85]"
                 >
                   Mobile Engineering
                   <FiArrowRight className="h-3 w-3" />
                 </Link>
                 <Link
-                  href="/services/web"
+                  href="/website-devlopment"
                   className="inline-flex items-center gap-1.5 border-b border-white/30 pb-0.5 text-white/80 transition-colors hover:border-[#d8ff85] hover:text-[#d8ff85]"
                 >
                   Web Platforms
                   <FiArrowRight className="h-3 w-3" />
                 </Link>
                 <Link
-                  href="/case-studies"
+                  href="/customer-stories"
                   className="inline-flex items-center gap-1.5 border-b border-white/30 pb-0.5 text-white/80 transition-colors hover:border-[#d8ff85] hover:text-[#d8ff85]"
                 >
                   Case Studies & Metrics
@@ -291,7 +291,7 @@ export default function S8() {
               </Link>
 
               <Link
-                href="/audit"
+                href="/contact-us"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-8 py-4 font-mono text-xs uppercase tracking-wider text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#0a211f]"
               >
                 Request Free Audit

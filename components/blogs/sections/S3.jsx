@@ -361,7 +361,7 @@ export default function S3({
                     href={blog.slug || "#"}
                     className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-[#0a211f]/5 shrink-0"
                   >
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={blog.image}
                       alt={blog.title}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"

@@ -9,7 +9,7 @@ export default function S1() {
       
       {/* BACKGROUND IMAGE & OVERLAYS */}
       <div className="absolute inset-0 z-0">
-        <img
+        <img loading="lazy" decoding="async"
           src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
           alt="Marketing Potter Team Collaboration"
           className="w-full h-full object-cover object-center opacity-25 scale-105 transform transition-transform duration-1000"
@@ -56,7 +56,7 @@ export default function S1() {
             </a>
 
             <a
-              href="#culture"
+              href="/about-us"
               className="w-full sm:w-auto px-8 py-4 text-xs sm:text-sm font-bold tracking-wider uppercase border border-white/20 rounded-full hover:bg-white hover:text-[#0a211f] transition-all duration-300 inline-flex items-center justify-center"
             >
               Our Culture & Values

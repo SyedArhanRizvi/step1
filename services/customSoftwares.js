@@ -92,19 +92,19 @@ const customSoftwareServices = [
           label: "Sales Automation",
           badge: "TOP PICK",
           icon: FiTrendingUp,
-          href: "/custom-software-services/sales-automation",
+          href: "/custom-software/crm-development",
         },
         {
           label: "Lead Scoring Engines",
           badge: "PROPRIETARY",
           icon: FiCpu,
-          href: "/custom-software-services/lead-scoring",
+          href: "/custom-software/crm-development",
         },
         {
           label: "Customer Portals",
           badge: "",
           icon: FiUsers,
-          href: "/custom-software-services/customer-portals",
+          href: "/custom-software/crm-development",
         },
         {
           label: "ERP Integration",
@@ -125,7 +125,7 @@ const customSoftwareServices = [
       metricSubtitle: "CRM REVENUE IMPACT",
       metricTitle: "+46% average boost in quarterly deal velocity",
       caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/case-studies/crm-transformation",
+      caseStudyLink: "/customer-stories",
     },
     section3: {
       row1: {
@@ -217,7 +217,7 @@ const customSoftwareServices = [
           description:
             "Zero monthly per-seat licensing fees. Get 100% full IP source code ownership and total operational control from day one.",
           linkText: "Explore Architecture Standards",
-          href: "/services/software",
+          href: "/custom-software",
           icon: FiCode,
         },
         {
@@ -239,7 +239,7 @@ const customSoftwareServices = [
           description:
             "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted 24/7 business continuity.",
           linkText: "Review Enterprise SLAs",
-          href: "/about",
+          href: "/about-us",
           icon: FiShield,
         },
         {
@@ -250,7 +250,7 @@ const customSoftwareServices = [
           description:
             "Eliminate redundant SaaS subscriptions and automate internal workflows to recoup total software development costs in under half a year.",
           linkText: "View Case Studies",
-          href: "/work",
+          href: "/our-work",
           icon: FiTrendingUp,
         },
       ],
@@ -315,19 +315,19 @@ const customSoftwareServices = [
           label: "Inventory & Warehouse Control",
           badge: "TOP PICK",
           icon: FiBox,
-          href: "/custom-software-services/inventory-management",
+          href: "/custom-software/erp-development",
         },
         {
           label: "Financial Reconciliation Engine",
           badge: "PROPRIETARY",
           icon: FiTrendingUp,
-          href: "/custom-software-services/financial-automation",
+          href: "/custom-software/business-automation",
         },
         {
           label: "HR & Payroll Modules",
           badge: "",
           icon: FiUsers,
-          href: "/custom-software-services/hr-payroll",
+          href: "/custom-software/erp-development",
         },
         {
           label: "CRM & Sales Data Sync",
@@ -348,7 +348,7 @@ const customSoftwareServices = [
       metricSubtitle: "ERP OPERATIONAL IMPACT",
       metricTitle: "+52% reduction in manual reconciliation time",
       caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/case-studies/erp-transformation",
+      caseStudyLink: "/customer-stories",
     },
     section3: {
       row1: {
@@ -440,7 +440,7 @@ const customSoftwareServices = [
           description:
             "Zero monthly per-seat licensing fees. Get full IP source code ownership and total operational control from day one.",
           linkText: "Explore Architecture Standards",
-          href: "/services/software",
+          href: "/custom-software",
           icon: FiCode,
         },
         {
@@ -462,7 +462,7 @@ const customSoftwareServices = [
           description:
             "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted business continuity.",
           linkText: "Review Enterprise SLAs",
-          href: "/about",
+          href: "/about-us",
           icon: FiShield,
         },
         {
@@ -473,7 +473,7 @@ const customSoftwareServices = [
           description:
             "Eliminate redundant software subscriptions and manual reconciliation to recoup total development costs in under half a year.",
           linkText: "View Case Studies",
-          href: "/work",
+          href: "/our-work",
           icon: FiTrendingUp,
         },
       ],
@@ -538,19 +538,19 @@ const customSoftwareServices = [
           label: "Workflow Orchestration",
           badge: "TOP PICK",
           icon: FiGitBranch,
-          href: "/custom-software-services/workflow-orchestration",
+          href: "/custom-software/business-automation",
         },
         {
           label: "System-to-System Integration",
           badge: "PROPRIETARY",
           icon: FiDatabase,
-          href: "/custom-software-services/system-integration",
+          href: "/custom-software/business-automation",
         },
         {
           label: "Document & Approval Automation",
           badge: "",
           icon: FiLayers,
-          href: "/custom-software-services/document-automation",
+          href: "/custom-software/business-automation",
         },
         {
           label: "CRM & ERP Sync",
@@ -571,7 +571,7 @@ const customSoftwareServices = [
       metricSubtitle: "AUTOMATION IMPACT",
       metricTitle: "+65% reduction in manual processing time",
       caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/case-studies/automation-transformation",
+      caseStudyLink: "/customer-stories",
     },
     section3: {
       row1: {
@@ -663,7 +663,7 @@ const customSoftwareServices = [
           description:
             "Zero monthly per-seat licensing fees. Get full IP source code ownership and total operational control from day one.",
           linkText: "Explore Architecture Standards",
-          href: "/services/software",
+          href: "/custom-software",
           icon: FiCode,
         },
         {
@@ -685,7 +685,7 @@ const customSoftwareServices = [
           description:
             "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted business continuity.",
           linkText: "Review Enterprise SLAs",
-          href: "/about",
+          href: "/about-us",
           icon: FiShield,
         },
         {
@@ -696,7 +696,7 @@ const customSoftwareServices = [
           description:
             "Eliminate redundant tools and manual processing to recoup total development costs in under half a year.",
           linkText: "View Case Studies",
-          href: "/work",
+          href: "/our-work",
           icon: FiTrendingUp,
         },
       ],
@@ -761,19 +761,19 @@ const customSoftwareServices = [
           label: "Executive KPI Dashboards",
           badge: "TOP PICK",
           icon: FiTrendingUp,
-          href: "/custom-software-services/executive-dashboards",
+          href: "/custom-software/dashboard-development",
         },
         {
           label: "Custom Data Visualization Engines",
           badge: "PROPRIETARY",
           icon: FiLayers,
-          href: "/custom-software-services/data-visualization",
+          href: "/custom-software/dashboard-development",
         },
         {
           label: "Real-Time Alerts & Monitoring",
           badge: "",
           icon: FiActivity,
-          href: "/custom-software-services/real-time-monitoring",
+          href: "/custom-software/business-automation",
         },
         {
           label: "CRM & ERP Data Integration",
@@ -794,7 +794,7 @@ const customSoftwareServices = [
       metricSubtitle: "DASHBOARD DECISION IMPACT",
       metricTitle: "+3.5x faster time-to-decision across leadership teams",
       caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/case-studies/dashboard-transformation",
+      caseStudyLink: "/customer-stories",
     },
     section3: {
       row1: {
@@ -886,7 +886,7 @@ const customSoftwareServices = [
           description:
             "Zero monthly per-seat licensing fees. Get full IP source code ownership and total operational control from day one.",
           linkText: "Explore Architecture Standards",
-          href: "/services/software",
+          href: "/custom-software",
           icon: FiCode,
         },
         {
@@ -908,7 +908,7 @@ const customSoftwareServices = [
           description:
             "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted business continuity.",
           linkText: "Review Enterprise SLAs",
-          href: "/about",
+          href: "/about-us",
           icon: FiShield,
         },
         {
@@ -919,7 +919,7 @@ const customSoftwareServices = [
           description:
             "Eliminate redundant BI subscriptions and manual report-building to recoup total development costs in under half a year.",
           linkText: "View Case Studies",
-          href: "/work",
+          href: "/our-work",
           icon: FiTrendingUp,
         },
       ],

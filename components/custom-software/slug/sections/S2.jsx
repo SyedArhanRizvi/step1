@@ -40,11 +40,11 @@ const DEFAULT_S2_DATA = {
   viewAllLinkText: "View All Capabilities",
   viewAllLinkHref: "/capabilities",
   capabilities: [
-    { label: "Sales Automation", badge: "TOP PICK", icon: FiTrendingUp, href: "/custom-software-services/sales-automation" },
-    { label: "Lead Scoring Engines", badge: "PROPRIETARY", icon: FiCpu, href: "/custom-software-services/lead-scoring" },
-    { label: "Customer Portals", badge: "", icon: FiUsers, href: "/custom-software-services/customer-portals" },
-    { label: "ERP Integration", badge: "", icon: FiDatabase, href: "/custom-software-services/erp-integration" },
-    { label: "Custom Analytics & Reports", badge: "", icon: FiLayers, href: "/custom-software-services/analytics" },
+    { label: "Sales Automation", badge: "TOP PICK", icon: FiTrendingUp, href: "/custom-software/crm-development" },
+    { label: "Lead Scoring Engines", badge: "PROPRIETARY", icon: FiCpu, href: "/custom-software/crm-development" },
+    { label: "Customer Portals", badge: "", icon: FiUsers, href: "/custom-software/crm-development" },
+    { label: "ERP Integration", badge: "", icon: FiDatabase, href: "/custom-software/erp-development" },
+    { label: "Custom Analytics & Reports", badge: "", icon: FiLayers, href: "/custom-software/dashboard-development" },
   ],
   showcaseImage:
     "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1400",
@@ -52,7 +52,7 @@ const DEFAULT_S2_DATA = {
   metricSubtitle: "CRM REVENUE IMPACT",
   metricTitle: "Faster follow-up on new enquiries",
   caseStudyButtonText: "Read Case Study",
-  caseStudyLink: "/case-studies/crm-transformation",
+  caseStudyLink: "/customer-stories",
 };
 
 export default function S2({ data }) {
@@ -190,7 +190,7 @@ export default function S2({ data }) {
           
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
-            <img
+            <img loading="lazy" decoding="async"
               src={content.showcaseImage}
               alt="Custom CRM Engineering Platform"
               className="w-full h-full object-cover object-center"

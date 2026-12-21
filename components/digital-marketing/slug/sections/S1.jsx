@@ -19,7 +19,7 @@ const DEFAULT_SERVICE_DATA = {
   ctaPrimaryText: "Get a Free SEO Audit →",
   ctaPrimaryLink: "/contact-us",
   ctaSecondaryText: "See Our SEO Case Studies",
-  ctaSecondaryLink: "/case-studies",
+  ctaSecondaryLink: "/customer-stories",
   stats: [
     { value: "SEO", label: "Technical & On-Page Fixes" },
     { value: "Ads", label: "Google & Meta Campaigns" },
@@ -109,7 +109,7 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
             <div className="relative w-full max-w-[420px] lg:max-w-none">
               {/* IMAGE 1: PRIMARY PORTRAIT CARD WITH GLOW BORDER */}
               <div className="relative w-full h-[320px] xs:h-[380px] sm:h-[420px] lg:h-[460px] rounded-2xl overflow-hidden shadow-2xl border border-white/15 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={data.heroImages.main}
                   alt={data.titlePrefix + " " + data.titleHighlight}
                   title={data.titlePrefix + " " + data.titleHighlight}

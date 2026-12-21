@@ -37,7 +37,7 @@ const TECHNOLOGIES = [
     whyWeUse:
       "Marketing Potter uses React Native to create products that require reusable components and common code. This allows us to ensure the application is balanced and will perform well whilst being easily maintained in the future.",
     tag: "Mobile Framework",
-    href: "/services/mobile/react-native-apps",
+    href: "/app-development/cross-platform-apps",
   },
   {
     id: "kotlin",
@@ -109,7 +109,7 @@ const TECHNOLOGIES = [
     whyWeUse:
       "Marketing Potter will use AWS infrastructure if the mobile application requires managed cloud services, scalable back end processes, centralised authentication and integration with other systems. We will decide which services to use, monitor, back up and scale depending on the requirements of the product.",
     tag: "Cloud Infrastructure",
-    href: "/services/cloud-architecture",
+    href: "/custom-software",
   },
   {
     id: "figma",
@@ -127,7 +127,7 @@ const TECHNOLOGIES = [
     whyWeUse:
       "Marketing Potter use Figma and design tokens to link product requirements, design and development of mobile applications. This helps us identify usability problems early, keep a consistent style across all screens and reduce confusion between approved designs and implementation.",
     tag: "Design System",
-    href: "/services/ui-ux-design",
+    href: "/creative-services",
   },
 ];
 
@@ -290,7 +290,7 @@ export default function S9() {
               {/* QUICK NAV INTERLINKS */}
               <div className="mt-6 flex flex-wrap gap-4 font-mono text-xs">
                 <Link
-                  href="/services/mobile/react-native-apps"
+                  href="/app-development/cross-platform-apps"
                   className="inline-flex items-center gap-1.5 border-b border-white/30 pb-0.5 text-white/90 transition-colors hover:border-[var(--color-secondary)] hover:text-[var(--color-secondary)]"
                 >
                   React Native Specs
@@ -324,7 +324,7 @@ export default function S9() {
               </Link>
 
               <Link
-                href="/portfolio"
+                href="/our-work"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-8 py-4 font-mono text-xs uppercase tracking-wider text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#0a211f] text-center"
               >
                 View Stack In Action

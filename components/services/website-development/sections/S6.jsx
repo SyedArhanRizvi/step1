@@ -68,7 +68,7 @@ export default function S6({
 
             {/* Featured Image with height auto & rounded-[14px] */}
             <div className="relative w-full h-auto lg:max-h-52 xl:max-h-60 rounded-[14px] overflow-hidden border theme-border-accent shadow-md">
-              <img
+              <img loading="lazy" decoding="async"
                 src={formImage}
                 alt="Start a project visual"
                 className="w-full h-auto lg:max-h-52 xl:max-h-60 object-cover block"
@@ -129,15 +129,15 @@ export default function S6({
             {/* Social Connects */}
             <div className="space-y-2">
               <span className="text-xs uppercase tracking-wider theme-text-muted font-semibold block">
-                Social Networks
+                Contact Directly
               </span>
               <div className="flex flex-wrap gap-2">
                 {[
-                  { name: "Instagram", icon: FiInstagram, href: "#" },
-                  { name: "Facebook", icon: FiFacebook, href: "#" },
-                  { name: "Telegram", icon: FiSend, href: "#" },
-                  { name: "LinkedIn", icon: FiLinkedin, href: "#" },
-                  { name: "X (Twitter)", icon: FiTwitter, href: "#" },
+                  { name: "WhatsApp", icon: FiMessageSquare, href: "https://wa.me/917668362967" },
+                  { name: "Call Us", icon: FiPhone, href: "tel:+917668362967" },
+                  { name: "Email Us", icon: FiSend, href: "mailto:contact.marketingpotter@gmail.com" },
+                  { name: "LinkedIn", icon: FiLinkedin, href: "https://www.linkedin.com/in/the-marketing-potter" },
+                  { name: "Instagram", icon: FiInstagram, href: "https://www.instagram.com/marketingpotter/" },
                 ].map((social) => {
                   const SocialIcon = social.icon;
                   return (

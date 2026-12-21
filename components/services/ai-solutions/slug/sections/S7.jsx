@@ -102,7 +102,7 @@ export default function S7({
 
               {/* Minimal Image Banner */}
               <div className="relative w-full h-64 sm:h-80 overflow-hidden rounded-2xl border border-[#091e1c]/15 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={formImage}
                   alt="Architects collaborating"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -160,11 +160,11 @@ export default function S7({
               </span>
               <div className="flex flex-wrap gap-2">
                 {[
-                  { name: "LinkedIn", icon: FiLinkedin, href: "#" },
-                  { name: "Telegram", icon: FiSend, href: "#" },
-                  { name: "Instagram", icon: FiInstagram, href: "#" },
-                  { name: "X (Twitter)", icon: FiTwitter, href: "#" },
-                  { name: "Facebook", icon: FiFacebook, href: "#" },
+                  { name: "WhatsApp", icon: FiMessageSquare, href: "https://wa.me/917668362967" },
+                  { name: "Call Us", icon: FiPhone, href: "tel:+917668362967" },
+                  { name: "Email Us", icon: FiSend, href: "mailto:contact.marketingpotter@gmail.com" },
+                  { name: "LinkedIn", icon: FiLinkedin, href: "https://www.linkedin.com/in/the-marketing-potter" },
+                  { name: "Instagram", icon: FiInstagram, href: "https://www.instagram.com/marketingpotter/" },
                 ].map((s) => (
                   <a
                     key={s.name}

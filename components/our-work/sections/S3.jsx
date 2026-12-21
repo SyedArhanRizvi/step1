@@ -410,7 +410,7 @@ export default function S3() {
 
                   {/* Exact 375x811 App Screenshot */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={MEDIA_ASSETS.lacrafAppImage}
                     alt="LaCraf Kashmir Handicrafts Mobile App Interface"
                     width={375}

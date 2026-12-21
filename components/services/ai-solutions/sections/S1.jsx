@@ -19,7 +19,7 @@ export default function S1({
     <section className="relative w-full min-h-[92vh] lg:min-h-screen theme-bg-dark text-white flex items-center overflow-hidden font-inter-tight">
       {/* Background Layer: High-Tech Abstract AI Image & Lighting Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none">
-        <img
+        <img loading="lazy" decoding="async"
           src={bgImage}
           alt="Artificial Intelligence Network"
           className="w-full h-full object-cover object-right lg:object-center opacity-30 mix-blend-luminosity filter contrast-[1.2]"

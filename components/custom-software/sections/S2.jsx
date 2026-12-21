@@ -86,7 +86,7 @@ export default function S2() {
 
               {/* Tile 2: Image Mockup */}
               <div className="relative rounded-2xl overflow-hidden h-36 sm:h-44 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
                   alt="Custom Dashboard Analytics"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -99,7 +99,7 @@ export default function S2() {
 
               {/* Tile 3: Software Showcase Image */}
               <div className="relative rounded-2xl overflow-hidden h-40 sm:h-48 group col-span-2 sm:col-span-1">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600"
                   alt="Custom CRM Automation"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -134,7 +134,7 @@ export default function S2() {
           {/* LEFT VISUAL: VIDEO SHOWCASE CARD WITH PLAY OVERLAY */}
           <div className="lg:col-span-6 relative order-2 lg:order-1">
             <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[440px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
                 alt="Engineering Process Video Preview"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -162,7 +162,7 @@ export default function S2() {
                   </p>
                 </div>
                 <Link
-                  href="/case-studies/logistics-erp"
+                  href="/customer-stories"
                   className="p-2.5 rounded-xl background-color text-white hover:bg-[#d8ff85] hover:text-[#0a211f] transition-colors"
                 >
                   <FiArrowUpRight className="w-4 h-4" />
@@ -221,7 +221,7 @@ export default function S2() {
             {/* CTA Buttons & Case Studies Interlinking */}
             <div className="flex flex-wrap items-center gap-4 pt-4">
               <Link
-                href="/case-studies"
+                href="/customer-stories"
                 className="highlight-button-styling inline-flex items-center gap-2.5 font-semibold py-3.5 px-6 text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-xl"
               >
                 <span>Explore Case Studies</span>
@@ -229,7 +229,7 @@ export default function S2() {
               </Link>
 
               <Link
-                href="/process"
+                href="/about-us"
                 className="normal-button inline-flex items-center gap-2 py-3.5 px-6 text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
                 <span>Our Process</span>

@@ -1140,7 +1140,7 @@ const mobileDevelopmentServices = [
 
           badge: "Technology Strategy",
 
-          link: "/mobile-development/cross-platform-architecture",
+          link: "/app-development/cross-platform-apps",
         },
 
         {
@@ -1164,7 +1164,7 @@ const mobileDevelopmentServices = [
 
           badge: "Backend & API Integration",
 
-          link: "/mobile-development/enterprise-sdks",
+          link: "/app-development",
         },
 
         {
@@ -1176,7 +1176,7 @@ const mobileDevelopmentServices = [
 
           badge: "Maintainable Architecture",
 
-          link: "/mobile-development/cross-platform-architecture",
+          link: "/app-development/cross-platform-apps",
         },
 
         {
@@ -1336,7 +1336,7 @@ const mobileDevelopmentServices = [
 
           interlink: {
             label: "Explore Cross Platform Architecture",
-            href: "/mobile-development/cross-platform-architecture",
+            href: "/app-development/cross-platform-apps",
           },
         },
         {
@@ -1394,7 +1394,7 @@ const mobileDevelopmentServices = [
           interlink: {
             label: "Plan Your App Integrations",
 
-            href: "/mobile-development/enterprise-sdks",
+            href: "/app-development",
           },
         },
         {
@@ -1503,11 +1503,11 @@ const mobileDevelopmentServices = [
       relatedLinks: [
         {
           name: "Flutter App Development",
-          href: "/mobile-development/flutter-development",
+          href: "/app-development/cross-platform-apps",
         },
         {
           name: "React Native App Development",
-          href: "/mobile-development/react-native-apps",
+          href: "/app-development/cross-platform-apps",
         },
         {
           name: "Android App Development",
@@ -1515,7 +1515,7 @@ const mobileDevelopmentServices = [
         },
         {
           name: "iOS App Development",
-          href: "/mobile-development/cross-platform-architecture",
+          href: "/app-development/cross-platform-apps",
         },
       ],
     },

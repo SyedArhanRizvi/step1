@@ -92,7 +92,7 @@ export default function S3({
               ) : (
                 <>
                   {/* Poster Thumbnail */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={posterImage}
                     alt="Showcase Visual"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

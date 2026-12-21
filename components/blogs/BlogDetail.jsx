@@ -7,6 +7,7 @@ import {
   FiShare2,
   FiTwitter,
   FiLinkedin,
+  FiInstagram,
   FiPhone,
   FiMail,
   FiChevronRight,
@@ -15,9 +16,6 @@ import {
 } from "react-icons/fi";
 import {
   FaWhatsapp,
-  FaLinkedinIn,
-  FaTwitter,
-  FaInstagram,
 } from "react-icons/fa";
 import QuickEnquiryForm from "@/components/QuickEnquiryForm";
 
@@ -71,7 +69,7 @@ export default function BlogDetail({
 
   // Helper function to safely format blog slug links
   const getBlogHref = (slug) => {
-    if (!slug || typeof slug !== "string") return "/blog";
+    if (!slug || typeof slug !== "string") return "/blogs";
     return slug.startsWith("/") ? slug : `/${slug}`;
   };
 
@@ -193,7 +191,7 @@ export default function BlogDetail({
             {/* Author Meta Bar */}
             <div className="flex items-center justify-between border-y border-[#0a211f]/10 py-3 mt-4">
               <div className="flex items-center gap-3">
-                <img
+                <img loading="lazy" decoding="async"
                   src={author.image}
                   alt={author.name}
                   className="w-10 h-10 rounded-full object-cover border border-[#0a211f]/20"
@@ -225,7 +223,7 @@ export default function BlogDetail({
           {/* Hero Featured Image */}
           {blogImage && (
             <div className="overflow-hidden rounded-2xl aspect-[16/9] w-full bg-[#0a211f]/5 border border-[#0a211f]/10">
-              <img
+              <img loading="lazy" decoding="async"
                 src={blogImage}
                 alt={blogTitle}
                 className="w-full h-full object-cover"
@@ -312,14 +310,20 @@ export default function BlogDetail({
             <div className="pt-2 border-t border-[#0a211f]/10 space-y-2">
               <span className="text-[11px] font-semibold text-[#0a211f]/60 block">Follow Our Socials</span>
               <div className="flex items-center gap-2">
-                <a href="#" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
-                  <FaLinkedinIn className="w-4 h-4" />
+                <a href="https://wa.me/917668362967" target="_blank" rel="noreferrer" aria-label="WhatsApp Marketing Potter" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FaWhatsapp className="w-4 h-4" />
                 </a>
-                <a href="#" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
-                  <FaTwitter className="w-4 h-4" />
+                <a href="tel:+917668362967" aria-label="Call Marketing Potter" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FiPhone className="w-4 h-4" />
                 </a>
-                <a href="#" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
-                  <FaInstagram className="w-4 h-4" />
+                <a href="mailto:contact.marketingpotter@gmail.com" aria-label="Email Marketing Potter" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FiMail className="w-4 h-4" />
+                </a>
+                <a href="https://www.linkedin.com/in/the-marketing-potter" target="_blank" rel="noreferrer" aria-label="Marketing Potter on LinkedIn" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FiLinkedin className="w-4 h-4" />
+                </a>
+                <a href="https://www.instagram.com/marketingpotter/" target="_blank" rel="noreferrer" aria-label="Marketing Potter on Instagram" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FiInstagram className="w-4 h-4" />
                 </a>
               </div>
             </div>
@@ -344,7 +348,7 @@ export default function BlogDetail({
             return (
               <article key={relBlog?.id || relBlog?.slug || idx} className="group flex flex-col space-y-4 bg-transparent rounded-3xl">
                 <Link href={getBlogHref(relBlog?.slug)} className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-[#0a211f]/5">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={relImage}
                     alt={relTitle}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -387,7 +391,7 @@ export default function BlogDetail({
         </div>
 
         <div className="flex justify-center pt-4">
-          <Link href="/blog" className="px-8 py-3 rounded-full border border-[#0a211f] text-[#0a211f] hover:bg-[#0a211f] hover:text-white text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center justify-center gap-2 shadow-sm active:scale-95 group">
+          <Link href="/blogs" className="px-8 py-3 rounded-full border border-[#0a211f] text-[#0a211f] hover:bg-[#0a211f] hover:text-white text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center justify-center gap-2 shadow-sm active:scale-95 group">
             <span>Explore All Articles</span>
             <FiChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>

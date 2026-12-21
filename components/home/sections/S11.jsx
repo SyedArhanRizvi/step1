@@ -14,7 +14,7 @@ export default function S11() {
         "Work with a founder-led studio and specialist freelancers — designers, strategists, copywriters and creatives — matched to your project.",
       description:
         "Recruited from the world's leading brands and agencies, they bring deep craft, sharp judgment, and AI-first fluency to every project. A dedicated project manager ensures alignment, continuity, and momentum from brief to final delivery.",
-      href: "/blog/world-class-talent",
+      href: "/blogs",
       bgColor: "bg-[#1d1918]",
       textColor: "text-[#f8a58d]",
       descColor: "text-[#d88975]",
@@ -31,7 +31,7 @@ export default function S11() {
         "In-house creative teams are the beating heart of enterprise brands, but with endless demands and limited bandwidth even the best teams need a hand.",
       description:
         "There's a better way to ease your team's stress, and it's not another agency or more freelancers.",
-      href: "/blog/creative-team-burnout",
+      href: "/blogs",
       bgColor: "bg-[#1a3832]",
       textColor: "text-[#8dfdba]",
       descColor: "text-[#62b988]",
@@ -94,7 +94,7 @@ export default function S11() {
           {/* Image Side */}
           <div className="w-full lg:w-1/2 min-h-[350px] sm:min-h-[450px] lg:min-h-[650px] relative overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <img loading="lazy" decoding="async"
               src={blog.img}
               alt={blog.titlePrefix}
               className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105"

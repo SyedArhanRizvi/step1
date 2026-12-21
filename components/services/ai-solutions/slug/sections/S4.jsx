@@ -16,7 +16,7 @@ export default function S4() {
         "Why standard vector databases fail at scale and how hybrid dense-sparse retrieval bridges the gap.",
       description:
         "An in-depth technical analysis on optimizing high-throughput RAG pipelines. Learn how our engineers implement Cohere re-ranking models and BM25 hybrid search to bring vector search latencies under 180ms.",
-      href: "/solving-enterprise-vector-drift",
+      href: "/ai-solutions/rag-development",
       bgColor: "theme-bg-dark", // Uses #011120
       textColor: "text-white",
       accentColor: "theme-text-secondary", // Uses #fa9756
@@ -37,7 +37,7 @@ export default function S4() {
         "Building deterministic fallback mechanisms and strict citation loops for enterprise LLM agents.",
       description:
         "How we approach data security: access controls, careful handling of your documents, validation checks and human review where the workflow needs it.",
-      href: "/zero-hallucination-guardrails",
+      href: "/ai-solutions/rag-development",
       bgColor: "bg-[#010c17]", // Slightly offset dark shade
       textColor: "text-white",
       accentColor: "theme-text-secondary", // Uses #fa9756
@@ -124,7 +124,7 @@ export default function S4() {
 
             {/* IMAGE SIDE WITH INTERACTIVE VISUAL OVERLAY */}
             <div className="w-full lg:w-1/2 min-h-[380px] sm:min-h-[480px] lg:min-h-[680px] relative overflow-hidden group">
-              <img
+              <img loading="lazy" decoding="async"
                 src={blog.img}
                 alt={blog.titlePrefix}
                 className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 opacity-85 group-hover:opacity-100"

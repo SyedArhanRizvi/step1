@@ -230,7 +230,7 @@ export default function S4() {
                     <FiArrowUpRight className="h-4 w-4" />
                   </Link>
                   <Link
-                    href="/our-approach"
+                    href="/about-us"
                     title="View how Marketing Potter approaches SEO"
                     className="px-6 py-3.5 text-sm font-bold transition-all rounded-xl border theme-border-accent theme-text-dark hover:theme-bg-dark hover:theme-text-light"
                   >
@@ -249,7 +249,7 @@ export default function S4() {
                   {/* IMAGE AREA: fixed 400px height, picture is never cropped or stretched */}
                   <div className="relative h-[400px] w-full overflow-hidden bg-[#011120]">
                     {/* Decorative blurred backdrop fills any side space */}
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={pillar.mainImage}
                       alt=""
                       aria-hidden="true"

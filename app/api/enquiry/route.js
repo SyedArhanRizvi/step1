@@ -32,7 +32,7 @@ export async function POST(request) {
     timestamp: new Date().toISOString(),
     source: clean(body.source) || "website",
     name: clean(body.name),
-    phone: clean(body.phone) ? `'${clean(body.phone)}` : "",
+    phone: clean(body.phone),
     email: clean(body.email),
     service: clean(body.service),
     message: clean(body.message),

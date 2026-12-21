@@ -36,18 +36,19 @@ export default function S3() {
 
           {/* MAIN HEADLINE WITH ELEGANT ITALICS */}
           <h2 className="text-[2.6rem] sm:text-[3.8rem] lg:text-[4.6rem] leading-[1.05] tracking-[-0.03em] font-semibold mb-6 theme-text-dark">
-            To make your brand{" "}
+            SEO, Google Ads and Meta Ads that bring{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
-              impossible to ignore.
+              customers to your door.
             </em>
           </h2>
 
           {/* SUBTITLE COPY */}
           <p className="text-base sm:text-lg lg:text-xl font-normal leading-relaxed theme-text-muted max-w-2xl">
-            As a performance-focused Online Advertising Agency and SEO Agency in
-            Noida, we combine bold creativity with hard data to deliver
-            campaigns that generate traffic, high-intent leads, and real
-            revenue—never just vanity impressions.
+            As an SEO agency and paid media partner for businesses in Greater
+            Noida, Noida and Delhi NCR, we combine local search optimisation,
+            Google Ads and Meta Ads with landing pages and WhatsApp follow-up
+            — so every rupee of ad spend is tracked against calls and
+            enquiries, never just impressions.
           </p>
         </div>
 

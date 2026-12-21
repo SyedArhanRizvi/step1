@@ -1,5 +1,7 @@
 "use client";
 
+import PopupButton from "@/components/modal/PopupButton";
+
 import { memo, useEffect, useRef } from "react";
 import gsap from "gsap";
 import Link from "next/link";
@@ -265,7 +267,7 @@ const Slider = memo(function Slider() {
                   className="expand group relative block aspect-[3/4] w-48 sm:w-64 md:w-full flex-shrink-0 overflow-hidden rounded-2xl theme-bg-dark theme-border-accent border text-left"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={card.img}
                     alt={card.alt}
                     title={card.imageTitle}
@@ -326,12 +328,9 @@ export default function S1() {
           </p>
 
           <div className="mt-1 flex flex-wrap items-center gap-5">
-            <Link
-              href={"/contact-us"}
-              className="rounded-full theme-gradient-btn px-7 py-3.5 text-[15px] font-medium font-inter-tight transition-all duration-300"
-            >
+            <PopupButton className="rounded-full theme-gradient-btn px-7 py-3.5 text-[15px] font-medium font-inter-tight transition-all duration-300 cursor-pointer">
               Get a Free Website & SEO Review
-            </Link>
+            </PopupButton>
             <Link
               href="/our-work"
               className="inline-flex items-center gap-1.5 text-[14.5px] font-inter-tight transition-colors theme-text-secondary hover:theme-text-primary"

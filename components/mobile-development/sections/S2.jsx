@@ -85,7 +85,7 @@ export default function S2({
           <div className="lg:col-span-6 flex flex-col gap-6">
             {/* Preserved Image Frame */}
             <div className="relative w-full aspect-[4/5] max-h-[520px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent group mx-auto">
-              <img
+              <img loading="lazy" decoding="async"
                 src={imageSrc}
                 alt="Best Mobile App Development Agency In Delhi NCR, India - Marketing Potter"
                 title="Best Mobile App Development Agency In Delhi NCR, India - Marketing Potter"

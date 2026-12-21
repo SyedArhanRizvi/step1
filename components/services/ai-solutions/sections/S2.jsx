@@ -123,7 +123,7 @@ export default function S2({
           {/* RIGHT SIDE: Visual Showcase Frame + Services Below Image */}
           <div className="lg:col-span-6 lg:sticky lg:top-24 flex flex-col space-y-6">
             <div className="relative w-full h-[420px] sm:h-[480px] lg:h-[520px] rounded-[24px] overflow-hidden shadow-2xl border border-[#011120]/10">
-              <img
+              <img loading="lazy" decoding="async"
                 src={imageSrc}
                 alt="AI Automated Business Workflows"
                 className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.05]"

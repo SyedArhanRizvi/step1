@@ -257,7 +257,7 @@ const blogsData = [
       <div class="service-card">
         <h4>2. Enterprise Corporate Solutions</h4>
         <p>For established organizations with complex hierarchies, multiple departments, and strict compliance requirements.</p>
-        <p>Our <a href="/website-devlopment/corporate-website">Corporate Website</a> solutions handle multi-tier navigation, compliance documentation, and high-level security protocols.</p>
+        <p>Our <a href="/website-devlopment/business-website">Corporate Website</a> solutions handle multi-tier navigation, compliance documentation, and high-level security protocols.</p>
       </div>
       <div class="service-card">
         <h4>3. Stunning Portfolio Showcases</h4>
@@ -287,7 +287,7 @@ const blogsData = [
     </div>
 
     <p>
-      Not sure which solution fits your business? <a href="/website-devlopment">Explore our complete website development services</a> or <a href="/contact">schedule a free consultation</a> with our team.
+      Not sure which solution fits your business? <a href="/website-devlopment">Explore our complete website development services</a> or <a href="/contact-us">schedule a free consultation</a> with our team.
     </p>
 
     <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80" alt="Developer working on custom software code for a high performance web application" />
@@ -363,7 +363,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-dark">Get My Free Proposal</a>
+        <a href="/contact-us" class="cta-button-dark">Get My Free Proposal</a>
       </div>
     </div>
 
@@ -372,7 +372,7 @@ const blogsData = [
       You didn't start your business to worry about server loads, broken CSS, or technical SEO. You started it to win. Let us handle the digital heavy lifting while you focus on closing deals and serving clients.
     </p>
     <p>
-      If you are ready to replace your underperforming website with a platform that actually drives measurable revenue, <a href="/contact">let's talk today</a>. We audit your current assets for free and show you exactly where you are leaving money on the table.
+      If you are ready to replace your underperforming website with a platform that actually drives measurable revenue, <a href="/contact-us">let's talk today</a>. We audit your current assets for free and show you exactly where you are leaving money on the table.
     </p>
     <p>
       <a href="/website-devlopment" class="cta-button">Explore Our Web Development Services</a>
@@ -780,13 +780,13 @@ const blogsData = [
       <div class="service-card">
         <h4>4. React Native App Development <span class="badge">Top Pick</span></h4>
         <p>React Native has become the go-to framework for businesses that want the best of both worlds: native performance with web development speed.</p>
-        <p>Our <a href="/mobile-development/react-native-apps">React Native Apps</a> development service leverages the power of JavaScript and React to build fast, reliable hybrid apps. We use the latest React Native architecture to deliver smooth animations and responsive interfaces.</p>
+        <p>Our <a href="/app-development/cross-platform-apps">React Native Apps</a> development service leverages the power of JavaScript and React to build fast, reliable hybrid apps. We use the latest React Native architecture to deliver smooth animations and responsive interfaces.</p>
         <p><strong>Key Features:</strong> Hot reload for rapid development, large developer ecosystem, native modules support, and proven scalability for enterprise apps.</p>
       </div>
     </div>
 
     <p>
-      Not sure which platform is right for your business? <a href="/mobile-development">Explore our complete mobile development services</a> or <a href="/contact">schedule a free consultation</a> with our app architects.
+      Not sure which platform is right for your business? <a href="/app-development">Explore our complete mobile development services</a> or <a href="/contact-us">schedule a free consultation</a> with our app architects.
     </p>
 
     <h2>Native vs Cross-Platform: Making the Right Choice</h2>
@@ -970,7 +970,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-dark">Get My Free App Consultation</a>
+        <a href="/contact-us" class="cta-button-dark">Get My Free App Consultation</a>
       </div>
     </div>
 
@@ -982,10 +982,10 @@ const blogsData = [
       At Marketing Potter, we bring together the best of strategy, design, and engineering to build mobile applications that users love and businesses depend on. From Android to iOS to cross-platform solutions, we have the expertise to bring your vision to life.
     </p>
     <p>
-      <a href="/mobile-development" class="cta-button">Explore Our Mobile Development Services</a>
+      <a href="/app-development" class="cta-button">Explore Our Mobile Development Services</a>
     </p>
     <p style="margin-top: 24px;">
-      Ready to discuss your project? <a href="/contact">Contact us today</a> and let's start building your mobile success story.
+      Ready to discuss your project? <a href="/contact-us">Contact us today</a> and let's start building your mobile success story.
     </p>
 
     </div>
@@ -1232,13 +1232,13 @@ const blogsData = [
       <div class="service-card">
         <h4>6. GenAI Applications</h4>
         <p>Custom generative AI tools that create text, images, and data specifically for your business needs.</p>
-        <p>Our <a href="/ai-solutions/genai-applications">GenAI Applications</a> development service builds custom tools that generate marketing content, product descriptions, design assets, and more. All tailored to your brand voice and requirements.</p>
+        <p>Our <a href="/ai-solutions/ai-automation">GenAI Applications</a> development service builds custom tools that generate marketing content, product descriptions, design assets, and more. All tailored to your brand voice and requirements.</p>
         <p><strong>Key Features:</strong> Custom model fine-tuning, brand voice training, content generation pipelines, and quality control mechanisms.</p>
       </div>
     </div>
 
     <p>
-      Not sure which AI solution fits your business? <a href="/ai-solutions">Explore our complete AI solutions services</a> or <a href="/contact">schedule a free AI readiness assessment</a>.
+      Not sure which AI solution fits your business? <a href="/ai-solutions">Explore our complete AI solutions services</a> or <a href="/contact-us">schedule a free AI readiness assessment</a>.
     </p>
 
     <h2>AI Automation vs AI Agents vs Chatbots: What's the Difference?</h2>
@@ -1457,7 +1457,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 24px;">
-        <a href="/contact" class="cta-button">Get My Free AI Assessment</a>
+        <a href="/contact-us" class="cta-button">Get My Free AI Assessment</a>
       </div>
     </div>
 
@@ -1475,7 +1475,7 @@ const blogsData = [
       <a href="/ai-solutions" class="cta-button">Explore Our AI Solutions</a>
     </p>
     <p style="margin-top: 24px;">
-      Ready to start your AI journey? <a href="/contact">Contact us today</a> and let's build your competitive advantage together.
+      Ready to start your AI journey? <a href="/contact-us">Contact us today</a> and let's build your competitive advantage together.
     </p>
 
     </div>
@@ -1700,13 +1700,13 @@ const blogsData = [
       <div class="service-card">
         <h4>6. Conversion Rate Optimization (CRO)</h4>
         <p>Turn more of your existing traffic into paying customers. Why get more traffic when you can convert more of what you already have?</p>
-        <p>Our <a href="/digital-marketing/conversion-optimisation">Conversion Optimisation</a> service uses A/B testing, user behavior analysis, and landing page optimization to increase your conversion rates without increasing your traffic.</p>
+        <p>Our <a href="/digital-marketing/lead-generation">Conversion Optimisation</a> service uses A/B testing, user behavior analysis, and landing page optimization to increase your conversion rates without increasing your traffic.</p>
         <p><strong>Key Benefits:</strong> Higher ROI from existing traffic, lower customer acquisition costs, and improved user experience.</p>
       </div>
     </div>
 
     <p>
-      Not sure which service is right for your business? <a href="/digital-marketing">Explore our complete digital marketing services</a> or <a href="/contact">schedule a free marketing audit</a>.
+      Not sure which service is right for your business? <a href="/digital-marketing">Explore our complete digital marketing services</a> or <a href="/contact-us">schedule a free marketing audit</a>.
     </p>
 
     <h2>SEO vs Google Ads vs Meta Ads: What Should You Invest In?</h2>
@@ -1870,7 +1870,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-accent">Get My Free Marketing Audit</a>
+        <a href="/contact-us" class="cta-button-accent">Get My Free Marketing Audit</a>
       </div>
     </div>
 
@@ -1888,7 +1888,7 @@ const blogsData = [
       <a href="/digital-marketing" class="cta-button">Explore Our Digital Marketing Services</a>
     </p>
     <p style="margin-top: 24px;">
-      Ready to discuss your marketing goals? <a href="/contact">Contact us today</a> and let's create a strategy that actually works for your business.
+      Ready to discuss your marketing goals? <a href="/contact-us">Contact us today</a> and let's create a strategy that actually works for your business.
     </p>
 
     </div>
@@ -2117,7 +2117,7 @@ const blogsData = [
     </div>
 
     <p>
-      Not sure which solution is right for your business? <a href="/custom-software">Explore our complete custom software services</a> or <a href="/contact">schedule a free consultation</a>.
+      Not sure which solution is right for your business? <a href="/custom-software">Explore our complete custom software services</a> or <a href="/contact-us">schedule a free consultation</a>.
     </p>
 
     <h2>CRM vs ERP vs Automation vs Dashboards: Understanding the Difference</h2>
@@ -2290,7 +2290,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-accent">Get My Free Software Consultation</a>
+        <a href="/contact-us" class="cta-button-accent">Get My Free Software Consultation</a>
       </div>
     </div>
 
@@ -2308,7 +2308,7 @@ const blogsData = [
       <a href="/custom-software" class="cta-button">Explore Our Custom Software Services</a>
     </p>
     <p style="margin-top: 24px;">
-      Ready to discuss your software needs? <a href="/contact">Contact us today</a> and let's build something extraordinary together.
+      Ready to discuss your software needs? <a href="/contact-us">Contact us today</a> and let's build something extraordinary together.
     </p>
 
     </div>
@@ -2528,37 +2528,37 @@ const blogsData = [
       <div class="service-card">
         <h4>1. Branding & Identity</h4>
         <p>Build a complete brand system that communicates your value and connects with your audience.</p>
-        <p>Our <a href="/creative-services/branding-identity">Branding & Identity</a> service goes beyond just a logo. We create complete brand guidelines including color palette, typography system, brand voice, imagery style, and application examples.</p>
+        <p>Our <a href="/creative-services">Branding & Identity</a> service goes beyond just a logo. We create complete brand guidelines including color palette, typography system, brand voice, imagery style, and application examples.</p>
         <p><strong>Key Deliverables:</strong> Brand strategy, logo design, color palette, typography system, brand voice guidelines, business card design, letterhead, and social media templates.</p>
       </div>
       <div class="service-card">
         <h4>2. Graphic Design</h4>
         <p>Eye-catching visual content that captures attention and communicates your message effectively.</p>
-        <p>Our <a href="/creative-services/graphic-design">Graphic Design</a> service covers everything from social media graphics to marketing collateral. We create visuals that are not just beautiful but also aligned with your brand strategy.</p>
+        <p>Our <a href="/creative-services">Graphic Design</a> service covers everything from social media graphics to marketing collateral. We create visuals that are not just beautiful but also aligned with your brand strategy.</p>
         <p><strong>Key Deliverables:</strong> Social media graphics, marketing collateral, brochures, flyers, presentation decks, infographics, and email templates.</p>
       </div>
       <div class="service-card">
         <h4>3. Logo Design</h4>
         <p>Your logo is the face of your brand. Make it memorable, distinctive, and timeless.</p>
-        <p>Our <a href="/creative-services/logo-design">Logo Design</a> service creates distinctive vector logos that work across all applications. From favicon to billboard, your logo will look sharp and professional everywhere.</p>
+        <p>Our <a href="/creative-services">Logo Design</a> service creates distinctive vector logos that work across all applications. From favicon to billboard, your logo will look sharp and professional everywhere.</p>
         <p><strong>Key Deliverables:</strong> Multiple logo concepts, vector source files, logo variations, favicon design, and usage guidelines.</p>
       </div>
       <div class="service-card">
         <h4>4. Print Advertising Design</h4>
         <p>High-impact print collateral that stands out in the physical world and drives action.</p>
-        <p>Our <a href="/creative-services/print-advertising-design">Print Advertising Design</a> service creates compelling print ads for newspapers, magazines, billboards, and direct mail. We understand the unique constraints and opportunities of each print medium.</p>
+        <p>Our <a href="/creative-services">Print Advertising Design</a> service creates compelling print ads for newspapers, magazines, billboards, and direct mail. We understand the unique constraints and opportunities of each print medium.</p>
         <p><strong>Key Deliverables:</strong> Newspaper ads, magazine ads, billboard designs, direct mail pieces, and print-ready files.</p>
       </div>
       <div class="service-card">
         <h4>5. Packaging Design</h4>
         <p>Turn your product packaging into a powerful sales tool that drives purchase decisions.</p>
-        <p>Our <a href="/creative-services/packaging-design">Packaging Design</a> service creates packaging that not only protects your product but also sells it. We consider shelf impact, user experience, and brand consistency in every design.</p>
+        <p>Our <a href="/creative-services">Packaging Design</a> service creates packaging that not only protects your product but also sells it. We consider shelf impact, user experience, and brand consistency in every design.</p>
         <p><strong>Key Deliverables:</strong> Packaging concepts, structural design, label design, 3D mockups, and print-ready files.</p>
       </div>
     </div>
 
     <p>
-      Not sure which creative service you need? <a href="/creative-services">Explore our complete creative services</a> or <a href="/contact">schedule a free brand consultation</a>.
+      Not sure which creative service you need? <a href="/creative-services">Explore our complete creative services</a> or <a href="/contact-us">schedule a free brand consultation</a>.
     </p>
 
     <h2>Branding vs Logo Design vs Graphic Design: Understanding the Difference</h2>
@@ -2715,7 +2715,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-accent">Get My Free Brand Consultation</a>
+        <a href="/contact-us" class="cta-button-accent">Get My Free Brand Consultation</a>
       </div>
     </div>
 
@@ -2733,7 +2733,7 @@ const blogsData = [
       <a href="/creative-services" class="cta-button">Explore Our Creative Services</a>
     </p>
     <p style="margin-top: 24px;">
-      Ready to elevate your brand? <a href="/contact">Contact us today</a> and let's create something memorable together.
+      Ready to elevate your brand? <a href="/contact-us">Contact us today</a> and let's create something memorable together.
     </p>
 
     </div>
@@ -2960,27 +2960,27 @@ const blogsData = [
 
     <div class="service-link-grid">
       <div class="service-link-card">
-        <a href="/blog/best-website-development-agency-in-delhi-ncr">Website Development</a>
+        <a href="/best-website-development-agency-in-delhi-ncr">Website Development</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">High-converting web platforms built for revenue</p>
       </div>
       <div class="service-link-card">
-        <a href="/blog/best-mobile-app-development-agency-in-delhi-ncr">Mobile App Development</a>
+        <a href="/best-mobile-app-development-agency-in-delhi-ncr">Mobile App Development</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Native and cross-platform apps for engagement</p>
       </div>
       <div class="service-link-card">
-        <a href="/blog/best-ai-solutions-agency-in-delhi-ncr">AI Solutions</a>
+        <a href="/best-ai-solutions-agency-in-delhi-ncr">AI Solutions</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Automation and intelligent agents for efficiency</p>
       </div>
       <div class="service-link-card">
-        <a href="/blog/best-digital-marketing-agency-in-delhi-ncr">Digital Marketing</a>
+        <a href="/best-digital-marketing-agency-in-delhi-ncr">Digital Marketing</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Data-driven campaigns that deliver measurable ROI</p>
       </div>
       <div class="service-link-card">
-        <a href="/blog/best-custom-software-development-agency-in-delhi-ncr">Custom Software</a>
+        <a href="/best-custom-software-development-agency-in-delhi-ncr">Custom Software</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Tailored solutions that fit your business perfectly</p>
       </div>
       <div class="service-link-card">
-        <a href="/blog/best-creative-services-agency-in-delhi-ncr">Creative Services</a>
+        <a href="/best-creative-services-agency-in-delhi-ncr">Creative Services</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Branding and design that captivates and converts</p>
       </div>
     </div>
@@ -3116,7 +3116,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-accent">Start the Conversation</a>
+        <a href="/contact-us" class="cta-button-accent">Start the Conversation</a>
       </div>
     </div>
 
@@ -3134,7 +3134,7 @@ const blogsData = [
       So the question is not whether you need digital marketing, web development, or creative services. The question is whether you are ready to stop being treated like a transaction and start being treated like family.
     </p>
     <p>
-      <a href="/contact" class="cta-button">Join the Family Today</a>
+      <a href="/contact-us" class="cta-button">Join the Family Today</a>
     </p>
 
     </div>
@@ -3331,7 +3331,7 @@ const blogsData = [
       <div class="strategy-number">1</div>
       <div class="strategy-content">
         <h4>Build a High-Converting Website</h4>
-        <p>Your website is your digital headquarters. It is where customers go to learn about you, evaluate your offerings, and make decisions. A slow, outdated, or confusing website kills your reach before you even start. <a href="/blog/best-website-development-agency-in-delhi-ncr">Invest in professional website development</a> that is fast, mobile-friendly, and optimized for conversions. Your website should be your hardest-working salesperson, available 24/7 to capture leads and drive revenue.</p>
+        <p>Your website is your digital headquarters. It is where customers go to learn about you, evaluate your offerings, and make decisions. A slow, outdated, or confusing website kills your reach before you even start. <a href="/best-website-development-agency-in-delhi-ncr">Invest in professional website development</a> that is fast, mobile-friendly, and optimized for conversions. Your website should be your hardest-working salesperson, available 24/7 to capture leads and drive revenue.</p>
       </div>
     </div>
 
@@ -3363,7 +3363,7 @@ const blogsData = [
       <div class="strategy-number">5</div>
       <div class="strategy-content">
         <h4>Build a Strong Brand Identity</h4>
-        <p>Your brand is what people remember when they think of your business. A weak or inconsistent brand limits your reach because people don't recognize or trust you. <a href="/blog/best-creative-services-agency-in-delhi-ncr">Invest in professional branding and identity</a> that makes you memorable. A strong logo, consistent color palette, and clear brand voice help you stand out in a crowded market.</p>
+        <p>Your brand is what people remember when they think of your business. A weak or inconsistent brand limits your reach because people don't recognize or trust you. <a href="/best-creative-services-agency-in-delhi-ncr">Invest in professional branding and identity</a> that makes you memorable. A strong logo, consistent color palette, and clear brand voice help you stand out in a crowded market.</p>
       </div>
     </div>
 
@@ -3371,7 +3371,7 @@ const blogsData = [
       <div class="strategy-number">6</div>
       <div class="strategy-content">
         <h4>Develop a Mobile App</h4>
-        <p>Your customers are on mobile. Having a mobile app puts your brand directly on their home screen, creating constant visibility and engagement. <a href="/blog/best-mobile-app-development-agency-in-delhi-ncr">Mobile app development</a> gives you a direct channel to your customers through push notifications, personalized offers, and seamless experiences. Apps also build loyalty and increase customer lifetime value.</p>
+        <p>Your customers are on mobile. Having a mobile app puts your brand directly on their home screen, creating constant visibility and engagement. <a href="/best-mobile-app-development-agency-in-delhi-ncr">Mobile app development</a> gives you a direct channel to your customers through push notifications, personalized offers, and seamless experiences. Apps also build loyalty and increase customer lifetime value.</p>
       </div>
     </div>
 
@@ -3387,7 +3387,7 @@ const blogsData = [
       <div class="strategy-number">8</div>
       <div class="strategy-content">
         <h4>Implement AI-Powered Solutions</h4>
-        <p>Artificial intelligence is transforming how businesses reach and engage customers. <a href="/blog/best-ai-solutions-agency-in-delhi-ncr">AI solutions</a> including chatbots, intelligent agents, and automation tools help you provide 24/7 customer service, personalize experiences at scale, and handle routine tasks efficiently. AI gives you a competitive advantage that is hard to replicate.</p>
+        <p>Artificial intelligence is transforming how businesses reach and engage customers. <a href="/best-ai-solutions-agency-in-delhi-ncr">AI solutions</a> including chatbots, intelligent agents, and automation tools help you provide 24/7 customer service, personalize experiences at scale, and handle routine tasks efficiently. AI gives you a competitive advantage that is hard to replicate.</p>
       </div>
     </div>
 
@@ -3395,7 +3395,7 @@ const blogsData = [
       <div class="strategy-number">9</div>
       <div class="strategy-content">
         <h4>Optimize Conversion Rates</h4>
-        <p>Getting traffic is important, but converting that traffic into customers is where the real value lies. <a href="/digital-marketing/conversion-optimisation">Conversion rate optimization</a> ensures that more of your existing traffic becomes paying customers. Small improvements in conversion rates can have a massive impact on your bottom line without increasing your marketing spend.</p>
+        <p>Getting traffic is important, but converting that traffic into customers is where the real value lies. <a href="/digital-marketing/lead-generation">Conversion rate optimization</a> ensures that more of your existing traffic becomes paying customers. Small improvements in conversion rates can have a massive impact on your bottom line without increasing your marketing spend.</p>
       </div>
     </div>
 
@@ -3403,7 +3403,7 @@ const blogsData = [
       <div class="strategy-number">10</div>
       <div class="strategy-content">
         <h4>Build Custom Tools for Your Business</h4>
-        <p>Every business has unique needs. <a href="/blog/best-custom-software-development-agency-in-delhi-ncr">Custom software development</a> allows you to build tools that fit your specific workflows. Whether it is a custom CRM for managing leads, an ERP for streamlining operations, or dashboards for tracking performance, custom tools give you capabilities that your competitors don't have.</p>
+        <p>Every business has unique needs. <a href="/best-custom-software-development-agency-in-delhi-ncr">Custom software development</a> allows you to build tools that fit your specific workflows. Whether it is a custom CRM for managing leads, an ERP for streamlining operations, or dashboards for tracking performance, custom tools give you capabilities that your competitors don't have.</p>
       </div>
     </div>
 
@@ -3487,7 +3487,7 @@ const blogsData = [
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">High-converting web platforms built for revenue</p>
       </div>
       <div class="service-link-card">
-        <a href="/mobile-development">Mobile Development</a>
+        <a href="/app-development">Mobile Development</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Native and cross-platform apps for engagement</p>
       </div>
       <div class="service-link-card">
@@ -3565,7 +3565,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-accent">Get My Free Growth Consultation</a>
+        <a href="/contact-us" class="cta-button-accent">Get My Free Growth Consultation</a>
       </div>
     </div>
 
@@ -3580,10 +3580,10 @@ const blogsData = [
       At Marketing Potter, we are committed to helping businesses across Delhi NCR expand their reach and achieve their growth goals. We don't just provide services. We provide partnership. We don't just execute tactics. We build strategies. We don't just make clients. We make family.
     </p>
     <p>
-      Are you ready to boost your business reach? <a href="/blog/why-the-marketing-butchers-is-different">Discover why businesses choose us</a> and <a href="/contact">start your growth journey today</a>.
+      Are you ready to boost your business reach? <a href="/why-the-marketing-butchers-is-different">Discover why businesses choose us</a> and <a href="/contact-us">start your growth journey today</a>.
     </p>
     <p>
-      <a href="/contact" class="cta-button">Start Growing Today</a>
+      <a href="/contact-us" class="cta-button">Start Growing Today</a>
     </p>
 
     </div>
@@ -3811,7 +3811,7 @@ const blogsData = [
 
     <h3>Step 1: Build a High-Converting Digital Foundation</h3>
     <p>
-      Everything starts with a solid foundation. Your website is where your customers land when they are interested. It needs to be fast, professional, and optimized for conversions. <a href="/blog/best-website-development-agency-in-delhi-ncr">Professional website development</a> ensures that when customers arrive, they are impressed and ready to take action. A slow, ugly website kills enquiries before they happen.
+      Everything starts with a solid foundation. Your website is where your customers land when they are interested. It needs to be fast, professional, and optimized for conversions. <a href="/best-website-development-agency-in-delhi-ncr">Professional website development</a> ensures that when customers arrive, they are impressed and ready to take action. A slow, ugly website kills enquiries before they happen.
     </p>
 
     <h3>Step 2: Master the Art of Organic Search</h3>
@@ -3826,7 +3826,7 @@ const blogsData = [
 
     <h3>Step 4: Optimize for Conversions</h3>
     <p>
-      Getting traffic is one thing. Converting that traffic into enquiries is another. <a href="/digital-marketing/conversion-optimisation">Conversion rate optimization</a> ensures that more of your visitors take action. Small improvements in conversion rates can dramatically increase your enquiry volume without increasing your marketing spend.
+      Getting traffic is one thing. Converting that traffic into enquiries is another. <a href="/digital-marketing/lead-generation">Conversion rate optimization</a> ensures that more of your visitors take action. Small improvements in conversion rates can dramatically increase your enquiry volume without increasing your marketing spend.
     </p>
 
     <h3>Step 5: Nurture Leads Effectively</h3>
@@ -3836,7 +3836,7 @@ const blogsData = [
 
     <h3>Step 6: Build a Brand That Attracts</h3>
     <p>
-      Strong brands attract enquiries organically. <a href="/blog/best-creative-services-agency-in-delhi-ncr">Professional branding and identity</a> makes your business memorable and trustworthy. When customers trust your brand, they are more likely to reach out and more likely to buy.
+      Strong brands attract enquiries organically. <a href="/best-creative-services-agency-in-delhi-ncr">Professional branding and identity</a> makes your business memorable and trustworthy. When customers trust your brand, they are more likely to reach out and more likely to buy.
     </p>
 
     <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80" alt="Business meeting discussing organic enquiry generation strategy" />
@@ -3940,7 +3940,7 @@ const blogsData = [
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">24/7 enquiry capture and qualification</p>
       </div>
       <div class="service-link-card">
-        <a href="/creative-services/branding-identity">Branding & Identity</a>
+        <a href="/creative-services">Branding & Identity</a>
         <p style="font-size: 0.85rem; margin-top: 0.5rem;">Build trust that attracts organic enquiries</p>
       </div>
     </div>
@@ -4011,7 +4011,7 @@ const blogsData = [
       <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
-        <a href="/contact" class="cta-button-accent">Get My Free Enquiry Audit</a>
+        <a href="/contact-us" class="cta-button-accent">Get My Free Enquiry Audit</a>
       </div>
     </div>
 
@@ -4026,13 +4026,13 @@ const blogsData = [
       We don't make clients. We make family. And family deserves the best. That is why we never settle for anything less than exceptional.
     </p>
     <p>
-      <a href="/blog/why-the-marketing-butchers-is-different">Discover why we are different</a> and <a href="/blog/boost-your-business-reach">learn how to boost your business reach</a>.
+      <a href="/why-the-marketing-butchers-is-different">Discover why we are different</a> and <a href="/boost-your-business-reach">learn how to boost your business reach</a>.
     </p>
     <p>
-      Are you ready to taste the difference? <a href="/contact">Contact us today</a> and let's start serving your business the enquiries it deserves.
+      Are you ready to taste the difference? <a href="/contact-us">Contact us today</a> and let's start serving your business the enquiries it deserves.
     </p>
     <p>
-      <a href="/contact" class="cta-button">Get Fresh Enquiries Today</a>
+      <a href="/contact-us" class="cta-button">Get Fresh Enquiries Today</a>
     </p>
 
     </div>

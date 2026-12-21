@@ -160,7 +160,7 @@ export default function AiServicesSlider() {
               className="group relative flex flex-col justify-between min-h-[520px] sm:min-h-[540px] overflow-hidden rounded-2xl border border-white/20 bg-[#011120]/35 backdrop-blur-md shadow-md transition-transform duration-300 active:scale-[0.99]"
             >
               {/* Full Card Background Image (Blurred by default on mobile/tablet) */}
-              <img
+              <img loading="lazy" decoding="async"
                 src={item.image}
                 alt={item.title}
                 className="absolute inset-0 h-full w-full object-cover object-top blur-[2px] scale-105 transition-transform duration-500 ease-out group-hover:scale-110"
@@ -225,7 +225,7 @@ export default function AiServicesSlider() {
             >
               {/* Full Card Background Image (No default blur after lg; blurs only on hover) */}
               <div className="absolute inset-0 w-full h-full overflow-hidden">
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover object-top blur-none transition-all duration-500 ease-out lg:group-hover:scale-105 lg:group-hover:blur-md"

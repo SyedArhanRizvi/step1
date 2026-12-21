@@ -90,7 +90,7 @@ export default function S2({ introData = DEFAULT_S2_DATA }) {
             <div className="relative w-full max-w-[480px] lg:max-w-none">
               {/* MAIN FEATURE IMAGE CONTAINER */}
               <div className="relative w-full h-[320px] xs:h-[380px] sm:h-[420px] lg:h-[460px] rounded-2xl overflow-hidden shadow-xl border border-[#011120]/10 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={data.imageSrc}
                   alt={data.imageAlt}
                   title={data.imageAlt}

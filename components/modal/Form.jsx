@@ -18,6 +18,8 @@ import {
   FiLock,
   FiZap,
   FiLoader,
+  FiLinkedin,
+  FiInstagram,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { PopupFormContext } from "@/context/Form.Context";
@@ -69,6 +71,16 @@ const SOCIALS = [
       "Hi Marketing Potter, I'd like to know more about your services."
     )}`,
     Icon: FaWhatsapp,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/the-marketing-potter",
+    Icon: FiLinkedin,
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/marketingpotter/",
+    Icon: FiInstagram,
   },
 ];
 
@@ -763,7 +775,7 @@ function PopupForm({ onClose, onSubmit }) {
                     </span>
                   ) : (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={LOGO_SRC}
                       alt={LOGO_ALT}
                       onError={() => setLogoFailed(true)}
@@ -858,14 +870,14 @@ function PopupForm({ onClose, onSubmit }) {
 /* -------------------------------------------------------------------------- */
 
 function Form({ onSubmit = defaultSubmit }) {
-  const { showFPopup, handleShow } = useContext(PopupFormContext);
+  const { showFPopup, closePopup } = useContext(PopupFormContext);
 
   return (
     <AnimatePresence>
       {showFPopup && (
         <PopupForm
           key="popup-form"
-          onClose={() => handleShow()}
+          onClose={closePopup}
           onSubmit={onSubmit}
         />
       )}

@@ -105,7 +105,7 @@ export default function S7() {
         {
           id: "t9",
           title: "Branding & Identity",
-          href: "/creative-services/branding-identity",
+          href: "/creative-services",
           bg: "bg-[#14532d]",
           textColor: "text-[#86efac]",
           avatar: "/home/s8/brand-identity.jpg",
@@ -151,7 +151,7 @@ export default function S7() {
     {
       id: 5,
       title: "React Native Apps",
-      href: "/app-development/react-native-apps",
+      href: "/app-development/cross-platform-apps",
       bg: "bg-[#e2e2d0]",
       textColor: "text-[#111111]",
       img:  "/home/s8/app-deve.jpg",
@@ -231,7 +231,7 @@ export default function S7() {
     {
       id: 16,
       title: "Branding & Identity",
-      href: "/creative-services/branding-identity",
+      href: "/creative-services",
       bg: "bg-[#bae6fd]",
       textColor: "text-[#111111]",
       img:  "/home/s8/brand-identity2.jpg",
@@ -294,7 +294,7 @@ export default function S7() {
                   {item.img && (
                     <span className="relative h-5 w-5 overflow-hidden rounded-md flex-shrink-0">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={item.img}
                         alt={item.title}
                         className="h-full w-full object-cover"
@@ -444,7 +444,7 @@ export default function S7() {
                   >
                     <div className="relative h-12 w-12 sm:h-14 sm:w-14 overflow-hidden rounded-full border-2 border-white shadow-md transition-transform duration-300 group-hover:scale-110">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={team.avatar}
                         alt={team.title}
                         className="h-full w-full object-cover"
@@ -482,7 +482,7 @@ export default function S7() {
                     >
                       <div className="relative h-11 w-11 overflow-hidden rounded-full border-2 border-white shadow-md">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={team.avatar}
                           alt={team.title}
                           className="h-full w-full object-cover"

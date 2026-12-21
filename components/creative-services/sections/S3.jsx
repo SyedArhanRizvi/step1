@@ -91,7 +91,7 @@ export default function S3() {
             
             {/* Image Wrapper */}
             <div className="relative w-full aspect-[4/3] sm:aspect-[14/10] rounded-[20px] sm:rounded-[28px] overflow-hidden theme-bg-dark">
-              <img
+              <img loading="lazy" decoding="async"
                 src={DEFAULT_CONTENT.imageSrc}
                 alt="Brand Identity Design Showcase"
                 title="Brand Identity Design Showcase"

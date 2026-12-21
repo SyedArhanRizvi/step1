@@ -18,26 +18,26 @@ const SOFTWARE_SERVICES = [
   {
     label: "CRM Development",
     subtitle: "Customized customer relationship management tools",
-    href: "/services/software/crm-development",
+    href: "/custom-software/crm-development",
     icon: FiTrello,
   },
   {
     label: "ERP Development",
     subtitle: "Unified enterprise resource planning systems",
-    href: "/services/software/erp-development",
+    href: "/custom-software/erp-development",
     icon: FiDatabase,
     badge: "Enterprise",
   },
   {
     label: "Business Automation",
     subtitle: "Connect systems and eliminate repetitive manual entry",
-    href: "/services/software/business-automation",
+    href: "/custom-software/business-automation",
     icon: FiZap,
   },
   {
     label: "Dashboard Development",
     subtitle: "Real-time interactive data dashboards & analytics",
-    href: "/services/software/dashboard-development",
+    href: "/custom-software/dashboard-development",
     icon: FiActivity,
     badge: "Popular",
   },
@@ -91,7 +91,7 @@ export default function S1() {
             {/* ACTION BUTTONS */}
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
-                href="#initiation"
+                href="/contact-us"
                 className="highlight-button-styling inline-flex items-center gap-3 font-semibold py-3.5 sm:py-4 px-6 sm:px-8 text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-xl"
               >
                 <span>Architect Your Software</span>
@@ -99,7 +99,7 @@ export default function S1() {
               </Link>
 
               <Link
-                href="/services/software"
+                href="/custom-software"
                 className="normal-button inline-flex items-center gap-2 py-3.5 sm:py-4 px-6 sm:px-8 text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
                 <span>Explore Solutions</span>
@@ -130,7 +130,7 @@ export default function S1() {
             {/* MAIN IMAGE CARD 1: ERP / DASHBOARD SYSTEM */}
             <div className="absolute top-0 right-2 sm:right-6 w-[230px] sm:w-[280px] h-[300px] sm:h-[360px] rounded-t-[100px] rounded-b-[2rem] background-color p-2 shadow-2xl border-4 border-white transform rotate-[5deg] hover:rotate-0 hover:scale-105 transition-all duration-500 z-20 group">
               <div className="w-full h-full rounded-t-[92px] rounded-b-[1.5rem] overflow-hidden relative">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
                   alt="Enterprise Dashboard System"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
@@ -148,7 +148,7 @@ export default function S1() {
             {/* SECONDARY IMAGE CARD 2: ANALYTICS & CRM */}
             <div className="absolute top-12 left-0 sm:left-4 w-[210px] sm:w-[250px] h-[160px] sm:h-[200px] rounded-[2rem] bg3 p-2 shadow-xl border-4 border-white transform -rotate-[7deg] hover:rotate-0 hover:scale-105 transition-all duration-500 z-30 group">
               <div className="w-full h-full rounded-[1.5rem] overflow-hidden relative">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
                   alt="CRM Analytics Interface"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
@@ -162,7 +162,7 @@ export default function S1() {
             {/* TERTIARY IMAGE CARD 3: AUTOMATION PIPELINE */}
             <div className="absolute bottom-2 right-4 sm:right-8 w-[220px] sm:w-[270px] h-[180px] sm:h-[210px] rounded-[2rem] bg-white p-2 shadow-xl border-4 border-white transform rotate-[2deg] hover:rotate-0 hover:scale-105 transition-all duration-500 z-10 group">
               <div className="w-full h-full rounded-[1.5rem] overflow-hidden relative">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&q=80&w=800"
                   alt="Business Automation Workflow"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
