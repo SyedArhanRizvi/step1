@@ -25,7 +25,7 @@ function doPost(e) {
     data.timestamp || new Date().toISOString(),
     data.source || "",
     data.name || "",
-    data.phone || "",
+    data.phone ? "'" + data.phone : "",
     data.email || "",
     data.service || "",
     data.message || "",
@@ -38,17 +38,7 @@ function doPost(e) {
 }
 ```
 
-Optional email alert on every enquiry — add this inside `doPost` before the
-`return`, then run `doPost` once manually to grant mail permission:
-
-```javascript
-  MailApp.sendEmail(
-    "contact.marketingpotter@gmail.com",
-    "New website enquiry: " + (data.name || data.email || "Website"),
-    "Phone: " + (data.phone || "-") + "\nEmail: " + (data.email || "-") +
-    "\nService: " + (data.service || "-") + "\nMessage: " + (data.message || "-")
-  );
-```
+For email alerts without slowing the form down, use the sheet's built-in notifications: **Tools → Notification settings → Add notification → Any changes are made → Email right away**. Do not add `MailApp.sendEmail` inside `doPost` — it makes the webhook response take 25+ seconds and forms time out even though the row was saved.
 
 ## 3. Deploy the web app
 

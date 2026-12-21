@@ -8,6 +8,9 @@ import { NextResponse } from "next/server";
 
 const MAX_LENGTH = 2000;
 
+// Apps Script can take a few seconds on a cold start.
+export const maxDuration = 30;
+
 function clean(value) {
   return typeof value === "string" ? value.trim().slice(0, MAX_LENGTH) : "";
 }
@@ -29,7 +32,7 @@ export async function POST(request) {
     timestamp: new Date().toISOString(),
     source: clean(body.source) || "website",
     name: clean(body.name),
-    phone: clean(body.phone),
+    phone: clean(body.phone) ? `'${clean(body.phone)}` : "",
     email: clean(body.email),
     service: clean(body.service),
     message: clean(body.message),
@@ -65,7 +68,7 @@ export async function POST(request) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(enquiry),
       redirect: "follow",
-      signal: AbortSignal.timeout(10000),
+      signal: AbortSignal.timeout(15000),
     });
 
     if (!response.ok) {
