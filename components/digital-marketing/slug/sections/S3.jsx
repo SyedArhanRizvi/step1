@@ -93,7 +93,7 @@ export default function S3({ serviceImpactData = DEFAULT_S3_DATA }) {
             <div className="relative w-full max-w-[460px] lg:max-w-none rounded-2xl overflow-hidden border border-[#011120]/10 shadow-xl group">
 
               <div className="h-[340px] sm:h-[400px] lg:h-[440px] w-full">
-                <img
+                <img loading="lazy" decoding="async"
                   src={data.imageSrc}
                   alt={data.imageAlt}
                   title={data.imageAlt}

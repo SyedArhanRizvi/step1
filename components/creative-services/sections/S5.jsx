@@ -106,7 +106,7 @@ export default function S5() {
           <div
             className={`relative w-full h-[220px] sm:h-[280px] rounded-2xl overflow-hidden mt-auto border ${PROCESS_CARDS[0].borderColor}`}
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[0].image}
               alt={PROCESS_CARDS[0].title}
               title={PROCESS_CARDS[0].title}
@@ -137,7 +137,7 @@ export default function S5() {
           <div
             className={`relative w-full h-[220px] sm:h-[280px] rounded-2xl overflow-hidden mt-auto border ${PROCESS_CARDS[1].borderColor}`}
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[1].image}
               alt={PROCESS_CARDS[1].title}
               title={PROCESS_CARDS[1].title}
@@ -168,7 +168,7 @@ export default function S5() {
           <div
             className={`lg:col-span-7 relative w-full h-[220px] sm:h-[300px] rounded-2xl overflow-hidden border ${PROCESS_CARDS[2].borderColor}`}
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[2].image}
               alt={PROCESS_CARDS[2].title}
               title={PROCESS_CARDS[2].title}

@@ -15,7 +15,7 @@ export default function S2() {
         <div className="relative lg:col-span-5">
           <div className="group relative aspect-[4/5] w-full overflow-hidden rounded-3xl border border-[#011120]/10 theme-bg-dark shadow-lg transition-[border-color,box-shadow] duration-500 ease-out hover:border-[#ad459e]/50 hover:shadow-[0_24px_48px_-16px_rgba(1,17,32,0.35)]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <img loading="lazy" decoding="async"
               src="/portfolio/Marketing Potter_ Neon Digital Agency Hub.jpg"
               alt="Marketing Potter at work"
               decoding="async"

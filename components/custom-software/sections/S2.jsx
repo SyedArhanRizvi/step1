@@ -86,7 +86,7 @@ export default function S2() {
 
               {/* Tile 2: Image Mockup */}
               <div className="relative rounded-2xl overflow-hidden h-36 sm:h-44 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
                   alt="Custom Dashboard Analytics"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -99,7 +99,7 @@ export default function S2() {
 
               {/* Tile 3: Software Showcase Image */}
               <div className="relative rounded-2xl overflow-hidden h-40 sm:h-48 group col-span-2 sm:col-span-1">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600"
                   alt="Custom CRM Automation"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -134,7 +134,7 @@ export default function S2() {
           {/* LEFT VISUAL: VIDEO SHOWCASE CARD WITH PLAY OVERLAY */}
           <div className="lg:col-span-6 relative order-2 lg:order-1">
             <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[440px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
                 alt="Engineering Process Video Preview"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

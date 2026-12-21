@@ -16,7 +16,7 @@ export default function S3() {
           {/* IMAGE & STAT OVERLAY COLUMN */}
           <div className="lg:col-span-6 w-full relative">
             <div className="relative w-full h-[380px] sm:h-[480px] lg:h-[560px] rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/ai-solutions/Custom LLMs, Secure Data Flow.png"
                 alt="Custom AI Brand Models and Enterprise Fine-Tuning"
                 className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
@@ -119,7 +119,7 @@ export default function S3() {
           
           {/* Bento Card 1: Visual Showcase */}
           <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden min-h-[300px] lg:min-h-[400px] border border-[#011120]/10 shadow-lg group">
-            <img
+            <img loading="lazy" decoding="async"
               src="/ai-solutions/Futuristic AI Knowledge Assistant.png"
               alt="AI Chatbots and Knowledge Base Integration"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -250,7 +250,7 @@ export default function S3() {
         <div className="lg:col-span-6 w-full order-1 lg:order-2">
           <div className="relative w-full rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 bg-white/60 p-4 sm:p-6 space-y-4">
             <div className="relative w-full h-[280px] sm:h-[340px] rounded-2xl overflow-hidden">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/ai-solutions/AI-Powered Collaboration in a Neon Office.png"
                 alt="Marketing Potter AI Integration Strategy"
                 className="w-full h-full object-cover object-center"

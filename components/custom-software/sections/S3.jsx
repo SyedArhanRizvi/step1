@@ -200,7 +200,7 @@ export default function S3() {
 
                   {/* Image Container with Smooth Scaling */}
                   <div className="w-full h-[190px] rounded-[16px] overflow-hidden relative my-5 border border-[#0a211f]/10 bg-[#0a211f]/5">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={service.image}
                       alt={service.label}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"

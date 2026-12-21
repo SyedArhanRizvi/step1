@@ -294,7 +294,7 @@ export default function S7() {
                   {item.img && (
                     <span className="relative h-5 w-5 overflow-hidden rounded-md flex-shrink-0">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={item.img}
                         alt={item.title}
                         className="h-full w-full object-cover"
@@ -444,7 +444,7 @@ export default function S7() {
                   >
                     <div className="relative h-12 w-12 sm:h-14 sm:w-14 overflow-hidden rounded-full border-2 border-white shadow-md transition-transform duration-300 group-hover:scale-110">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={team.avatar}
                         alt={team.title}
                         className="h-full w-full object-cover"
@@ -482,7 +482,7 @@ export default function S7() {
                     >
                       <div className="relative h-11 w-11 overflow-hidden rounded-full border-2 border-white shadow-md">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={team.avatar}
                           alt={team.title}
                           className="h-full w-full object-cover"

@@ -175,7 +175,7 @@ export default function S5({ serviceData }) {
 
               {/* IMAGE SHOWCASE */}
               <div className="relative h-48 sm:h-56 w-full rounded-[20px] overflow-hidden mb-7 bg-[#0a211f]/[0.03]">
-                <img
+                <img loading="lazy" decoding="async"
                   src={active.imageTag}
                   alt={active.imageAlt}
                   className="h-full w-full object-cover"

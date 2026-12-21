@@ -775,7 +775,7 @@ function PopupForm({ onClose, onSubmit }) {
                     </span>
                   ) : (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={LOGO_SRC}
                       alt={LOGO_ALT}
                       onError={() => setLogoFailed(true)}

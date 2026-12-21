@@ -249,7 +249,7 @@ export default function S4() {
                   {/* IMAGE AREA: fixed 400px height, picture is never cropped or stretched */}
                   <div className="relative h-[400px] w-full overflow-hidden bg-[#011120]">
                     {/* Decorative blurred backdrop fills any side space */}
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={pillar.mainImage}
                       alt=""
                       aria-hidden="true"

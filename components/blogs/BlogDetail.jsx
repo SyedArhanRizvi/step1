@@ -191,7 +191,7 @@ export default function BlogDetail({
             {/* Author Meta Bar */}
             <div className="flex items-center justify-between border-y border-[#0a211f]/10 py-3 mt-4">
               <div className="flex items-center gap-3">
-                <img
+                <img loading="lazy" decoding="async"
                   src={author.image}
                   alt={author.name}
                   className="w-10 h-10 rounded-full object-cover border border-[#0a211f]/20"
@@ -223,7 +223,7 @@ export default function BlogDetail({
           {/* Hero Featured Image */}
           {blogImage && (
             <div className="overflow-hidden rounded-2xl aspect-[16/9] w-full bg-[#0a211f]/5 border border-[#0a211f]/10">
-              <img
+              <img loading="lazy" decoding="async"
                 src={blogImage}
                 alt={blogTitle}
                 className="w-full h-full object-cover"
@@ -348,7 +348,7 @@ export default function BlogDetail({
             return (
               <article key={relBlog?.id || relBlog?.slug || idx} className="group flex flex-col space-y-4 bg-transparent rounded-3xl">
                 <Link href={getBlogHref(relBlog?.slug)} className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-[#0a211f]/5">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={relImage}
                     alt={relTitle}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"

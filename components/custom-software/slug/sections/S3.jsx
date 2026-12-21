@@ -47,7 +47,7 @@ export default function S3({ data }) {
           {/* LEFT: Video / Interactive Media Card */}
           <div className="lg:col-span-6 relative rounded-[24px] sm:rounded-[32px] overflow-hidden bg-[#0a211f] shadow-2xl border border-[#0a211f] group min-h-[380px] sm:min-h-[460px] flex items-center justify-center">
             <div className="absolute inset-0 z-0">
-              <img
+              <img loading="lazy" decoding="async"
                 src={content.row1.videoThumbnail}
                 alt="Engineering Team Collaboration"
                 className="w-full h-full object-cover object-center opacity-50 scale-105 group-hover:scale-100 transition-transform duration-700"
@@ -158,7 +158,7 @@ export default function S3({ data }) {
           {/* RIGHT: Visual Showcase Card */}
           <div className="lg:col-span-6 relative rounded-[24px] sm:rounded-[32px] overflow-hidden bg-[#0a211f] shadow-2xl border border-[#0a211f] min-h-[380px] sm:min-h-[480px] order-1 lg:order-2">
             <div className="absolute inset-0 z-0">
-              <img
+              <img loading="lazy" decoding="async"
                 src={content.row2.showcaseImage}
                 alt="Expert Software Development Team"
                 className="w-full h-full object-cover object-center opacity-65"

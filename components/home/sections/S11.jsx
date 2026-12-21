@@ -94,7 +94,7 @@ export default function S11() {
           {/* Image Side */}
           <div className="w-full lg:w-1/2 min-h-[350px] sm:min-h-[450px] lg:min-h-[650px] relative overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <img loading="lazy" decoding="async"
               src={blog.img}
               alt={blog.titlePrefix}
               className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105"

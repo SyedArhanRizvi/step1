@@ -20,7 +20,7 @@ export default function S7({
         <div className="relative w-full min-h-[420px] sm:min-h-[480px] lg:min-h-[520px] rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 flex items-center">
           
           {/* Background Image */}
-          <img
+          <img loading="lazy" decoding="async"
             src={bgImageSrc}
             alt="AI Transformation Call to Action"
             className="absolute inset-0 w-full h-full object-cover object-center filter brightness-[0.9] contrast-[1.05]"

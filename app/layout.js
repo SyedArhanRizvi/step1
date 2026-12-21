@@ -9,12 +9,14 @@ import Form from "@/components/modal/Form";
 const interTight = Inter_Tight({
   variable: "--font-inter-tight",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",
   subsets: ["latin"],
   weight: "400",
+  display: "swap",
 });
 
 const SITE_URL = "https://marketingpotter.com";
@@ -101,6 +103,11 @@ const faqSchema = {
       text: faq.answer,
     },
   })),
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export const metadata = {

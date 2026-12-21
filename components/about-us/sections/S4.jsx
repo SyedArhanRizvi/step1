@@ -206,7 +206,7 @@ export default function S4() {
             </div>
 
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <img loading="lazy" decoding="async"
               src={SERVICES[0].image}
               alt={SERVICES[0].title}
               className="absolute right-0 bottom-0 w-1/2 h-full object-cover opacity-25 group-hover:opacity-35 group-hover:scale-105 transition-all duration-700 pointer-events-none"
@@ -246,7 +246,7 @@ export default function S4() {
 
             <div className="relative z-10 my-6 rounded-2xl overflow-hidden aspect-[4/3] w-full border border-[#011120]/15 shadow-md">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <img loading="lazy" decoding="async"
                 src={SERVICES[1].image}
                 alt={SERVICES[1].title}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

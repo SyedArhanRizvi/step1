@@ -59,7 +59,7 @@ export default function S1() {
               
               {/* PRIMARY COMPACT IMAGE CONTAINER */}
               <div className="relative w-full h-[280px] xs:h-[320px] sm:h-[360px] lg:h-[400px] rounded-[24px] overflow-hidden shadow-2xl border border-white/15 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/digital-marketing/Digital Marketing Growth in a Modern Office.jpg"
                   alt="Top Digital Marketing Strategist in India"
                   title="Top Digital Marketing Strategist in India"

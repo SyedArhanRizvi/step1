@@ -68,7 +68,7 @@ export default function S6({
 
             {/* Featured Image with height auto & rounded-[14px] */}
             <div className="relative w-full h-auto lg:max-h-52 xl:max-h-60 rounded-[14px] overflow-hidden border theme-border-accent shadow-md">
-              <img
+              <img loading="lazy" decoding="async"
                 src={formImage}
                 alt="Start a project visual"
                 className="w-full h-auto lg:max-h-52 xl:max-h-60 object-cover block"

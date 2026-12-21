@@ -288,7 +288,7 @@ export default function S4({ serviceData }) {
                 {/* RIGHT IMAGE DISPLAY */}
                 <div className="lg:col-span-5">
                   <div className="relative overflow-hidden rounded-[20px] bg-[#0a211f]/[0.03] shadow-md group">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={phases[activeTab].imageTag}
                       alt={phases[activeTab].imageAlt}
                       className="h-64 sm:h-80 w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -316,7 +316,7 @@ export default function S4({ serviceData }) {
                 <div>
                   {/* CARD IMAGE HEADER */}
                   <div className="relative h-40 w-full overflow-hidden bg-[#0a211f]/[0.03]">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={phase.imageTag}
                       alt={phase.imageAlt}
                       className="h-full w-full object-cover"

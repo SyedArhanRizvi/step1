@@ -129,7 +129,7 @@ export default function S2() {
             
             {/* IMAGE CARD 1: MAIN FEATURE IMAGE */}
             <div className="sm:col-span-2 relative h-[220px] sm:h-[280px] lg:h-[300px] rounded-2xl overflow-hidden border border-[#011120]/10 shadow-md group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/digital-marketing/SEO Team Driving Business Growth.jpg"
                 alt="Digital Marketing Strategy Team Collaboration & Lead Generation Planning Session"
                 title="Digital Marketing Strategy & Lead Generation Planning"
@@ -154,7 +154,7 @@ export default function S2() {
 
             {/* IMAGE CARD 2: LEAD GENERATION DASHBOARD */}
             <div className="relative h-[180px] sm:h-[220px] rounded-2xl overflow-hidden border border-[#011120]/10 shadow-sm group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/digital-marketing/Smiling Developer at a Holographic Workspace.jpg"
                 alt="Analytics Dashboard displaying SEO ranking graphs and lead generation metrics"
                 title="Organic Growth Analytics & SEO Performance Tracking"
@@ -170,7 +170,7 @@ export default function S2() {
 
             {/* IMAGE CARD 3: GLOBAL CONNECTIVITY & TEAM */}
             <div className="relative h-[180px] sm:h-[220px] rounded-2xl overflow-hidden border border-[#011120]/10 shadow-sm group">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/digital-marketing/Lead Generation Analytics Workspace.jpg"
                 alt="Creative Marketing Team working on client brand expansion and content systems"
                 title="Creative Content & Lead Generation Integration"

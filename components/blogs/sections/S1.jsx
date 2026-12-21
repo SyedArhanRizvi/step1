@@ -77,7 +77,7 @@ export default function S1({
               
               {/* IMAGE CONTAINER */}
               <Link href={blog.slug} className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-[#0a211f]/5">
-                <img
+                <img loading="lazy" decoding="async"
                   src={blog.image}
                   alt={blog.titlePrefix || "Blog cover"}
                   className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
@@ -137,7 +137,7 @@ export default function S1({
                 {/* Author Block if present */}
                 {blog.author && (
                   <div className="flex items-center gap-3 pt-3">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={blog.author.avatar}
                       alt={blog.author.name}
                       className="w-9 h-9 rounded-full object-cover border border-[#0a211f]/10"

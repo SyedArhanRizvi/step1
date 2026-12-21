@@ -81,7 +81,7 @@ export default function S3({ data }) {
           <div className="lg:col-span-6 w-full">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl group border theme-border-accent">
               {content.imageSrc && (
-                <img
+                <img loading="lazy" decoding="async"
                   src={content.imageSrc}
                   alt={content.imageAlt}
                   title={content.imageTitle}

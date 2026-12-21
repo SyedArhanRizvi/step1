@@ -14,7 +14,7 @@ export default function S5() {
           {/* Visual Block Left */}
           <div className="lg:col-span-6 w-full order-2 lg:order-1">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border theme-border-accent">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/website-development/service/high-performance-websites.jpg"
                 alt="Conversion-focused website design with intuitive layouts, clear navigation, and responsive design to turn visitors into customers."
                 title="Conversion-Focused Website Design & Development | Marketing Potter"
@@ -117,7 +117,7 @@ export default function S5() {
           {/* Visual Block Right */}
           <div className="lg:col-span-6 w-full order-2">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border theme-border-accent">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/website-development/service/Fast-Scalable Web-Performance-Showcase.jpg"
                 alt="High-performance website development focused on fast page loading, technical SEO, and scalable web architecture."
                 title="High-Performance Website Development for Speed & SEO | Marketing Potter"

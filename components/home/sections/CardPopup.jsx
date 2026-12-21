@@ -59,7 +59,7 @@ export default function CardPopup({ card, onClose }) {
 
         <div className="h-full min-h-[220px] bg-[#0a1a15] md:min-h-80">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <img loading="lazy" decoding="async"
             src={card.img}
             alt={card.title}
             className="h-full w-full object-cover"

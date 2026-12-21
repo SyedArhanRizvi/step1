@@ -81,7 +81,7 @@ export default function S5() {
               {/* Image Area */}
               <div className="relative flex-1 w-full overflow-hidden theme-bg-alt">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <img loading="lazy" decoding="async"
                   src={card.img}
                   alt={card.alt}
                   title={card.title}

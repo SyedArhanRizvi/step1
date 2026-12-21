@@ -18,7 +18,7 @@ export default function S1({ data }) {
           {/* Background Image with Dark Overlay */}
           <div className="absolute inset-0 z-0">
             {data?.heroImage && (
-              <img
+              <img loading="lazy" decoding="async"
                 src={data.heroImage}
                 alt={data?.title || "Hero Background"}
                 className="w-full h-full object-cover object-center opacity-45 scale-105"

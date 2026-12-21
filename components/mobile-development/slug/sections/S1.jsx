@@ -138,7 +138,7 @@ export default function AndroidAppDevelopmentHero({
           {/* RIGHT COLUMN: HERO IMAGE SHOWCASE */}
           {heroImageSrc && (
             <div className="lg:col-span-5 relative w-full aspect-[4/5] max-h-[560px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent group mx-auto">
-              <img
+              <img loading="lazy" decoding="async"
                 src={heroImageSrc}
                 alt="Native Android App Development Showcase"
                 className="w-full h-full object-cover object-center filter brightness-[0.96] contrast-[1.02] group-hover:scale-105 transition-transform duration-700 ease-out"

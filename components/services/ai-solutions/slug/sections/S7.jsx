@@ -102,7 +102,7 @@ export default function S7({
 
               {/* Minimal Image Banner */}
               <div className="relative w-full h-64 sm:h-80 overflow-hidden rounded-2xl border border-[#091e1c]/15 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={formImage}
                   alt="Architects collaborating"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

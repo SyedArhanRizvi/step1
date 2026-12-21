@@ -300,7 +300,7 @@ const Slider = memo(function Slider() {
                   className="group relative block aspect-[4/5] w-44 flex-shrink-0 overflow-hidden rounded-2xl border border-[#011120]/10 theme-bg-dark text-left shadow-sm transition-[border-color,box-shadow] duration-500 ease-out hover:border-[#ad459e]/60 hover:shadow-[0_18px_35px_-12px_rgba(1,17,32,0.4)] sm:w-56 md:w-64 lg:aspect-[3/4] lg:w-full"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={card.img}
                     alt={card.alt}
                     title={card.imageTitle}

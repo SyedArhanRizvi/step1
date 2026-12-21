@@ -228,7 +228,7 @@ export default function S3() {
 
               {/* IMAGE PREVIEW (COL 5): natural aspect ratio, never cropped */}
               <div className="sm:col-span-5 self-center w-full rounded-xl overflow-hidden border border-[#011120]/10 shadow-sm bg-[#011120]/5">
-                <img
+                <img loading="lazy" decoding="async"
                   key={active.id}
                   src={encodeURI(active.image)}
                   alt={active.title}

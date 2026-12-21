@@ -190,7 +190,7 @@ export default function S2({ data }) {
           
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
-            <img
+            <img loading="lazy" decoding="async"
               src={content.showcaseImage}
               alt="Custom CRM Engineering Platform"
               className="w-full h-full object-cover object-center"

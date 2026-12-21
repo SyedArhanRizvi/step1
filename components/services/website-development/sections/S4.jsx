@@ -167,7 +167,7 @@ export default function S4() {
                 >
                   {/* Background Image Overlay */}
                   <div className="absolute inset-0 z-0 overflow-hidden">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={service.image}
                       alt={service.imageAlt}
                       title={service.imageTitle}
@@ -232,7 +232,7 @@ export default function S4() {
                     {service.visualAssets?.map((asset, index) => {
                       if (asset.type === "image") {
                         return (
-                          <img
+                          <img loading="lazy" decoding="async"
                             key={index}
                             src={asset.url}
                             alt={asset.alt}

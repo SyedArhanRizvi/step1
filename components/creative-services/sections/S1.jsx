@@ -94,7 +94,7 @@ export default function S1() {
     <section className="relative w-full min-h-[90vh] lg:h-screen lg:min-h-0 flex flex-col justify-between font-inter-tight background-color2 pb-5 sm:pb-6 lg:pb-5 overflow-hidden border-b theme-border-accent">
       {/* BACKGROUND IMAGE WITH THEME RADIAL OVERLAY */}
       <div className="absolute inset-0 z-0 pointer-events-none">
-        <img
+        <img loading="lazy" decoding="async"
           src="/creative-services/Neon-lit graphic design studio.jpg"
           alt="Best Creative Agency In Delhi NCR"
           title="Best Creative Agency In Delhi NCR"

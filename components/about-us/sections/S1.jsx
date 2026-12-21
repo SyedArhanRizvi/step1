@@ -122,7 +122,7 @@ export default function S1() {
               <div className="group relative aspect-square w-full overflow-hidden rounded-3xl border border-white/15 bg-white/[0.04] p-2.5 shadow-2xl">
                 <div className="relative h-full w-full overflow-hidden rounded-2xl">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
                     alt="Marketing Potter Strategy & Engineering Team"
                     decoding="async"

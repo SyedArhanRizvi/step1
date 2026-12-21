@@ -89,7 +89,7 @@ export default function S4({
                     }
                   >
                     {cardImage && (
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={cardImage}
                         alt={cardTitle || "Service visual"}
                         title={cardTitle || "Service visual"}

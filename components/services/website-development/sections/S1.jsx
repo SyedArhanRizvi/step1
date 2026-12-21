@@ -11,7 +11,7 @@ export default function S1() {
     <section className="relative w-full min-h-[90vh] lg:min-h-screen bg-black text-white flex items-center overflow-hidden">
       {/* Background Image Layer with Dark Overlay & Lighting Gradients */}
       <div className="absolute inset-0 z-0">
-        <img
+        <img loading="lazy" decoding="async"
           src="/website-development/service/best-web-development.jpg"
           alt="Website development services by Marketing Potter, creating responsive, SEO-friendly websites for businesses in Delhi NCR."
           title="Website Development Company in Delhi NCR | Marketing Potter"

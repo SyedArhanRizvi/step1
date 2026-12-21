@@ -462,7 +462,7 @@ function WhyUsMegaMenu({ onClose }) {
         >
           <span className="relative block aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <img loading="lazy" decoding="async"
               src={item.image}
               alt={item.title}
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -540,7 +540,7 @@ function ResourcesMegaMenu({ onClose }) {
             >
               <span className="relative block aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/10">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -877,7 +877,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
           >
             <span className="relative h-12 w-16 flex-shrink-0 overflow-hidden rounded-lg border border-white/10">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <img loading="lazy" decoding="async"
                 src={item.image}
                 alt={item.title}
                 className="h-full w-full object-cover"
@@ -926,7 +926,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
         >
           <span className="relative h-10 w-14 flex-shrink-0 overflow-hidden rounded-lg border border-white/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <img loading="lazy" decoding="async"
               src={item.image}
               alt={item.title}
               className="h-full w-full object-cover"

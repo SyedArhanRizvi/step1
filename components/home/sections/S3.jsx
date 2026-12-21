@@ -59,7 +59,7 @@ export default function S3() {
         <div className="relative w-full overflow-hidden rounded-[14px] aspect-[4/3] sm:aspect-[4/3.5] md:aspect-[1/1] shadow-md theme-border-accent border">
           {/* Replace src with your hosted asset or public path */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <img loading="lazy" decoding="async"
             src="/home/s3/digital-growth.jpg"
             alt="AI-powered digital marketing strategy with SEO analytics, search visibility, lead generation, and business growth"
             title="Digital Growth and AI Innovation | Marketing Potter"
