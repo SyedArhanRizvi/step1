@@ -3,7 +3,6 @@
 import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
 
 import React, { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import {
   FiPhoneCall,
@@ -167,13 +166,16 @@ export default function ContactPage() {
 
           <figure className="relative min-w-0">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-[#0a211f]/15 shadow-2xl">
-              <Image
-                src="/contact-us/contact-hero.webp"
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/contact-us/contact-hero.svg"
                 alt="Marketing Potter shaping digital growth for a local business — pottery craft with call, WhatsApp, search and enquiry growth icons"
-                fill
-                priority
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
+                width={1200}
+                height={900}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+                className="h-full w-full object-cover"
               />
             </div>
             <figcaption className="mt-3 text-center text-xs text-[#0a211f]/60 sm:text-sm">
