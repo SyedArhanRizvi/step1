@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState } from "react";
 import {
   FiPhoneCall,
@@ -8,10 +10,6 @@ import {
   FiMapPin,
   FiArrowUpRight,
   FiSend,
-  FiInstagram,
-  FiLinkedin,
-  FiFacebook,
-  FiTwitter,
   FiCheckCircle,
   FiClock,
   FiStar,
@@ -27,11 +25,14 @@ const SERVICES_OPTIONS = [
   "Other",
 ];
 
-const SOCIAL_HANDLES = [
-  { name: "LinkedIn", url: "https://linkedin.com", icon: FiLinkedin },
-  { name: "Instagram", url: "https://instagram.com", icon: FiInstagram },
-  { name: "Facebook", url: "https://facebook.com", icon: FiFacebook },
-  { name: "Twitter / X", url: "https://twitter.com", icon: FiTwitter },
+const DIRECT_CONTACT = [
+  { name: "WhatsApp", url: "https://wa.me/917668362967", icon: FiMessageSquare },
+  { name: "Call Us", url: "tel:+917668362967", icon: FiPhoneCall },
+  {
+    name: "Email Us",
+    url: "mailto:contact.marketingpotter@gmail.com",
+    icon: FiMail,
+  },
 ];
 
 export default function ContactPage() {
@@ -45,9 +46,14 @@ export default function ContactPage() {
 
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    try {
+      await submitEnquiry({ source: "contact-page", ...formData });
+      setSubmitted(true);
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
@@ -101,10 +107,10 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-mono uppercase tracking-widest text-[#d8ff85] font-bold block">
-                      FAST RESPONSE GUARANTEE
+                      QUICK RESPONSE
                     </span>
                     <span className="text-xs font-semibold">
-                      Replies within 24 business hours
+                      We usually reply within one business day
                     </span>
                   </div>
                 </div>
@@ -120,7 +126,7 @@ export default function ContactPage() {
         {/* QUICK ACTION BUTTONS */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-16 lg:mb-24">
           <a
-            href="tel:+919876543210"
+            href="tel:+917668362967"
             className="flex items-center justify-between p-6 rounded-2xl bg-white border border-[#0a211f]/10 shadow-sm hover:border-[#e3a92b] hover:shadow-md transition-all duration-300 group"
           >
             <div className="flex items-center gap-4">
@@ -140,7 +146,7 @@ export default function ContactPage() {
           </a>
 
           <a
-            href="https://wa.me/919876543210"
+            href="https://wa.me/917668362967"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-between p-6 rounded-2xl bg-white border border-[#0a211f]/10 shadow-sm hover:border-[#e3a92b] hover:shadow-md transition-all duration-300 group"
@@ -162,7 +168,7 @@ export default function ContactPage() {
           </a>
 
           <a
-            href="mailto:contact@marketingbutchers.com"
+            href="mailto:contact.marketingpotter@gmail.com"
             className="flex items-center justify-between p-6 rounded-2xl bg-white border border-[#0a211f]/10 shadow-sm hover:border-[#e3a92b] hover:shadow-md transition-all duration-300 group"
           >
             <div className="flex items-center gap-4">
@@ -174,7 +180,7 @@ export default function ContactPage() {
                   EMAIL NOW
                 </span>
                 <span className="text-sm font-bold text-[#0a211f] truncate max-w-[150px] sm:max-w-none">
-                  hello@marketingbutchers.com
+                  contact.marketingpotter@gmail.com
                 </span>
               </div>
             </div>
@@ -196,7 +202,7 @@ export default function ContactPage() {
                   Proposal Request Received
                 </h3>
                 <p className="text-sm opacity-75 max-w-md mb-6">
-                  Thank you for reaching out. Our team will analyze your requirements and follow up within 24 business hours.
+                  Thank you for reaching out. We will review your requirements and get back to you shortly.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -351,11 +357,11 @@ export default function ContactPage() {
             {/* SOCIAL MEDIA HANDLES GRID */}
             <div className="p-8 rounded-3xl border border-[#0a211f]/15 bg-white/60 backdrop-blur-md">
               <span className="text-xs font-mono font-bold uppercase tracking-[0.2em] opacity-60 block mb-6">
-                CONNECT ON SOCIALS
+                CONTACT US DIRECTLY
               </span>
 
               <div className="grid grid-cols-2 gap-4">
-                {SOCIAL_HANDLES.map((handle, idx) => {
+                {DIRECT_CONTACT.map((handle, idx) => {
                   const IconComponent = handle.icon;
                   return (
                     <a

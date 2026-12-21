@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState, useRef } from "react";
 import {
   FiMapPin,
@@ -24,7 +26,7 @@ const INTERNSHIPS = [
     duration: "3 Months",
     location: "Noida / Greater Noida (Hybrid)",
     description:
-      "Master on-page optimization, technical site audits, keyword research, and backlink strategies under senior growth strategists.",
+      "Master on-page optimization, technical site audits, keyword research, and backlink strategies with guidance from experienced SEO and growth specialists.",
     skills: ["Keyword Research", "Google Search Console", "On-Page SEO", "Ahrefs/SEMrush"],
     icon: FiSearch,
   },
@@ -92,9 +94,21 @@ export default function S2() {
     }, 100);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    try {
+      await submitEnquiry({
+        source: "career-application",
+        ...formData,
+        service: selectedRole?.title || "",
+        extra: resumeFile
+          ? `Resume file selected: ${resumeFile.name} (ask candidate to email it)`
+          : "No resume file selected",
+      });
+      setSubmitted(true);
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
@@ -240,7 +254,7 @@ export default function S2() {
                     Application Received!
                   </h4>
                   <p className="text-base opacity-75 max-w-md mb-8 leading-relaxed">
-                    Thank you for applying for the <strong>{selectedRole?.title}</strong> role. Our talent team will review your details and reach out via email.
+                    Thank you for applying for the <strong>{selectedRole?.title}</strong> role. We will review your details and reach out via email. Please also email your resume to contact.marketingpotter@gmail.com.
                   </p>
                   <button
                     onClick={() => {

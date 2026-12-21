@@ -20,7 +20,7 @@ const DEFAULT_FAQ_DATA = [
     id: "3",
     question: "How are enterprise web design projects structured at Marketing Potter?",
     answer:
-      "Projects are structured in agile sprints with dedicated creative directors, UI/UX strategists, and project managers. We work with milestone-based reviews and real-time collaboration tools.",
+      "Projects are structured in clear milestones, with UI/UX and development specialists brought in when the scope needs them. We work with milestone-based reviews and real-time collaboration tools.",
   },
   {
     id: "4",

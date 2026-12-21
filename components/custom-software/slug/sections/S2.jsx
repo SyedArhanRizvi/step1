@@ -24,7 +24,7 @@ const DEFAULT_S2_DATA = {
   mainLinkHref: "/custom-software-services",
   featureCard1: {
     icon: FiZap,
-    title: "Real-Time Pipeline & Lead Scoring Guarantee",
+    title: "Real-Time Pipeline & Lead Scoring",
     text: "Eliminate manual data entry with automated workflow triggers, multi-channel lead capture, and predictive deal scoring in Next.js and Node.js.",
     linkText: "Explore CRM Tech Stack",
     linkHref: "/tech-stack",
@@ -50,7 +50,7 @@ const DEFAULT_S2_DATA = {
     "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1400",
   topBadgeText: "TESTED ON 100K+ CONCURRENT LEADS",
   metricSubtitle: "CRM REVENUE IMPACT",
-  metricTitle: "+46% average boost in quarterly deal velocity",
+  metricTitle: "Faster follow-up on new enquiries",
   caseStudyButtonText: "Read Case Study",
   caseStudyLink: "/case-studies/crm-transformation",
 };

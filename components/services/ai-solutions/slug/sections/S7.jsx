@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState } from "react";
 import { 
   FiPhone, 
@@ -44,9 +46,26 @@ export default function S7({
     setFormData({ ...formData, service });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log("Submitted Inquiry:", formData);
+    try {
+      await submitEnquiry({
+        source: "ai-solutions-detail",
+        ...formData,
+        extra: formData.aiPromptHint || "",
+      });
+      alert("Thank you! Your enquiry has been received. We will get back to you shortly.");
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        service: servicesOptions[0] || "",
+        aiPromptHint: "",
+        message: "",
+      });
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
@@ -93,7 +112,7 @@ export default function S7({
                 <div className="absolute bottom-4 left-4 right-4 px-4 py-3 rounded-lg bg-white/90 backdrop-blur-md border border-[#091e1c]/10 text-xs font-mono text-[#091e1c] flex items-center justify-between">
                   <span className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-[#091e1c] animate-pulse" />
-                    RESPONSE SLA
+                    RESPONSE TIME
                   </span>
                   <span className="font-bold text-[#091e1c]">&lt; 2 HOURS</span>
                 </div>
@@ -114,7 +133,7 @@ export default function S7({
                   <span>Call Direct</span>
                 </a>
                 <a
-                  href="https://wa.me/"
+                  href="https://wa.me/917668362967"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 border border-[#091e1c]/20 hover:bg-[#091e1c] hover:text-white px-5 py-3 rounded-full text-xs font-mono font-medium transition-all"

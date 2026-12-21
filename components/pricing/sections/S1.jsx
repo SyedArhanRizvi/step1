@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState } from "react";
 import {
   FiSend,
@@ -21,9 +23,14 @@ export default function S1() {
 
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    try {
+      await submitEnquiry({ source: "pricing-hero", ...formData });
+      setSubmitted(true);
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
@@ -67,7 +74,7 @@ export default function S1() {
                   <FiShield className="w-4 h-4" />
                 </div>
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#0a211f]">
-                  100% Scope Guarantee
+                  Clear Written Scope
                 </span>
               </div>
 

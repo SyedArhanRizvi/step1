@@ -317,7 +317,7 @@ const blogsData = [
           <td>Speed Optimization</td>
           <td>Often ignored, uses heavy plugins</td>
           <td>Limited by bloated page builders</td>
-          <td><strong>Guaranteed 90+ PageSpeed scores using Next.js/React and clean CSS</strong></td>
+          <td><strong>Fast-loading pages built with Next.js/React and clean CSS</strong></td>
         </tr>
         <tr>
           <td>Design Quality</td>
@@ -360,7 +360,7 @@ const blogsData = [
       <h3>Book Your Free Website Audit</h3>
       <p>Get a detailed breakdown of your current site speed, SEO health, and conversion roadblocks. We identify exactly where you are losing money and provide a roadmap to fix it.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-dark">Get My Free Proposal</a>
@@ -967,7 +967,7 @@ const blogsData = [
       <h3>Ready to Build Your Mobile App?</h3>
       <p>Get a free consultation with our mobile app architects. We will analyze your requirements, suggest the right platform, and provide a detailed project roadmap with transparent pricing.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-dark">Get My Free App Consultation</a>
@@ -1332,7 +1332,7 @@ const blogsData = [
           <td>Data Security</td>
           <td>Your data trains their models</td>
           <td>Basic security protocols</td>
-          <td><strong>Enterprise-grade security with data isolation guarantees</strong></td>
+          <td><strong>Security controls and access management planned for your data</strong></td>
         </tr>
         <tr>
           <td>ROI Focus</td>
@@ -1454,7 +1454,7 @@ const blogsData = [
       <h3>Get a Free AI Readiness Assessment</h3>
       <p>We will analyze your current workflows and identify the top 3 areas where AI can deliver the highest ROI for your business. No obligation, just actionable insights.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 24px;">
         <a href="/contact" class="cta-button">Get My Free AI Assessment</a>
@@ -1867,7 +1867,7 @@ const blogsData = [
       <h3>Get a Free Digital Marketing Audit</h3>
       <p>We will analyze your current marketing efforts, identify gaps and opportunities, and provide a detailed roadmap for improvement. No obligation, just actionable insights.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-accent">Get My Free Marketing Audit</a>
@@ -2287,7 +2287,7 @@ const blogsData = [
       <h3>Ready to Build Your Custom Software?</h3>
       <p>Get a free consultation with our software architects. We will analyze your requirements, suggest the right solution, and provide a detailed project roadmap with transparent pricing.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-accent">Get My Free Software Consultation</a>
@@ -2712,7 +2712,7 @@ const blogsData = [
       <h3>Ready to Transform Your Brand?</h3>
       <p>Get a free brand consultation with our creative team. We will analyze your current brand presence, identify opportunities for improvement, and provide actionable recommendations.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-accent">Get My Free Brand Consultation</a>
@@ -3113,7 +3113,7 @@ const blogsData = [
       <h3>Experience the Difference Yourself</h3>
       <p>Don't take our word for it. Schedule a free consultation and experience the difference of working with a team that treats you like family. No pressure. No obligation. Just a conversation about your goals.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-accent">Start the Conversation</a>
@@ -3562,7 +3562,7 @@ const blogsData = [
       <h3>Ready to Boost Your Business Reach?</h3>
       <p>Get a free consultation with our growth experts. We will analyze your current reach, identify gaps and opportunities, and provide a detailed roadmap for expansion.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-accent">Get My Free Growth Consultation</a>
@@ -4008,7 +4008,7 @@ const blogsData = [
       <h3>Hungry for Better Enquiries?</h3>
       <p>Get a free consultation with our enquiry generation experts. We will analyze your current lead sources, identify gaps, and provide a roadmap for generating fresh, organic enquiries that actually convert.</p>
       <p><strong>Call Us Directly:</strong> <a href="tel:+917668362967">+91 76683 62967</a></p>
-      <p><strong>Email Our Team:</strong> <a href="mailto:info@themarketingbutchers.com">info@themarketingbutchers.com</a></p>
+      <p><strong>Email Our Team:</strong> <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a></p>
       <p><strong>Based in:</strong> Greater Noida, Delhi NCR, India. Meetings are held online or by appointment.</p>
       <div style="margin-top: 20px;">
         <a href="/contact" class="cta-button-accent">Get My Free Enquiry Audit</a>

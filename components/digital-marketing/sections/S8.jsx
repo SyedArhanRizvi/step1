@@ -11,7 +11,7 @@ const FAQS = [
     category: "Agency Role",
     question: "What does a digital marketing agency in Delhi NCR actually do?",
     answer:
-      "A digital marketing agency in Delhi NCR helps businesses grow online visibility and revenue through services like SEO, web development, content, and lead generation. At Ritz Media World, we focus specifically on SEO and web development as the foundation, since a website that ranks but doesn't convert isn't doing its job.",
+      "A digital marketing agency in Delhi NCR helps businesses grow online visibility and revenue through services like SEO, web development, content, and lead generation. At Marketing Potter, we focus on SEO, Google Ads and Meta Ads supported by landing pages and tracking, because traffic only matters when it turns into enquiries.",
   },
   {
     id: "faq-02",

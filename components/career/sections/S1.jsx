@@ -42,7 +42,7 @@ export default function S1() {
 
           {/* SUBTITLE CONTENT */}
           <p className="text-base sm:text-lg lg:text-xl leading-relaxed text-white/80 max-w-2xl font-normal mb-10">
-            At Marketing Potter, we bypass cookie-cutter formulas. We are a collective of developers, growth strategists, and creatives engineering bold digital experiences and high-scale campaigns across NCR.
+            At Marketing Potter, we bypass cookie-cutter formulas. We are a founder-led studio working with freelance developers, growth specialists and creatives on digital experiences and campaigns across Delhi NCR.
           </p>
 
           {/* ACTION BUTTONS */}
@@ -67,25 +67,25 @@ export default function S1() {
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 w-full max-w-3xl pt-8 border-t border-white/15">
             <div className="flex flex-col items-center">
               <span className="text-2xl sm:text-3xl lg:text-4xl font-bold font-mono text-[#d8ff85] mb-1">
-                100%
+                Remote
               </span>
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-white/60">
-                In-House Team
+                Founder-Led Studio
               </span>
             </div>
 
             <div className="flex flex-col items-center">
               <span className="text-2xl sm:text-3xl lg:text-4xl font-bold font-mono text-[#e3a92b] mb-1">
-                4.9/5
+                Hands-On
               </span>
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-white/60">
-                Culture Rating
+                Real Project Work
               </span>
             </div>
 
             <div className="col-span-2 md:col-span-1 flex flex-col items-center">
               <span className="text-2xl sm:text-3xl lg:text-4xl font-bold font-mono text-white mb-1">
-                0%
+                Fresh
               </span>
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-white/60">
                 Recycled Ideas

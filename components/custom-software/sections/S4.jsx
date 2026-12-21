@@ -16,7 +16,7 @@ const DIFFERENTIATORS_STATS = [
   },
   {
     id: "stat-2",
-    metric: "10x",
+    metric: "Fast",
     title: "Performance & Velocity",
     description:
       "Custom software systems built with Next.js 15, Node.js, and optimized database pipelines delivered with maximum speed and security.",
@@ -25,19 +25,19 @@ const DIFFERENTIATORS_STATS = [
   },
   {
     id: "stat-3",
-    metric: "99.9%",
-    title: "Guaranteed System Uptime",
+    metric: "Cloud",
+    title: "Reliable Cloud Hosting",
     description:
-      "Mission-critical business software engineered with high-availability cloud infrastructure and zero data fragmentation.",
-    linkText: "Read about our deployment SLA",
+      "Business software hosted on reliable cloud infrastructure, with backups and monitoring agreed in your support plan.",
+    linkText: "Discuss hosting and support",
     href: "/contact-us",
   },
   {
     id: "stat-4",
-    metric: "6 Months",
-    title: "Average ROI Payback",
+    metric: "ROI",
+    title: "Built Around Payback",
     description:
-      "Companies see an immediate return on investment by automating manual workflows and eliminating disconnected SaaS platforms.",
+      "We scope software around the manual work, subscriptions and delays it should reduce, so the business case is clear before development.",
     linkText: "Get an estimated cost breakdown",
     href: "/contact-us",
   },

@@ -70,8 +70,8 @@ const FEATURE_COMPARISON = [
     others: "Vendor lock-in & undocumented code",
   },
   {
-    feature: "Post-Launch SLA",
-    us: "24/7 Dedicated Engineering Support",
+    feature: "Post-Launch Support",
+    us: "Agreed support plan after launch",
     others: "Slow email ticketing queues",
   },
 ];

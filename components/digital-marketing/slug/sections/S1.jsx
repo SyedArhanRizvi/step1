@@ -21,9 +21,9 @@ const DEFAULT_SERVICE_DATA = {
   ctaSecondaryText: "See Our SEO Case Studies",
   ctaSecondaryLink: "/case-studies",
   stats: [
-    { value: "+28 PTS", label: "Avg. Domain Rating Growth" },
-    { value: "99.2%", label: "Editorial Indexation Speed" },
-    { value: "3.4x Yield", label: "Target Organic Traffic Lift" },
+    { value: "SEO", label: "Technical & On-Page Fixes" },
+    { value: "Ads", label: "Google & Meta Campaigns" },
+    { value: "Leads", label: "Calls & WhatsApp Enquiries" },
   ],
   heroImages: {
     main: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800",

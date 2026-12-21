@@ -6,34 +6,34 @@ import { FiArrowUpRight } from "react-icons/fi";
 
 const PROJECT_STATS = [
   {
-    metric: "120+",
-    title: "Mobile Products Delivered",
+    metric: "iOS",
+    title: "Android & iOS Development",
     description:
-      "Enterprise and high-growth startup mobile applications architected, built, and successfully deployed on iOS & Android.",
-    linkHref: "/case-studies",
-    linkLabel: "Explore Case Studies",
+      "Mobile applications planned, built and prepared for release on Android and iOS, based on your product requirements.",
+    linkHref: "/contact-us",
+    linkLabel: "Discuss Your App",
   },
   {
-    metric: "15M+",
-    title: "Active Monthly End-Users",
+    metric: "API",
+    title: "Backend & Integrations",
     description:
-      "Scalable infrastructure designed to seamlessly process millions of concurrent user sessions without latency or downtime.",
-    linkHref: "/services/mobile/app-architecture-audit",
-    linkLabel: "See System Architecture",
+      "APIs, admin panels, payments and third-party integrations scoped around what your app actually needs.",
+    linkHref: "/contact-us",
+    linkLabel: "Plan Your Architecture",
   },
   {
-    metric: "99.9%",
-    title: "Crash-Free Session SLA",
+    metric: "Test",
+    title: "Testing Before Release",
     description:
-      "Rigorous automated testing pipelines and thread-offloaded engineering ensuring industry-leading app stability.",
-    linkHref: "/services/mobile/react-native-apps",
-    linkLabel: "View Performance Benchmarks",
+      "Device testing, bug fixing and release checks before submission to the app stores.",
+    linkHref: "/contact-us",
+    linkLabel: "Ask About Testing",
   },
   {
-    metric: "4.9/5",
-    title: "Average Store Rating",
+    metric: "UX",
+    title: "Simple, Usable Design",
     description:
-      "Consistently high user satisfaction driven by intuitive micro-interactions, low latency, and offline-first dependability.",
+      "Clean screens and flows designed around the actions your users need to complete.",
     linkHref: "/contact-us",
     linkLabel: "Start Your Next Project",
   },
@@ -47,18 +47,18 @@ export default function S6() {
         {/* Top Section Header */}
         <div className="text-center max-w-4xl mx-auto space-y-4">
           <span className="text-xs sm:text-sm font-mono font-semibold tracking-[0.25em] uppercase opacity-70">
-            PROVEN TRACK RECORD IN NUMBERS
+            HOW WE APPROACH MOBILE APPS
           </span>
 
           <h2 className="text-3xl sm:text-5xl lg:text-7xl font-light tracking-tight leading-[1.08] text-[#0a211f]">
-            Engineering mobile impact{" "}
+            Mobile apps planned{" "}
             <em className="font-instrument-serif italic font-normal text-[#0a211f]">
-              backed by data
+              around your users
             </em>
           </h2>
 
           <p className="text-sm sm:text-base lg:text-lg font-normal leading-relaxed opacity-80 max-w-2xl mx-auto pt-2">
-            A snapshot of our engineering scale, product stability benchmarks, and enterprise track record across global platforms.
+            A practical approach to planning, building and releasing a mobile app without unnecessary features or inflated promises.
           </p>
         </div>
 

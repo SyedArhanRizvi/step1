@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useContext, useEffect, useRef, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import {
@@ -11,9 +13,6 @@ import {
   FiBriefcase,
   FiSend,
   FiArrowRight,
-  FiInstagram,
-  FiLinkedin,
-  FiFacebook,
   FiChevronDown,
   FiList,
   FiLock,
@@ -56,20 +55,14 @@ const SWAP_TRANSITION = { duration: 0.75, ease: [0.76, 0, 0.24, 1] };
 // Theme gradient (mirrors --gradient-primary in your global CSS)
 const GRADIENT = "linear-gradient(to right, #ad459e, #fa9756)";
 
-// ---- YOUR CONTACT DETAILS: replace every placeholder below ----------------
+// ---- Marketing Potter contact details ----------------
 const CONTACT = {
   phone: "+91 76683 62967",
-  email: "hello@yourdomain.com",
+  email: "contact.marketingpotter@gmail.com",
   whatsapp: "917668362967", // country code + number, digits only
-  instagram: "https://www.instagram.com/your-handle",
-  linkedin: "https://www.linkedin.com/company/your-handle",
-  facebook: "https://www.facebook.com/your-handle",
 };
 
 const SOCIALS = [
-  { label: "Instagram", href: CONTACT.instagram, Icon: FiInstagram },
-  { label: "LinkedIn", href: CONTACT.linkedin, Icon: FiLinkedin },
-  { label: "Facebook", href: CONTACT.facebook, Icon: FiFacebook },
   {
     label: "WhatsApp",
     href: `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(
@@ -79,10 +72,17 @@ const SOCIALS = [
   },
 ];
 
-// Replace this with your real API call (receives the form payload).
+// Saves the popup enquiry to the Google Sheet via /api/enquiry.
 async function defaultSubmit(payload) {
-  await new Promise((resolve) => setTimeout(resolve, 900));
-  console.log("Popup form payload:", payload);
+  await submitEnquiry({
+    source: "popup-form",
+    name: payload.name,
+    phone: payload.phone || "",
+    email: payload.email || "",
+    service: payload.service,
+    message: payload.message,
+    extra: `Preferred contact: ${payload.contactMethod}`,
+  });
 }
 
 /* -------------------------------------------------------------------------- */

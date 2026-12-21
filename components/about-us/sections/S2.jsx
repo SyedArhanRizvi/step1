@@ -45,8 +45,7 @@ export default function S2() {
 
             {/* DETAILED BODY COPY */}
             <p className="text-sm sm:text-base leading-relaxed theme-text-muted mb-8 max-w-xl">
-              We are a collective of SEO experts, paid media strategists, modern
-              web developers, copywriters, and performance brand builders. We
+              Marketing Potter is founder-led, with SEO experts, paid media specialists, web developers and copywriters brought in as freelancers when a project needs them. We
               work with high-growth startups and established brands across real
               estate, retail, healthcare, education, and beyond—engineering
               strategies built strictly for your business, never copy-pasted from

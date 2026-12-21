@@ -181,9 +181,9 @@ export default function S1() {
               </div>
               <div>
                 <p className="text-[10px] font-mono font-bold text-[#0a211f]">
-                  Efficiency Gain
+                  Workflow Automation
                 </p>
-                <p className="text-xs font-bold text-[#184d43]">+84% Operational Speed</p>
+                <p className="text-xs font-bold text-[#184d43]">Less Manual Work</p>
               </div>
             </div>
 

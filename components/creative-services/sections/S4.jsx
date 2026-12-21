@@ -4,34 +4,34 @@ import React from "react";
 
 const STATS_DATA = [
   {
-    value: "41k+",
-    label: "Creative Assets Delivered",
-    subtext: "Across branding, motion graphics, digital, and print collateral",
+    value: "Brand",
+    label: "Identity & Logo Design",
+    subtext: "Logos, brand guidelines and visual systems for growing businesses",
   },
   {
-    value: "6,650+",
-    label: "Brands Elevated",
-    subtext: "Empowering high-growth startups and global market leaders",
+    value: "Social",
+    label: "Social Media Creatives",
+    subtext: "Posts, reels covers and campaign creatives for Meta and Google Ads",
   },
   {
-    value: "4.8/5",
-    label: "Average Approval Rating",
-    subtext: "Consistently recognized for speed, precision, and visual impact",
+    value: "Ads",
+    label: "Ad Creatives That Convert",
+    subtext: "Creative tested against enquiries and sales, not just likes",
   },
   {
-    value: "10+ Yrs",
-    label: "Industry Design Expertise",
-    subtext: "A decade of engineering high-converting visual systems",
+    value: "Web",
+    label: "Landing Page Design",
+    subtext: "Fast, mobile-first pages built to turn clicks into enquiries",
   },
   {
-    value: "99.4%",
-    label: "On-Time Delivery Rate",
-    subtext: "Fast-turnaround executions without compromising on quality",
+    value: "Print",
+    label: "Print & Packaging",
+    subtext: "Brochures, packaging and print collateral that matches your brand",
   },
   {
-    value: "3.5x",
-    label: "Average Conversion Boost",
-    subtext: "Data-informed design choices built to drive performance",
+    value: "Clear",
+    label: "Transparent Process",
+    subtext: "Agreed scope, timelines and revisions before work begins",
   },
 ];
 

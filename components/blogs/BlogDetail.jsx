@@ -298,13 +298,13 @@ export default function BlogDetail({
                 </div>
               </a>
 
-              <a href="mailto:info@themarketingbutchers.com" className="flex items-center gap-3 p-2.5 rounded-2xl bg-[#0a211f]/5 text-[#0a211f] hover:bg-[#0a211f]/10 transition-colors">
+              <a href="mailto:contact.marketingpotter@gmail.com" className="flex items-center gap-3 p-2.5 rounded-2xl bg-[#0a211f]/5 text-[#0a211f] hover:bg-[#0a211f]/10 transition-colors">
                 <div className="p-2 bg-[#0a211f] text-white rounded-xl">
                   <FiMail className="w-3.5 h-3.5" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10px] text-[#0a211f]/60 uppercase font-mono">Email Us</span>
-                  <span className="font-semibold">info@themarketingbutchers.com</span>
+                  <span className="font-semibold">contact.marketingpotter@gmail.com</span>
                 </div>
               </a>
             </div>

@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState, useRef } from "react";
 import {
   FiCheck,
@@ -45,7 +47,7 @@ const PRICING_PACKAGES = [
       "7 Days Campaign Management & Optimization",
     ],
     highlights: [
-      "Live in 48 Hours",
+      "Fast, Focused Launch",
       "Direct Lead Generation",
       "WhatsApp Integration",
     ],
@@ -67,7 +69,7 @@ const PRICING_PACKAGES = [
       "Local SEO & Google Business Profile Setup",
       "Full Digital Marketing Campaign Setup",
       "Social Media Branding Templates",
-      "Speed & Mobile Optimization (Sub-1s Load)",
+      "Speed & Mobile Optimisation",
       "30 Days Campaign & Keyword Tracking",
     ],
     highlights: [
@@ -131,7 +133,7 @@ const CUSTOM_SOLUTIONS = [
       "Cross-Platform iOS & Android Apps",
       "Scalable Cloud Backend Architecture",
       "Custom API & Payment Integrations",
-      "Dedicated Maintenance & SLA Support",
+      "Maintenance & Support Options",
     ],
     highlights: [
       "Native Performance",
@@ -218,8 +220,6 @@ export default function S2() {
     e.preventDefault();
     setIsLoading(true);
 
-    // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 1500));
 
     const priceDisplay = appliedCoupon
       ? `₹${appliedCoupon.finalPrice.toLocaleString("en-IN")} (Applied 10% Code: ${appliedCoupon.code})`
@@ -242,9 +242,22 @@ User Notes: ${formData.message || "N/A"}
       finalAmount: appliedCoupon ? appliedCoupon.finalPrice : selectedPackage?.rawPrice,
     };
 
-    console.log("Submitting lead payload:", finalPayload);
-    setIsLoading(false);
-    setSubmitted(true);
+    try {
+      await submitEnquiry({
+        source: "pricing-package",
+        name: formData.name,
+        email: formData.email,
+        phone: formData.phone,
+        service: selectedPackage?.title || "",
+        message: concatenatedMessage,
+        extra: `Package: ${finalPayload.packageId || ""} | Coupon: ${finalPayload.coupon || "None"} | Amount: ${finalPayload.finalAmount || ""}`,
+      });
+      setSubmitted(true);
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   const formatPrice = (price) => {
@@ -609,7 +622,7 @@ User Notes: ${formData.message || "N/A"}
                         Request Received! 🎉
                       </h3>
                       <p className="text-[#0a211f]/70 mb-6">
-                        Thank you! Our lead strategist will review your goals and contact you within 2 hours.
+                        Thank you! We will review your goals and contact you shortly.
                       </p>
                       <button
                         onClick={() => {
