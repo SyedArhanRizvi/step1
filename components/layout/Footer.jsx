@@ -153,14 +153,14 @@ export default function Footer({
       <div className="relative z-10 mx-auto flex w-full max-w-[1366px] flex-col px-6 pt-12 pb-8 sm:px-10 lg:px-14">
         {/* Top Hero Section */}
         <div className="flex flex-col items-center justify-center text-center ">
-          <h2 className="text-[2.25rem] sm:text-[3.2rem] md:text-[3.8rem] lg:text-[4.4rem] font-inter-tight leading-[1.05] tracking-tight text-white max-w-4xl">
+          <p className="text-[2.25rem] sm:text-[3.2rem] md:text-[3.8rem] lg:text-[4.4rem] font-inter-tight leading-[1.05] tracking-tight text-white max-w-4xl">
             Your{" "}
             <em className="font-instrument-serif font-normal italic theme-gradient-text">
               digital growth
             </em>{" "}
             <br />
             partner™
-          </h2>
+          </p>
 
           <div className="mt-5">
             <PopupButton className="theme-gradient-btn inline-block rounded-full px-7 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer">

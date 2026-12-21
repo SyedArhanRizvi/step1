@@ -49,9 +49,9 @@ export default function S6() {
             SUCCESS IN NUMBERS
           </span>
           <h2 className="text-[2.2rem] sm:text-[3.2rem] lg:text-[4.2rem] font-inter-tight font-bold leading-[1.06] tracking-tight theme-text-dark">
-            The Best Return on <br />
+            Transparent pricing, measured by <br />
             <em className="font-instrument-serif font-normal italic theme-text-primary">
-              Your Investment
+              cost per enquiry
             </em>
           </h2>
         </div>

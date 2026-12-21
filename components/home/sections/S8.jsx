@@ -338,12 +338,12 @@ export default function FieldsWeServe() {
         </div>
 
         <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight leading-[1.12] theme-text-dark max-w-4xl mx-auto">
-          See Which Industries{" "}
+          Industries our digital marketing agency{" "}
           <span className="font-instrument-serif italic font-normal theme-text-primary relative inline-block">
             Marketing Potter
             <span className="absolute bottom-1 left-0 w-full h-[2px] bg-[#ad459e]/30 rounded-full" />
           </span>{" "}
-          Helps Grow
+          helps grow
         </h2>
 
         <p className="theme-text-dark opacity-75 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto">

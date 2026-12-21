@@ -20,11 +20,11 @@ export default function S3() {
 
           {/* Main Headline */}
           <h2 className="text-[2.2rem] font-inter-tight leading-[1.08] tracking-tight theme-text-dark font-bold sm:text-[3rem] md:text-[3.4rem] lg:text-[4.2rem]">
-            We Combine AI & <br />
+            SEO, Google Ads &amp; Meta Ads, <br />
             <em className="font-instrument-serif font-normal italic theme-text-primary">
-              Digital Innovation
+              backed by smart technology
             </em>{" "}
-            to Grow Your Business.
+            to grow your business.
           </h2>
 
           {/* Subheading & Paragraph */}

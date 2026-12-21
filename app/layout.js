@@ -242,13 +242,6 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <PopupFProvider>
           <SiteChrome>{children}</SiteChrome>
-
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
-            }}
-          />
         </PopupFProvider>
       <TrafficTracker /></body>
     </html>

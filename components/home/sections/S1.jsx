@@ -301,30 +301,18 @@ export default function S1() {
         <div className="flex max-w-3xl flex-col gap-7 z-10">
           <span className="inline-flex w-fit items-center gap-2 rounded-full theme-badge px-3.5 py-1.5 text-[12.5px] uppercase tracking-[0.14em]">
             <span className="h-1.5 w-1.5 rounded-full theme-badge-dot" />
-            DIGITAL GROWTH & ENGINEERING AGENCY
+            DIGITAL MARKETING AGENCY IN GREATER NOIDA, DELHI NCR
           </span>
 
           <h1 className="text-[2.4rem] leading-[1.04] font-inter-tight sm:text-[3.2rem] lg:text-[4.2rem] theme-text-light">
-            Rank Higher. <br />
+            Digital Marketing Agency in Greater Noida for{" "}
             <span className="theme-gradient-text font-bold">
-              Convert Faster.
+              More Calls, WhatsApp Chats &amp; Enquiries
             </span>
-            <br />
-            Grow Without Limits.
           </h1>
 
           <p className="max-w-xl font-inter-tight leading-relaxed theme-text-muted2 sm:text-lg">
-            Marketing Potter is an{" "}
-            <strong>
-              {" "}
-              India-based digital growth and engineering agency operating from
-              Delhi NCR,
-            </strong>{" "}
-            helping small businesses and growing brands attract qualified
-            traffic, build high-performance websites, and generate more
-            enquiries and sales. We combine technical SEO, strategic content,
-            and conversion-focused web development to help businesses build a
-            stronger digital presence.
+            Marketing Potter helps small businesses in Greater Noida, Noida and Delhi NCR get found on Google and turn searches into customers with <strong>SEO services, Google Ads, Meta Ads and landing pages</strong> — measured in calls and enquiries, not likes and impressions.
           </p>
 
           <div className="mt-1 flex flex-wrap items-center gap-5">

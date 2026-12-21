@@ -32,9 +32,9 @@ function S4() {
 
           {/* Main Headline */}
           <h2 className="mt-7 font-inter-tight text-[2.4rem] font-bold leading-[1.1] theme-text-dark sm:text-[3.2rem] lg:text-[3.6rem]">
-         We Make Your Business {" "}
-            <em className="font-instrument-serif font-normal  theme-text-primary">
-             Stand Out and Grow..
+         Local SEO that helps customers in{" "}
+            <em className="font-instrument-serif font-normal theme-text-primary">
+              Greater Noida &amp; Delhi NCR find you first.
             </em>
           </h2>
 
