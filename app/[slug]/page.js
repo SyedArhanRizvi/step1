@@ -1,11 +1,14 @@
 import { notFound } from "next/navigation";
 import singleBlogs from "@/blogs-json/single-blogs";
-import BlogDetail from "@/components/blogs/BlogDetail"; 
+import BlogDetail from "@/components/blogs/BlogDetail";
+import { getPublishedDbBlogs, getPublishedDbBlog } from "@/lib/public-blogs";
+
+export const dynamic = "force-dynamic"; 
 
 // 1. Dynamic SEO Metadata (Server Side)
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const blog = singleBlogs.find((b) => b.slug === slug);
+  const blog = singleBlogs.find((b) => b.slug === slug) || (await getPublishedDbBlog(slug));
 
   if (!blog) return { title: "Blog Not Found" };
 
@@ -21,14 +24,16 @@ export default async function BlogDetailPage({ params }) {
   const { slug } = await params;
 
   // Fetch Dynamic Target Article
-  const blog = singleBlogs.find((item) => item.slug === slug);
+  const blog = singleBlogs.find((item) => item.slug === slug) || (await getPublishedDbBlog(slug));
 
   if (!blog) {
     return notFound();
   }
 
   // Compute Category Counts dynamically from dataset
-  const categoryCounts = singleBlogs.reduce((acc, currentBlog) => {
+  const dbBlogs = await getPublishedDbBlogs();
+  const allBlogs = [...dbBlogs, ...singleBlogs.filter((b) => !dbBlogs.some((d) => d.slug === b.slug))];
+  const categoryCounts = allBlogs.reduce((acc, currentBlog) => {
     const cat = currentBlog.category || "General";
     acc[cat] = (acc[cat] || 0) + 1;
     return acc;
@@ -40,12 +45,12 @@ export default async function BlogDetailPage({ params }) {
   }));
 
   // Fetch Latest Articles (Excluding active blog)
-  const latestBlogs = singleBlogs
+  const latestBlogs = allBlogs
     .filter((b) => b.slug !== slug)
     .slice(0, 3);
 
   // Fetch Related Articles by Category or Matching Tags
-  const relatedBlogs = singleBlogs
+  const relatedBlogs = allBlogs
     .filter(
       (b) =>
         b.slug !== slug &&
@@ -57,7 +62,7 @@ export default async function BlogDetailPage({ params }) {
   const finalRelatedBlogs =
     relatedBlogs.length > 0
       ? relatedBlogs
-      : singleBlogs.filter((b) => b.slug !== slug).slice(0, 3);
+      : allBlogs.filter((b) => b.slug !== slug).slice(0, 3);
 
   // Pass calculated data directly into Client Component
   return (
