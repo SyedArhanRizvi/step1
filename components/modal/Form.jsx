@@ -18,6 +18,7 @@ import {
   FiLock,
   FiZap,
   FiLoader,
+  FiLinkedin,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { PopupFormContext } from "@/context/Form.Context";
@@ -69,6 +70,11 @@ const SOCIALS = [
       "Hi Marketing Potter, I'd like to know more about your services."
     )}`,
     Icon: FaWhatsapp,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/the-marketing-potter",
+    Icon: FiLinkedin,
   },
 ];
 

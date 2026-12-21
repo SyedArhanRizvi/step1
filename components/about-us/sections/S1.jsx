@@ -41,30 +41,29 @@ export default function S1() {
               <span className="h-2 w-2 rounded-full theme-badge-dot" />
               <FiAward className="h-4 w-4 theme-text-secondary" />
               <span className="font-mono text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-white/90">
-                Noida’s Growth, Web &amp; Performance Studio
+                Digital Marketing Agency in Greater Noida, Delhi NCR
               </span>
             </div>
 
             {/* MAIN HEADLINE */}
             <h1 className="mb-6 text-[2.4rem] font-semibold leading-[1.05] tracking-[-0.025em] text-white sm:text-[3.3rem] lg:text-[3.75rem] xl:text-[60px]">
-              We Cut The Noise.{" "}
+              Digital Marketing Agency in Greater Noida{" "}
               <em className="mt-1 block font-instrument-serif italic font-normal theme-gradient-text">
-                We Engineer Digital Growth
+                Built to Generate Enquiries
               </em>
-              <span className="mt-1 block font-semibold text-white">
-                Built To Scale.
-              </span>
             </h1>
 
             {/* SUBTITLE */}
             <p className="mb-8 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-              Welcome to{" "}
               <strong className="font-semibold text-white">
                 Marketing Potter
-              </strong>
-              . We replace agency fluff and vanity metrics with high-speed web
-              platforms, precision Meta &amp; Google Ads, and Page-1 SEO
-              systems designed for real business revenue.
+              </strong>{" "}
+              is a founder-led digital marketing agency in Greater Noida,
+              serving businesses across Noida, Delhi NCR and India. We help
+              local businesses get more calls, WhatsApp chats and form
+              enquiries through SEO services, Google Ads, Meta Ads and fast,
+              conversion-focused websites — without inflated claims or vanity
+              metrics.
             </p>
 
             {/* ACTION BUTTONS: Scale Your Brand -> /contact-us | Our Work -> /our-work */}
@@ -87,28 +86,28 @@ export default function S1() {
             <div className="grid w-full grid-cols-1 gap-4 border-t border-white/15 pt-6 sm:grid-cols-3">
               <div>
                 <p className="font-instrument-serif text-2xl sm:text-[28px] font-normal theme-gradient-text">
-                  Performance Ads
+                  SEO Services
                 </p>
                 <p className="mt-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-white/65">
-                  Meta &amp; Google Funnels
+                  Landing Pages That Convert
                 </p>
               </div>
 
               <div>
                 <p className="font-instrument-serif text-2xl sm:text-[28px] font-normal theme-gradient-text">
-                  Web &amp; Mobile
+                  Google &amp; Meta Ads
                 </p>
                 <p className="mt-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-white/65">
-                  Next.js, Apps &amp; AI Systems
+                  Lead Generation Campaigns
                 </p>
               </div>
 
               <div>
                 <p className="font-instrument-serif text-2xl sm:text-[28px] font-normal theme-gradient-text">
-                  Search Authority
+                  Website Development
                 </p>
                 <p className="mt-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-white/65">
-                  Local &amp; Technical SEO
+                  Landing Pages That Convert
                 </p>
               </div>
             </div>

@@ -16,9 +16,9 @@ const SERVICES = [
   {
     id: "website-development",
     title: "Website Development",
-    category: "Engineering & Web",
+    category: "Websites & Landing Pages",
     description:
-      "High-performance, ultra-responsive modern websites optimized for lightning speed, luxury aesthetics, and seamless conversion funnels.",
+      "Fast, mobile-first business websites and landing pages in Greater Noida and Delhi NCR, built to turn visitors into calls and WhatsApp enquiries.",
     link: "/website-devlopment",
     subLinks: [
       { label: "Business Website", href: "/website-devlopment/business-website" },
@@ -35,9 +35,9 @@ const SERVICES = [
   {
     id: "digital-marketing",
     title: "Digital Marketing",
-    category: "Growth & Media",
+    category: "SEO, Google Ads & Meta Ads",
     description:
-      "Data-backed SEO campaigns, high-ROAS Meta & Google ads, and organic growth funnels engineered to dominate search results.",
+      "SEO services, Google Ads management and Meta Ads campaigns for lead generation — planned, tracked and reported around real enquiries.",
     link: "/digital-marketing",
     subLinks: [
       { label: "SEO", href: "/digital-marketing/seo-services" },
@@ -56,7 +56,7 @@ const SERVICES = [
     title: "App Development",
     category: "iOS & Android",
     description:
-      "Cross-platform and native mobile applications crafted for intuitive UX, smooth performance, and rapid app store scaling.",
+      "Android and iOS app development for businesses that need bookings, orders or customer accounts on mobile.",
     link: "/app-development",
     subLinks: [
       { label: "Android", href: "/app-development/android-apps" },
@@ -75,7 +75,7 @@ const SERVICES = [
     title: "AI Solutions",
     category: "Next-Gen Tech",
     description:
-      "Smart automation, autonomous AI agents, RAG systems, chatbots, and LLM integrations to supercharge operational efficiency.",
+      "AI chatbots and automation that answer common questions, capture enquiries and reduce manual follow-up work.",
     link: "/ai-solutions",
     subLinks: [
       { label: "AI Agents", href: "/ai-solutions/ai-agents" },
@@ -94,7 +94,7 @@ const SERVICES = [
     title: "Custom Web & SaaS Systems",
     category: "Scalable Platforms",
     description:
-      "Tailor-made web applications and SaaS platforms built around your workflow, ready to scale with your business operations.",
+      "Custom web applications, dashboards and CRM tools built around how your business actually works.",
     link: "/website-devlopment/custom-web-applications",
     subLinks: [
       { label: "Custom Web Apps", href: "/website-devlopment/custom-web-applications" },

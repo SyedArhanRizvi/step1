@@ -7,34 +7,34 @@ const FEATURES = [
   {
     id: "01",
     icon: FiLayers,
-    title: "One Integrated Team",
+    title: "Founder-Led, Specialist-Backed",
     description:
-      "As a full-service Digital Marketing Agency in Noida and Delhi NCR, we handle SEO, ads, web, content, and branding all under one roof. No finger-pointing between agencies.",
-    highlight: "Zero Friction Execution",
+      "You deal directly with the founder of Marketing Potter, while SEO experts, Google Ads and Meta Ads specialists, designers and developers join as freelancers when your project needs them.",
+    highlight: "Direct Communication",
   },
   {
     id: "02",
     icon: FiZap,
-    title: "No Recycled Strategies",
+    title: "Built for Enquiries, Not Vanity Metrics",
     description:
-      "Unlike other Advertising Agencies in Noida, every plan we build is scratch-made around your specific business goals, never copy-pasted.",
-    highlight: "100% Custom Tailored",
+      "Every SEO and advertising plan starts with the enquiries your business needs — calls, WhatsApp chats and form submissions — then works backwards to keywords, ads and landing pages.",
+    highlight: "Lead Generation Focus",
   },
   {
     id: "03",
     icon: FiBarChart2,
     title: "Transparent Reporting",
     description:
-      "As an honest Online Advertising Agency, you get clear monthly reports with numbers that actually mean something. No jargon. No inflated vanity metrics.",
-    highlight: "Real Revenue Metrics",
+      "Clear reports on ad spend, search visibility and enquiries received, in plain language. No inflated numbers, no guaranteed-ranking promises no agency can honestly make.",
+    highlight: "Honest Reporting",
   },
   {
     id: "04",
     icon: FiMapPin,
-    title: "Local Expertise",
+    title: "Local SEO for Delhi NCR",
     description:
-      "Being a trusted SEO Agency in Noida, we have deep knowledge of the Noida, Delhi, and NCR market with scalable thinking for national growth.",
-    highlight: "Deep NCR Market Insights",
+      "Based in Greater Noida, we understand how customers search in Noida, Greater Noida, Ghaziabad and Delhi — and we optimise your Google Business Profile, local keywords and landing pages for those searches.",
+    highlight: "Greater Noida · Delhi NCR",
   },
 ];
 
@@ -52,7 +52,7 @@ export default function S5() {
           </div>
 
           <h2 className="text-[2.2rem] sm:text-[3.2rem] lg:text-[4rem] leading-[1.06] tracking-[-0.03em] font-semibold theme-text-dark">
-            Why Businesses Across Noida &amp; Delhi NCR Choose{" "}
+            Why Businesses in Greater Noida, Noida &amp; Delhi NCR Choose{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
               Marketing Potter
             </em>

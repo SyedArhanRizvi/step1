@@ -31,31 +31,40 @@ export default function S2() {
 
             {/* MAIN DISPLAY HEADLINE WITH MIXED TYPOGRAPHY */}
             <h2 className="text-[2.5rem] sm:text-[3.5rem] lg:text-[4rem] leading-[1.04] tracking-[-0.03em] font-semibold mb-6 theme-text-dark">
-              Tailored growth engines,{" "}
+              A lead generation agency for businesses that{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
-                built under one roof.
+                need customers, not just clicks.
               </em>
             </h2>
 
             {/* PRIMARY VALUE PROPOSITION */}
             <p className="text-lg sm:text-xl font-medium leading-relaxed theme-text-dark mb-6 max-w-xl">
-              Marketing Potter is a full-service Digital Marketing Agency in
-              Noida and across Delhi NCR, based in Greater Noida, Delhi NCR.
+              Marketing Potter is a digital marketing agency in Greater Noida
+              helping small businesses, clinics, furniture stores, salons,
+              gyms, real estate firms and service providers across Noida,
+              Greater Noida and Delhi NCR turn online searches into real
+              enquiries.
             </p>
 
             {/* DETAILED BODY COPY */}
             <p className="text-sm sm:text-base leading-relaxed theme-text-muted mb-8 max-w-xl">
-              Marketing Potter is founder-led, with SEO experts, paid media specialists, web developers and copywriters brought in as freelancers when a project needs them. We
-              work with high-growth startups and established brands across real
-              estate, retail, healthcare, education, and beyond—engineering
-              strategies built strictly for your business, never copy-pasted from
-              a template.
+              Most business owners in India do not need more traffic reports —
+              they need the phone to ring. That is why our SEO services,
+              Google Ads management and Meta Ads campaigns are planned around
+              one outcome: qualified enquiries you can follow up on call and
+              WhatsApp. Marketing Potter is founder-led by a software
+              engineer, so your landing pages, tracking and follow-up systems
+              are built properly from day one, with SEO experts, paid media
+              specialists, designers and copywriters brought in as freelancers
+              when your project needs them. Every strategy is built for your
+              market, your budget and your city — never copy-pasted from a
+              template.
             </p>
 
             {/* INDUSTRY COVERAGE TAGS */}
             <div className="mb-10">
               <p className="text-xs font-bold uppercase tracking-widest theme-text-muted mb-3">
-                Industries We Scale
+                Industries We Help
               </p>
               <div className="flex flex-wrap gap-2">
                 {INDUSTRIES.map((industry, index) => (
@@ -75,7 +84,7 @@ export default function S2() {
                 href="/customer-stories"
                 className="theme-gradient-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold text-white transition-all duration-300 shadow-sm group"
               >
-                <span>View Case Studies</span>
+                <span>Customer Stories</span>
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
 
@@ -96,7 +105,7 @@ export default function S2() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1200"
-                alt="Marketing Potter Office Strategy Showcase"
+                alt="Marketing Potter digital marketing agency in Greater Noida, Delhi NCR"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
 
@@ -104,7 +113,7 @@ export default function S2() {
               <div className="absolute bottom-6 left-6 right-6 theme-bg-dark text-white backdrop-blur-md p-5 rounded-2xl border border-white/15 flex items-center justify-between gap-4">
                 <div>
                   <p className="text-xs font-mono uppercase tracking-widest theme-text-secondary">
-                    SURROUNDING NCR REGION
+                    BASED IN
                   </p>
                   <p className="text-sm sm:text-base font-bold mt-0.5 text-white">
                     Greater Noida, Delhi NCR

@@ -318,6 +318,9 @@ export default function BlogDetail({
                 <a href="mailto:contact.marketingpotter@gmail.com" aria-label="Email Marketing Potter" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
                   <FiMail className="w-4 h-4" />
                 </a>
+                <a href="https://www.linkedin.com/in/the-marketing-potter" target="_blank" rel="noreferrer" aria-label="Marketing Potter on LinkedIn" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                  <FiLinkedin className="w-4 h-4" />
+                </a>
               </div>
             </div>
           </div>

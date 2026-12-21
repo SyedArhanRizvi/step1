@@ -319,6 +319,14 @@ export default function Footer({
               Terms of Use
             </Link>
             <a
+              href="https://www.linkedin.com/in/the-marketing-potter"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:theme-text-secondary transition-colors"
+            >
+              LinkedIn
+            </a>
+            <a
               href="https://wa.me/917668362967"
               target="_blank"
               rel="noreferrer"
