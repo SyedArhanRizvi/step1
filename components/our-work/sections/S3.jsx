@@ -46,12 +46,12 @@ export default function S3() {
               </span>
             </div>
 
-            <h2 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
+            <h3 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
               High-performance web &amp; full-funnel growth for{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
                 Comfortify
               </em>
-            </h2>
+            </h3>
 
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               For{" "}
@@ -215,12 +215,12 @@ export default function S3() {
               </span>
             </div>
 
-            <h2 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
+            <h3 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
               Custom equipment catalog &amp; admin engine for{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
                 Top Medical Equipments
               </em>
-            </h2>
+            </h3>
 
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               Built for a{" "}
@@ -285,12 +285,12 @@ export default function S3() {
               </span>
             </div>
 
-            <h2 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.4rem] xl:text-[60px]">
+            <h3 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.4rem] xl:text-[60px]">
               Interior web &amp; ad funnels for{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
                 Sophisticate Decor
               </em>
-            </h2>
+            </h3>
 
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               For{" "}
@@ -439,12 +439,12 @@ export default function S3() {
               </span>
             </div>
 
-            <h2 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
+            <h3 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
               B2B &amp; B2C artisan commerce ecosystem for{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
                 LaCraf
               </em>
-            </h2>
+            </h3>
 
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               Built for{" "}
@@ -513,12 +513,12 @@ export default function S3() {
               </span>
             </div>
 
-            <h2 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
+            <h3 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
               Turn proprietary data into{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
                 instant intelligence
               </em>
-            </h2>
+            </h3>
 
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               We deploy custom Retrieval-Augmented Generation (RAG)
@@ -644,12 +644,12 @@ export default function S3() {
               </span>
             </div>
 
-            <h2 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
+            <h3 className="text-[2.1rem] font-semibold leading-[1.06] tracking-tight theme-text-dark sm:text-[3rem] lg:text-[3.5rem] xl:text-[60px]">
               High-trust medical portfolio &amp; social presence for{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-text">
                 Dr. Aazma
               </em>
-            </h2>
+            </h3>
 
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               For{" "}

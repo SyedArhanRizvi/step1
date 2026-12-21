@@ -8,6 +8,7 @@ import S7 from "./sections/S7";
 import S8 from "./sections/S8";
 import S9 from "./sections/S9";
 import S5 from "./sections/S5";
+import WorkSeoContent from "./sections/WorkSeoContent";
 
 function OurWorkPage() {
   return (
@@ -21,7 +22,7 @@ function OurWorkPage() {
       <S8></S8>
       <S7></S7>
 
-      {/* <S9></S9> */}
+      <WorkSeoContent></WorkSeoContent>
     </>
   );
 }
