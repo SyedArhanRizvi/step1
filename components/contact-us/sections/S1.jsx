@@ -38,7 +38,7 @@ const DIRECT_CONTACT = [
   { name: "Email Us", url: "mailto:contact.marketingpotter@gmail.com", icon: FiMail },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/the-marketing-potter", icon: FiLinkedin },
   { name: "Instagram", url: "https://www.instagram.com/marketingpotter/", icon: FiInstagram },
-  { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61597725637528", icon: FiFacebook },
+  { name: "Facebook", url: "https://www.facebook.com/marketingpotter.in", icon: FiFacebook },
 ];
 
 const NEXT_STEPS = [

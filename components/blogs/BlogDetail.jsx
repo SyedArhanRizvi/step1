@@ -326,7 +326,7 @@ export default function BlogDetail({
                 <a href="https://www.instagram.com/marketingpotter/" target="_blank" rel="noreferrer" aria-label="Marketing Potter on Instagram" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
                   <FiInstagram className="w-4 h-4" />
                 </a>
-                <a href="https://www.facebook.com/profile.php?id=61597725637528" target="_blank" rel="noreferrer" aria-label="Marketing Potter on Facebook" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
+                <a href="https://www.facebook.com/marketingpotter.in" target="_blank" rel="noreferrer" aria-label="Marketing Potter on Facebook" className="w-9 h-9 cursor-pointer rounded-xl bg-[#0a211f]/5 flex items-center justify-center text-[#0a211f] hover:bg-[#0a211f] hover:text-white transition-all">
                   <FiFacebook className="w-4 h-4" />
                 </a>
               </div>

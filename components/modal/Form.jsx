@@ -85,7 +85,7 @@ const SOCIALS = [
   },
   {
     label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61597725637528",
+    href: "https://www.facebook.com/marketingpotter.in",
     Icon: FiFacebook,
   },
 ];
