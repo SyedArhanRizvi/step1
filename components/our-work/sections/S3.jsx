@@ -523,32 +523,31 @@ export default function S3() {
             <p className="text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
               We deploy custom Retrieval-Augmented Generation (RAG)
               architectures that index your corporate data, PDFs, and
-              documentation lakes to provide hallucination-free AI answers with
-              strict security standards.
+              documentation to provide sourced AI answers, with validation and human review where needed.
             </p>
 
             <div className="flex flex-col gap-3">
               <div className="flex items-center justify-between rounded-xl border border-[#011120]/10 bg-white/80 p-3.5 shadow-sm">
                 <span className="text-sm font-medium theme-text-dark">
-                  Vector Database Retrieval Latency
+                  Source Documents
                 </span>
                 <span className="font-mono text-sm font-bold theme-text-primary">
-                  &lt; 250ms
+                  Cited
                 </span>
               </div>
               <div className="flex items-center justify-between rounded-xl border border-[#011120]/10 bg-white/80 p-3.5 shadow-sm">
                 <span className="text-sm font-medium theme-text-dark">
-                  Context Bound Accuracy
+                  Human Review
                 </span>
                 <span className="font-mono text-sm font-bold theme-text-primary">
-                  99.8%
+                  When Needed
                 </span>
               </div>
             </div>
 
             <div className="flex flex-wrap items-center gap-4 pt-2 sm:gap-5">
               <Link
-                href="/services/ai/rag-development"
+                href="/ai-solutions/rag-development"
                 className="group theme-gradient-btn inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-sm sm:text-[15px] font-medium transition-all duration-300"
               >
                 <span>Build RAG System</span>
@@ -585,11 +584,10 @@ export default function S3() {
                   &gt; Querying internal vector index...
                 </p>
                 <p className="theme-text-secondary">
-                  &gt; Match found: 98.4% relevance score.
+                  &gt; Match found in your documents.
                 </p>
                 <div className="rounded-xl border border-white/10 bg-white/5 p-3.5 font-sans text-sm text-white/90">
-                  &ldquo;Marketing Potter RAG engine securely synthesized 142
-                  policy documents in 180ms.&rdquo;
+                  &ldquo;Answers are generated from your own documents, with sources shown for checking.&rdquo;
                 </div>
               </div>
 

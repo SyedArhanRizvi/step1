@@ -9,11 +9,11 @@ const DEFAULT_WHY_CHOOSE_US = {
   titlePrefix: "Engineered for clarity,",
   titleItalic: "built for scale",
   subtitle:
-    "We replace rigid SaaS templates with bespoke, high-performance software. From 24/7 technical consulting to rapid modular development, here is how our working methodology powers your growth.",
+    "We replace rigid SaaS templates with bespoke software, planned in clear modules with agreed timelines and deliverables.",
   steps: [
     {
       number: 1,
-      title: "24/7 Strategic Consulting & Discovery",
+      title: "Strategic Consulting & Discovery",
       description:
         "Round-the-clock advisory to align on business requirements, architecture blueprints, data schemas, and pipeline objectives before writing a single line of code.",
       icon: FiClock,
@@ -41,9 +41,9 @@ const DEFAULT_WHY_CHOOSE_US = {
     },
     {
       number: 5,
-      title: "Seamless Deployment & Dedicated SLAs",
+      title: "Seamless Deployment & Support",
       description:
-        "Full server optimization, zero-downtime database migrations, 100% IP code transfer, and continuous 24/7 post-launch SLA monitoring.",
+        "Server setup, careful database migration, source-code handover as agreed, and post-launch monitoring under your support plan.",
       icon: FiZap,
     },
   ],

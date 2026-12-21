@@ -5,7 +5,6 @@ import Link from "next/link";
 import {
   FiChevronDown,
   FiArrowRight,
-  FiStar,
   FiSmartphone,
   FiRepeat,
   FiPhone,
@@ -13,36 +12,6 @@ import {
   FiMessageSquare,
   FiCheckCircle,
 } from "react-icons/fi";
-
-const TESTIMONIALS = [
-  {
-    quote:
-      "They rebuilt our flagship app in React Native, cutting our deployment time in half while maintaining buttery-smooth 60 FPS performance across both iOS and Android.",
-    author: "Elena Rostova",
-    role: "VP of Product",
-    company: "FinScale Technologies",
-    serviceUsed: "React Native Apps",
-    rating: 5,
-  },
-  {
-    quote:
-      "The native iOS app engineered by their team passed Apple App Store review on the first submission. Their Swift micro-animations and architectural cleanliness are unmatched.",
-    author: "Marcus Vance",
-    role: "Co-Founder & CTO",
-    company: "Aura Health",
-    serviceUsed: "iOS Apps",
-    rating: 5,
-  },
-  {
-    quote:
-      "Our Android enterprise application handles over 100k daily active users without a hitch. Their Kotlin and background sync architecture is rock-solid.",
-    author: "Devon Chen",
-    role: "Head of Digital Transformation",
-    company: "OmniLogistics",
-    serviceUsed: "Android Apps",
-    rating: 5,
-  },
-];
 
 const FAQS = [
   {
@@ -55,8 +24,8 @@ const FAQS = [
   {
     question: "How do you ensure app performance and native feel on React Native?",
     answer:
-      "We write native bridge modules when needed, offload complex logic from the JS thread, and utilize modern architecture engines (Fabric & TurboModules). This guarantees 60 FPS UI transitions and instant interaction response times.",
-    linkHref: "/services/mobile/react-native-apps",
+      "We write native bridge modules when needed, offload complex logic from the JS thread, and utilize modern architecture engines (Fabric & TurboModules). This helps keep UI transitions smooth and interactions responsive.",
+    linkHref: "/app-development/cross-platform-apps",
     linkLabel: "Explore React Native Services",
   },
   {
@@ -124,12 +93,12 @@ export default function S11() {
             <div className="mb-4 flex items-center gap-3">
               <span className="h-px w-8 sm:w-10 bg-white/40" />
               <span className="font-mono text-[10px] sm:text-xs uppercase tracking-[0.25em] text-[#8dfdba] font-semibold">
-                11 / Proof & Clarity
+                11 / Clarity
               </span>
             </div>
 
             <h2 className="text-[2.2rem] xs:text-[2.6rem] sm:text-[3.8rem] lg:text-[5rem] leading-[0.98] tracking-[-0.03em] font-light text-white">
-              Client validation &
+              Clear answers &
               <br />
               <em className="font-instrument-serif italic font-normal highlight-text">
                 mobile expertise.
@@ -139,57 +108,12 @@ export default function S11() {
 
           <div className="max-w-md lg:pb-2">
             <p className="text-sm sm:text-base leading-relaxed text-white/70">
-              Hear directly from companies who transformed their mobile presence with us, and get clear answers regarding our mobile architecture standards.
+              Get clear answers about how we plan, build and release mobile apps.
             </p>
           </div>
         </div>
 
-        {/* 1. TESTIMONIALS GRID */}
-        <div className="mb-20 sm:mb-28">
-          <div className="mb-8 flex items-center justify-between border-b border-white/10 pb-4">
-            <h3 className="font-mono text-xs uppercase tracking-widest text-[#8dfdba]">
-              Client Endorsements
-            </h3>
-            <span className="font-mono text-xs text-white/50 hidden sm:inline-block">
-              5.0 ★ ★ ★ ★ ★ Average Rating
-            </span>
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-3">
-            {TESTIMONIALS.map((item, idx) => (
-              <div
-                key={idx}
-                className="group relative flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 backdrop-blur-md transition-all duration-500 hover:border-[#8dfdba]/40 hover:bg-white/[0.05]"
-              >
-                <div>
-                  <div className="mb-4 flex items-center justify-between">
-                    <div className="flex text-[#d8ff85]">
-                      {[...Array(item.rating)].map((_, i) => (
-                        <FiStar key={i} className="h-4 w-4 fill-current" />
-                      ))}
-                    </div>
-                    <span className="rounded-full bg-white/10 px-3 py-0.5 font-mono text-[10px] uppercase text-[#8dfdba]">
-                      {item.serviceUsed}
-                    </span>
-                  </div>
-
-                  <p className="text-xs sm:text-sm leading-relaxed text-white/90 italic mb-6">
-                    “{item.quote}”
-                  </p>
-                </div>
-
-                <div className="border-t border-white/10 pt-4 mt-auto">
-                  <p className="font-semibold text-sm text-white">{item.author}</p>
-                  <p className="font-mono text-xs text-white/60">
-                    {item.role} • <span className="text-[#8dfdba]">{item.company}</span>
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* 2. FAQS SECTION */}
+        {/* FAQS SECTION */}
         <div className="mb-20 sm:mb-28">
           <div className="mb-8 flex items-center justify-between border-b border-white/10 pb-4">
             <h3 className="font-mono text-xs uppercase tracking-widest text-[#8dfdba] flex items-center gap-2">

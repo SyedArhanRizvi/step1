@@ -25,7 +25,7 @@ const DEFAULT_S5_DATA = {
       imageAlt: "Clean native architecture vs monolithic software structure",
       ourWay: "Modular MVVM/MVI with Hilt dependency injection, isolated feature modules, and strict protocol boundaries.",
       othersWay: "Monolithic, tightly coupled spaghetti code that crashes on updates and scales poorly under load.",
-      metric: "99.9% Crash-Free",
+      metric: "Tested Before Release",
       interlink: { label: "Explore Architecture Specs", href: "/mobile-development/android-architecture" },
     },
     {

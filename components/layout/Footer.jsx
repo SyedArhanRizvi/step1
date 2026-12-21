@@ -1,15 +1,10 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState } from "react";
 import Link from "next/link";
 import { GoArrowUpRight } from "react-icons/go";
-import {
-  FaFacebookF,
-  FaLinkedinIn,
-  FaInstagram,
-  FaYoutube,
-  FaTwitter,
-} from "react-icons/fa";
 import Image from "next/image";
 
 const SERVICE_CATEGORIES = [
@@ -117,11 +112,21 @@ export default function Footer({
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
 
-  const handleSubscribe = (e) => {
+  const handleSubscribe = async (e) => {
     e.preventDefault();
     if (!email.trim()) return;
-    setSubscribed(true);
-    setEmail("");
+    try {
+      await submitEnquiry({
+        source: "footer-subscribe",
+        name: "",
+        email: email.trim(),
+        message: "Footer subscribe for updates",
+      });
+      setSubscribed(true);
+      setEmail("");
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
@@ -296,58 +301,34 @@ export default function Footer({
               priority
             />
             <span className="text-[11px] text-white/60">
-              © {new Date().getFullYear()} TMB. All rights reserved.
+              © {new Date().getFullYear()} Marketing Potter. Greater Noida, Delhi NCR, India.
             </span>
           </div>
 
           {/* Legal Links */}
           <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6 text-[11px]">
             <Link
-              href="/contact-us"
+              href="/privacy-policy"
               className="hover:theme-text-secondary transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
-              href="/contact-us"
+              href="/terms-of-use"
               className="hover:theme-text-secondary transition-colors"
             >
               Terms of Use
             </Link>
-            <Link
-              href="/contact-us"
+            <a
+              href="https://wa.me/917668362967"
+              target="_blank"
+              rel="noreferrer"
               className="hover:theme-text-secondary transition-colors"
             >
-              Status Page
-            </Link>
-            <Link
-              href="/contact-us"
-              className="hover:theme-text-secondary transition-colors"
-            >
-              DMCA
-            </Link>
+              WhatsApp Us
+            </a>
           </div>
 
-          {/* Social Icons */}
-          <div className="flex items-center gap-2">
-            {[
-              { Icon: FaLinkedinIn, href: "https://linkedin.com" },
-              { Icon: FaFacebookF, href: "https://facebook.com" },
-              { Icon: FaInstagram, href: "https://instagram.com" },
-              { Icon: FaYoutube, href: "https://youtube.com" },
-              { Icon: FaTwitter, href: "https://twitter.com" },
-            ].map(({ Icon, href }, i) => (
-              <a
-                key={i}
-                href={href}
-                target="_blank"
-                rel="noreferrer"
-                className="flex h-8 w-8 items-center justify-center rounded-full border border-white/20 text-white/80 hover:border-[#fa9756] hover:theme-text-secondary hover:bg-white/10 transition-all"
-              >
-                <Icon className="h-3.5 w-3.5" />
-              </a>
-            ))}
-          </div>
         </div>
       </div>
     </footer>

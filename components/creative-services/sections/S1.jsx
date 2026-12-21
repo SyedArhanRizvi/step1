@@ -124,7 +124,7 @@ export default function S1() {
 
             {/* Subtitle */}
             <p className="theme-text-light text-sm sm:text-base lg:text-base xl:text-lg font-medium leading-relaxed max-w-xl">
-              Get polished, impactful visual assets designed to captivate audiences and elevate your brand identity. Our brand strategists, visual designers, and animators give your enterprise the iconic presence it deserves.
+              Get polished, impactful visual assets designed to captivate audiences and elevate your brand identity. Our network of brand strategists, visual designers and animators helps your business make a strong first impression.
             </p>
 
             {/* Call To Action Buttons */}

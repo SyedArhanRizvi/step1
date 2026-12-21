@@ -11,7 +11,7 @@ export default function S11() {
       titlePrefix: "World-class talent ",
       titleItalic: "setting a higher standard",
       subheading:
-        "Work with elite designers, strategists, motion artists, copywriters, AI-trained creatives and more.",
+        "Work with a founder-led studio and specialist freelancers — designers, strategists, copywriters and creatives — matched to your project.",
       description:
         "Recruited from the world's leading brands and agencies, they bring deep craft, sharp judgment, and AI-first fluency to every project. A dedicated project manager ensures alignment, continuity, and momentum from brief to final delivery.",
       href: "/blog/world-class-talent",

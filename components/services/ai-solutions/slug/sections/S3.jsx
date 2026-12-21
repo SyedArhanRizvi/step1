@@ -49,7 +49,7 @@ export default function S3({
   comparisonRows = [],
   processSteps = DEFAULT_PROCESS_STEPS,
   contactHref = "/contact-us",
-  directEmail = "engineering@themarketingbutchers.com",
+  directEmail = "contact.marketingpotter@gmail.com",
   directPhone = "+1 (800) 555-0199",
 }) {
   const stepsToRender = processSteps && processSteps.length > 0 ? processSteps : DEFAULT_PROCESS_STEPS;
@@ -189,7 +189,7 @@ export default function S3({
           <div className="space-y-4 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>24/7 LIVE ARCHITECT ACCESS</span>
+              <span>DIRECT FOUNDER ACCESS</span>
             </div>
 
             <h3 className="text-3xl sm:text-5xl font-light tracking-tight">
@@ -202,10 +202,10 @@ export default function S3({
 
             <div className="flex items-center gap-6 pt-2 text-xs text-white/60 font-mono">
               <span className="flex items-center gap-1.5">
-                <FiClock className="w-4 h-4 text-emerald-400" /> &lt; 15 Min SLA
+                <FiClock className="w-4 h-4 text-emerald-400" /> Reply within one business day
               </span>
               <span>•</span>
-              <span>NDA First Guarantee</span>
+              <span>NDA available on request</span>
             </div>
           </div>
 

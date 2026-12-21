@@ -26,7 +26,7 @@ const DEFAULT_S3_DATA = {
     bulletPoints: [
       "Zero vendor lock-in with 100% IP & source code ownership",
       "Sub-second query response times under high concurrency",
-      "Automated CI/CD pipelines with rigorous 99.9% uptime SLAs"
+      "Automated deployment pipelines with backups and monitoring"
     ],
     ctaText: "Explore Our Methodology",
     ctaLink: "/methodology",

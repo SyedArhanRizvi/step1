@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState } from "react";
 import { FiSend, FiMessageSquare } from "react-icons/fi";
 
@@ -11,10 +13,15 @@ export default function QuickEnquiryForm() {
   });
   const [formSubmitted, setFormSubmitted] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setFormSubmitted(true);
-    setTimeout(() => setFormSubmitted(false), 4000);
+    try {
+      await submitEnquiry({ source: "quick-enquiry", ...formData });
+      setFormSubmitted(true);
+      setTimeout(() => setFormSubmitted(false), 4000);
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (

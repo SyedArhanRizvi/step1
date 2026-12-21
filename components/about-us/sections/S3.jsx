@@ -5,22 +5,22 @@ import React from "react";
 export default function S3() {
   const metrics = [
     {
-      value: "100%",
-      label: "Performance Focus",
+      value: "1:1",
+      label: "Founder-Led",
       description:
-        "Data-driven creative concepts designed strictly to convert traffic into direct revenue.",
+        "You deal directly with the founder, with specialist freelancers brought in when your project needs them.",
     },
     {
-      value: "500K+",
-      label: "Qualified Leads",
+      value: "Calls",
+      label: "Enquiry Focus",
       description:
-        "Scalable customer acquisition engineered across high-converting Meta and Google ad pipelines.",
+        "SEO, Meta Ads and Google Ads planned around calls, WhatsApp chats and genuine enquiries — not vanity traffic.",
     },
     {
-      value: "4.9/5",
-      label: "Client Satisfaction",
+      value: "Clear",
+      label: "Honest Reporting",
       description:
-        "The average rating awarded by scaling brands across Noida, Delhi NCR, and beyond.",
+        "Plain-language updates on spend, enquiries and next steps, without inflated numbers or jargon.",
     },
   ];
 

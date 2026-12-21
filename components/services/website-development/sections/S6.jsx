@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useState } from "react";
 import {
   FiPhone,
@@ -39,9 +41,15 @@ export default function S6({
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Handle form submission logic here
+    try {
+      await submitEnquiry({ source: "website-development", ...formData });
+      alert("Thank you! Your enquiry has been received. We will get back to you shortly.");
+      setFormData({ name: "", email: "", phone: "", service: "", message: "" });
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
@@ -97,7 +105,7 @@ export default function S6({
                 </a>
 
                 <a
-                  href="https://wa.me/"
+                  href="https://wa.me/917668362967"
                   target="_blank"
                   rel="noreferrer"
                   className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-emerald-600 border theme-border-accent hover:!border-emerald-600 px-4 py-2 rounded-[14px] text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
@@ -155,7 +163,7 @@ export default function S6({
               </h3>
               <p className="theme-text-muted text-xs sm:text-sm font-normal">
                 Fill out the form below and our lead technical architect will get
-                back to you within 24 hours.
+                back to you shortly.
               </p>
             </div>
 

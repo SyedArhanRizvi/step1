@@ -1,6 +1,6 @@
 import { WEBSITE_DEVELOPMENT_FAQS } from "@/data/website-development-faq";
 
-const SITE_URL = process.env.SITE_URL;
+const SITE_URL = process.env.SITE_URL || "https://marketingpotter.com";
 const PAGE_PATH = "/website-devlopment";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 

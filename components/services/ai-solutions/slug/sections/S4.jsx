@@ -36,7 +36,7 @@ export default function S4() {
       subheading:
         "Building deterministic fallback mechanisms and strict citation loops for enterprise LLM agents.",
       description:
-        "How we guarantee SOC2 compliance and zero data leakage using localized vector hosting, automated citation auditing, and prompt boundary enforcement layers before deploying to live production.",
+        "How we approach data security: access controls, careful handling of your documents, validation checks and human review where the workflow needs it.",
       href: "/zero-hallucination-guardrails",
       bgColor: "bg-[#010c17]", // Slightly offset dark shade
       textColor: "text-white",

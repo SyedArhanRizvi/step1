@@ -30,7 +30,7 @@ const DEFAULT_APPROACHES = [
     badge: "Recommended Choice",
     features: [
       "The sweet spot: AI does the heavy lifting, humans refine strategy",
-      "Scale operations across multiple channels with 10x output",
+      "Handle more enquiries without adding manual follow-up work",
       "Human-led oversight ensures 100% brand alignment",
       "Custom RAG & LLM layers tuned to your business data",
       "Maximum ROI for growing enterprises",

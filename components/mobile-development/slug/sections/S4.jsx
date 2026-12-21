@@ -72,7 +72,7 @@ const DEFAULT_S4_DATA = {
         "Rigorous performance tuning using Android Profiler, LeakCanary heap tracking, and R8/ProGuard code obfuscation.",
       commitHash: "git commit -m 'security: R8 ProGuard obfuscation & LeakCanary pass'",
       deliverables: [
-        "LeakCanary Zero Memory Leak Guarantee",
+        "Memory and performance checks during testing",
         "Sub-Second Cold Boot & Warm Boot Tuning",
         "Espresso & UI Automator Integration Tests",
         "Hardware CameraX & Sensor Calibration",

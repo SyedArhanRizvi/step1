@@ -66,7 +66,7 @@ const SOFTWARE_SERVICES = [
     label: "Cloud Architecture",
     title: "Enterprise Cloud Systems",
     description:
-      "High-availability serverless and microservices architecture engineered for 99.99% uptime and enterprise auto-scaling.",
+      "Cloud architecture planned for reliability, backups and scaling as your usage grows.",
     href: "/services/software/cloud-architecture",
     icon: FiCpu,
     badge: "Scalable Infra",

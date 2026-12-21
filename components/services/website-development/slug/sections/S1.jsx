@@ -19,7 +19,7 @@ const DEFAULT_MARQUEE_ITEMS = [
     icon: "check",
   },
   {
-    text: "99.9% Uptime Guarantee",
+    text: "Reliable Hosting & Backups",
     icon: "check",
   },
   {

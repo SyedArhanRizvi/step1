@@ -35,10 +35,10 @@ const DEFAULT_FAQS = [
   },
   {
     id: "faq-5",
-    question: "What post-launch support and SLAs do you offer?",
+    question: "What post-launch support do you offer?",
     answer:
-      "We provide comprehensive post-deployment support, including 24/7 server monitoring, performance optimization, security updates, and dedicated technical SLAs ensuring 99.9% system uptime and rapid incident response.",
-    category: "Support & SLA",
+      "Post-launch support can include monitoring, performance optimisation, security updates and bug fixes. The exact cover, response times and cost are agreed in writing before support begins.",
+    category: "Support",
   },
   {
     id: "faq-6",

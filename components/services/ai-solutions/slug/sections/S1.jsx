@@ -1,5 +1,7 @@
 "use client";
 
+import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
@@ -165,7 +167,7 @@ export default function S1({
     (_, copy) => marqueeItems.map((item) => ({ ...item, copy }))
   );
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (
       !formData.name.trim() ||
@@ -175,7 +177,12 @@ export default function S1({
     ) {
       return;
     }
-    setFormSubmitted(true);
+    try {
+      await submitEnquiry({ source: "ai-solutions", ...formData });
+      setFormSubmitted(true);
+    } catch {
+      alert(ENQUIRY_ERROR_MESSAGE);
+    }
   };
 
   return (
