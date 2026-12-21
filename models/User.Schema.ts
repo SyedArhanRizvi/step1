@@ -26,7 +26,12 @@ const userSchema = new mongoose.Schema(
       type: String,
       trim: true,
     },
+    role: {
 
+      type: String,
+      enum: ["admin", "editor"],
+      default: "editor"
+    },
     userBackground: {
       type: String,
       trim: true,
