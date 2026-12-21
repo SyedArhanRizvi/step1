@@ -1,5 +1,7 @@
 "use client";
 
+import PopupButton from "@/components/modal/PopupButton";
+
 import React from "react";
 import Link from "next/link";
 
@@ -59,12 +61,9 @@ export default function S9() {
         </div>
 
         <div className="mt-10 text-center">
-          <Link
-            href="/contact-us"
-            className="theme-gradient-btn inline-block rounded-full px-7 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95"
-          >
+          <PopupButton className="theme-gradient-btn inline-block rounded-full px-7 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer">
             Talk to us about your enquiries
-          </Link>
+          </PopupButton>
         </div>
       </div>
     </section>

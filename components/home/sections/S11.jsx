@@ -14,7 +14,7 @@ export default function S11() {
         "Work with a founder-led studio and specialist freelancers — designers, strategists, copywriters and creatives — matched to your project.",
       description:
         "Recruited from the world's leading brands and agencies, they bring deep craft, sharp judgment, and AI-first fluency to every project. A dedicated project manager ensures alignment, continuity, and momentum from brief to final delivery.",
-      href: "/blog/world-class-talent",
+      href: "/blogs",
       bgColor: "bg-[#1d1918]",
       textColor: "text-[#f8a58d]",
       descColor: "text-[#d88975]",
@@ -31,7 +31,7 @@ export default function S11() {
         "In-house creative teams are the beating heart of enterprise brands, but with endless demands and limited bandwidth even the best teams need a hand.",
       description:
         "There's a better way to ease your team's stress, and it's not another agency or more freelancers.",
-      href: "/blog/creative-team-burnout",
+      href: "/blogs",
       bgColor: "bg-[#1a3832]",
       textColor: "text-[#8dfdba]",
       descColor: "text-[#62b988]",

@@ -16,7 +16,7 @@ export default function S4() {
         "Why standard vector databases fail at scale and how hybrid dense-sparse retrieval bridges the gap.",
       description:
         "An in-depth technical analysis on optimizing high-throughput RAG pipelines. Learn how our engineers implement Cohere re-ranking models and BM25 hybrid search to bring vector search latencies under 180ms.",
-      href: "/solving-enterprise-vector-drift",
+      href: "/ai-solutions/rag-development",
       bgColor: "theme-bg-dark", // Uses #011120
       textColor: "text-white",
       accentColor: "theme-text-secondary", // Uses #fa9756
@@ -37,7 +37,7 @@ export default function S4() {
         "Building deterministic fallback mechanisms and strict citation loops for enterprise LLM agents.",
       description:
         "How we approach data security: access controls, careful handling of your documents, validation checks and human review where the workflow needs it.",
-      href: "/zero-hallucination-guardrails",
+      href: "/ai-solutions/rag-development",
       bgColor: "bg-[#010c17]", // Slightly offset dark shade
       textColor: "text-white",
       accentColor: "theme-text-secondary", // Uses #fa9756

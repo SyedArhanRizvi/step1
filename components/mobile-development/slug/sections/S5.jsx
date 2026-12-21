@@ -26,7 +26,7 @@ const DEFAULT_S5_DATA = {
       ourWay: "Modular MVVM/MVI with Hilt dependency injection, isolated feature modules, and strict protocol boundaries.",
       othersWay: "Monolithic, tightly coupled spaghetti code that crashes on updates and scales poorly under load.",
       metric: "Tested Before Release",
-      interlink: { label: "Explore Architecture Specs", href: "/mobile-development/android-architecture" },
+      interlink: { label: "Explore Architecture Specs", href: "/app-development/android-apps" },
     },
     {
       id: "performance",
@@ -37,7 +37,7 @@ const DEFAULT_S5_DATA = {
       ourWay: "Native Jetpack Compose accelerated via Skia & Vulkan APIs for constant 60–120 FPS fluid motion.",
       othersWay: "Hybrid WebViews masked as native apps, leading to frame drops, battery drain, and sluggish scrolling.",
       metric: "120 FPS Native",
-      interlink: { label: "View Kotlin UI Capabilities", href: "/mobile-development/kotlin-development" },
+      interlink: { label: "View Kotlin UI Capabilities", href: "/app-development/android-apps" },
     },
     {
       id: "security",
@@ -48,7 +48,7 @@ const DEFAULT_S5_DATA = {
       ourWay: "Hardened R8/ProGuard rules, EncryptedSharedPreferences, biometric keystores, and anti-reverse engineering.",
       othersWay: "Standard compiled binaries easily decompiled with default reverse-engineering utilities.",
       metric: "Banking-Grade Security",
-      interlink: { label: "Hardware & Security Engineering", href: "/mobile-development/iot-hardware-integration" },
+      interlink: { label: "Hardware & Security Engineering", href: "/app-development" },
     },
     {
       id: "lifecycle",
@@ -59,7 +59,7 @@ const DEFAULT_S5_DATA = {
       ourWay: "Continuous testing, automated Play Store staging tracks, LeakCanary profiling, and automated builds.",
       othersWay: "Manual APK compilation, untested production pushes, and delayed bug fixes.",
       metric: "< 8 Min CI Deployment",
-      interlink: { label: "Cross-Platform Workflows", href: "/mobile-development/react-native-apps" },
+      interlink: { label: "Cross-Platform Workflows", href: "/app-development/cross-platform-apps" },
     },
   ],
   comparisonTable: [
@@ -76,7 +76,7 @@ const DEFAULT_S5_DATA = {
   ],
   relatedLinks: [
     { name: "iOS Engineering Difference", href: "/app-development/cross-platform-apps" },
-    { name: "Enterprise Modular SDKs", href: "/mobile-development/enterprise-sdks" },
+    { name: "Enterprise Modular SDKs", href: "/app-development" },
   ],
 };
 

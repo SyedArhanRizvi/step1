@@ -181,7 +181,7 @@ export default function S5() {
       {/* BOTTOM CTA BUTTON */}
       <div className="mx-auto w-full max-w-[1400px] mt-12 text-center">
         <Link
-          href="/services/creatives"
+          href="/creative-services"
           className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full shadow-lg transition-all duration-300 group"
         >
           <span>Explore Our Creative Services</span>

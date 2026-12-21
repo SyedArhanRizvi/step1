@@ -105,7 +105,7 @@ export default function S7() {
         {
           id: "t9",
           title: "Branding & Identity",
-          href: "/creative-services/branding-identity",
+          href: "/creative-services",
           bg: "bg-[#14532d]",
           textColor: "text-[#86efac]",
           avatar: "/home/s8/brand-identity.jpg",
@@ -151,7 +151,7 @@ export default function S7() {
     {
       id: 5,
       title: "React Native Apps",
-      href: "/app-development/react-native-apps",
+      href: "/app-development/cross-platform-apps",
       bg: "bg-[#e2e2d0]",
       textColor: "text-[#111111]",
       img:  "/home/s8/app-deve.jpg",
@@ -231,7 +231,7 @@ export default function S7() {
     {
       id: 16,
       title: "Branding & Identity",
-      href: "/creative-services/branding-identity",
+      href: "/creative-services",
       bg: "bg-[#bae6fd]",
       textColor: "text-[#111111]",
       img:  "/home/s8/brand-identity2.jpg",

@@ -18,26 +18,26 @@ const SOFTWARE_SERVICES = [
   {
     label: "CRM Development",
     subtitle: "Customized customer relationship management tools",
-    href: "/services/software/crm-development",
+    href: "/custom-software/crm-development",
     icon: FiTrello,
   },
   {
     label: "ERP Development",
     subtitle: "Unified enterprise resource planning systems",
-    href: "/services/software/erp-development",
+    href: "/custom-software/erp-development",
     icon: FiDatabase,
     badge: "Enterprise",
   },
   {
     label: "Business Automation",
     subtitle: "Connect systems and eliminate repetitive manual entry",
-    href: "/services/software/business-automation",
+    href: "/custom-software/business-automation",
     icon: FiZap,
   },
   {
     label: "Dashboard Development",
     subtitle: "Real-time interactive data dashboards & analytics",
-    href: "/services/software/dashboard-development",
+    href: "/custom-software/dashboard-development",
     icon: FiActivity,
     badge: "Popular",
   },
@@ -91,7 +91,7 @@ export default function S1() {
             {/* ACTION BUTTONS */}
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
-                href="#initiation"
+                href="/contact-us"
                 className="highlight-button-styling inline-flex items-center gap-3 font-semibold py-3.5 sm:py-4 px-6 sm:px-8 text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-xl"
               >
                 <span>Architect Your Software</span>
@@ -99,7 +99,7 @@ export default function S1() {
               </Link>
 
               <Link
-                href="/services/software"
+                href="/custom-software"
                 className="normal-button inline-flex items-center gap-2 py-3.5 sm:py-4 px-6 sm:px-8 text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
                 <span>Explore Solutions</span>

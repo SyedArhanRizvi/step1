@@ -46,7 +46,7 @@ const websiteDevelopmentServices = [
         "But simply having a website isn't enough. An effective business website requires clear messaging, intuitive navigation, responsive design, and a search-friendly structure. <strong>Marketing Potter</strong> brings together the fundamentals of <strong>website design</strong>, <strong>development</strong>, and <strong>SEO</strong> to create digital experiences centred around your customers and business needs. While building a website can't guarantee top search rankings, a strong technical and content foundation helps search engines understand your pages and supports your wider SEO strategy.",
 
       ctaText: "Get Free Consultation",
-      ctaLink: "/contact",
+      ctaLink: "/contact-us",
 
       imageSrc:
         "/website-development/business-website/Modern Web Design Growth Dashboard.jpg",
@@ -244,7 +244,7 @@ const websiteDevelopmentServices = [
         "Your business website should do more than look professional. It should communicate your value, provide a reliable customer experience, and support the way your business operates. We combine thoughtful <strong>website design</strong>, modern <strong>web development</strong>, and <strong>SEO fundamentals</strong> to create websites that are useful today and adaptable as your needs change.",
 
       ctaText: "Build Your Website",
-      ctaLink: "/contact",
+      ctaLink: "/contact-us",
 
       benefits: [
         {

@@ -1,5 +1,7 @@
 "use client";
 
+import PopupButton from "@/components/modal/PopupButton";
+
 import React from "react";
 import Link from "next/link";
 import {
@@ -67,13 +69,10 @@ export default function S1() {
 
             {/* ACTION BUTTONS: Scale Your Brand -> /contact-us | Our Work -> /our-work */}
             <div className="mb-10 flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact-us"
-                className="group theme-gradient-btn inline-flex items-center gap-2.5 rounded-full px-8 py-4 text-sm sm:text-[15px] font-semibold text-white shadow-lg transition-all duration-300"
-              >
+              <PopupButton className="group theme-gradient-btn inline-flex items-center gap-2.5 rounded-full px-8 py-4 text-sm sm:text-[15px] font-semibold text-white shadow-lg transition-all duration-300 cursor-pointer">
                 <span>Scale Your Brand</span>
                 <FiArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </Link>
+              </PopupButton>
 
               <Link
                 href="/our-work"

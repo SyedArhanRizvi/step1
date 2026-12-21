@@ -35,7 +35,7 @@ const DEFAULT_S4_DATA = {
       ],
       interlink: {
         label: "View Clean Architecture Specs",
-        href: "/mobile-development/android-architecture",
+        href: "/app-development/android-apps",
       },
     },
     {
@@ -57,7 +57,7 @@ const DEFAULT_S4_DATA = {
       ],
       interlink: {
         label: "Explore Kotlin UI Stack",
-        href: "/mobile-development/kotlin-development",
+        href: "/app-development/android-apps",
       },
     },
     {
@@ -79,7 +79,7 @@ const DEFAULT_S4_DATA = {
       ],
       interlink: {
         label: "Hardware & Security Engineering",
-        href: "/mobile-development/iot-hardware-integration",
+        href: "/app-development",
       },
     },
     {
@@ -101,7 +101,7 @@ const DEFAULT_S4_DATA = {
       ],
       interlink: {
         label: "Parallel Cross-Platform Stacks",
-        href: "/mobile-development/react-native-apps",
+        href: "/app-development/cross-platform-apps",
       },
     },
   ],
@@ -113,7 +113,7 @@ const DEFAULT_S4_DATA = {
   ],
   relatedLinks: [
     { name: "iOS Engineering Workflow", href: "/app-development/ios-apps" },
-    { name: "Enterprise SDK Modules", href: "/mobile-development/enterprise-sdks" },
+    { name: "Enterprise SDK Modules", href: "/app-development" },
   ],
 };
 

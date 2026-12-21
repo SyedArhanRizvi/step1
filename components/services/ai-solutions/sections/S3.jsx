@@ -68,11 +68,11 @@ export default function S3() {
               {/* <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm theme-text-muted">
                 <FiBookOpen className="w-4 h-4 theme-text-primary" />
                 <span>Related Insights:</span>
-                <Link href="/blog/why-generic-ai-fails-brands" className="underline hover:theme-text-primary font-medium transition-colors">
+                <Link href="/blogs" className="underline hover:theme-text-primary font-medium transition-colors">
                   Why Generic AI Fails Brands
                 </Link>
                 <span>•</span>
-                <Link href="/blog/fine-tuning-vs-prompt-engineering" className="underline hover:theme-text-primary font-medium transition-colors">
+                <Link href="/blogs" className="underline hover:theme-text-primary font-medium transition-colors">
                   Fine-Tuning vs. Prompting
                 </Link>
               </div> */}

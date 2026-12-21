@@ -72,7 +72,7 @@ export default function S2() {
             {/* ACTION BUTTONS & INTERLINKINGS */}
             <div className="flex flex-wrap items-center gap-5 pt-2 border-t border-[#011120]/10">
               <Link
-                href="/case-studies"
+                href="/customer-stories"
                 className="theme-gradient-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold text-white transition-all duration-300 shadow-sm group"
               >
                 <span>View Case Studies</span>

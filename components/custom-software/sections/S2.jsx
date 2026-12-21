@@ -162,7 +162,7 @@ export default function S2() {
                   </p>
                 </div>
                 <Link
-                  href="/case-studies/logistics-erp"
+                  href="/customer-stories"
                   className="p-2.5 rounded-xl background-color text-white hover:bg-[#d8ff85] hover:text-[#0a211f] transition-colors"
                 >
                   <FiArrowUpRight className="w-4 h-4" />
@@ -221,7 +221,7 @@ export default function S2() {
             {/* CTA Buttons & Case Studies Interlinking */}
             <div className="flex flex-wrap items-center gap-4 pt-4">
               <Link
-                href="/case-studies"
+                href="/customer-stories"
                 className="highlight-button-styling inline-flex items-center gap-2.5 font-semibold py-3.5 px-6 text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-xl"
               >
                 <span>Explore Case Studies</span>
@@ -229,7 +229,7 @@ export default function S2() {
               </Link>
 
               <Link
-                href="/process"
+                href="/about-us"
                 className="normal-button inline-flex items-center gap-2 py-3.5 px-6 text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
                 <span>Our Process</span>

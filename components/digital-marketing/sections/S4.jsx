@@ -230,7 +230,7 @@ export default function S4() {
                     <FiArrowUpRight className="h-4 w-4" />
                   </Link>
                   <Link
-                    href="/our-approach"
+                    href="/about-us"
                     title="View how Marketing Potter approaches SEO"
                     className="px-6 py-3.5 text-sm font-bold transition-all rounded-xl border theme-border-accent theme-text-dark hover:theme-bg-dark hover:theme-text-light"
                   >

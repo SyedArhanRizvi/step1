@@ -1,5 +1,7 @@
 "use client";
 
+import PopupButton from "@/components/modal/PopupButton";
+
 import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
 
 import React, { useState } from "react";
@@ -89,10 +91,10 @@ const SERVICE_CATEGORIES = [
 
 const RESOURCE_LINKS = [
   { id: "blog", label: "Blog", href: "/blogs" },
-  { id: "events", label: "Events & Summits", href: "/contact-us" },
-  { id: "customer-stories", label: "Customer Stories", href: "/contact-us" },
-  { id: "guides", label: "Guides", href: "/contact-us" },
-  { id: "reports", label: "Reports", href: "/contact-us" },
+  { id: "events", label: "Events & Summits", href: "/events-and-summits" },
+  { id: "customer-stories", label: "Customer Stories", href: "/customer-stories" },
+  { id: "guides", label: "Guides", href: "/tech-guides" },
+  { id: "reports", label: "Reports", href: "/blogs" },
 ];
 
 const MAIN_NAV = [
@@ -100,7 +102,7 @@ const MAIN_NAV = [
   { label: "Our Work", href: "/our-work" },
   { label: "About Us", href: "/about-us" },
   { label: "Contact Us", href: "/contact-us" },
-  { label: "Careers", href: "/careers" },
+  { label: "Careers", href: "/career" },
 ];
 
 export default function Footer({
@@ -161,12 +163,9 @@ export default function Footer({
           </h2>
 
           <div className="mt-5">
-            <Link
-              href="/contact-us"
-              className="theme-gradient-btn inline-block rounded-full px-7 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95"
-            >
+            <PopupButton className="theme-gradient-btn inline-block rounded-full px-7 py-3 text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer">
               Get Started
-            </Link>
+            </PopupButton>
           </div>
         </div>
 

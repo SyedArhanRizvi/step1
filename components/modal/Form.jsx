@@ -858,14 +858,14 @@ function PopupForm({ onClose, onSubmit }) {
 /* -------------------------------------------------------------------------- */
 
 function Form({ onSubmit = defaultSubmit }) {
-  const { showFPopup, handleShow } = useContext(PopupFormContext);
+  const { showFPopup, closePopup } = useContext(PopupFormContext);
 
   return (
     <AnimatePresence>
       {showFPopup && (
         <PopupForm
           key="popup-form"
-          onClose={() => handleShow()}
+          onClose={closePopup}
           onSubmit={onSubmit}
         />
       )}

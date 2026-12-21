@@ -19,7 +19,7 @@ const DEFAULT_SERVICE_DATA = {
   ctaPrimaryText: "Get a Free SEO Audit →",
   ctaPrimaryLink: "/contact-us",
   ctaSecondaryText: "See Our SEO Case Studies",
-  ctaSecondaryLink: "/case-studies",
+  ctaSecondaryLink: "/customer-stories",
   stats: [
     { value: "SEO", label: "Technical & On-Page Fixes" },
     { value: "Ads", label: "Google & Meta Campaigns" },

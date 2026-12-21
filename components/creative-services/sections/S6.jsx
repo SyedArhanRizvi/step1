@@ -87,7 +87,7 @@ export default function S6() {
 
             <div className="pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/blog/building-scalable-design-systems"
+                href="/blogs"
                 className="group p-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#FF6B6B]/50 transition-all"
               >
                 <div className="flex items-center gap-2 text-xs text-[#FF6B6B] font-mono mb-1">
@@ -182,7 +182,7 @@ export default function S6() {
 
             <div className="pt-4 border-t border-[#2A1810]/10 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/work/case-study-performance-ads"
+                href="/our-work"
                 className="group p-3 rounded-xl bg-white border border-[#fa9756]/20 hover:border-[#fa9756]/60 transition-all shadow-sm"
               >
                 <div className="flex items-center gap-2 text-xs text-[#D97706] font-mono mb-1">
@@ -195,7 +195,7 @@ export default function S6() {
               </Link>
 
               <Link
-                href="/blog/psychology-of-high-converting-graphics"
+                href="/blogs"
                 className="group p-3 rounded-xl bg-white border border-[#fa9756]/20 hover:border-[#fa9756]/60 transition-all shadow-sm"
               >
                 <div className="flex items-center gap-2 text-xs text-[#D97706] font-mono mb-1">
@@ -267,7 +267,7 @@ export default function S6() {
 
             <div className="pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/work/case-study-fintech-mark"
+                href="/our-work"
                 className="group p-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#C084FC]/50 transition-all"
               >
                 <div className="flex items-center gap-2 text-xs text-[#C084FC] font-mono mb-1">
@@ -280,7 +280,7 @@ export default function S6() {
               </Link>
 
               <Link
-                href="/blog/logo-design-grid-systems"
+                href="/blogs"
                 className="group p-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#C084FC]/50 transition-all"
               >
                 <div className="flex items-center gap-2 text-xs text-[#C084FC] font-mono mb-1">
@@ -375,7 +375,7 @@ export default function S6() {
 
             <div className="pt-4 border-t border-[#1E3A8A]/15 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/work/case-study-print-campaigns"
+                href="/our-work"
                 className="group p-3 rounded-xl bg-white border border-[#1E3A8A]/20 hover:border-[#1E3A8A]/60 transition-all shadow-sm"
               >
                 <div className="flex items-center gap-2 text-xs text-[#1E3A8A] font-mono mb-1">
@@ -388,7 +388,7 @@ export default function S6() {
               </Link>
 
               <Link
-                href="/blog/print-vs-digital-brand-consistency"
+                href="/blogs"
                 className="group p-3 rounded-xl bg-white border border-[#1E3A8A]/20 hover:border-[#1E3A8A]/60 transition-all shadow-sm"
               >
                 <div className="flex items-center gap-2 text-xs text-[#1E3A8A] font-mono mb-1">
@@ -471,7 +471,7 @@ export default function S6() {
 
             <div className="pt-4 border-t border-[#0D5C3A]/15 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/work/case-study-d2c-packaging"
+                href="/our-work"
                 className="group p-3 rounded-xl bg-white border border-[#0D5C3A]/20 hover:border-[#0D5C3A]/60 transition-all shadow-sm"
               >
                 <div className="flex items-center gap-2 text-xs text-[#0D5C3A] font-mono mb-1">
@@ -484,7 +484,7 @@ export default function S6() {
               </Link>
 
               <Link
-                href="/blog/psychology-of-product-unboxing"
+                href="/blogs"
                 className="group p-3 rounded-xl bg-white border border-[#0D5C3A]/20 hover:border-[#0D5C3A]/60 transition-all shadow-sm"
               >
                 <div className="flex items-center gap-2 text-xs text-[#0D5C3A] font-mono mb-1">

@@ -56,7 +56,7 @@ export default function S1() {
             </a>
 
             <a
-              href="#culture"
+              href="/about-us"
               className="w-full sm:w-auto px-8 py-4 text-xs sm:text-sm font-bold tracking-wider uppercase border border-white/20 rounded-full hover:bg-white hover:text-[#0a211f] transition-all duration-300 inline-flex items-center justify-center"
             >
               Our Culture & Values

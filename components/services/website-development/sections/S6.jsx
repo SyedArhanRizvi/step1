@@ -129,15 +129,13 @@ export default function S6({
             {/* Social Connects */}
             <div className="space-y-2">
               <span className="text-xs uppercase tracking-wider theme-text-muted font-semibold block">
-                Social Networks
+                Contact Directly
               </span>
               <div className="flex flex-wrap gap-2">
                 {[
-                  { name: "Instagram", icon: FiInstagram, href: "#" },
-                  { name: "Facebook", icon: FiFacebook, href: "#" },
-                  { name: "Telegram", icon: FiSend, href: "#" },
-                  { name: "LinkedIn", icon: FiLinkedin, href: "#" },
-                  { name: "X (Twitter)", icon: FiTwitter, href: "#" },
+                  { name: "WhatsApp", icon: FiMessageSquare, href: "https://wa.me/917668362967" },
+                  { name: "Call Us", icon: FiPhone, href: "tel:+917668362967" },
+                  { name: "Email Us", icon: FiSend, href: "mailto:contact.marketingpotter@gmail.com" },
                 ].map((social) => {
                   const SocialIcon = social.icon;
                   return (

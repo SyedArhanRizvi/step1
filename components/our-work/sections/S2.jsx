@@ -6,7 +6,7 @@ import { FiArrowUpRight, FiCheckCircle } from "react-icons/fi";
 
 export default function S2() {
   return (
-    <section className="relative w-full overflow-hidden theme-bg-light theme-text-dark font-inter-tight border-t border-[#011120]/10 px-4 py-12 sm:px-8 sm:py-16 md:px-10 lg:px-12 lg:py-24">
+    <section id="services" className="relative w-full overflow-hidden theme-bg-light theme-text-dark font-inter-tight border-t border-[#011120]/10 px-4 py-12 sm:px-8 sm:py-16 md:px-10 lg:px-12 lg:py-24">
       {/* Subtle Theme Radial Glow */}
       <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
@@ -126,7 +126,7 @@ export default function S2() {
             </Link>
 
             <Link
-              href="/about"
+              href="/about-us"
               className="group inline-flex items-center gap-1.5 px-2 py-3 text-sm font-semibold theme-text-dark transition-colors duration-300 hover:text-[var(--color-primary)] sm:text-[15px]"
             >
               <span>More About Marketing Potter</span>

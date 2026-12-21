@@ -6,7 +6,7 @@ import { useContext } from "react";
 import { PopupFormContext } from "@/context/Form.Context";
 
 export default function S1() {
-  const { handleShow } = useContext(PopupFormContext);
+  const { openPopup } = useContext(PopupFormContext);
   return (
     <section className="relative w-full min-h-[90vh] lg:min-h-screen bg-black text-white flex items-center overflow-hidden">
       {/* Background Image Layer with Dark Overlay & Lighting Gradients */}
@@ -53,7 +53,7 @@ export default function S1() {
           {/* Primary Call to Action Button */}
           <div>
             <button
-              onClick={handleShow}
+              onClick={openPopup}
               className="inline-flex items-center justify-center rounded-full theme-gradient-btn px-8 py-3.5 text-sm sm:text-base font-semibold text-[#111111] "
             >
               Book a Website Audit

@@ -160,11 +160,9 @@ export default function S7({
               </span>
               <div className="flex flex-wrap gap-2">
                 {[
-                  { name: "LinkedIn", icon: FiLinkedin, href: "#" },
-                  { name: "Telegram", icon: FiSend, href: "#" },
-                  { name: "Instagram", icon: FiInstagram, href: "#" },
-                  { name: "X (Twitter)", icon: FiTwitter, href: "#" },
-                  { name: "Facebook", icon: FiFacebook, href: "#" },
+                  { name: "WhatsApp", icon: FiMessageSquare, href: "https://wa.me/917668362967" },
+                  { name: "Call Us", icon: FiPhone, href: "tel:+917668362967" },
+                  { name: "Email Us", icon: FiSend, href: "mailto:contact.marketingpotter@gmail.com" },
                 ].map((s) => (
                   <a
                     key={s.name}

@@ -34,7 +34,7 @@ const digitalMarketingServices = [
       ctaPrimaryText: "Get a Free SEO Audit ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Our SEO Case Studies",
-      ctaSecondaryLink: "/case-studies",
+      ctaSecondaryLink: "/customer-stories",
       stats: [
         {
           value: "1st Discovery",
@@ -125,42 +125,42 @@ const digitalMarketingServices = [
       capabilities: [
         {
           label: "Keyword Research & Content Mapping",
-          href: "/seo-services/on-page",
+          href: "/digital-marketing/seo-services",
           badge: "ON-PAGE",
         },
         {
           label: "Title & Meta Tag Optimization",
-          href: "/seo-services/on-page",
+          href: "/digital-marketing/seo-services",
         },
         {
           label: "Internal Linking Strategy",
-          href: "/seo-services/on-page",
+          href: "/digital-marketing/seo-services",
           badge: "POPULAR",
         },
         {
           label: "Schema & Structured Data",
-          href: "/seo-services/technical",
+          href: "/digital-marketing/seo-services",
         },
         {
           label: "Content Gap Analysis",
-          href: "/seo-services/on-page",
+          href: "/digital-marketing/seo-services",
         },
         {
           label: "High-Authority Link Building",
-          href: "/seo-services/off-page",
+          href: "/digital-marketing/seo-services",
           badge: "HIGH IMPACT",
         },
         {
           label: "Digital PR Campaigns",
-          href: "/seo-services/off-page",
+          href: "/digital-marketing/seo-services",
         },
         {
           label: "Brand Mention Signals",
-          href: "/seo-services/off-page",
+          href: "/digital-marketing/seo-services",
         },
         {
           label: "Toxic Link Disavow & Cleanup",
-          href: "/seo-services/off-page",
+          href: "/digital-marketing/seo-services",
         },
       ],
       imageSrc:
@@ -322,7 +322,7 @@ const digitalMarketingServices = [
       ctaPrimaryText: "Get a Free Google Ads Audit",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Paid Search Case Studies",
-      ctaSecondaryLink: "/case-studies",
+      ctaSecondaryLink: "/customer-stories",
       stats: [
         {
           value: "High-Intent Reach",
@@ -479,7 +479,7 @@ const digitalMarketingServices = [
           statNumber: "34%",
           statSuffix: "",
           linkText: "Read our Google Ads Case Studies",
-          linkHref: "/case-studies",
+          linkHref: "/customer-stories",
         },
         {
           description:
@@ -596,7 +596,7 @@ const digitalMarketingServices = [
       ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Social Media Case Studies",
-      ctaSecondaryLink: "/case-studies",
+      ctaSecondaryLink: "/customer-stories",
       stats: [
         {
           value: "Smart Targeting",
@@ -867,7 +867,7 @@ const digitalMarketingServices = [
       ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Social Media Case Studies",
-      ctaSecondaryLink: "/case-studies",
+      ctaSecondaryLink: "/customer-stories",
       stats: [
         {
           value: "Brand Awareness",
@@ -1120,7 +1120,7 @@ const digitalMarketingServices = [
       ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "See Social Media Case Studies",
-      ctaSecondaryLink: "/case-studies",
+      ctaSecondaryLink: "/customer-stories",
       stats: [
         {
           value: "Right Prospects",
@@ -1237,7 +1237,7 @@ const digitalMarketingServices = [
         },
         {
           label: "Google Ads & Paid Search Campaigns",
-          href: "/digital-marketing/google-ads",
+          href: "/digital-marketing/google-ads-services",
           badge: "HIGH-INTENT",
         },
         {
@@ -1247,7 +1247,7 @@ const digitalMarketingServices = [
         },
         {
           label: "Meta Ads & Audience Targeting",
-          href: "/digital-marketing/meta-ads",
+          href: "/digital-marketing/meta-ads-agency",
           badge: "TARGETING",
         },
         {

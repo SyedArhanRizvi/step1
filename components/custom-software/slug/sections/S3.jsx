@@ -97,7 +97,7 @@ export default function S3({ data }) {
                 {content.row1.ctaText}
               </Link>
               <Link
-                href="/about"
+                href="/about-us"
                 className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0a211f] hover:text-[#184d43] transition-colors underline underline-offset-4"
               >
                 <span>Learn more about our experts</span>

@@ -1,5 +1,7 @@
 "use client";
 
+import PopupButton from "@/components/modal/PopupButton";
+
 import React, { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -698,12 +700,9 @@ export default function Navbar() {
 
           {/* Desktop CTA Buttons */}
           <div className="hidden items-center gap-3 lg:flex">
-            <Link
-              href="/contact-us"
-              className="rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-150 hover:opacity-95 hover:shadow-lg hover:scale-105 cursor-pointer"
-            >
+            <PopupButton className="rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-150 hover:opacity-95 hover:shadow-lg hover:scale-105 cursor-pointer">
               Contact Us
-            </Link>
+            </PopupButton>
             <Link
               href="/blogs"
               className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:border-white cursor-pointer"
@@ -800,13 +799,12 @@ export default function Navbar() {
           ))}
 
           <div className="mt-6 flex flex-col gap-3">
-            <Link
-              href="/contact-us"
+            <PopupButton
               onClick={() => setMobileOpen(false)}
               className="w-full rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-3 text-center text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-95 cursor-pointer"
             >
               Contact Us
-            </Link>
+            </PopupButton>
             <Link
               href="/blogs"
               onClick={() => setMobileOpen(false)}
