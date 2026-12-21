@@ -40,7 +40,7 @@ export default function S2() {
             {/* PRIMARY VALUE PROPOSITION */}
             <p className="text-lg sm:text-xl font-medium leading-relaxed theme-text-dark mb-6 max-w-xl">
               Marketing Potter is a full-service Digital Marketing Agency in
-              Noida and across Delhi NCR, based in Surajpur, Greater Noida.
+              Noida and across Delhi NCR, based in Greater Noida, Delhi NCR.
             </p>
 
             {/* DETAILED BODY COPY */}
@@ -108,12 +108,12 @@ export default function S2() {
                     SURROUNDING NCR REGION
                   </p>
                   <p className="text-sm sm:text-base font-bold mt-0.5 text-white">
-                    Surajpur, Greater Noida HQ
+                    Greater Noida, Delhi NCR
                   </p>
                 </div>
                 <div className="flex shrink-0 items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-white">
                   <FiUsers className="w-3.5 h-3.5 theme-text-secondary" />
-                  In-House Team
+                  Founder-led
                 </div>
               </div>
             </div>

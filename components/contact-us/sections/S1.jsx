@@ -109,7 +109,7 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <span className="text-xs font-mono font-bold text-[#d8ff85]">
-                  NCR HQ
+                  DELHI NCR
                 </span>
               </div>
             </div>
@@ -332,13 +332,13 @@ export default function ContactPage() {
               <div className="relative z-10">
                 <div className="flex items-center gap-2 text-[#d8ff85] text-xs font-mono font-bold uppercase tracking-widest mb-4">
                   <FiMapPin className="w-4 h-4" />
-                  <span>Headquarters</span>
+                  <span>Based in</span>
                 </div>
                 <h3 className="text-2xl font-bold mb-2">
-                  Surajpur, Greater Noida
+                  Greater Noida, Delhi NCR
                 </h3>
                 <p className="text-sm opacity-80 leading-relaxed max-w-sm">
-                  Serving high-growth enterprises and ambitious startups across Noida, Greater Noida, Delhi NCR, and globally.
+                  Serving businesses across Noida, Greater Noida, Delhi NCR, and India. Meetings are held online or by appointment.
                 </p>
               </div>
 

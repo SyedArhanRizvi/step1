@@ -296,7 +296,7 @@ export default function Footer({
               priority
             />
             <span className="text-[11px] text-white/60">
-              © {new Date().getFullYear()} TMB. All rights reserved.
+              © {new Date().getFullYear()} Marketing Potter. Greater Noida, Delhi NCR, India.
             </span>
           </div>
 
