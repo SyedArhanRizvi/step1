@@ -86,6 +86,7 @@ const schemaGraph = {
       sameAs: [
         "https://www.linkedin.com/in/the-marketing-potter",
         "https://www.instagram.com/marketingpotter/",
+        "https://www.facebook.com/profile.php?id=61597725637528",
       ],
     },
     {
