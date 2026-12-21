@@ -18,7 +18,7 @@ async function page() {
                 <article key={blog._id} className="overflow-hidden rounded-3xl border border-[#0a211f]/10 bg-white shadow-sm">
                   {blog.highlightImage && (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img loading="lazy" decoding="async" src={blog.highlightImage} alt={blog.shortTitle} className="h-48 w-full object-cover" />
+                    <img loading="lazy" decoding="async" src={blog.highlightImage} alt={`${blog.shortTitle} — digital marketing blog by Marketing Potter`} title={blog.shortTitle} className="h-48 w-full object-cover" />
                   )}
                   <div className="p-5">
                     <p className="text-xs font-mono font-bold uppercase tracking-wider text-[#ad459e]">{blog.category || "Blog"}</p>

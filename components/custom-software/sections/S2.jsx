@@ -88,7 +88,7 @@ export default function S2() {
               <div className="relative rounded-2xl overflow-hidden h-36 sm:h-44 group">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
-                  alt="Custom Dashboard Analytics"
+                  alt="Custom dashboard development in Greater Noida showing business reports and KPIs" title="Dashboard development services in Greater Noida"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
@@ -101,7 +101,7 @@ export default function S2() {
               <div className="relative rounded-2xl overflow-hidden h-40 sm:h-48 group col-span-2 sm:col-span-1">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600"
-                  alt="Custom CRM Automation"
+                  alt="Custom CRM automation software for lead tracking and customer follow-ups in Delhi NCR" title="Custom CRM development in Delhi NCR"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#0a211f] text-[10px] font-mono font-bold px-2.5 py-1 rounded-full">
@@ -136,7 +136,7 @@ export default function S2() {
             <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[440px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white group">
               <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
-                alt="Engineering Process Video Preview"
+                alt="Custom software development process at Marketing Potter — planning, building and testing" title="How Marketing Potter builds custom software"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-[#0a211f]/30 group-hover:bg-[#0a211f]/20 transition-colors duration-300" />

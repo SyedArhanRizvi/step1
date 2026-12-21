@@ -6,9 +6,9 @@ export default function S3() {
   const metrics = [
     {
       value: "1:1",
-      label: "Founder-Led",
+      label: "Personal Attention",
       description:
-        "You deal directly with the founder, with specialist freelancers brought in when your project needs them.",
+        "You work directly with the person leading your project, with specialists brought in when your project needs them.",
     },
     {
       value: "Calls",

@@ -29,13 +29,13 @@ export const metadata = {
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter logo — digital marketing agency in Greater Noida" }],
+    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter work — SEO, websites and apps from Greater Noida, Delhi NCR" }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [LOGO_URL],
+    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
 };
 
@@ -112,7 +112,7 @@ const schemaGraph = {
 export default function OurWorkLayout({ children }) {
   return (
     <>
-      <script type="application/ld+json" style={{ display: "none" }} dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c") }} />
+      <div hidden aria-hidden="true" style={{ display: "none" }}><script type="application/ld+json" style={{ display: "none" }} dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c") }} /></div>
       {children}
     </>
   );

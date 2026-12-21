@@ -23,7 +23,7 @@ export const metadata = {
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/contact-us/contact-hero.svg", width: 1200, height: 900, alt: "Marketing Potter digital marketing agency in Greater Noida" }],
+    images: [{ url: "/contact-us/contact-hero.svg", width: 1200, height: 900, alt: "Contact Marketing Potter in Greater Noida for SEO, ads and website enquiries" }],
   },
 };
 

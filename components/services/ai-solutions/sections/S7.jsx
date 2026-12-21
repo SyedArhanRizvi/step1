@@ -22,7 +22,7 @@ export default function S7({
           {/* Background Image */}
           <img loading="lazy" decoding="async"
             src={bgImageSrc}
-            alt="AI Transformation Call to Action"
+            alt="Start your AI automation project with Marketing Potter in Greater Noida, Delhi NCR" title="AI solutions enquiry — Marketing Potter"
             className="absolute inset-0 w-full h-full object-cover object-center filter brightness-[0.9] contrast-[1.05]"
           />
 

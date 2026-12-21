@@ -8,10 +8,10 @@ export default function S11() {
     {
       id: "blog-1",
       category: "WORK WITH THE BEST",
-      titlePrefix: "Founder-led digital marketing, ",
+      titlePrefix: "Digital marketing with personal attention, ",
       titleItalic: "with specialists when you need them",
       subheading:
-        "Work with a founder-led studio and specialist freelancers — designers, strategists, copywriters and creatives — matched to your project.",
+        "Work with a focused studio and specialists — designers, strategists, copywriters and creatives — matched to your project.",
       description:
         "You always know who is working on your account. Marketing Potter is led by a software engineer in Greater Noida, with SEO experts, paid-media specialists, designers and copywriters brought in as freelancers when a project needs them.",
       href: "/blogs",
@@ -96,7 +96,7 @@ export default function S11() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={blog.img}
-              alt={blog.titlePrefix}
+              alt={`${blog.titlePrefix} — Marketing Potter digital marketing blog`} title={blog.titlePrefix}
               className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105"
             />
           </div>

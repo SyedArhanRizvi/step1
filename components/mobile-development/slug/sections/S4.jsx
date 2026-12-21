@@ -23,7 +23,7 @@ const DEFAULT_S4_DATA = {
       sprintTag: "Sprint 01",
       status: "Verified Schema",
       imageTag: "image_agent_tag_13223616342336442530",
-      imageAlt: "Android application architecture blueprint diagram",
+      imageAlt: "Android app development architecture and planning in Greater Noida",
       summary:
         "Drafting clean MVVM/MVI application contracts, database schemas, and Binder IPC proxy interfaces before writing single line of UI.",
       commitHash: "git commit -m 'arch: init Hilt modules & Room migration schemas'",
@@ -45,7 +45,7 @@ const DEFAULT_S4_DATA = {
       sprintTag: "Sprint 02 - 04",
       status: "60 FPS Targeted",
       imageTag: "image_agent_tag_13223616342336443044",
-      imageAlt: "Mobile app UI wireframing and prototyping",
+      imageAlt: "Mobile app UI UX design, wireframing and prototyping in Delhi NCR",
       summary:
         "Building atomic Jetpack Compose views, setting up non-blocking Kotlin Coroutines, and binding reactive StateFlow streams.",
       commitHash: "git commit -m 'feat: compose UI components with async StateFlow'",
@@ -67,7 +67,7 @@ const DEFAULT_S4_DATA = {
       sprintTag: "Sprint 05",
       status: "Zero Leaks",
       imageTag: "image_agent_tag_13223616342336442787",
-      imageAlt: "Android code development and optimization",
+      imageAlt: "Android app development and performance optimisation by Marketing Potter",
       summary:
         "Rigorous performance tuning using Android Profiler, LeakCanary heap tracking, and R8/ProGuard code obfuscation.",
       commitHash: "git commit -m 'security: R8 ProGuard obfuscation & LeakCanary pass'",
@@ -89,7 +89,7 @@ const DEFAULT_S4_DATA = {
       sprintTag: "Sprint 06",
       status: "Production Ready",
       imageTag: "image_agent_tag_13223616342336443301",
-      imageAlt: "Google Play Store deployment on smartphone",
+      imageAlt: "Android app launch and Google Play Store deployment support",
       summary:
         "Automated build pipelines pushing verified AAB binaries directly to Google Play Console staging tracks with Crashlytics monitoring.",
       commitHash: "git commit -m 'ci: Fastlane Play Console release track V15'",
@@ -290,7 +290,7 @@ export default function S4({ serviceData }) {
                   <div className="relative overflow-hidden rounded-[20px] bg-[#0a211f]/[0.03] shadow-md group">
                     <img loading="lazy" decoding="async"
                       src={phases[activeTab].imageTag}
-                      alt={phases[activeTab].imageAlt}
+                      alt={`${phases[activeTab].imageAlt} — mobile app development in Greater Noida`} title={phases[activeTab].imageAlt}
                       className="h-64 sm:h-80 w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute bottom-4 left-4 right-4">
@@ -318,7 +318,7 @@ export default function S4({ serviceData }) {
                   <div className="relative h-40 w-full overflow-hidden bg-[#0a211f]/[0.03]">
                     <img loading="lazy" decoding="async"
                       src={phase.imageTag}
-                      alt={phase.imageAlt}
+                      alt={`${phase.imageAlt} — app development process by Marketing Potter`} title={phase.imageAlt}
                       className="h-full w-full object-cover"
                     />
                     <div className="absolute top-3 right-3 rounded-full bg-white/90 backdrop-blur px-3 py-1 text-[10px] font-semibold normal-text shadow-sm">

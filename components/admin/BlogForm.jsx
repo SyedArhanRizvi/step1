@@ -72,7 +72,7 @@ export default function BlogForm({ initial, user }) {
         <label className={label}>Highlight image (uploads to Cloudinary)</label>
         {form.highlightImage && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={form.highlightImage} alt="Blog highlight" className="max-h-56 w-full rounded-xl object-cover" />
+          <img src={form.highlightImage} alt="Selected blog highlight image preview" className="max-h-56 w-full rounded-xl object-cover" />
         )}
         <input type="file" accept="image/*" onChange={uploadImage} className="block w-full text-sm" />
         {uploading && <p className="text-sm">Uploading to Cloudinary...</p>}

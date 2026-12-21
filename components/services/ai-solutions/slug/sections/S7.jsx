@@ -104,7 +104,7 @@ export default function S7({
               <div className="relative w-full h-64 sm:h-80 overflow-hidden rounded-2xl border border-[#091e1c]/15 group">
                 <img loading="lazy" decoding="async"
                   src={formImage}
-                  alt="Architects collaborating"
+                  alt="Discuss your AI automation project with Marketing Potter in Greater Noida" title="AI project enquiry — Marketing Potter"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#091e1c]/60 via-transparent to-transparent" />

@@ -79,7 +79,7 @@ export default function S1({
               <Link href={blog.slug} className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-[#0a211f]/5">
                 <img loading="lazy" decoding="async"
                   src={blog.image}
-                  alt={blog.titlePrefix || "Blog cover"}
+                  alt={`${blog.titlePrefix || "Digital marketing insights"} — Marketing Potter blog`} title={blog.titlePrefix || "Marketing Potter blog"}
                   className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                 />
                 
@@ -139,7 +139,7 @@ export default function S1({
                   <div className="flex items-center gap-3 pt-3">
                     <img loading="lazy" decoding="async"
                       src={blog.author.avatar}
-                      alt={blog.author.name}
+                      alt={`${blog.author.name}, Marketing Potter blog author`} title={blog.author.name}
                       className="w-9 h-9 rounded-full object-cover border border-[#0a211f]/10"
                     />
                     <div className="flex flex-col">

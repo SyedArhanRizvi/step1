@@ -171,7 +171,7 @@ export default function ContactPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/contact-us/contact-hero.svg"
-                alt="Marketing Potter shaping digital growth for a local business — pottery craft with call, WhatsApp, search and enquiry growth icons"
+                alt="Contact Marketing Potter in Greater Noida for SEO, Google Ads and website enquiries on call or WhatsApp" title="Contact Marketing Potter — digital tech agency in Greater Noida"
                 width={1200}
                 height={900}
                 loading="eager"
@@ -345,8 +345,8 @@ export default function ContactPage() {
               <p className="mt-2 text-sm leading-relaxed text-white/80 sm:text-base">
                 Serving businesses across Noida, Greater Noida, Ghaziabad,
                 Delhi NCR and India. Meetings are held online or by
-                appointment — we are a founder-led studio, so you always speak
-                directly with the person responsible for your marketing.
+                appointment — and you always speak directly with the person
+                responsible for your marketing.
               </p>
               <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-5 text-xs font-mono uppercase tracking-widest text-white/60">
                 <span>Mon–Sat · 10:00–19:00 IST</span>

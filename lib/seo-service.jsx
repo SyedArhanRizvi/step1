@@ -34,7 +34,7 @@ export function serviceMetadata({ title, description, keywords, path, ogTitle, o
       card: "summary_large_image",
       title: ogTitle || title,
       description: ogDescription || description,
-      images: [LOGO_URL],
+      images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
     },
   };
 }
@@ -124,13 +124,18 @@ export function serviceSchemaGraph({ title, description, path, serviceName, serv
 }
 
 export function JsonLd({ graph }) {
+  // JSON-LD lives in page source only. The hidden wrapper + CSS guard in
+  // globals.css guarantee the raw JSON can never render in the UI, even if
+  // a browser/CSS reset exposes <script> elements.
   return (
-    <script
-      type="application/ld+json"
-      style={{ display: "none" }}
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(graph).replace(/</g, "\\u003c"),
-      }}
-    />
+    <div hidden aria-hidden="true" style={{ display: "none" }}>
+      <script
+        type="application/ld+json"
+        style={{ display: "none" }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(graph).replace(/</g, "\\u003c"),
+        }}
+      />
+    </div>
   );
 }

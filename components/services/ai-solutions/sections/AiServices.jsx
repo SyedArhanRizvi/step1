@@ -162,7 +162,7 @@ export default function AiServicesSlider() {
               {/* Full Card Background Image (Blurred by default on mobile/tablet) */}
               <img loading="lazy" decoding="async"
                 src={item.image}
-                alt={item.title}
+                alt={`${item.title} services in Greater Noida — AI solutions by Marketing Potter`} title={item.title}
                 className="absolute inset-0 h-full w-full object-cover object-top blur-[2px] scale-105 transition-transform duration-500 ease-out group-hover:scale-110"
               />
               {/* Translucent Glass Tint */}
@@ -227,7 +227,7 @@ export default function AiServicesSlider() {
               <div className="absolute inset-0 w-full h-full overflow-hidden">
                 <img loading="lazy" decoding="async"
                   src={item.image}
-                  alt={item.title}
+                  alt={`${item.title} services in Greater Noida — AI solutions by Marketing Potter`} title={item.title}
                   className="w-full h-full object-cover object-top blur-none transition-all duration-500 ease-out lg:group-hover:scale-105 lg:group-hover:blur-md"
                 />
                 {/* Translucent Glass Overlay */}

@@ -12,7 +12,7 @@ export default function SeoContent() {
         </h2>
         <p className="mp-body mt-4 text-[#0a211f]/75">
           Good creative is what makes people stop, understand your offer and
-          contact you. Marketing Potter is a founder-led digital tech agency in
+          contact you. Marketing Potter is a focused digital tech agency in
           Greater Noida, Delhi NCR, and our creative design services exist to
           support marketing — not to sit in a folder. We design the ad
           creatives, social media posts, reels and brand assets your campaigns

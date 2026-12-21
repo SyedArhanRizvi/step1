@@ -1,13 +1,13 @@
 import Link from "next/link";
 
 // Keyword intro + internal links for the website development hub and inner
-// service pages. Founder-led, Greater Noida / Delhi NCR, serving India;
+// service pages. Focused agency, Greater Noida / Delhi NCR, serving India;
 // websites are built to support calls, WhatsApp chats and enquiries.
 const CONTENT = {
   hub: {
     heading: "Website development services in Greater Noida, Delhi NCR",
     intro: [
-      "Marketing Potter is a founder-led digital tech agency in Greater Noida, Delhi NCR, serving businesses across India online and by appointment. As a website development company in Greater Noida, we build mobile-first, SEO-friendly websites that support your marketing: clear service pages, click-to-call and WhatsApp buttons, and enquiry forms that make it easy for visitors to contact you.",
+      "Marketing Potter is a focused digital tech agency in Greater Noida, Delhi NCR, serving businesses across India online and by appointment. As a website development company in Greater Noida, we build mobile-first, SEO-friendly websites that support your marketing: clear service pages, click-to-call and WhatsApp buttons, and enquiry forms that make it easy for visitors to contact you.",
       "Whether you need a business website, an online store, a campaign landing page or custom software, the scope, timeline and quote are agreed around your requirements before development begins — no guaranteed rankings or enquiry numbers, just a sound technical and content foundation.",
     ],
     points: [

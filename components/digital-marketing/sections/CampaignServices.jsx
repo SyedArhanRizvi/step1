@@ -160,7 +160,7 @@ export default function CampaignServices() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=85&w=1200"
-                  alt="Digital advertising campaign performance and analytics"
+                  alt="Google Ads and Meta Ads campaign analytics for lead generation in Greater Noida, Delhi NCR" title="Paid ads campaign management in Greater Noida"
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover"
                 />

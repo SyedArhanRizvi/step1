@@ -11,7 +11,7 @@ export default function WorkSeoContent() {
           Digital marketing portfolio: SEO, ads and websites for Delhi NCR businesses
         </h2>
         <p className="mp-body mt-4 max-w-3xl text-[#0a211f]/75">
-          Marketing Potter is a founder-led digital marketing agency in Greater
+          Marketing Potter is a focused digital marketing agency in Greater
           Noida. The projects above show how we combine{" "}
           <Link href="/digital-marketing/seo-services" className="font-semibold underline">local SEO services</Link>,{" "}
           <Link href="/digital-marketing/google-ads-services" className="font-semibold underline">Google Ads</Link>,{" "}
