@@ -125,7 +125,7 @@ export function CtaPanel({ heading, children }) {
       />
       <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
-          <p className="text-2xl font-semibold tracking-tight sm:text-3xl">
+          <p className="mp-h3 tracking-tight">
             {heading}
           </p>
           <p className="mp-body mt-3 text-white/75">{children}</p>

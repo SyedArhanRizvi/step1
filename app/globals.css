@@ -216,9 +216,14 @@ li {
   overflow-wrap: break-word;
 }
 
-/* Typography consistency (Syed spec, 2026-12-22):
-   xl (>=1280px): hero H1 52px, section H2 48px, supporting para 18px.
-   Below xl, standard responsive steps down. */
+/* Typography consistency (Syed spec, 2026-12-22, strict audit):
+   xl (>=1280px): hero H1 52px, section H2 48px, H3 24px, H4 20px,
+   H5 18px, H6 16px, supporting para 18px. Below xl, standard steps.
+   Root cause of past inconsistency: only H1/H2 were enforced, so
+   H3-H6 kept component Tailwind sizes (e.g. Our Work project titles
+   at xl:text-[60px]) and heading-styled <p>/<span> escaped entirely.
+   Every heading level + big-paragraph utility is now locked with
+   !important so no component class can break the scale. */
 .mp-h1,
 h1:not(.mp-h2):not(.mp-h3) {
   font-size: 28px !important;
@@ -238,21 +243,60 @@ h2:not(.mp-h3) {
   line-height: 1.25;
 }
 
-.mp-h3 {
-  font-size: clamp(1.25rem, 4vw, 1.75rem);
+.mp-h3,
+h3 {
+  font-size: 20px !important;
   line-height: 1.25;
+}
+
+h4 {
+  font-size: 18px !important;
+  line-height: 1.3;
+}
+
+h5 {
+  font-size: 16px !important;
+  line-height: 1.35;
+}
+
+h6 {
+  font-size: 15px !important;
+  line-height: 1.4;
+}
+
+.prose h3 { font-size: 20px !important; }
+.prose h4 { font-size: 18px !important; }
+
+/* Nested spans/emphasis inside headings inherit the heading size —
+   no oversized serif/gradient fragments breaking the scale. */
+h1 span, h1 em, h1 strong,
+h2 span, h2 em, h2 strong,
+h3 span, h3 em, h3 strong,
+h4 span, h4 em, h4 strong {
+  font-size: inherit !important;
 }
 
 .mp-body,
 .mp-para,
 p.text-base,
 p.text-lg,
+p.text-xl,
+p.text-2xl,
+p.text-3xl,
 p.sm\:text-base,
 p.sm\:text-lg,
 p.sm\:text-xl,
+p.sm\:text-2xl,
+p.sm\:text-3xl,
+p.md\:text-xl,
+p.md\:text-2xl,
 p.lg\:text-base,
 p.lg\:text-lg,
-p.lg\:text-xl {
+p.lg\:text-xl,
+p.lg\:text-2xl,
+p.lg\:text-3xl,
+p.xl\:text-xl,
+p.xl\:text-2xl {
   font-size: 16px !important;
   line-height: 1.6;
 }
@@ -262,6 +306,10 @@ p.lg\:text-xl {
   h1:not(.mp-h2):not(.mp-h3) { font-size: 32px !important; }
   .mp-h2,
   h2:not(.mp-h3) { font-size: 30px !important; }
+  .mp-h3, h3 { font-size: 21px !important; }
+  h4 { font-size: 19px !important; }
+  h5 { font-size: 17px !important; }
+  h6 { font-size: 15px !important; }
 }
 
 @media (min-width: 768px) {
@@ -269,6 +317,10 @@ p.lg\:text-xl {
   h1:not(.mp-h2):not(.mp-h3) { font-size: 38px !important; }
   .mp-h2,
   h2:not(.mp-h3) { font-size: 34px !important; }
+  .mp-h3, h3 { font-size: 22px !important; }
+  h4 { font-size: 20px !important; }
+  h5 { font-size: 17px !important; }
+  h6 { font-size: 16px !important; }
 }
 
 @media (min-width: 1024px) {
@@ -276,16 +328,31 @@ p.lg\:text-xl {
   h1:not(.mp-h2):not(.mp-h3) { font-size: 44px !important; }
   .mp-h2,
   h2:not(.mp-h3) { font-size: 40px !important; }
+  .mp-h3, h3 { font-size: 23px !important; }
+  h4 { font-size: 20px !important; }
+  h5 { font-size: 18px !important; }
+  h6 { font-size: 16px !important; }
   .mp-body,
   .mp-para,
   p.text-base,
   p.text-lg,
+  p.text-xl,
+  p.text-2xl,
+  p.text-3xl,
   p.sm\:text-base,
   p.sm\:text-lg,
   p.sm\:text-xl,
+  p.sm\:text-2xl,
+  p.sm\:text-3xl,
+  p.md\:text-xl,
+  p.md\:text-2xl,
   p.lg\:text-base,
   p.lg\:text-lg,
-  p.lg\:text-xl { font-size: 17px !important; }
+  p.lg\:text-xl,
+  p.lg\:text-2xl,
+  p.lg\:text-3xl,
+  p.xl\:text-xl,
+  p.xl\:text-2xl { font-size: 17px !important; }
 }
 
 @media (min-width: 1280px) {
@@ -293,16 +360,31 @@ p.lg\:text-xl {
   h1:not(.mp-h2):not(.mp-h3) { font-size: 52px !important; }
   .mp-h2,
   h2:not(.mp-h3) { font-size: 48px !important; }
+  .mp-h3, h3 { font-size: 24px !important; }
+  h4 { font-size: 20px !important; }
+  h5 { font-size: 18px !important; }
+  h6 { font-size: 16px !important; }
   .mp-body,
   .mp-para,
   p.text-base,
   p.text-lg,
+  p.text-xl,
+  p.text-2xl,
+  p.text-3xl,
   p.sm\:text-base,
   p.sm\:text-lg,
   p.sm\:text-xl,
+  p.sm\:text-2xl,
+  p.sm\:text-3xl,
+  p.md\:text-xl,
+  p.md\:text-2xl,
   p.lg\:text-base,
   p.lg\:text-lg,
-  p.lg\:text-xl { font-size: 18px !important; }
+  p.lg\:text-xl,
+  p.lg\:text-2xl,
+  p.lg\:text-3xl,
+  p.xl\:text-xl,
+  p.xl\:text-2xl { font-size: 18px !important; }
 }
 
 /* Comfortable tap targets and no iOS zoom on form focus */
