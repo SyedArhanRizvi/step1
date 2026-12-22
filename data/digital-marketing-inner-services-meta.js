@@ -1,4 +1,5 @@
-// src/data/digital-marketing-inner-services-meta.js
+// Single source of truth for /digital-marketing/[slug] pages: metadata,
+// visible SEO content and FAQs (rendered by DMSlugPage, used for FAQPage schema).
 
 export const SITE_URL = "https://marketingpotter.com";
 
@@ -9,55 +10,52 @@ export const digitalMarketingInnerMeta = [
     path: "/digital-marketing/seo-services",
 
     // SEO metadata
-    metaTitle: "SEO Services in Delhi NCR | Marketing Potter",
+    metaTitle: "SEO Services in Greater Noida & Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Improve your Google and AI search visibility with SEO services in Delhi NCR. Get technical, on-page, off-page, local SEO, AEO, and GEO solutions.",
+      "SEO services in Greater Noida & Delhi NCR: technical, on-page, local SEO and audits that turn Google searches into calls, WhatsApp chats and enquiries.",
 
     metaKeywords: [
-      "SEO services in Delhi NCR",
+      "SEO services in Greater Noida",
+      "SEO agency in Greater Noida",
+      "SEO services in Noida",
       "SEO company in Delhi NCR",
-      "SEO agency in Delhi NCR",
-      "SEO services",
-      "SEO company",
-      "SEO agency",
-      "search engine optimization services",
-      "professional SEO services",
+      "local SEO services in Greater Noida",
+      "technical SEO services",
       "on-page SEO services",
       "off-page SEO services",
-      "technical SEO services",
-      "local SEO services",
       "SEO audit services",
-      "SEO audit company",
-      "SEO consultant in Delhi NCR",
-      "SEO experts in Delhi NCR",
-      "keyword research services",
-      "SEO content optimization",
-      "website SEO optimization",
-      "website ranking optimization",
-      "link building services",
-      "white hat link building",
-      "Google search optimization",
-      "organic traffic growth",
-      "local SEO company in India",
-      "Answer Engine Optimization",
-      "AEO services",
-      "Generative Engine Optimization",
-      "GEO services",
-      "AI search optimization",
-      "SEO for business websites",
-      "SEO for startups",
+      "Google Business Profile optimisation",
+      "SEO services cost in India",
+      "SEO for small businesses",
+      "AEO and GEO services",
       "SEO services in India",
     ],
 
-    // Social sharing image
-    // Image must exist inside the public directory.
-    ogImage: "/digital-marketing/seo-services/seo-services-og.jpg",
 
-    ogImageAlt:
-      "Marketing Potter SEO services in Delhi NCR, including technical SEO, on-page SEO, off-page SEO, local SEO, AEO, and GEO for improved search visibility.",
+    primaryKeyword: "SEO services in Greater Noida",
+    serviceName: "SEO Services in Greater Noida, Delhi NCR",
+    serviceType: "Search Engine Optimization",
+    breadcrumbName: "SEO Services",
 
-    // FAQ content: keep synchronized with the visible FAQ section.
+    // Visible SEO content section rendered by DMSlugPage above the FAQs.
+    seoContent: {
+      heading: "SEO services in Greater Noida that turn searches into enquiries",
+      intro: "When a customer in Greater Noida, Noida or Ghaziabad searches for your service plus their area, the businesses on the first page and in the Google Maps results get the calls. Our SEO services in Greater Noida are built around that moment: the right service pages, a technically sound website, and local signals that help Google understand where you work and who you serve.",
+      points: [
+        { heading: "Local SEO for Greater Noida & Delhi NCR", text: "Google Business Profile optimisation, consistent business information, location-focused service pages and review guidance, so nearby searches can find and contact you." },
+        { heading: "Technical & on-page SEO", text: "Crawlability, indexing, site speed, headings, internal links and schema fixed first, then keyword-mapped content that answers what buyers actually ask." },
+        { heading: "Measured in enquiries, not just rankings", text: "We report search visibility and organic clicks alongside calls, WhatsApp chats and enquiry forms, so you can see whether SEO is producing business." },
+      ],
+      links: [
+        { href: "/digital-marketing/google-ads-services", label: "Google Ads agency in Noida" },
+        { href: "/digital-marketing/lead-generation", label: "lead generation services" },
+        { href: "/pricing", label: "SEO pricing" },
+        { href: "/contact-us", label: "request an SEO audit" },
+      ],
+    },
+
+    // FAQ content: rendered visibly by DMSlugPage and used for FAQPage schema.
     faqs: [
       {
         id: 1,
@@ -147,53 +145,52 @@ export const digitalMarketingInnerMeta = [
     path: "/digital-marketing/google-ads-services",
 
     // SEO metadata
-    metaTitle: "Google Ads Agency in Delhi NCR | Marketing Potter",
+    metaTitle: "Google Ads Agency in Greater Noida | Marketing Potter",
 
     metaDescription:
-      "Generate qualified leads with Google Ads management in Delhi NCR. Marketing Potter manages Search, Display, Shopping, YouTube, and Performance Max campaigns.",
+      "Google Ads agency in Greater Noida & Noida managing Search, Shopping and Performance Max for tracked calls and enquiries. You own your ad account.",
 
     metaKeywords: [
-      "Google Ads agency in Delhi NCR",
-      "Google Ads company in Delhi NCR",
+      "Google Ads agency in Greater Noida",
+      "Google Ads agency in Noida",
       "Google Ads management services",
-      "Google Ads agency",
-      "Google Ads management",
-      "Google Ads services",
-      "PPC management services",
-      "PPC advertising agency",
-      "Google PPC management",
+      "PPC agency in Delhi NCR",
       "Google Search Ads management",
-      "Google Display Ads management",
+      "Performance Max campaign management",
       "Google Shopping Ads management",
       "YouTube Ads management",
-      "Performance Max campaign management",
-      "Google Demand Gen campaigns",
-      "Google App Campaign management",
-      "Google Ads campaign optimisation",
-      "Google Ads keyword research",
-      "Google Ads competitor analysis",
-      "Google Ads conversion tracking",
-      "Google Ads remarketing services",
-      "Google Ads lead generation",
-      "Google Ads for e-commerce",
-      "Google Ads for real estate",
+      "Google Ads for lead generation",
+      "Google Ads cost in India",
+      "PPC management cost",
+      "conversion tracking setup",
+      "remarketing services",
       "Google Ads for local businesses",
-      "Google Ads for B2B companies",
-      "Google Ads management in India",
-      "PPC advertising services in Delhi NCR",
-      "paid search advertising",
-      "Google Ads campaign optimisation services",
     ],
 
-    // Social sharing image
-    // Ensure this image exists inside the public directory.
-    ogImage:
-      "/digital-marketing/google-ads-services/google-ads-services-og.jpg",
 
-    ogImageAlt:
-      "Marketing Potter Google Ads management services featuring Search Ads, Display Ads, Shopping Ads, YouTube campaigns, Performance Max, and conversion tracking.",
+    primaryKeyword: "Google Ads agency in Greater Noida",
+    serviceName: "Google Ads Management in Greater Noida & Noida",
+    serviceType: "Google Ads Management",
+    breadcrumbName: "Google Ads Services",
 
-    // FAQ content: keep synchronized with the visible FAQ section.
+    // Visible SEO content section rendered by DMSlugPage above the FAQs.
+    seoContent: {
+      heading: "A Google Ads agency in Noida & Greater Noida focused on cost per enquiry",
+      intro: "Google Ads works when intent is high: someone searching for your service in Greater Noida or Noida is ready to call. As a Google Ads agency serving Noida, Greater Noida and Delhi NCR, we structure campaigns around those searches, track calls and WhatsApp clicks properly, and cut the queries that spend budget without producing enquiries.",
+      points: [
+        { heading: "Search, Shopping, YouTube & Performance Max", text: "Campaign type chosen by how your customers buy, not by what is fashionable. Local services usually start with Search; stores add Shopping and remarketing." },
+        { heading: "Tracking before scaling", text: "Call tracking, enquiry forms and WhatsApp clicks measured through Google Ads conversion tracking, GA4 and Tag Manager, so optimisation is based on enquiries, not clicks." },
+        { heading: "Your account, your data", text: "Campaigns run in your own Google Ads account and ad spend is paid directly to Google. Our management fee is separate and defined upfront." },
+      ],
+      links: [
+        { href: "/digital-marketing/seo-services", label: "SEO services in Greater Noida" },
+        { href: "/digital-marketing/meta-ads-agency", label: "Meta Ads agency" },
+        { href: "/pricing", label: "Google Ads pricing" },
+        { href: "/contact-us", label: "get a Google Ads audit" },
+      ],
+    },
+
+    // FAQ content: rendered visibly by DMSlugPage and used for FAQPage schema.
     faqs: [
       {
         id: 1,
@@ -273,7 +270,7 @@ export const digitalMarketingInnerMeta = [
       {
         id: 12,
         question:
-          "Why should I choose Marketing Potter for Google Ads management in Delhi NCR?",
+          "Why should I choose Marketing Potter for Google Ads management in Greater Noida and Noida?",
         answer:
           "Marketing Potter combines PPC advertising, market research, creative strategy, and technical website expertise to manage campaigns around real business objectives. We look beyond launching advertisements by considering the entire customer journey, from keyword research and competitor analysis to persuasive ad messaging, landing page optimisation, conversion tracking, and performance refinement. As a technology-driven digital marketing agency in Delhi NCR, we also help businesses connect advertising with their websites and lead generation systems. Our focus is on making informed campaign decisions, measuring meaningful outcomes, and continuously identifying opportunities to improve advertising efficiency.",
       },
@@ -287,53 +284,52 @@ export const digitalMarketingInnerMeta = [
     path: "/digital-marketing/meta-ads-agency",
 
     // SEO metadata
-    metaTitle: "Meta Ads Agency in Delhi NCR | Marketing Potter",
+    metaTitle: "Meta Ads Agency in Greater Noida | Marketing Potter",
 
     metaDescription:
-      "Generate qualified leads and sales with Meta Ads management in Delhi NCR. Marketing Potter manages Facebook, Instagram, and WhatsApp advertising campaigns.",
+      "Meta Ads agency in Greater Noida, Delhi NCR: Facebook, Instagram & WhatsApp ads with creative testing and tracking, built for enquiries, not just clicks.",
 
     metaKeywords: [
+      "Meta Ads agency in Greater Noida",
       "Meta Ads agency in Delhi NCR",
-      "Meta Ads management services",
-      "Meta advertising agency",
-      "Facebook Ads agency in Delhi NCR",
+      "Facebook Ads agency in Noida",
       "Instagram Ads agency in Delhi NCR",
-      "Facebook Ads management",
-      "Instagram Ads management",
-      "Facebook and Instagram advertising",
-      "Facebook and Instagram Ads agency",
-      "Meta Ads campaign management",
-      "Meta Ads strategy",
-      "Meta Ads audience targeting",
-      "Meta Ads creative strategy",
-      "Meta Ads campaign optimisation",
+      "Meta Ads management services",
+      "WhatsApp click-to-chat ads",
       "Facebook lead generation ads",
-      "Instagram lead generation ads",
-      "Meta Ads for lead generation",
-      "WhatsApp click to chat ads",
-      "WhatsApp advertising services",
+      "Instagram lead generation",
+      "Meta Pixel and Conversions API setup",
       "Meta Ads retargeting",
-      "Facebook Ads retargeting",
-      "Instagram Ads retargeting",
-      "Meta Pixel setup",
-      "Meta Conversions API integration",
-      "Meta Ads conversion tracking",
-      "Facebook Ads for e-commerce",
-      "Instagram Ads for real estate",
-      "Meta Ads for clinics",
+      "Meta Ads cost in India",
+      "social media advertising agency",
       "Meta Ads for local businesses",
-      "social media advertising agency in Delhi NCR",
-      "paid social media advertising in India",
+      "Meta Ads for e-commerce",
     ],
 
-    // Social sharing image
-    // Ensure this image exists inside the public directory.
-    ogImage: "/digital-marketing/meta-ads-services/meta-ads-services-og.jpg",
 
-    ogImageAlt:
-      "Marketing Potter Meta Ads management services for Facebook, Instagram, and WhatsApp, featuring audience targeting, creative campaigns, lead generation, and campaign optimisation.",
+    primaryKeyword: "Meta Ads agency in Greater Noida",
+    serviceName: "Meta Ads Management in Greater Noida, Delhi NCR",
+    serviceType: "Meta Ads Management",
+    breadcrumbName: "Meta Ads Agency",
 
-    // FAQ content: keep synchronized with the visible FAQ section.
+    // Visible SEO content section rendered by DMSlugPage above the FAQs.
+    seoContent: {
+      heading: "Meta Ads agency in Delhi NCR for WhatsApp enquiries and sales",
+      intro: "Facebook and Instagram ads interrupt scrolling, so the offer and creative have to earn the tap. Our Meta Ads management for Greater Noida and Delhi NCR businesses combines audience research, scroll-stopping creative, lead forms with qualifying questions and Click-to-WhatsApp campaigns, then optimises towards genuine enquiries rather than cheap clicks.",
+      points: [
+        { heading: "Lead quality over lead volume", text: "Qualifying questions, higher-intent forms and audience exclusions filter out time-wasters, and we review lead quality with you to tighten targeting." },
+        { heading: "Creative testing that learns", text: "Multiple hooks, formats and offers tested systematically across Feed, Stories and Reels, with budget moved towards what produces enquiries." },
+        { heading: "Pixel, Conversions API & ownership", text: "Tracking set up in your own Meta Business account, ad spend paid directly to Meta, and reporting based on cost per qualified enquiry." },
+      ],
+      links: [
+        { href: "/digital-marketing/google-ads-services", label: "Google Ads management" },
+        { href: "/digital-marketing/social-media-marketing", label: "social media marketing" },
+        { href: "/pricing", label: "Meta Ads pricing" },
+        { href: "/contact-us", label: "plan your Meta Ads campaign" },
+      ],
+    },
+
+    // FAQ content: rendered visibly by DMSlugPage and used for FAQPage schema.
     faqs: [
       {
         id: 1,
@@ -414,7 +410,7 @@ export const digitalMarketingInnerMeta = [
       {
         id: 12,
         question:
-          "Why should I choose Marketing Potter for Meta Ads management in Delhi NCR?",
+          "Why should I choose Marketing Potter for Meta Ads management in Greater Noida and Delhi NCR?",
         answer:
           "Marketing Potter combines digital marketing strategy, creative development, audience research, and technical website expertise to manage Facebook and Instagram campaigns around real business objectives. We look beyond likes, impressions, and clicks by considering the complete customer journey, from audience selection and ad creatives to landing page experience, conversion tracking, and lead generation. As a technology-driven digital marketing agency in Delhi NCR, we also understand how advertising connects with websites, enquiry systems, and business workflows. Our focus is on making informed campaign decisions, measuring meaningful outcomes, and continuously identifying opportunities to improve advertising performance.",
       },
@@ -428,100 +424,87 @@ export const digitalMarketingInnerMeta = [
     path: "/digital-marketing/social-media-marketing",
 
     // SEO metadata
-    metaTitle: "Social Media Marketing Agency in Delhi NCR | Marketing Potter",
+    metaTitle: "Social Media Marketing in Greater Noida | Marketing Potter",
 
     metaDescription:
-      "Grow your brand with strategic social media marketing in Delhi NCR. Marketing Potter manages Instagram, Facebook, LinkedIn, YouTube, and more.",
+      "Social media marketing agency in Greater Noida for Instagram, Facebook & LinkedIn content that builds trust and supports enquiries across Delhi NCR & India.",
 
     metaKeywords: [
-      "social media marketing agency in Delhi NCR",
-      "social media marketing company in Delhi NCR",
-      "social media marketing services",
-      "social media management agency",
+      "social media marketing agency in Greater Noida",
+      "social media marketing in Noida",
       "social media management services",
-      "social media marketing agency",
-      "social media management company",
-      "social media strategy services",
-      "social media content creation",
-      "social media content marketing",
-      "social media account management",
-      "social media brand management",
-      "Instagram management services",
-      "Instagram marketing agency",
-      "Facebook management services",
+      "Instagram marketing agency in Delhi NCR",
       "Facebook marketing agency",
-      "LinkedIn management services",
-      "LinkedIn marketing agency",
-      "X Twitter management services",
-      "TikTok management services",
-      "TikTok marketing agency",
-      "YouTube channel management",
-      "YouTube marketing services",
-      "Pinterest management services",
-      "Snapchat management services",
-      "Threads management services",
-      "WhatsApp Business management",
-      "Reddit community management",
-      "Telegram channel management",
-      "Google Business Profile management",
-      "social media content strategy",
-      "social media creative strategy",
-      "social media audience engagement",
-      "social media community management",
-      "social media lead generation",
-      "social media brand awareness",
-      "social media marketing for small businesses",
-      "social media marketing for startups",
-      "social media marketing for businesses",
-      "social media marketing cost in Delhi NCR",
-      "professional social media marketing services in India",
-      "multi-platform social media management",
+      "LinkedIn marketing services",
+      "social media content creation",
+      "Reels and short-form video content",
+      "social media marketing cost in India",
+      "social media for small businesses",
+      "brand awareness campaigns",
+      "community management services",
+      "YouTube Shorts content",
+      "social media strategy services",
     ],
 
-    // Social sharing image
-    // Ensure this image exists inside the public directory.
-    ogImage:
-      "/digital-marketing/social-media-marketing/social-media-marketing-og.jpg",
 
-    ogImageAlt:
-      "Marketing Potter social media marketing services featuring Instagram, Facebook, LinkedIn, TikTok, YouTube, content creation, audience engagement, and multi-platform social media management.",
+    primaryKeyword: "social media marketing agency in Greater Noida",
+    serviceName: "Social Media Marketing in Greater Noida, Delhi NCR",
+    serviceType: "Social Media Marketing",
+    breadcrumbName: "Social Media Marketing",
 
-    // FAQ content: keep synchronized with the visible FAQ section.
+    // Visible SEO content section rendered by DMSlugPage above the FAQs.
+    seoContent: {
+      heading: "Social media marketing in Greater Noida that builds trust before the first call",
+      intro: "Most buyers check your Instagram or Facebook page before they call. A social media marketing agency in Greater Noida should make that check reassuring: consistent, useful content that shows what you do, who it is for and how to enquire. We plan content around your services and local audience across Delhi NCR, then connect it with your ads and lead generation.",
+      points: [
+        { heading: "Content planned around enquiries", text: "Posts, carousels and Reels mapped to your services, common customer questions and offers, with clear call and WhatsApp actions." },
+        { heading: "Right platforms, not every platform", text: "Instagram and Facebook for most local businesses, LinkedIn for B2B, YouTube Shorts where video fits. We recommend based on where your buyers actually are." },
+        { heading: "Organic and paid working together", text: "Organic content builds credibility; Meta Ads put your best offers in front of targeted local audiences. Both are reported against enquiries." },
+      ],
+      links: [
+        { href: "/digital-marketing/meta-ads-agency", label: "Meta Ads agency in Delhi NCR" },
+        { href: "/digital-marketing/lead-generation", label: "lead generation services" },
+        { href: "/pricing", label: "social media pricing" },
+        { href: "/contact-us", label: "get a social media plan" },
+      ],
+    },
+
+    // FAQ content: rendered visibly by DMSlugPage and used for FAQPage schema.
     faqs: [
       {
         id: 1,
         question:
           "What social media marketing services does Marketing Potter provide?",
         answer:
-          "Marketing Potter provides strategic social media marketing services designed to strengthen your brand presence, increase audience engagement, and create more business opportunities. Our services include social media strategy, audience and competitor research, content planning, creative content development, platform management, brand communication, community building, and performance optimisation. We manage platforms such as Instagram, Facebook, LinkedIn, X (Twitter), TikTok, YouTube, Pinterest, Snapchat, Threads, Reddit, Telegram, WhatsApp Business, and Google Business Profile. Every strategy is tailored to your business goals, industry, and target audience.",
+          "Marketing Potter provides strategic social media marketing services designed to strengthen your brand presence, increase audience engagement, and create more business opportunities. Our services include social media strategy, audience and competitor research, content planning, creative content development, platform management, brand communication, community building, and performance optimisation. We manage platforms such as Instagram, Facebook, LinkedIn, X (Twitter), YouTube, Pinterest, Snapchat, Threads, WhatsApp Business, and Google Business Profile. Every strategy is tailored to your business goals, industry, and target audience.",
       },
       {
         id: 2,
         question:
           "Which social media platforms does Marketing Potter manage for businesses?",
         answer:
-          "Marketing Potter provides social media management across major platforms, including Instagram, Facebook, LinkedIn, X (Twitter), TikTok, YouTube, Pinterest, Snapchat, Threads, Reddit, Telegram, and WhatsApp Business. We also manage Google Business Profile to help businesses maintain an active local presence. Our services cover social networking, short-form video, professional networking, content sharing, and community-focused platforms. Rather than using the same approach everywhere, we consider your audience and business objectives when planning your presence across these channels.",
+          "Marketing Potter provides social media management across major platforms, including Instagram, Facebook, LinkedIn, X (Twitter), YouTube, Pinterest, Snapchat, Threads, and WhatsApp Business. We also manage Google Business Profile to help businesses maintain an active local presence. Our services cover social networking, short-form video, professional networking, content sharing, and community-focused platforms. Rather than using the same approach everywhere, we consider your audience and business objectives when planning your presence across these channels.",
       },
       {
         id: 3,
         question:
           "How do I choose the right social media platforms for my business?",
         answer:
-          "The right social media platforms depend on your target audience, industry, products or services, marketing objectives, and the type of content your business can produce. Instagram and Facebook can support visual brand communication and customer engagement, while LinkedIn is particularly relevant for B2B companies and professional audiences. YouTube and TikTok can support video-led content, while Pinterest may suit brands with visually discoverable products and ideas. Marketing Potter researches your business and audience before recommending a platform strategy, helping you focus your efforts where they are most relevant instead of trying to maintain every platform unnecessarily.",
+          "The right social media platforms depend on your target audience, industry, products or services, marketing objectives, and the type of content your business can produce. Instagram and Facebook can support visual brand communication and customer engagement, while LinkedIn is particularly relevant for B2B companies and professional audiences. YouTube Shorts and Instagram Reels can support video-led content, while Pinterest may suit brands with visually discoverable products and ideas. Marketing Potter researches your business and audience before recommending a platform strategy, helping you focus your efforts where they are most relevant instead of trying to maintain every platform unnecessarily.",
       },
       {
         id: 4,
         question:
           "Do you create a separate social media marketing strategy for each platform?",
         answer:
-          "Yes. Different social media platforms attract different audiences and support different content experiences. A LinkedIn strategy for a B2B company should not simply copy the approach used for Instagram or TikTok. At Marketing Potter, we develop platform-specific content strategies by considering audience behaviour, content formats, brand messaging, and your business objectives. This helps your brand communicate consistently while adapting its content to the expectations and strengths of each platform.",
+          "Yes. Different social media platforms attract different audiences and support different content experiences. A LinkedIn strategy for a B2B company should not simply copy the approach used for Instagram or Facebook. At Marketing Potter, we develop platform-specific content strategies by considering audience behaviour, content formats, brand messaging, and your business objectives. This helps your brand communicate consistently while adapting its content to the expectations and strengths of each platform.",
       },
       {
         id: 5,
         question:
           "What type of content do you create for social media marketing?",
         answer:
-          "Our social media content strategy can include creative graphics, carousel posts, short-form videos, Instagram Reels, YouTube Shorts, TikTok content, Stories, educational posts, promotional campaigns, brand storytelling, blogs, captions, and industry-relevant content. We also consider platform-specific content formats, relevant keywords, hashtags, visual direction, and calls to action. The objective is to create useful and engaging content that communicates your brand identity, attracts the right audience, and supports your wider marketing goals.",
+          "Our social media content strategy can include creative graphics, carousel posts, short-form videos, Instagram Reels, YouTube Shorts, Stories, educational posts, promotional campaigns, brand storytelling, blogs, captions, and industry-relevant content. We also consider platform-specific content formats, relevant keywords, hashtags, visual direction, and calls to action. The objective is to create useful and engaging content that communicates your brand identity, attracts the right audience, and supports your wider marketing goals.",
       },
       {
         id: 6,
@@ -561,14 +544,14 @@ export const digitalMarketingInnerMeta = [
       {
         id: 11,
         question:
-          "How much does social media marketing cost for a business in Delhi NCR?",
+          "How much does social media marketing cost for a business in Greater Noida?",
         answer:
           "The cost of social media marketing in Delhi NCR depends on the number of platforms you want to manage, the volume and type of content required, creative development needs, research, engagement requirements, and the overall scope of work. A business focusing on Instagram and Facebook may have different requirements from a company managing LinkedIn, YouTube, and multiple other channels. Marketing Potter develops social media marketing plans around your business goals and operational requirements. Contact our team to discuss your needs and receive a suitable service proposal.",
       },
       {
         id: 12,
         question:
-          "Why should I choose Marketing Potter as my social media marketing agency in Delhi NCR?",
+          "Why should I choose Marketing Potter as my social media marketing agency in Greater Noida?",
         answer:
           "Marketing Potter combines creative social media strategies with research-driven planning and technical expertise. We begin by understanding your business, industry, competitors, target audience, and growth objectives. Our approach brings together deep research, creative ideas, strategic content creation, content optimisation, audience engagement, and lead generation strategies. We also understand that every platform requires a different approach, which is why we develop tailored strategies instead of relying on generic posts. Our focus is to help your business build a recognisable online presence, establish meaningful customer relationships, and turn social media activity into valuable business opportunities.",
       },
@@ -582,62 +565,52 @@ export const digitalMarketingInnerMeta = [
     path: "/digital-marketing/lead-generation",
 
     // SEO metadata
-    metaTitle: "Lead Generation Agency in Delhi NCR | Marketing Potter",
+    metaTitle: "Lead Generation Services in Greater Noida | Marketing Potter",
 
     metaDescription:
-      "Generate qualified leads with a lead generation agency in Delhi NCR. Marketing Potter combines SEO, Google Ads, Meta Ads, websites, and email marketing.",
+      "Lead generation services in Greater Noida & India combining SEO, Google Ads and Meta Ads, measured by qualified calls, WhatsApp chats and enquiries.",
 
     metaKeywords: [
+      "lead generation services in Greater Noida",
       "lead generation agency in Delhi NCR",
-      "lead generation company in Delhi NCR",
-      "lead generation services",
-      "lead generation agency",
-      "lead generation company",
-      "digital lead generation services",
-      "online lead generation services",
-      "business lead generation",
-      "qualified lead generation",
-      "qualified leads for businesses",
-      "lead generation strategies",
-      "lead generation marketing agency",
-      "digital marketing lead generation",
-      "B2B lead generation services",
-      "B2B lead generation agency",
-      "B2C lead generation services",
-      "customer acquisition services",
-      "customer acquisition strategy",
-      "SEO lead generation",
-      "SEO services for lead generation",
-      "Google Ads lead generation",
-      "paid advertising lead generation",
-      "Meta Ads lead generation",
-      "Facebook and Instagram lead generation",
-      "social media lead generation",
-      "website lead generation",
-      "lead generation website development",
-      "landing page development for lead generation",
-      "conversion-focused website development",
-      "AEO and GEO optimisation",
-      "email marketing and lead nurturing",
-      "lead capture strategies",
-      "target audience research",
-      "lead quality optimisation",
-      "sales pipeline development",
-      "lead generation for small businesses",
-      "lead generation for startups",
       "lead generation services in India",
-      "lead generation cost in Delhi NCR",
-      "professional lead generation agency in India",
+      "qualified lead generation",
+      "B2B lead generation services",
+      "lead generation for small businesses",
+      "Google Ads lead generation",
+      "Meta Ads lead generation",
+      "WhatsApp lead generation",
+      "landing page for lead generation",
+      "cost per lead optimisation",
+      "lead generation cost in India",
+      "local lead generation",
+      "enquiry generation services",
     ],
 
-    // Social sharing image
-    // Ensure this image exists inside the public directory.
-    ogImage: "/digital-marketing/lead-generation/lead-generation-og.jpg",
 
-    ogImageAlt:
-      "Marketing Potter lead generation services featuring SEO, AEO, GEO, website development, Google Ads, Meta Ads, social media marketing, email marketing, and qualified lead acquisition.",
+    primaryKeyword: "lead generation services in Greater Noida",
+    serviceName: "Lead Generation Services in Greater Noida, India",
+    serviceType: "Lead Generation",
+    breadcrumbName: "Lead Generation",
 
-    // FAQ content: keep synchronized with the visible FAQ section.
+    // Visible SEO content section rendered by DMSlugPage above the FAQs.
+    seoContent: {
+      heading: "Lead generation services in India, defined by qualified enquiries",
+      intro: "A name and phone number is not automatically a lead. Our lead generation services for Greater Noida, Delhi NCR and businesses across India start by defining a qualified enquiry for your business, right service, right area, real need, then combine SEO, Google Ads and Meta Ads with landing pages and WhatsApp follow-up to produce more of them.",
+      points: [
+        { heading: "Channels matched to buying intent", text: "Google Ads and SEO capture people already searching; Meta Ads create demand and start WhatsApp conversations. Budget follows cost per qualified enquiry." },
+        { heading: "Landing pages that convert", text: "Fast, mobile-first pages with one clear offer, call and WhatsApp buttons and short enquiry forms, tracked end to end." },
+        { heading: "No guaranteed lead counts", text: "Anyone promising a fixed number of leads before understanding your offer is guessing. We commit to tracking, honest reporting and optimisation instead." },
+      ],
+      links: [
+        { href: "/digital-marketing/google-ads-services", label: "Google Ads agency" },
+        { href: "/digital-marketing/seo-services", label: "SEO services" },
+        { href: "/pricing", label: "lead generation pricing" },
+        { href: "/contact-us", label: "discuss your lead goals" },
+      ],
+    },
+
+    // FAQ content: rendered visibly by DMSlugPage and used for FAQPage schema.
     faqs: [
       {
         id: 1,
@@ -702,7 +675,7 @@ export const digitalMarketingInnerMeta = [
       },
       {
         id: 10,
-        question: "How much do lead generation services cost in Delhi NCR?",
+        question: "How much do lead generation services cost in Greater Noida and India?",
         answer:
           "The cost of lead generation services in Delhi NCR depends on your business objectives, target audience, industry competition, selected marketing channels, campaign requirements, and overall scope of work. A strategy focused on SEO and website development may have different requirements from one that includes Google Ads, Meta Ads, social media marketing, and email campaigns. Advertising budgets and agency service fees should also be understood separately when evaluating a proposal. Marketing Potter develops lead generation strategies around your business needs and available resources. Contact our team to discuss your requirements and receive a suitable proposal.",
       },
@@ -715,7 +688,7 @@ export const digitalMarketingInnerMeta = [
       {
         id: 12,
         question:
-          "Why should I choose Marketing Potter as my lead generation agency in Delhi NCR?",
+          "Why should I choose Marketing Potter as my lead generation agency in Greater Noida?",
         answer:
           "Marketing Potter combines digital marketing expertise with technical knowledge to create a connected lead generation approach for businesses. Instead of focusing on a single marketing channel, we bring together website development, SEO, AEO, GEO, Google Ads, Meta Ads, social media marketing, and email marketing under one growth-focused strategy. We begin with deep business and audience research, develop strategies around your objectives, and focus on attracting relevant prospects rather than simply generating traffic. With multiple digital solutions under one partner, we aim to help your business strengthen its online presence, improve customer acquisition opportunities, and build a more consistent sales pipeline.",
       },

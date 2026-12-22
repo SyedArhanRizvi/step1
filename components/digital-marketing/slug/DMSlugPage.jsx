@@ -3,16 +3,20 @@ import S1 from "./sections/S1";
 import S2 from "./sections/S2";
 import S3 from "./sections/S3";
 import S4 from "./sections/S4";
-import S5 from "./sections/S5";
 import S6 from "@/components/services/website-development/sections/S6";
-import S7 from "./sections/S7";
 import S8 from "./sections/S8";
-import S9 from "./sections/S9";
+import SeoContent from "./SeoContent";
 import PPC from "./sections/PPC";
 import Meta from "./sections/Meta";
+import { digitalMarketingInnerMeta } from "@/data/digital-marketing-inner-services-meta";
 
 function DMSlugPage({ data, slug }) {
   const { section1, section2, section3, section4, section8 } = data;
+  // FAQs + SEO content come from the meta data file: the same faqs array
+  // feeds the FAQPage schema in app/digital-marketing/[slug]/layout.js,
+  // so visible FAQs and schema can never drift apart.
+  const meta = digitalMarketingInnerMeta.find((service) => service.slug === slug);
+  const faqData = { ...section8, faqs: meta?.faqs ?? section8?.faqs ?? [] };
 
   return (
     <>
@@ -27,8 +31,8 @@ function DMSlugPage({ data, slug }) {
 
       {(slug === "meta-ads-agency") && <Meta />}
       <S6></S6>
-      <S8 faqData={section8}></S8>
-      {/* <S9></S9> */}
+      <SeoContent content={meta?.seoContent} />
+      <S8 faqData={faqData}></S8>
     </>
   );
 }

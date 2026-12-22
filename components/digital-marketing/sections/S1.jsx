@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { FiArrowUpRight, FiAward, FiTrendingUp } from "react-icons/fi";
+import Link from "next/link";
+import { FiArrowUpRight, FiAward } from "react-icons/fi";
 
 export default function S1() {
   return (
@@ -23,32 +24,32 @@ export default function S1() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md shadow-2xs">
               <FiAward className="text-[#fa9756] h-3.5 w-3.5 shrink-0" />
               <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider font-mono text-white/90">
-                BEST DIGITAL MARKETING AGENCY IN DELHI NCR
+                DIGITAL MARKETING AGENCY IN GREATER NOIDA · DELHI NCR
               </span>
             </div>
 
             {/* MAIN HEADLINE WITH ELEGANT TYPOGRAPHY */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.6rem] leading-[1.08] tracking-tight font-bold text-white">
-              Grow Your Brand.{" "}
+              Digital Marketing Agency in Greater Noida{" "}
               <span className="font-instrument-serif italic font-normal theme-gradient-text block mt-1">
-                Generate More Leads. Turn Digital Marketing Into Real Business Growth.
+                for Calls, WhatsApp Chats &amp; Real Enquiries.
               </span>
             </h1>
 
             {/* SUBTITLE PARAGRAPH WITH ELEGANT ACCENT BORDER */}
             <p className="text-xs sm:text-sm lg:text-base leading-relaxed text-white/75 font-normal border-l-2 border-[#ad459e]/60 pl-4 py-1 max-w-2xl">
-              Are you seeking a digital marketing company who knows how to convert your online presence into business opportunities? Marketing Potter is here to help your start-up, D2C brand, B2B company or business reach new heights using our expert services such as SEO, Google Ads, Meta ads, Social Media Marketing and Lead Generation. As a digital marketing agency in Delhi NCR, we offer creative strategies, performance marketing and data driven optimisation to help you attract potential customers and improve your campaigns. Whether you're looking to increase your search rankings or boost your leads and sales, all our strategies are designed to help you build sustainable growth within your business.
+              Marketing Potter is a founder-led digital marketing agency in Greater Noida, Delhi NCR, serving businesses across India online and by appointment. SEO, Google Ads, Meta Ads, social media marketing and lead generation, planned around one measure: qualified calls, WhatsApp chats and enquiries. Your ad accounts and data stay in your name, and reporting shows exactly what your spend produced.
             </p>
 
             {/* ACTION BUTTONS */}
             <div className="flex flex-wrap items-center gap-3 pt-2">
-              <button className="theme-gradient-btn px-7 py-3 font-bold text-xs sm:text-sm shadow-md transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer rounded-full text-white">
-                <span>Book Free Strategy Call</span>
+              <Link href="/contact-us" className="theme-gradient-btn px-7 py-3 font-bold text-xs sm:text-sm shadow-md transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer rounded-full text-white">
+                <span>Book a Strategy Call</span>
                 <FiArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </button>
-              <button className="text-white border border-white/20 hover:border-[#ad459e] hover:bg-white/10 px-7 py-3 font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer rounded-full backdrop-blur-xs">
-                See Our Work
-              </button>
+              </Link>
+              <Link href="/pricing" className="text-white border border-white/20 hover:border-[#ad459e] hover:bg-white/10 px-7 py-3 font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer rounded-full backdrop-blur-xs">
+                See Pricing
+              </Link>
             </div>
             
           </div>
@@ -61,8 +62,7 @@ export default function S1() {
               <div className="relative w-full h-[280px] xs:h-[320px] sm:h-[360px] lg:h-[400px] rounded-[24px] overflow-hidden shadow-2xl border border-white/15 group">
                 <img loading="lazy" decoding="async"
                   src="/digital-marketing/Digital Marketing Growth in a Modern Office.jpg"
-                  alt="Top Digital Marketing Strategist in India"
-                  title="Top Digital Marketing Strategist in India"
+                  alt="Digital marketing agency in Greater Noida planning SEO and ads campaigns"
                   className="w-full h-full object-cover object-center filter brightness-[0.95] transition-transform duration-700 group-hover:scale-105"
                 />
                 

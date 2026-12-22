@@ -1,3 +1,6 @@
+// NOTE: visible FAQs are rendered from data/digital-marketing-inner-services-meta.js
+// (single source of truth, shared with FAQPage schema). section8.faqs below are
+// legacy copies and are overridden in DMSlugPage; edit FAQs in the meta file.
 import {
   FiTrendingUp,
   FiShield,
@@ -24,8 +27,8 @@ const digitalMarketingServices = [
   {
     slug: "seo-services",
     section1: {
-      badge: "SEO · AEO · GEO - THE FUTURE OF SEARCH VISIBILITY",
-      titlePrefix: "SEO Services in Delhi NCR to Get Your Brand Found on",
+      badge: "SEO SERVICES IN GREATER NOIDA · DELHI NCR",
+      titlePrefix: "SEO Services in Greater Noida to Get Found on",
       titleHighlight: "Google and AI Search",
       tagline:
         "Integrated SEO, Answer Engine & Generative Engine Optimization for Maximum Visibility",
@@ -33,14 +36,14 @@ const digitalMarketingServices = [
         "Our comprehensive SEO services include on-page SEO, off-page SEO, technical SEO, local SEO and detailed SEO audits. We offer integrated SEO strategies to help you rank higher in Google Search, gain targeted organic traffic, establish your brand as an authority and convert website visitors to quality leads. We also offer Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) to make your brand more visible on answer engines. Our SEO services combine traditional SEO services with modern search optimisation techniques to help your business develop a stronger online presence and create long-term opportunities.",
       ctaPrimaryText: "Get a Free SEO Audit ",
       ctaPrimaryLink: "/contact-us",
-      ctaSecondaryText: "See Our SEO Case Studies",
-      ctaSecondaryLink: "/customer-stories",
+      ctaSecondaryText: "See SEO Pricing",
+      ctaSecondaryLink: "/pricing",
       stats: [
         {
           value: "1st Discovery",
           label: "Get found by high-intent audiences.",
         },
-        { value: "3X Reach", label: "Expand your organic search presence." },
+        { value: "Local SEO", label: "Google Search & Maps visibility in your area." },
         { value: "360° Search", label: "Optimise for Google, AEO and GEO." },
       ],
       heroImages: {
@@ -104,13 +107,13 @@ const digitalMarketingServices = [
         },
         {
           icon: "FiMapPin",
-          title: "04. Local SEO: Map Pack & Proximity Rankings",
+          title: "04. Local SEO: Google Maps & Nearby Searches",
           description:
             "Google Business Profile optimization, citation consistency, review generation, and multi-location landing pages.",
         },
         {
           icon: "FiCheckSquare",
-          title: "05. SEO Audit: 150+ Point Full Site Diagnostic",
+          title: "05. SEO Audit: Full Site Diagnostic",
           description:
             "Complete technical, content, backlink, local, and competitor analysis with prioritized, revenue-impact-scored recommendations.",
         },
@@ -168,7 +171,7 @@ const digitalMarketingServices = [
       imageAlt: "Complete SEO Services Business Impact",
       roiTag: "BUSINESS ROI IMPACT",
       roiImpactText:
-        "Achieve up to 312% Organic Growth with Fully Integrated SEO",
+        "SEO Measured in Calls, WhatsApp Chats & Enquiries",
     },
 
     section4: {
@@ -299,7 +302,7 @@ const digitalMarketingServices = [
       titlePrefix: "Get a complete",
       titleHighlight: "SEO diagnosis & roadmap",
       description:
-        "We'll audit all five layers - On-Page, Off-Page, Technical, Local, and Audit - and deliver a prioritized, revenue-scored action plan within 48 hours.",
+        "We'll audit all five layers - On-Page, Off-Page, Technical, Local, and Audit - and deliver a prioritized action plan based on your website, competition and goals.",
       ctaPrimaryText: "Get My Free Unified SEO Audit",
       ctaPrimaryLink: "/contact-us",
       ctaSecondaryText: "Talk to an SEO Strategist",
@@ -312,17 +315,17 @@ const digitalMarketingServices = [
   {
     slug: "google-ads-services",
     section1: {
-      badge: "GOOGLE ADS MANAGEMENT & PPC ADVERTISING",
-      titlePrefix: "Google Ads Agency in Delhi NCR for",
-      titleHighlight: "High-Performing Ad Campaigns",
+      badge: "GOOGLE ADS AGENCY IN GREATER NOIDA & NOIDA",
+      titlePrefix: "Google Ads Agency in Greater Noida & Noida for",
+      titleHighlight: "Calls & Qualified Enquiries",
       tagline:
         "Strategic Paid Search, Display, Shopping & Performance Max Solutions",
       description:
         "Having an excellent product or service is only part of building a successful business. Reaching the right audience, earning their attention, and giving them a reason to choose your brand are equally important. Google Ads helps businesses appear when potential customers actively search for relevant products, services, and solutions. At Marketing Potter, we turn this opportunity into a strategic advertising approach through targeted keyword research, compelling ad campaigns, audience targeting, and conversion-focused landing pages. Our goal is to help businesses increase online visibility, attract qualified traffic, and generate more opportunities for enquiries and sales.",
       ctaPrimaryText: "Get a Free Google Ads Audit",
       ctaPrimaryLink: "/contact-us",
-      ctaSecondaryText: "See Paid Search Case Studies",
-      ctaSecondaryLink: "/customer-stories",
+      ctaSecondaryText: "See Google Ads Pricing",
+      ctaSecondaryLink: "/pricing",
       stats: [
         {
           value: "High-Intent Reach",
@@ -330,7 +333,7 @@ const digitalMarketingServices = [
             "Connect with customers actively searching for your products and services.",
         },
         {
-          value: "3X Potential",
+          value: "Tracked Enquiries",
           label:
             "Create more opportunities through targeted paid advertising campaigns.",
         },
@@ -449,45 +452,45 @@ const digitalMarketingServices = [
       imageAlt: "Google Ads Complete Campaign Strategy & Execution",
       roiTag: "BUSINESS ROI IMPACT",
       roiImpactText:
-        "Improve Ad Spend Efficiency & Qualified Leads by up to 65%",
+        "Campaigns Optimised Around Cost per Qualified Enquiry",
     },
 
     section4: {
       topLabel: "SUCCESS IN NUMBERS",
-      titlePrefix: "The best return on",
+      titlePrefix: "How we manage",
       titleHighlight: "your ad spend",
       stats: [
         {
           description:
-            "Brands whose Google Ads accounts we've rebuilt or scaled toward genuinely profitable customer acquisition.",
-          statNumber: "500+",
+            "Campaigns structured around search intent, location and the enquiries you want, not broad clicks.",
+          statNumber: "Intent",
           statSuffix: "",
           linkText: null,
           linkHref: null,
         },
         {
           description:
-            "Ad spend actively managed across search, shopping, and Performance Max campaigns for our client portfolio.",
-          statNumber: "$25M+",
+            "Ad spend paid directly to Google from your own account, so you keep ownership and full visibility.",
+          statNumber: "Your account",
           statSuffix: "",
           linkText: null,
           linkHref: null,
         },
         {
           description:
-            "Average reduction in cost-per-acquisition achieved within the first 60 days of account restructuring.",
-          statNumber: "34%",
+            "Search terms, budgets and landing pages reviewed against tracked calls and enquiries, then refined.",
+          statNumber: "Tracked",
           statSuffix: "",
-          linkText: "Read our Google Ads Case Studies",
-          linkHref: "/customer-stories",
+          linkText: "See Google Ads Pricing",
+          linkHref: "/pricing",
         },
         {
           description:
-            "Typical time for a newly restructured account to exit the machine-learning bidding stabilization phase.",
-          statNumber: "2 weeks",
+            "New campaigns need conversion data before bidding and budgets can be judged fairly; we report what the data shows.",
+          statNumber: "Honest data",
           statSuffix: "",
-          linkText: "Explore Paid Search Benchmarks",
-          linkHref: "/benchmarks",
+          linkText: "Talk to Us About Your Campaigns",
+          linkHref: "/contact-us",
         },
       ],
     },
@@ -587,16 +590,16 @@ const digitalMarketingServices = [
     slug: "meta-ads-agency",
     section1: {
       badge: "FACEBOOK , INSTAGRAM & WHATSAPP ADVERTISING",
-      titlePrefix: "Meta Ads Agency in Delhi NCR for",
+      titlePrefix: "Meta Ads Agency in Greater Noida, Delhi NCR for",
       titleHighlight: "More Qualified Leads & Sales",
       tagline:
         "Strategic Meta Ads, Creative Campaigns & Conversion Optimisation",
       description:
-        "Your potential customers are already spending time across Facebook, Instagram and WhatsApp. In India alone, Meta's advertising data indicates a potential ad reach of approximately 515 million on Instagram and 400 million on Facebook, while WhatsApp has more than 500 million users in the country. Worldwide, Meta reported 3.64 billion daily active people across its family of apps in September 2026. That's an enormous opportunity for businesses to build brand awareness, connect with precisely targeted audiences, showcase products and services through compelling creatives, generate qualified leads and turn customer interest into sales. At Marketing Potter, our Meta Ads management combines strategic audience targeting, engaging ad creatives, conversion-focused campaigns and continuous optimisation to help businesses reach the right people through Facebook and Instagram advertising while creating meaningful customer conversations through WhatsApp.",
+        "Your potential customers are already spending time across Facebook, Instagram and WhatsApp. At Marketing Potter, our Meta Ads management combines audience research, engaging ad creative, qualifying lead forms and Click-to-WhatsApp campaigns to turn that attention into genuine enquiries and sales opportunities for businesses in Greater Noida, Delhi NCR and across India, with tracking set up in your own Meta account.",
       ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
-      ctaSecondaryText: "See Social Media Case Studies",
-      ctaSecondaryLink: "/customer-stories",
+      ctaSecondaryText: "See Pricing",
+      ctaSecondaryLink: "/pricing",
       stats: [
         {
           value: "Smart Targeting",
@@ -858,16 +861,16 @@ const digitalMarketingServices = [
   {
     slug: "social-media-marketing",
     section1: {
-      badge: "SOCIAL MEDIA MARKETING AGENCY IN DELHI NCR",
-      titlePrefix: "Grow Your Online Presence With",
-      titleHighlight: "Strategic Social Media Marketing.",
+      badge: "SOCIAL MEDIA MARKETING AGENCY IN GREATER NOIDA",
+      titlePrefix: "Social Media Marketing in Greater Noida:",
+      titleHighlight: "Content That Builds Trust.",
       tagline: "Brand Awareness, Audience Engagement & Community Growth",
       description:
         "Social Media is an effective marketing tool that helps your brand gain visibility. Marketing Potter provide professional social media marketing service that helps you strengthen your business and increase brand visibility. With our technology driven Social Media Marketing Services in Delhi NCR, we can help your business grow by increasing brand awareness. We also offer great services like social media marketing that helps you create meaningful relationships with your customers.",
       ctaPrimaryText: "Get a Free Social Media Audit  ",
       ctaPrimaryLink: "/contact-us",
-      ctaSecondaryText: "See Social Media Case Studies",
-      ctaSecondaryLink: "/customer-stories",
+      ctaSecondaryText: "See Pricing",
+      ctaSecondaryLink: "/pricing",
       stats: [
         {
           value: "Brand Awareness",
@@ -894,7 +897,6 @@ const digitalMarketingServices = [
         "Facebook Management",
         "LinkedIn Management",
         "X (Twitter) Management",
-        "TikTok Management",
         "YouTube Management",
         "Pinterest Management",
         "Snapchat Management",
@@ -935,7 +937,7 @@ const digitalMarketingServices = [
       titleHighlight: "A Stronger Social Media Presence.",
       titleSuffix: "",
       description:
-        "Every platform offers a unique audience and content so it is rare that you get the best results using a generic approach. Our team at Marketing Potter will create a tailored strategy for each platform that you are looking to use, taking into consideration your business goals and who your target audience are. We will ensure that you're targeting your audience with relevant content to help your brand grow across each platform. We can help your business with social media across all major platforms, including Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Pinterest and more.",
+        "Every platform offers a unique audience and content so it is rare that you get the best results using a generic approach. Our team at Marketing Potter will create a tailored strategy for each platform that you are looking to use, taking into consideration your business goals and who your target audience are. We will ensure that you're targeting your audience with relevant content to help your brand grow across each platform. We can help your business with social media across all major platforms, including Instagram, Facebook, LinkedIn, X, YouTube and Pinterest.",
       features: [
         {
           icon: "FiUsers",
@@ -947,7 +949,7 @@ const digitalMarketingServices = [
           icon: "FiVideo",
           title: "2. Short-Form Video",
           description:
-            "Increase your reach on TikTok, YouTube and Snapchat and create strategies around the platforms to gain more engagement.",
+            "Increase your reach on YouTube and Instagram and create strategies around the platforms to gain more engagement.",
         },
         {
           icon: "FiBriefcase",
@@ -1025,35 +1027,35 @@ const digitalMarketingServices = [
           question:
             "What social media marketing services does Marketing Potter provide?",
           answer:
-            "Marketing Potter provides strategic social media marketing services designed to strengthen your brand presence, increase audience engagement, and create more business opportunities. Our services include social media strategy, audience and competitor research, content planning, creative content development, platform management, brand communication, community building, and performance optimisation. We manage platforms such as Instagram, Facebook, LinkedIn, X (Twitter), TikTok, YouTube, Pinterest, Snapchat, Threads, Reddit, Telegram, WhatsApp Business, and Google Business Profile. Every strategy is tailored to your business goals, industry, and target audience.",
+            "Marketing Potter provides strategic social media marketing services designed to strengthen your brand presence, increase audience engagement, and create more business opportunities. Our services include social media strategy, audience and competitor research, content planning, creative content development, platform management, brand communication, community building, and performance optimisation. We manage platforms such as Instagram, Facebook, LinkedIn, X (Twitter), YouTube, Pinterest, Snapchat, Threads, WhatsApp Business, and Google Business Profile. Every strategy is tailored to your business goals, industry, and target audience.",
         },
         {
           id: 2,
           question:
             "Which social media platforms does Marketing Potter manage for businesses?",
           answer:
-            "Marketing Potter provides social media management across major platforms, including Instagram, Facebook, LinkedIn, X (Twitter), TikTok, YouTube, Pinterest, Snapchat, Threads, Reddit, Telegram, and WhatsApp Business. We also manage Google Business Profile to help businesses maintain an active local presence. Our services cover social networking, short-form video, professional networking, content sharing, and community-focused platforms. Rather than using the same approach everywhere, we consider your audience and business objectives when planning your presence across these channels.",
+            "Marketing Potter provides social media management across major platforms, including Instagram, Facebook, LinkedIn, X (Twitter), YouTube, Pinterest, Snapchat, Threads, and WhatsApp Business. We also manage Google Business Profile to help businesses maintain an active local presence. Our services cover social networking, short-form video, professional networking, content sharing, and community-focused platforms. Rather than using the same approach everywhere, we consider your audience and business objectives when planning your presence across these channels.",
         },
         {
           id: 3,
           question:
             "How do I choose the right social media platforms for my business?",
           answer:
-            "The right social media platforms depend on your target audience, industry, products or services, marketing objectives, and the type of content your business can produce. Instagram and Facebook can support visual brand communication and customer engagement, while LinkedIn is particularly relevant for B2B companies and professional audiences. YouTube and TikTok can support video-led content, while Pinterest may suit brands with visually discoverable products and ideas. Marketing Potter researches your business and audience before recommending a platform strategy, helping you focus your efforts where they are most relevant instead of trying to maintain every platform unnecessarily.",
+            "The right social media platforms depend on your target audience, industry, products or services, marketing objectives, and the type of content your business can produce. Instagram and Facebook can support visual brand communication and customer engagement, while LinkedIn is particularly relevant for B2B companies and professional audiences. YouTube Shorts and Instagram Reels can support video-led content, while Pinterest may suit brands with visually discoverable products and ideas. Marketing Potter researches your business and audience before recommending a platform strategy, helping you focus your efforts where they are most relevant instead of trying to maintain every platform unnecessarily.",
         },
         {
           id: 4,
           question:
             "Do you create a separate social media marketing strategy for each platform?",
           answer:
-            "Yes. Different social media platforms attract different audiences and support different content experiences. A LinkedIn strategy for a B2B company should not simply copy the approach used for Instagram or TikTok. At Marketing Potter, we develop platform-specific content strategies by considering audience behaviour, content formats, brand messaging, and your business objectives. This helps your brand communicate consistently while adapting its content to the expectations and strengths of each platform.",
+            "Yes. Different social media platforms attract different audiences and support different content experiences. A LinkedIn strategy for a B2B company should not simply copy the approach used for Instagram or Facebook. At Marketing Potter, we develop platform-specific content strategies by considering audience behaviour, content formats, brand messaging, and your business objectives. This helps your brand communicate consistently while adapting its content to the expectations and strengths of each platform.",
         },
         {
           id: 5,
           question:
             "What type of content do you create for social media marketing?",
           answer:
-            "Our social media content strategy can include creative graphics, carousel posts, short-form videos, Instagram Reels, YouTube Shorts, TikTok content, Stories, educational posts, promotional campaigns, brand storytelling, blogs, captions, and industry-relevant content. We also consider platform-specific content formats, relevant keywords, hashtags, visual direction, and calls to action. The objective is to create useful and engaging content that communicates your brand identity, attracts the right audience, and supports your wider marketing goals.",
+            "Our social media content strategy can include creative graphics, carousel posts, short-form videos, Instagram Reels, YouTube Shorts, Stories, educational posts, promotional campaigns, brand storytelling, blogs, captions, and industry-relevant content. We also consider platform-specific content formats, relevant keywords, hashtags, visual direction, and calls to action. The objective is to create useful and engaging content that communicates your brand identity, attracts the right audience, and supports your wider marketing goals.",
         },
         {
           id: 6,
@@ -1111,16 +1113,16 @@ const digitalMarketingServices = [
   {
     slug: "lead-generation",
     section1: {
-      badge: "LEAD GENERATION AGENCY FOR BUSINESS GROWTH",
-      titlePrefix: "Struggling to Get More Clients? Find the Right",
-      titleHighlight: "Lead Generation Agency for Your Business.",
+      badge: "LEAD GENERATION SERVICES IN GREATER NOIDA & INDIA",
+      titlePrefix: "Lead Generation Services in Greater Noida for",
+      titleHighlight: "Qualified Calls & Enquiries.",
       tagline: "Right Prospects, Right Audience & More Business Opportunities",
       description:
         "Marketing Potter is a technology driven digital marketing agency. Our aim is to help you overcome any business challenge you face. Our main goal is to help attract potential customers by making sure they are reaching the correct target market. We develop lead generating strategies by using strategic thinking and our digital knowledge. Whether it's developing your online presence with a professional website and keyword focussed SEO strategy or targeted pay per click campaigns we can help you attract the right prospects. This means we can provide your business with all the necessary information such as names, email addresses and phone numbers to improve your overall sales pipeline.",
-      ctaPrimaryText: "Get a Free Social Media Audit  ",
+      ctaPrimaryText: "Discuss Your Lead Goals",
       ctaPrimaryLink: "/contact-us",
-      ctaSecondaryText: "See Social Media Case Studies",
-      ctaSecondaryLink: "/customer-stories",
+      ctaSecondaryText: "See Lead Generation Pricing",
+      ctaSecondaryLink: "/pricing",
       stats: [
         {
           value: "Right Prospects",
