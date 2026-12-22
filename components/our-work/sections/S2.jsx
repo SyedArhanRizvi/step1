@@ -10,7 +10,7 @@ export default function S2() {
       {/* Subtle Theme Radial Glow */}
       <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-14 xl:gap-16">
+      <div className="relative z-10 mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-14 xl:gap-16">
         {/* Left Side: Editorial Featured Image */}
         <div className="relative lg:col-span-5">
           <div className="group relative aspect-[4/5] w-full overflow-hidden rounded-3xl border border-[#011120]/10 theme-bg-dark shadow-lg transition-[border-color,box-shadow] duration-500 ease-out hover:border-[#ad459e]/50 hover:shadow-[0_24px_48px_-16px_rgba(1,17,32,0.35)]">

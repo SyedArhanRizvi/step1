@@ -84,7 +84,7 @@ export default function S4() {
   return (
     <section className="background-color2 relative w-full overflow-hidden py-16 sm:py-24 px-4 sm:px-8 lg:px-12 font-inter-tight">
       {/* 1400px MAX CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full mp-container">
         {/* HEADER SECTION */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-14 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 border border-[#011120]/10 shadow-2xs">
@@ -224,7 +224,7 @@ export default function S4() {
                   <Link
                     href={SEO_PAGE}
                     title="Explore Marketing Potter's SEO services"
-                    className="theme-gradient-btn px-8 py-3.5 text-sm font-bold shadow-md transition-all inline-flex items-center gap-2 rounded-xl"
+                    className="theme-gradient-btn px-8 py-3.5 text-sm font-bold shadow-md transition-all inline-flex items-center gap-2 rounded-full"
                   >
                     <span>Explore Our SEO Services</span>
                     <FiArrowUpRight className="h-4 w-4" />

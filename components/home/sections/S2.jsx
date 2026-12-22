@@ -436,7 +436,7 @@ export default function S2() {
       />
 
       {/* Locked Container Wrapper */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1366px] flex-col gap-12 md:gap-16">
+      <div className="relative z-10 mx-auto flex w-full mp-container flex-col gap-12 md:gap-16">
         {/* Section Header */}
         <div className="flex flex-col items-center text-center gap-4 max-w-2xl mx-auto">
           <span className="inline-flex items-center gap-2 rounded-full theme-badge bg-[var(--color-primary)]/5 px-3.5 py-1.5 text-[12px] uppercase tracking-[0.14em] font-semibold">

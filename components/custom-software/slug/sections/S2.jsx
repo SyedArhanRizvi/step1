@@ -62,7 +62,7 @@ export default function S2({ data }) {
 
   return (
     <section className="w-full background-color2 normal-text font-inter-tight py-16 sm:py-24 lg:py-32 px-4 sm:px-8 lg:px-16 border-b border-[#0a211f]/10">
-      <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      <div className="mp-container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         
         {/* LEFT COLUMN: Main Information & Links */}
         <div className="lg:col-span-7 space-y-8 sm:space-y-10">

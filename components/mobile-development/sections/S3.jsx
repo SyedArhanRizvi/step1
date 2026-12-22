@@ -19,7 +19,7 @@ export default function S3() {
       ref={containerRef}
       className="relative w-full theme-bg-light py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 font-inter-tight theme-text-dark border-t theme-border-accent overflow-clip"
     >
-      <div className="mx-auto w-full max-w-[1366px] space-y-12 sm:space-y-16">
+      <div className="mx-auto w-full mp-container space-y-12 sm:space-y-16">
         {/* Top Header Section */}
         <div className="text-center max-w-4xl mx-auto space-y-4">
           <span className="text-xs sm:text-sm font-mono font-semibold tracking-[0.25em] uppercase theme-text-primary">

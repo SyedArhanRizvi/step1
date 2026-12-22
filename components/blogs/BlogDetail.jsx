@@ -120,7 +120,7 @@ export default function BlogDetail({
 
   return (
     <section className="w-full bg-[#f9f9f6] text-[#0a211f] font-sans py-8 sm:py-12 lg:py-16 px-4 sm:px-8 lg:px-12 selection:bg-[#0a211f] selection:text-white">
-      <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         
         {/* LEFT COLUMN: Latest Blogs & Categories */}
         <aside className="order-2 lg:order-1 lg:col-span-3 space-y-6 lg:sticky lg:top-8">
@@ -336,7 +336,7 @@ export default function BlogDetail({
       </div>
 
       {/* ================= BOTTOM CONTAINER (DYNAMIC RELATED BLOGS) ================= */}
-      <div className="mx-auto w-full max-w-[1400px] mt-16 sm:mt-24 pt-12 border-t border-[#0a211f]/10 space-y-8 sm:space-y-12">
+      <div className="mx-auto w-full mp-container mt-16 sm:mt-24 pt-12 border-t border-[#0a211f]/10 space-y-8 sm:space-y-12">
         <div className="text-center space-y-2">
           <span className="text-xs font-mono uppercase tracking-widest text-[#0a211f]/60 font-medium">RELATED ARTICLES</span>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#0a211f]">You may also like these</h2>

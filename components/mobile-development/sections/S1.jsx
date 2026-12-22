@@ -70,7 +70,7 @@ export default function S1() {
       />
 
       {/* Main Hero Container */}
-      <div className="w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-14 relative z-10">
+      <div className="w-full mp-container mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Headline, Copy & Contact CTA */}
           <div className="lg:col-span-7 space-y-6 sm:space-y-7">

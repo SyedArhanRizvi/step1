@@ -69,7 +69,7 @@ export default function AndroidAppDevelopmentHero({
 
   return (
     <section className="relative w-full theme-bg-light pt-16 sm:pt-24 lg:pt-32 px-5 sm:px-10 lg:px-16 theme-text-dark overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px] space-y-16 lg:space-y-24">
+      <div className="mx-auto w-full mp-container space-y-16 lg:space-y-24">
         
         {/* TOP HERO GRID SECTION WITH IMAGE */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">

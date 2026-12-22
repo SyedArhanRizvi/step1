@@ -30,7 +30,7 @@ export default function S3() {
       {/* Background Atmosphere */}
       <div className="absolute top-1/2 left-0 -translate-y-1/2 w-[500px] h-[500px] theme-hero-radial pointer-events-none -z-0" />
 
-      <div className="mx-auto w-full max-w-[1400px] relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div className="mx-auto w-full mp-container relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         
         {/* LEFT COLUMN: EDITORIAL CONTENT */}
         <div className="lg:col-span-6 space-y-8">

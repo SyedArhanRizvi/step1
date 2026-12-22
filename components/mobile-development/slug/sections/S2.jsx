@@ -141,7 +141,7 @@ export default function S2({ serviceData }) {
       className="relative w-full theme-bg-light py-16 sm:py-24  font-inter-tight theme-text-dark overflow-visible"
     >
       {/* 1400px MAX CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1366px] ">
+      <div className="mx-auto w-full mp-container ">
         {/* SECTION EYEBROW ROW */}
         <div className="mb-12 sm:mb-16 flex flex-wrap items-center justify-between gap-4 pb-5 border-b theme-border-accent">
           <span className="text-[11px] sm:text-xs font-mono font-semibold tracking-[0.2em] uppercase theme-text-primary">

@@ -49,7 +49,7 @@ export default function S7() {
       {/* Subtle Theme Radial Glow */}
       <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1366px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         {/* HEADER */}
         <div className="mb-10 flex flex-col justify-between gap-4 border-b border-[#011120]/10 pb-6 sm:mb-12 md:flex-row md:items-end">
           <div className="max-w-2xl">
@@ -140,7 +140,7 @@ export default function S7() {
 
                     <Link
                       href={item.href}
-                      className="relative inline-flex w-full items-center justify-between overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-xs font-medium text-white transition-colors duration-500 group-hover:border-transparent"
+                      className="relative inline-flex w-full items-center justify-between overflow-hidden rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-xs font-medium text-white transition-colors duration-500 group-hover:border-transparent"
                     >
                       {/* Smooth Gradient Fade-in Layer for Button */}
                       <span

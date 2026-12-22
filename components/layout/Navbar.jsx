@@ -638,7 +638,7 @@ export default function Navbar() {
           isHidden && !mobileOpen ? "-translate-y-full" : "translate-y-0"
         }`}
       >
-        <div className="mx-auto flex w-full max-w-[1366px] items-center justify-between px-4 py-3 sm:px-6 md:px-10 lg:px-12 lg:py-4">
+        <div className="mx-auto flex w-full mp-container items-center justify-between py-3 lg:py-4">
           {/* Logo */}
           <Link href="/" className="flex shrink-0 items-center cursor-pointer">
             <Image
@@ -680,7 +680,7 @@ export default function Navbar() {
                       : "pointer-events-none -translate-y-2 opacity-0"
                   }`}
                 >
-                  <div className="mx-auto w-full max-w-[1366px]">
+                  <div className="mx-auto w-full mp-container">
                     <menu.Panel onClose={handleCloseMenu} />
                   </div>
                 </div>

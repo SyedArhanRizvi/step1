@@ -267,7 +267,7 @@ function CardContent({ item, isEven, stacked }) {
               <Link
                 key={lIdx}
                 href={link.href}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-current/5 border border-current/15 text-xs font-medium theme-text-dark hover:bg-[#184d43] hover:border-[#184d43] hover:text-white transition-all duration-300 shadow-sm group"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-current/5 border border-current/15 text-xs font-medium theme-text-dark hover:bg-[#184d43] hover:border-[#184d43] hover:text-white transition-all duration-300 shadow-sm group"
               >
                 <FiGlobe className="w-3.5 h-3.5 opacity-60 group-hover:opacity-100 group-hover:text-white" />
                 <span className="group-hover:text-white">{link.label}</span>
@@ -331,7 +331,7 @@ export default function FieldsWeServe() {
     // NOTE: overflow-x-clip (NOT overflow-hidden) so position: sticky keeps working
     <div className="w-full background-color2 theme-text-dark font-inter-tight overflow-x-clip pb-16 lg:pb-24">
       {/* SECTION HEADER */}
-      <div className="mx-auto w-full max-w-[1366px] px-5 sm:px-10 lg:px-16 text-center space-y-5 mb-12 lg:mb-20">
+      <div className="mx-auto w-full mp-container text-center space-y-5 mb-12 lg:mb-20">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-current/5 border border-current/10 theme-text-dark text-xs font-mono font-bold uppercase tracking-widest shadow-sm">
           <FiStar className="w-3.5 h-3.5 theme-text-dark animate-pulse" />
           <span>FIELDS WE SERVE</span>
@@ -357,7 +357,7 @@ export default function FieldsWeServe() {
       {/* STACKING CARDS */}
       <div
         ref={trackRef}
-        className="mx-auto w-full max-w-[1366px] px-5 sm:px-10 lg:px-16"
+        className="mx-auto w-full mp-container "
         style={{ "--stack-top": "88px" }} // set this to your navbar height
       >
         {industries.map((item, i) => (

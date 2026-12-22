@@ -42,7 +42,7 @@ export default function S4() {
       {/* Background Radial Atmosphere */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-[#EEE2CA]/40 blur-[130px] pointer-events-none -z-0" />
 
-      <div className="mx-auto w-full max-w-[1366px] relative z-10 space-y-16 lg:space-y-20">
+      <div className="mx-auto w-full mp-container relative z-10 space-y-16 lg:space-y-20">
         
         {/* CENTER HEADER BLOCK */}
         <div className="flex flex-col items-center text-center space-y-4 max-w-3xl mx-auto">

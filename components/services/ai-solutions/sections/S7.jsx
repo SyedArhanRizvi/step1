@@ -15,7 +15,7 @@ export default function S7({
 }) {
   return (
     <section className="w-full theme-bg-light py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 font-inter-tight theme-text-dark overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         {/* HERO BANNER CONTAINER */}
         <div className="relative w-full min-h-[420px] sm:min-h-[480px] lg:min-h-[520px] rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 flex items-center">
           

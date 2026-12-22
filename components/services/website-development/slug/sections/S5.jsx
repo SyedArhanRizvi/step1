@@ -40,7 +40,7 @@ export default function S5({
 
   return (
     <section className="w-full theme-bg-light font-inter-tight theme-text-dark pb-16 sm:pb-24 lg:pb-32 px-5 sm:px-10 lg:px-16 relative">
-      <div className="mx-auto w-full max-w-[1340px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start relative">
           {/* LEFT COLUMN: Sticky Storytelling Header */}
           <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-5 lg:pr-6">

@@ -13,7 +13,7 @@ export default function S7({ faqs = [], serviceName = "Mobile App Development" }
 
   return (
     <section className="relative w-full theme-bg-light theme-text-dark py-16 sm:py-24 px-5 sm:px-10 lg:px-16 border-t theme-border-accent">
-      <div className="mx-auto w-full max-w-[1366px] space-y-10">
+      <div className="mx-auto w-full mp-container space-y-10">
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <h2 className="mp-h2 font-light tracking-tight">
             {serviceName} FAQs

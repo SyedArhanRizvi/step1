@@ -65,7 +65,7 @@ export default function S4() {
       {/* Background Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] sm:w-[900px] h-[500px] bg-[var(--color-primary)]/10 blur-[150px] rounded-full pointer-events-none -z-0" />
 
-      <div className="mx-auto w-full max-w-[1366px] relative z-10 space-y-14 sm:space-y-20">
+      <div className="mx-auto w-full mp-container relative z-10 space-y-14 sm:space-y-20">
         
         {/* Top Header Section */}
         <div className="text-center max-w-4xl mx-auto space-y-4">

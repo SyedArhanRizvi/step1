@@ -26,7 +26,7 @@ export default function S3({ data }) {
 
   return (
     <section className="w-full theme-bg-light theme-text-dark py-16 sm:py-20 lg:py-28 px-6 sm:px-10 md:px-12 lg:px-16 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left Column: Narrative Content */}
           <div className="lg:col-span-6 flex flex-col items-start">

@@ -49,7 +49,7 @@ export default function S6({
 
   return (
     <section className="w-full background-color2 font-inter-tight theme-text-dark py-14 sm:py-16 lg:min-h-dvh lg:py-12 xl:py-20 lg:flex lg:items-center px-5 sm:px-8 lg:px-12 overflow-x-clip">
-      <div className="mx-auto w-full max-w-[1340px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-10 xl:gap-12 items-center">
           {/* LEFT SIDE: Brand Visuals, Content & Connect CTAs */}
           <div className="lg:col-span-6 flex flex-col space-y-5 lg:space-y-4 xl:space-y-5">
@@ -93,7 +93,7 @@ export default function S6({
               <div className="flex flex-wrap gap-2.5">
                 <a
                   href="tel:+917668362967"
-                  className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-[var(--color-primary)] border theme-border-accent hover:!border-[var(--color-primary)] px-4 py-2 rounded-[14px] text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
+                  className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-[var(--color-primary)] border theme-border-accent hover:!border-[var(--color-primary)] px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
                 >
                   <FiPhone className="h-4 w-4 text-[var(--color-primary)] group-hover:!text-white transition-colors duration-200" />
                   <span>Call Now</span>
@@ -103,7 +103,7 @@ export default function S6({
                   href="https://wa.me/917668362967"
                   target="_blank"
                   rel="noreferrer"
-                  className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-emerald-600 border theme-border-accent hover:!border-emerald-600 px-4 py-2 rounded-[14px] text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
+                  className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-emerald-600 border theme-border-accent hover:!border-emerald-600 px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
                 >
                   <FiMessageSquare className="h-4 w-4 text-emerald-600 group-hover:!text-white transition-colors duration-200" />
                   <span>WhatsApp Now</span>
@@ -113,7 +113,7 @@ export default function S6({
                   href="https://chat.whatsapp.com/"
                   target="_blank"
                   rel="noreferrer"
-                  className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-emerald-600 border theme-border-accent hover:!border-emerald-600 px-4 py-2 rounded-[14px] text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
+                  className="group relative z-10 inline-flex items-center gap-2 bg-white hover:!bg-emerald-600 border theme-border-accent hover:!border-emerald-600 px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-[#111827] hover:!text-white transition-colors duration-200 shadow-xs cursor-pointer"
                 >
                   <FiUsers className="h-4 w-4 text-emerald-600 group-hover:!text-white transition-colors duration-200" />
                   <span>Join Community</span>
@@ -140,7 +140,7 @@ export default function S6({
                     <a
                       key={social.name}
                       href={social.href}
-                      className="group relative z-10 inline-flex items-center gap-1.5 bg-white/90 hover:!bg-[var(--color-primary)] border theme-border-accent hover:!border-[var(--color-primary)] px-3 py-1.5 rounded-[14px] text-xs font-medium text-[#374151] hover:!text-white transition-colors duration-200 cursor-pointer"
+                      className="group relative z-10 inline-flex items-center gap-1.5 bg-white/90 hover:!bg-[var(--color-primary)] border theme-border-accent hover:!border-[var(--color-primary)] px-3 py-1.5 rounded-full text-xs font-medium text-[#374151] hover:!text-white transition-colors duration-200 cursor-pointer"
                     >
                       <SocialIcon className="h-3.5 w-3.5 text-[#374151] group-hover:!text-white transition-colors duration-200" />
                       <span>{social.name}</span>
@@ -276,7 +276,7 @@ export default function S6({
               {/* Submit CTA */}
               <button
                 type="submit"
-                className="w-full cursor-pointer inline-flex items-center justify-center gap-2 bg-[var(--color-primary)] hover:opacity-90 text-white font-semibold py-3 lg:py-2.5 px-6 rounded-[14px] transition-opacity duration-200 group mt-2 text-sm sm:text-base tracking-wide shadow-md"
+                className="w-full cursor-pointer inline-flex items-center justify-center gap-2 bg-[var(--color-primary)] hover:opacity-90 text-white font-semibold py-3 lg:py-2.5 px-6 rounded-full transition-opacity duration-200 group mt-2 text-sm sm:text-base tracking-wide shadow-md"
               >
                 <span>Submit Inquiry</span>
                 <FiArrowUpRight className="h-5 w-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />

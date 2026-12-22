@@ -72,7 +72,7 @@ export default function S3() {
   return (
     <section  className="background-color2 relative w-full overflow-hidden border-t border-b border-[#011120]/10 py-12 sm:py-16 lg:py-20 px-5 sm:px-8 lg:px-12 font-inter-tight theme-text-dark">
       {/* 1400px CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full mp-container">
         {/* HEADER SECTION */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-14 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 border border-[#011120]/10 shadow-2xs">

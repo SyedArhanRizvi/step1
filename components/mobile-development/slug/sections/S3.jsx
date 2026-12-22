@@ -31,7 +31,7 @@ export default function S3({ serviceData }) {
     <section
       className={`${manrope.className} relative w-full overflow-clip border-t py-16 antialiased sm:py-24 lg:py-32 theme-bg-light theme-text-dark theme-border-accent`}
     >
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         {/* ================= HEADER ================= */}
         <header className="mx-auto mb-12 flex max-w-4xl flex-col items-center justify-center text-center sm:mb-16 lg:mb-20">
           {chapterNumber && (

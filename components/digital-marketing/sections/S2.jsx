@@ -13,7 +13,7 @@ export default function S2() {
   return (
     <section className="background-color2 relative w-full overflow-hidden py-12 lg:py-16 px-5 sm:px-8 lg:px-12 font-inter-tight theme-text-dark border-t border-[#011120]/10">
       {/* 1400px MAX CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full mp-container">
         
         {/* HEADER BLOCK */}
         <div className="w-full mb-8 sm:mb-10 border-b border-[#011120]/10 pb-6">

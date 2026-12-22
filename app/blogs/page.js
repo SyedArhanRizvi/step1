@@ -11,7 +11,7 @@ async function page() {
     <>
       {dbBlogs.length > 0 && (
         <section className="background-color2 font-inter-tight px-4 pt-14 sm:px-8 lg:px-12">
-          <div className="mx-auto w-full max-w-[1280px]">
+          <div className="mx-auto w-full mp-container">
             <h2 className="mp-h2 font-semibold text-[#0a211f]">Latest articles</h2>
             <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {dbBlogs.map((blog) => (

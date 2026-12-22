@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function S5() {
   return (
     <section className="w-full theme-bg-light theme-text-dark font-inter-tight py-16 sm:py-24 lg:py-32 px-6 sm:px-10 md:px-12 lg:px-16 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px] flex flex-col gap-20 sm:gap-28 lg:gap-36">
+      <div className="mx-auto w-full mp-container flex flex-col gap-20 sm:gap-28 lg:gap-36">
         
         {/* ================= STORY PART 1 ================= */}
         {/* Layout: Image Left, Content Right */}

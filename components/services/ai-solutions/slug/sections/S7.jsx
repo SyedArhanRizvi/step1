@@ -170,7 +170,7 @@ export default function S7({
                   <a
                     key={s.name}
                     href={s.href}
-                    className="inline-flex items-center gap-1.5 text-xs font-mono text-[#091e1c]/70 hover:text-[#091e1c] px-3 py-1.5 border border-[#091e1c]/10 rounded-lg hover:border-[#091e1c]/30 transition-all"
+                    className="inline-flex items-center gap-1.5 text-xs font-mono text-[#091e1c]/70 hover:text-[#091e1c] px-3 py-1.5 border border-[#091e1c]/10 rounded-full hover:border-[#091e1c]/30 transition-all"
                   >
                     <s.icon className="h-3 w-3" />
                     <span>{s.name}</span>
