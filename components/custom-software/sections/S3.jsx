@@ -202,7 +202,7 @@ export default function S3() {
                   <div className="w-full h-[190px] rounded-[16px] overflow-hidden relative my-5 border border-[#0a211f]/10 bg-[#0a211f]/5">
                     <img loading="lazy" decoding="async"
                       src={service.image}
-                      alt={service.label}
+                      alt={`${service.label} development services in Greater Noida — Marketing Potter`} title={`${service.label} development services`}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

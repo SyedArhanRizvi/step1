@@ -124,7 +124,7 @@ export default function S1() {
 
             {/* Subtitle */}
             <p className="theme-text-light text-sm sm:text-base lg:text-base xl:text-lg font-medium leading-relaxed max-w-xl">
-              Ad creatives, social media posts, reels and branding that support your marketing and enquiries. Founder-led in Greater Noida, Delhi NCR, with designer freelancers when your project needs them — serving businesses across India online or by appointment.
+              Ad creatives, social media posts, reels and branding that support your marketing and enquiries. Based in Greater Noida, Delhi NCR, with designer specialists when your project needs them — serving businesses across India online or by appointment.
             </p>
 
             {/* Call To Action Buttons */}

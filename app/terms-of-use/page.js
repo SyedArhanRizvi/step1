@@ -22,7 +22,7 @@ export default function TermsOfUsePage() {
           <h2 className="text-2xl font-bold">About this website</h2>
           <p className="leading-relaxed theme-text-muted">
             This website describes services offered by Marketing Potter, a
-            founder-led digital marketing studio based in Greater Noida, Delhi
+            focused digital marketing studio based in Greater Noida, Delhi
             NCR. Specialist freelancers may be engaged for parts of a project
             where needed.
           </p>

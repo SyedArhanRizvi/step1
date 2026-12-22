@@ -89,7 +89,7 @@ export default function S1() {
             </h1>
 
             <p className="text-sm sm:text-base lg:text-[17px] text-white/75 font-light leading-relaxed max-w-2xl">
-              Marketing Potter is a founder-led mobile app development company
+              Marketing Potter is a focused mobile app development company
               in Greater Noida, Delhi NCR, serving businesses in Noida and
               across India online or by appointment. From first-version MVPs
               to full-scale mobile products, we design and engineer Android,

@@ -5,7 +5,7 @@ const PAGE_URL = `${SITE_URL}/about-us`;
 const LOGO_URL = `${SITE_URL}/logo/marketing-potter.jpg`;
 const TITLE = "About Us | Digital Marketing Agency in Greater Noida, Delhi NCR | Marketing Potter";
 const DESCRIPTION =
-  "Marketing Potter is a founder-led digital marketing agency in Greater Noida, Delhi NCR offering SEO services, Google Ads, Meta Ads, lead generation and website development for businesses across Noida, Delhi NCR and India.";
+  "Marketing Potter is a focused digital marketing agency in Greater Noida, Delhi NCR offering SEO services, Google Ads, Meta Ads, lead generation and website development for businesses across Noida, Delhi NCR and India.";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -27,18 +27,18 @@ export const metadata = {
   openGraph: {
     title: "About Marketing Potter | Digital Marketing Agency in Greater Noida",
     description:
-      "Founder-led SEO, Google Ads and Meta Ads agency in Greater Noida, Delhi NCR, focused on calls, WhatsApp chats and genuine enquiries.",
+      "SEO, Google Ads and Meta Ads agency in Greater Noida, Delhi NCR, focused on calls, WhatsApp chats and genuine enquiries.",
     url: PAGE_URL,
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter logo — digital marketing agency in Greater Noida" }],
+    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "About Marketing Potter | Digital Marketing Agency in Greater Noida",
     description: "SEO services, Google Ads and Meta Ads for businesses in Greater Noida, Noida and Delhi NCR.",
-    images: [LOGO_URL],
+    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
 };
 

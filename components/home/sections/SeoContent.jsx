@@ -13,7 +13,7 @@ export default function SeoContent() {
             loading="lazy"
             decoding="async"
             src="/logo/marketing-potter.jpg"
-            alt="Marketing Potter logo — digital marketing agency in Greater Noida, Delhi NCR"
+            alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
             width={640}
             height={240}
             className="w-full max-w-[320px] rounded-2xl object-cover"

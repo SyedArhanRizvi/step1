@@ -19,7 +19,7 @@ const PROCESS_CARDS = [
     borderColor: "theme-border-accent",
     colSpan: "lg:col-span-7",
     image: "/creative-services/Audience Insights Dashboard.jpg",
-    imageAlt: "Brand & Audience Research",
+    imageAlt: "Brand and audience research for identity design",
   },
   // Card 2: 02 · SYSTEM BUILDING (Light/Alt Theme) -> Col 5
   {
@@ -35,7 +35,7 @@ const PROCESS_CARDS = [
     borderColor: "theme-border-accent",
     colSpan: "lg:col-span-5",
     image: "/creative-services/Modern Branding Workspace Mockup.jpg",
-    imageAlt: "Consistent Brand Guidelines",
+    imageAlt: "Consistent brand guidelines, colours and typography",
   },
   // Card 3: 03 · APPLIED CREATIVE (Light/Alt Theme) -> Col 12 (Full Width)
   {
@@ -51,7 +51,7 @@ const PROCESS_CARDS = [
     borderColor: "theme-border-accent",
     colSpan: "lg:col-span-12",
     image: "/creative-services/Creative Growth Workspace Mockup.jpg",
-    imageAlt: "Design Built to Convert",
+    imageAlt: "Ad creatives and social media design built to convert",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function S5() {
           >
             <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[0].image}
-              alt={PROCESS_CARDS[0].title}
+              alt={`${PROCESS_CARDS[0].imageAlt} — creative design process by Marketing Potter in Greater Noida`}
               title={PROCESS_CARDS[0].title}
               className="w-full h-full object-cover object-center"
             />
@@ -139,7 +139,7 @@ export default function S5() {
           >
             <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[1].image}
-              alt={PROCESS_CARDS[1].title}
+              alt={`${PROCESS_CARDS[1].imageAlt} — creative design process by Marketing Potter in Delhi NCR`}
               title={PROCESS_CARDS[1].title}
               className="w-full h-full object-cover object-center"
             />
@@ -170,7 +170,7 @@ export default function S5() {
           >
             <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[2].image}
-              alt={PROCESS_CARDS[2].title}
+              alt={`${PROCESS_CARDS[2].imageAlt} — creative design process by Marketing Potter in India`}
               title={PROCESS_CARDS[2].title}
               className="w-full h-full object-cover object-center"
             />

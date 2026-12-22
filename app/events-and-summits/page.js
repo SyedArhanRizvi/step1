@@ -22,7 +22,7 @@ export default function Page() {
           Events & summits
         </h1>
         <p className="mt-6 text-base sm:text-lg leading-relaxed theme-text-muted max-w-3xl">
-          We are a new, founder-led studio, so we would rather be honest than invent a calendar: no Marketing Potter events are currently announced. As we grow, this page will list workshops, meetups and summits we host or attend in Delhi NCR and online. Until then, the fastest way to meet us is a short online consultation about your enquiries.
+          We are a focused, growing studio, so we would rather be honest than invent a calendar: no Marketing Potter events are currently announced. As we grow, this page will list workshops, meetups and summits we host or attend in Delhi NCR and online. Until then, the fastest way to meet us is a short online consultation about your enquiries.
         </p>
 
         <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">

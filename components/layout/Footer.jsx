@@ -107,8 +107,8 @@ const MAIN_NAV = [
 
 export default function Footer({
   backgroundImage = "/creative-services/Purple-Lit Creative Studio Workspace.jpg",
-  backgroundImageAlt = "Purple-lit creative studio workspace background",
-  backgroundImageTitle = "Creative Studio Workspace",
+  backgroundImageAlt = "",
+  backgroundImageTitle = undefined,
 }) {
   const safeBgUrl = encodeURI(backgroundImage);
   const [email, setEmail] = useState("");
@@ -137,7 +137,7 @@ export default function Footer({
       <Image
         src={safeBgUrl}
         alt={backgroundImageAlt}
-        title={backgroundImageTitle}
+        aria-hidden="true"
         fill
         sizes="100vw"
         className="pointer-events-none absolute inset-0 z-0 object-cover object-center"
@@ -293,7 +293,7 @@ export default function Footer({
           <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
             <Image
               src="/logo/marketing-potter.jpg"
-              alt="Logo"
+              alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
               width={140}
               height={40}
               className="h-11 w-auto object-contain"

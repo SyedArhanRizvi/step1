@@ -34,7 +34,7 @@ export function serviceMetadata({ title, description, keywords, path, ogTitle, o
       card: "summary_large_image",
       title: ogTitle || title,
       description: ogDescription || description,
-      images: [LOGO_URL],
+      images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
     },
   };
 }

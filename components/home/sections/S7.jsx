@@ -296,7 +296,7 @@ export default function S7() {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img loading="lazy" decoding="async"
                         src={item.img}
-                        alt={item.title}
+                        alt={`${item.title} — Marketing Potter work in Greater Noida, Delhi NCR`} title={item.title}
                         className="h-full w-full object-cover"
                       />
                     </span>
@@ -446,7 +446,7 @@ export default function S7() {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img loading="lazy" decoding="async"
                         src={team.avatar}
-                        alt={team.title}
+                        alt={`${team.title} at Marketing Potter, digital tech agency in Greater Noida`} title={team.title}
                         className="h-full w-full object-cover"
                       />
                     </div>
@@ -484,7 +484,7 @@ export default function S7() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img loading="lazy" decoding="async"
                           src={team.avatar}
-                          alt={team.title}
+                          alt={`${team.title} at Marketing Potter, digital tech agency in Greater Noida`} title={team.title}
                           className="h-full w-full object-cover"
                         />
                       </div>

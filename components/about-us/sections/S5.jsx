@@ -7,9 +7,9 @@ const FEATURES = [
   {
     id: "01",
     icon: FiLayers,
-    title: "Founder-Led, Specialist-Backed",
+    title: "Personal Attention, Specialist Support",
     description:
-      "You deal directly with the founder of Marketing Potter, while SEO experts, Google Ads and Meta Ads specialists, designers and developers join as freelancers when your project needs them.",
+      "Your project is led personally from start to finish, while SEO experts, Google Ads and Meta Ads specialists, designers and developers join as specialists when your project needs them.",
     highlight: "Direct Communication",
   },
   {

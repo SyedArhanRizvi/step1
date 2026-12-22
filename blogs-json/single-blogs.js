@@ -214,7 +214,7 @@ const blogsData = [
       We noticed a massive gap in the market. Businesses were being forced to choose between expensive enterprise agencies that lacked agility and cheap freelancers who understood code but not commerce. We built our in-house studio to bridge that gap, combining the technical rigor of enterprise engineering with the sharp conversion focus of a performance marketing team.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Team analyzing website conversion data and revenue metrics on a large screen" />
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Team analyzing website conversion data and revenue metrics on a large screen" title="Team analyzing website conversion data and revenue metrics on a large screen | Marketing Potter blog" />
 
     <h2>The Real Cost of a Poorly Built Website</h2>
     <p>
@@ -241,7 +241,7 @@ const blogsData = [
       We map out the customer journey before we write a single line of code. We identify friction points. We analyze competitor weaknesses. Then, we architect a solution that guides the user effortlessly from "Who are you?" to "Let's buy."
     </p>
 
-    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Business strategy meeting planning website architecture and user flow diagrams" />
+    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Business strategy meeting planning website architecture and user flow diagrams" title="Business strategy meeting planning website architecture and user flow diagrams | Marketing Potter blog" />
 
     <h2>Explore Our Specialized Web Development Services</h2>
     <p>
@@ -290,7 +290,7 @@ const blogsData = [
       Not sure which solution fits your business? <a href="/website-devlopment">Explore our complete website development services</a> or <a href="/contact-us">schedule a free consultation</a> with our team.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80" alt="Developer working on custom software code for a high performance web application" />
+    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80" alt="Developer working on custom software code for a high performance web application" title="Developer working on custom software code for a high performance web application | Marketing Potter blog" />
 
     <h2>Why Marketing Potter Is the Superior Choice</h2>
     <p>
@@ -683,7 +683,7 @@ const blogsData = [
       As a full-service digital marketing and technology agency in Greater Noida, we combine strategic thinking with technical excellence. We don't just write code. We build mobile products that solve real problems, drive user engagement, and contribute directly to your bottom line.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGFwcCUyMGRldmVsb3BtZW50fGVufDB8fDB8fHww" alt="Person holding smartphone with mobile application interface in hand" />
+    <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGFwcCUyMGRldmVsb3BtZW50fGVufDB8fDB8fHww" alt="Person holding smartphone with mobile application interface in hand" title="Person holding smartphone with mobile application interface in hand | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -717,7 +717,7 @@ const blogsData = [
       <li><strong>Competitive Advantage:</strong> In many industries, especially in Delhi NCR, having a polished mobile app signals that you are a serious, forward-thinking business.</li>
     </ul>
 
-    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Mobile app design and development workflow on laptop and phone screens" />
+    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Mobile app design and development workflow on laptop and phone screens" title="Mobile app design and development workflow on laptop and phone screens | Marketing Potter blog" />
 
     <h2>The Real Cost of a Poorly Built Mobile App</h2>
     <p>
@@ -751,7 +751,7 @@ const blogsData = [
       <li><strong>Post-Launch Support:</strong> We monitor performance, fix issues, and release updates to keep your app competitive and secure.</li>
     </ol>
 
-    <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=1200&q=80" alt="Mobile app development team collaborating on user interface design" />
+    <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=1200&q=80" alt="Mobile app development team collaborating on user interface design" title="Mobile app development team collaborating on user interface design | Marketing Potter blog" />
 
     <h2>Explore Our Specialized Mobile Development Services</h2>
     <p>
@@ -916,7 +916,7 @@ const blogsData = [
       <li><strong>B2B and Enterprise:</strong> Our enterprise mobile solutions include field force management, inventory tracking, sales enablement tools, and secure internal communication platforms.</li>
     </ul>
 
-    <img src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?auto=format&fit=crop&w=1200&q=80" alt="Business professionals using mobile applications for work productivity" />
+    <img src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?auto=format&fit=crop&w=1200&q=80" alt="Business professionals using mobile applications for work productivity" title="Business professionals using mobile applications for work productivity | Marketing Potter blog" />
 
     <h2>App Store Optimization: Getting Discovered by Your Users</h2>
     <p>
@@ -1102,7 +1102,7 @@ const blogsData = [
       From automating repetitive workflows to deploying intelligent conversational agents, we help businesses across Delhi NCR and beyond harness the transformative power of artificial intelligence.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1694903110330-cc64b7e1d21d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZXxlbnwwfHwwfHx8MA%3D%3D" alt="Artificial intelligence visualization with neural network and data processing" />
+    <img src="https://images.unsplash.com/photo-1694903110330-cc64b7e1d21d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZXxlbnwwfHwwfHx8MA%3D%3D" alt="Artificial intelligence visualization with neural network and data processing" title="Artificial intelligence visualization with neural network and data processing | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -1155,7 +1155,7 @@ const blogsData = [
       <li><strong>24/7 Availability:</strong> AI agents never sleep. They handle customer queries, process orders, and monitor systems around the clock.</li>
     </ul>
 
-    <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="Business team discussing AI implementation strategy with data dashboards" />
+    <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="Business team discussing AI implementation strategy with data dashboards" title="Business team discussing AI implementation strategy with data dashboards | Marketing Potter blog" />
 
     <h2>The Real Cost of Ignoring AI or Implementing It Wrong</h2>
     <p>
@@ -1191,7 +1191,7 @@ const blogsData = [
       <li><strong>Optimization and Scaling:</strong> Based on real-world performance data, we optimize the solution and scale it to additional use cases.</li>
     </ol>
 
-    <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=1200&q=80" alt="AI engineer working on machine learning model development" />
+    <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=1200&q=80" alt="AI engineer working on machine learning model development" title="AI engineer working on machine learning model development | Marketing Potter blog" />
 
     <h2>Explore Our Specialized AI Solutions</h2>
     <p>
@@ -1379,7 +1379,7 @@ const blogsData = [
       <p>AI agents that handle sales outreach, automated proposal generation, intelligent document processing for contracts, and RAG-powered knowledge bases that give employees instant access to company information.</p>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence robot and human hand interaction with digital interface" />
+    <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence robot and human hand interaction with digital interface" title="Artificial intelligence robot and human hand interaction with digital interface | Marketing Potter blog" />
 
     <h2>Data Security and Privacy: Our Non-Negotiable Priority</h2>
     <p>
@@ -1588,7 +1588,7 @@ const blogsData = [
       As a full-service digital marketing agency in Greater Noida, serving clients across Delhi NCR and beyond, we combine data-driven strategy, creative execution, and relentless optimization to deliver marketing programs that actually generate revenue. Not vanity metrics. Not empty engagement. Real, measurable business results.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing team analyzing campaign performance data and ROI metrics" />
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing team analyzing campaign performance data and ROI metrics" title="Digital marketing team analyzing campaign performance data and ROI metrics | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -1626,7 +1626,7 @@ const blogsData = [
       <li><strong>Lead generation without follow-up:</strong> Generating leads but not nurturing them properly means you are leaving money on the table every single day.</li>
     </ul>
 
-    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Marketing professional analyzing digital campaign data on multiple screens" />
+    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Marketing professional analyzing digital campaign data on multiple screens" title="Marketing professional analyzing digital campaign data on multiple screens | Marketing Potter blog" />
 
     <h2>The Real Cost of Bad Marketing</h2>
     <p>
@@ -1659,7 +1659,7 @@ const blogsData = [
       <li><strong>Optimize Relentlessly:</strong> Digital marketing is not a set-it-and-forget-it game. We monitor, test, and optimize continuously to improve performance over time.</li>
     </ol>
 
-    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing strategy meeting with team reviewing performance metrics" />
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing strategy meeting with team reviewing performance metrics" title="Digital marketing strategy meeting with team reviewing performance metrics | Marketing Potter blog" />
 
     <h2>Explore Our Digital Marketing Services</h2>
     <p>
@@ -1842,7 +1842,7 @@ const blogsData = [
       <p>LinkedIn advertising targeting decision-makers by job title and company. Content marketing that positions you as an industry authority. Lead nurturing campaigns that build trust over time.</p>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing dashboard showing real-time campaign performance data" />
+    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing dashboard showing real-time campaign performance data" title="Digital marketing dashboard showing real-time campaign performance data | Marketing Potter blog" />
 
     <h2>The Importance of Tracking and Analytics</h2>
     <p>
@@ -2001,7 +2001,7 @@ const blogsData = [
       At <strong>Marketing Potter</strong>, we believe software should serve your business, not the other way around. As a full-service custom software development agency in Greater Noida, serving clients across Delhi NCR and beyond, we build tailored software solutions that fit your business like a perfectly tailored suit.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Custom software development code on multiple screens in modern office" />
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Custom software development code on multiple screens in modern office" title="Custom software development code on multiple screens in modern office | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -2051,7 +2051,7 @@ const blogsData = [
       When you use the same software as your competitors, you operate the same way. You have no operational advantage. Custom software allows you to build unique capabilities that set you apart in the market.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Business team discussing custom software requirements and workflow optimization" />
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Business team discussing custom software requirements and workflow optimization" title="Business team discussing custom software requirements and workflow optimization | Marketing Potter blog" />
 
     <h2>What Is Custom Software Development?</h2>
     <p>
@@ -2082,7 +2082,7 @@ const blogsData = [
       <li><strong>Ongoing Support and Enhancement:</strong> We provide continuous support and add new features as your business needs evolve.</li>
     </ol>
 
-    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80" alt="Software developer writing custom code for business application" />
+    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80" alt="Software developer writing custom code for business application" title="Software developer writing custom code for business application | Marketing Potter blog" />
 
     <h2>Explore Our Custom Software Services</h2>
     <p>
@@ -2252,7 +2252,7 @@ const blogsData = [
       <p>Custom ERP connecting sales, operations, and finance departments. Automated proposal generation and contract management. Executive dashboards showing company-wide KPIs. Integration with existing tools like Slack, Google Workspace, and Microsoft Office.</p>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Team reviewing custom software dashboard and business metrics" />
+    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Team reviewing custom software dashboard and business metrics" title="Team reviewing custom software dashboard and business metrics | Marketing Potter blog" />
 
     <h2>The Technology Stack We Use</h2>
     <p>
@@ -2422,7 +2422,7 @@ const blogsData = [
       At <strong>Marketing Potter</strong>, we are not just designers. We are brand strategists, visual storytellers, and creative problem solvers. As a full-service creative agency in Greater Noida, serving clients across Delhi NCR and beyond, we help businesses build brands that are memorable, meaningful, and unmistakably theirs.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1534670007418-fbb7f6cf32c3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNyZWF0aXZlJTIwYWdlbmN5fGVufDB8fDB8fHww" alt="Creative design team working on brand identity and visual assets" />
+    <img src="https://images.unsplash.com/photo-1534670007418-fbb7f6cf32c3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNyZWF0aXZlJTIwYWdlbmN5fGVufDB8fDB8fHww" alt="Creative design team working on brand identity and visual assets" title="Creative design team working on brand identity and visual assets | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -2461,7 +2461,7 @@ const blogsData = [
       Your brand is not an expense. It is an investment that pays dividends for years to come. And it is one of the few investments that actually appreciates over time.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80" alt="Brand designer working on color palette and visual identity guidelines" />
+    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80" alt="Brand designer working on color palette and visual identity guidelines" title="Brand designer working on color palette and visual identity guidelines | Marketing Potter blog" />
 
     <h2>The Power of Strategic Branding</h2>
     <p>
@@ -2517,7 +2517,7 @@ const blogsData = [
       <li><strong>Implementation Support:</strong> We help you implement the new design across all touchpoints.</li>
     </ol>
 
-    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80" alt="Graphic designer working on logo design concepts and sketches" />
+    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80" alt="Graphic designer working on logo design concepts and sketches" title="Graphic designer working on logo design concepts and sketches | Marketing Potter blog" />
 
     <h2>Explore Our Creative Services</h2>
     <p>
@@ -2694,7 +2694,7 @@ const blogsData = [
       <p>Corporate identities that convey professionalism and reliability. Presentation templates that impress stakeholders. Trade show booth designs and collateral. Annual report designs. Infographics that simplify complex information.</p>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=80" alt="Creative workspace with brand identity materials and design tools" />
+    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=80" alt="Creative workspace with brand identity materials and design tools" title="Creative workspace with brand identity materials and design tools | Marketing Potter blog" />
 
     <h2>The ROI of Professional Creative Services</h2>
     <p>
@@ -2853,7 +2853,7 @@ const blogsData = [
       <span>- Marketing Potter Philosophy</span>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="Team collaborating and building strong relationships with business partners" />
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="Team collaborating and building strong relationships with business partners" title="Team collaborating and building strong relationships with business partners | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -2919,7 +2919,7 @@ const blogsData = [
       </div>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80" alt="Business meeting showing partnership and collaboration between team members" />
+    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80" alt="Business meeting showing partnership and collaboration between team members" title="Business meeting showing partnership and collaboration between team members | Marketing Potter blog" />
 
     <h2>The Problem With Traditional Agency Models</h2>
     <p>
@@ -3042,7 +3042,7 @@ const blogsData = [
       </tbody>
     </table>
 
-    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Business team celebrating success together with high five" />
+    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Business team celebrating success together with high five" title="Business team celebrating success together with high five | Marketing Potter blog" />
 
     <h2>Why Businesses Choose Us and Stay With Us</h2>
     <p>
@@ -3093,7 +3093,7 @@ const blogsData = [
       <li><strong>Community Involvement:</strong> We are invested in the local business community. Your success contributes to the growth of the entire region.</li>
     </ul>
 
-    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80" alt="Handshake between business partners showing trust and commitment" />
+    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80" alt="Handshake between business partners showing trust and commitment" title="Handshake between business partners showing trust and commitment | Marketing Potter blog" />
 
     <h2>What Happens When You Join the Family</h2>
     <p>
@@ -3255,7 +3255,7 @@ const blogsData = [
       At <strong>Marketing Potter</strong>, we have helped hundreds of businesses across Delhi NCR expand their reach and capture their market. In this comprehensive guide, we will share the proven strategies that actually work.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80" alt="Business growth concept with upward trend chart and expanding reach" />
+    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80" alt="Business growth concept with upward trend chart and expanding reach" title="Business growth concept with upward trend chart and expanding reach | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -3297,7 +3297,7 @@ const blogsData = [
       <li><strong>Conversion:</strong> Turning visibility into actual business results.</li>
     </ul>
 
-    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing dashboard showing business growth metrics and reach expansion" />
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing dashboard showing business growth metrics and reach expansion" title="Digital marketing dashboard showing business growth metrics and reach expansion | Marketing Potter blog" />
 
     <h2>The Current State of Business Reach in Delhi NCR</h2>
     <p>
@@ -3407,7 +3407,7 @@ const blogsData = [
       </div>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Business team analyzing growth metrics and planning expansion strategy" />
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Business team analyzing growth metrics and planning expansion strategy" title="Business team analyzing growth metrics and planning expansion strategy | Marketing Potter blog" />
 
     <h2>How to Measure Your Business Reach</h2>
     <p>
@@ -3537,7 +3537,7 @@ const blogsData = [
       <p>Challenge: Limited visibility in a competitive market. Solution: We implemented content marketing, SEO, and LinkedIn advertising targeting decision-makers. Result: 5x increase in qualified leads within 6 months.</p>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Business growth success with team celebrating achievements" />
+    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Business growth success with team celebrating achievements" title="Business growth success with team celebrating achievements | Marketing Potter blog" />
 
     <h2>Why Now Is the Time to Act</h2>
     <p>
@@ -3709,7 +3709,7 @@ const blogsData = [
       <span>- Marketing Potter Philosophy</span>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Business team strategizing to generate organic and qualified enquiries" />
+    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Business team strategizing to generate organic and qualified enquiries" title="Business team strategizing to generate organic and qualified enquiries | Marketing Potter blog" />
 
     <div class="stat-grid">
       <div class="stat-card">
@@ -3775,7 +3775,7 @@ const blogsData = [
       </div>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80" alt="Team analyzing marketing campaign performance and lead quality metrics" />
+    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80" alt="Team analyzing marketing campaign performance and lead quality metrics" title="Team analyzing marketing campaign performance and lead quality metrics | Marketing Potter blog" />
 
     <h2>Why Most Agencies Serve You Rotten Leads</h2>
     <p>
@@ -3839,7 +3839,7 @@ const blogsData = [
       Strong brands attract enquiries organically. <a href="/best-creative-services-agency-in-delhi-ncr">Professional branding and identity</a> makes your business memorable and trustworthy. When customers trust your brand, they are more likely to reach out and more likely to buy.
     </p>
 
-    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80" alt="Business meeting discussing organic enquiry generation strategy" />
+    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80" alt="Business meeting discussing organic enquiry generation strategy" title="Business meeting discussing organic enquiry generation strategy | Marketing Potter blog" />
 
     <h2>The Difference Between Leads and Enquiries</h2>
     <p>
@@ -3970,7 +3970,7 @@ const blogsData = [
       <p>Challenge: High traffic but low enquiry and purchase rates. Solution: We implemented conversion rate optimization, AI-powered product recommendations, and abandoned cart recovery. Result: <strong>60% increase in purchase enquiries</strong> and 35% increase in revenue.</p>
     </div>
 
-    <img src="https://images.unsplash.com/photo-1553484771-371a605b060b?auto=format&fit=crop&w=1200&q=80" alt="Business success with increased customer enquiries and growth" />
+    <img src="https://images.unsplash.com/photo-1553484771-371a605b060b?auto=format&fit=crop&w=1200&q=80" alt="Business success with increased customer enquiries and growth" title="Business success with increased customer enquiries and growth | Marketing Potter blog" />
 
     <h2>Why Businesses Trust Us as Their Enquiry Partner</h2>
     <p>

@@ -464,7 +464,7 @@ function WhyUsMegaMenu({ onClose }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={item.image}
-              alt={item.title}
+              alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
             />
           </span>
@@ -542,7 +542,7 @@ function ResourcesMegaMenu({ onClose }) {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img loading="lazy" decoding="async"
                   src={item.image}
-                  alt={item.title}
+                  alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </span>
@@ -643,7 +643,7 @@ export default function Navbar() {
           <Link href="/" className="flex shrink-0 items-center cursor-pointer">
             <Image
               src="/logo/marketing-potter.jpg"
-              alt="Logo"
+              alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
               width={140}
               height={40}
               className="h-10 w-auto object-contain sm:h-12 lg:h-14"
@@ -742,7 +742,7 @@ export default function Navbar() {
           >
             <Image
               src="/logo/marketing-potter.jpg"
-              alt="Logo"
+              alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
               width={120}
               height={36}
               className="h-8 w-auto object-contain sm:h-9"
@@ -879,7 +879,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img loading="lazy" decoding="async"
                 src={item.image}
-                alt={item.title}
+                alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
                 className="h-full w-full object-cover"
               />
             </span>
@@ -928,7 +928,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={item.image}
-              alt={item.title}
+              alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
               className="h-full w-full object-cover"
             />
           </span>

@@ -88,7 +88,7 @@ export default function S2({
               <img loading="lazy" decoding="async"
                 src={imageSrc}
                 alt="Mobile app development company in Greater Noida, Delhi NCR - Marketing Potter"
-                title="Mobile app development company in Greater Noida, Delhi NCR - Marketing Potter"
+                title="Mobile app development company in Greater Noida | Marketing Potter"
                 className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.02] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 

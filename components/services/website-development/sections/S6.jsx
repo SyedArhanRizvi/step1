@@ -65,7 +65,7 @@ export default function S6({
             <div className="relative w-full h-auto lg:max-h-52 xl:max-h-60 rounded-[14px] overflow-hidden border theme-border-accent shadow-md">
               <img loading="lazy" decoding="async"
                 src={formImage}
-                alt="Start a project visual"
+                alt="Start your website development project in Greater Noida — get a free enquiry call" title="Website development enquiry — Marketing Potter"
                 className="w-full h-auto lg:max-h-52 xl:max-h-60 object-cover block"
               />
             </div>

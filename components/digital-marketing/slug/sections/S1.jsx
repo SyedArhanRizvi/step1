@@ -111,8 +111,8 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
               <div className="relative w-full h-[320px] xs:h-[380px] sm:h-[420px] lg:h-[460px] rounded-2xl overflow-hidden shadow-2xl border border-white/15 group">
                 <img loading="lazy" decoding="async"
                   src={data.heroImages.main}
-                  alt={data.titlePrefix + " " + data.titleHighlight}
-                  title={data.titlePrefix + " " + data.titleHighlight}
+                  alt={`${data.titlePrefix} ${data.titleHighlight} services in Greater Noida, Delhi NCR — Marketing Potter`}
+                  title={`${data.titlePrefix} ${data.titleHighlight} services | Marketing Potter`}
                   className="w-full h-full object-cover object-center filter brightness-[0.9] transition-transform duration-700 group-hover:scale-105"
                 />
               </div>

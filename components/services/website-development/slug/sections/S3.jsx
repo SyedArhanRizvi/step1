@@ -94,7 +94,7 @@ export default function S3({
                   {/* Poster Thumbnail */}
                   <img loading="lazy" decoding="async"
                     src={posterImage}
-                    alt="Showcase Visual"
+                    alt="Website design showcase — responsive business websites built in Greater Noida, Delhi NCR" title="Website design showcase | Marketing Potter"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-[#0a211f]/15 transition-opacity group-hover:opacity-10" />

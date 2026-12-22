@@ -391,7 +391,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/portfolio-website/Neon creative portfolio workspace.jpg",
-      imageAlt: "A Creative Portfolio Website That Makes Your Work Memorable",
+      imageAlt: "Portfolio website design in Greater Noida to showcase work and win enquiries",
     },
     section4: {
       eyebrow: "YOUR SKILLS DESERVE TO BE SEEN",
@@ -618,7 +618,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/ecommerce-development/Futuristic Online Shopping Experience.jpg",
-      imageAlt: "E-Commerce Website Development Showcase",
+      imageAlt: "Ecommerce website development in Delhi NCR for online stores and growing brands",
     },
     section4: {
       eyebrow: "E-COMMERCE DEVELOPMENT SERVICES",
@@ -899,7 +899,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/landing-page/Modern Marketing Analytics Workspace.png",
-      imageAlt: "Landing Page Development Showcase",
+      imageAlt: "Landing page design in Greater Noida for Google Ads, Meta Ads and lead generation",
     },
     section4: {
       eyebrow: "ENGINEERED FOR CONVERSION AND SPEED",
@@ -1159,7 +1159,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
         imageSrc:
         "/website-development/custom-web-app/Custom Software Benefits at a Glance.png",
-      imageAlt: "Custom Web App Development",
+      imageAlt: "Custom web application development in Delhi NCR for business workflows",
     },
 
     section4: {
@@ -1478,7 +1478,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/saas-development/Collaborative SaaS Product Roadmap Meeting.png",
-      imageAlt: "SaaS Product Development and Software Engineering",
+      imageAlt: "SaaS platform development in India — scalable software product engineering",
     },
 
     section4: {

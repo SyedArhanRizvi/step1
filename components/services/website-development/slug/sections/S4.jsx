@@ -91,7 +91,7 @@ export default function S4({
                     {cardImage && (
                       <img loading="lazy" decoding="async"
                         src={cardImage}
-                        alt={cardTitle || "Service visual"}
+                        alt={`${cardTitle || "Website development"} services in Delhi NCR — Marketing Potter`}
                         title={cardTitle || "Service visual"}
                         className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                       />

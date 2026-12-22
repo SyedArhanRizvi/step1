@@ -116,7 +116,7 @@ export default function S6() {
               <img loading="lazy" decoding="async"
                 src="/creative-services/Modern Brand Identity Workspace.jpg"
                 alt="Branding and identity design services in Delhi NCR"
-                title="Branding and identity design services in Delhi NCR"
+                title="Branding services in Delhi NCR | Marketing Potter"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/80 via-transparent to-transparent" />
@@ -139,7 +139,7 @@ export default function S6() {
               <img loading="lazy" decoding="async"
                 src="/creative-services/Vibrant Graphic Design Workspace Illustration.jpg"
                 alt="Graphic design services in Noida and Delhi NCR"
-                title="Graphic design services in Noida and Delhi NCR"
+                title="Graphic design services in Noida | Marketing Potter"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
@@ -309,7 +309,7 @@ export default function S6() {
               <img loading="lazy" decoding="async"
                 src="/creative-services/Modern Logo Branding Workspace.jpg"
                 alt="Logo design services in Greater Noida, Delhi NCR"
-                title="Logo design services in Greater Noida, Delhi NCR"
+                title="Logo design services in Greater Noida | Marketing Potter"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/80 via-transparent to-transparent" />
