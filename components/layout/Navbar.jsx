@@ -724,7 +724,7 @@ export default function Navbar() {
       </header>
 
       {/* Spacer for fixed header */}
-      <div aria-hidden="true" className="h-[65px] sm:h-[73px] lg:h-[89px]" />
+      <div aria-hidden="true" className="h-[65px] sm:h-[73px]" />
 
       {/* Mobile & Tablet Drawer */}
       <div
