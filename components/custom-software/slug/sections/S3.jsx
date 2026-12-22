@@ -11,8 +11,8 @@ const DEFAULT_S3_DATA = {
     titleItalic: "has been asking for",
     titleSuffix: "",
     description:
-      "As a founder-led agency, we solve operational bottlenecks with custom systems tailored to your workflows, bringing in specialist freelancers where a project needs them.",
-    subText: "You deal directly with the founder, with specialist freelancers brought in where a project needs them.",
+      "We solve operational bottlenecks with custom systems tailored to your workflows, bringing in specialists where a project needs them.",
+    subText: "You work directly with the person leading your project, with specialists brought in where a project needs them.",
     ctaText: "Discuss Your Requirement",
     ctaLink: "/contact-us",
     videoThumbnail: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200",
@@ -170,10 +170,10 @@ export default function S3({ data }) {
             <div className="absolute bottom-6 left-6 right-6 z-10 bg-white/95 backdrop-blur-md p-5 sm:p-6 rounded-[20px] shadow-2xl flex items-center justify-between gap-4 border border-white/40">
               <div className="space-y-1">
                 <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#0a211f]/60">
-                  Founder-Led, Honest Scope
+                  Personal Attention, Honest Scope
                 </span>
                 <p className="text-sm sm:text-base font-bold text-[#0a211f]">
-                  Founder-Led Development, Specialists Where Needed
+                  Personally Led Development, Specialists Where Needed
                 </p>
               </div>
               <div className="w-10 h-10 rounded-full bg-[#0a211f] text-[#d8ff85] flex items-center justify-center shrink-0">

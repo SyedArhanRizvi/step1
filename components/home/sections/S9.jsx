@@ -7,9 +7,9 @@ import Link from "next/link";
 
 const EXPECTATIONS = [
   {
-    title: "Direct founder communication",
+    title: "A direct line to your project lead",
     description:
-      "You speak directly with the founder on calls and WhatsApp — no account-manager layers, no chasing for updates.",
+      "You speak directly with the person leading your work on calls and WhatsApp — no account-manager layers, no chasing for updates.",
   },
   {
     title: "Specialists when you need them",
@@ -38,7 +38,7 @@ export default function S9() {
             </em>
           </h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed theme-text-muted">
-            We are a new, founder-led studio in Greater Noida, Delhi NCR. We
+            We are a focused digital tech agency in Greater Noida, Delhi NCR. We
             would rather earn your trust with clear scope, real tracking and
             steady follow-up than with inflated claims.
           </p>

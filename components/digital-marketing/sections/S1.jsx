@@ -38,7 +38,7 @@ export default function S1() {
 
             {/* SUBTITLE PARAGRAPH WITH ELEGANT ACCENT BORDER */}
             <p className="text-xs sm:text-sm lg:text-base leading-relaxed text-white/75 font-normal border-l-2 border-[#ad459e]/60 pl-4 py-1 max-w-2xl">
-              Marketing Potter is a founder-led digital marketing agency in Greater Noida, Delhi NCR, serving businesses across India online and by appointment. SEO, Google Ads, Meta Ads, social media marketing and lead generation, planned around one measure: qualified calls, WhatsApp chats and enquiries. Your ad accounts and data stay in your name, and reporting shows exactly what your spend produced.
+              Marketing Potter is a focused digital marketing agency in Greater Noida, Delhi NCR, serving businesses across India online and by appointment. SEO, Google Ads, Meta Ads, social media marketing and lead generation, planned around one measure: qualified calls, WhatsApp chats and enquiries. Your ad accounts and data stay in your name, and reporting shows exactly what your spend produced.
             </p>
 
             {/* ACTION BUTTONS */}

@@ -42,7 +42,7 @@ export default function S1() {
 
           {/* SUBTITLE CONTENT */}
           <p className="text-base sm:text-lg lg:text-xl leading-relaxed text-white/80 max-w-2xl font-normal mb-10">
-            At Marketing Potter, we bypass cookie-cutter formulas. We are a founder-led studio working with freelance developers, growth specialists and creatives on digital experiences and campaigns across Delhi NCR.
+            At Marketing Potter, we bypass cookie-cutter formulas. We are a focused studio working with specialist developers, growth specialists and creatives on digital experiences and campaigns across Delhi NCR.
           </p>
 
           {/* ACTION BUTTONS */}
@@ -70,7 +70,7 @@ export default function S1() {
                 Remote
               </span>
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-white/60">
-                Founder-Led Studio
+                Focused Studio
               </span>
             </div>
 

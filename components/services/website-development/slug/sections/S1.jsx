@@ -7,7 +7,7 @@ import { FiArrowUpRight, FiStar, FiCheckCircle } from "react-icons/fi";
 // Default Marquee Items (fallback when no data provided)
 const DEFAULT_MARQUEE_ITEMS = [
   {
-    text: "Founder-Led, Greater Noida, Delhi NCR",
+    text: "Personally Led, Greater Noida, Delhi NCR",
     icon: "star",
   },
   {

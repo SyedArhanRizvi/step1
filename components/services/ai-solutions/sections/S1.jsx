@@ -9,7 +9,7 @@ export default function S1({
   titlePrefix = "AI Solutions & Automation",
   titleItalic = "Services in India",
   titleSuffix = "",
-  description = "Founder-led AI automation, AI agents, chatbots, RAG development and LLM integration from Greater Noida, Delhi NCR — built around one real workflow at a time, with human approval where decisions matter.",
+  description = "AI automation, AI agents, chatbots, RAG development and LLM integration from Greater Noida, Delhi NCR — built around one real workflow at a time, with human approval where decisions matter.",
   primaryCtaText = "Discuss Your Workflow",
   primaryCtaHref = "/contact-us",
   badgeText = "AI AUTOMATION & DEVELOPMENT",

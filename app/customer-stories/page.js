@@ -7,8 +7,8 @@ export const metadata = {
 
 const CARDS = [
   { title: 'See what we offer', description: 'SEO, Google Ads and Meta Ads planned around calls, WhatsApp chats and form enquiries, supported by landing pages and tracking.', href: '/digital-marketing', linkText: 'Explore digital marketing' },
-  { title: 'How working with us looks', description: 'Founder-led communication, specialist freelancers when a project needs them, and reporting on enquiries rather than vanity metrics.', href: '/about-us', linkText: 'About Marketing Potter' },
-  { title: 'Become an early client story', description: 'Early clients get direct founder attention and clear, honest reporting. Tell us what enquiries your business needs.', href: '/pricing', linkText: 'See pricing' },
+  { title: 'How working with us looks', description: 'Personal, direct communication, specialists when a project needs them, and reporting on enquiries rather than vanity metrics.', href: '/about-us', linkText: 'About Marketing Potter' },
+  { title: 'Become an early client story', description: 'Early clients get personal attention and clear, honest reporting. Tell us what enquiries your business needs.', href: '/pricing', linkText: 'See pricing' },
 ];
 
 export default function Page() {

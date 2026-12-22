@@ -52,7 +52,7 @@ export default function S2() {
               they need the phone to ring. That is why our SEO services,
               Google Ads management and Meta Ads campaigns are planned around
               one outcome: qualified enquiries you can follow up on call and
-              WhatsApp. Marketing Potter is founder-led by a software
+              WhatsApp. Marketing Potter is led personally by a software
               engineer, so your landing pages, tracking and follow-up systems
               are built properly from day one, with SEO experts, paid media
               specialists, designers and copywriters brought in as freelancers
@@ -121,7 +121,7 @@ export default function S2() {
                 </div>
                 <div className="flex shrink-0 items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-white">
                   <FiUsers className="w-3.5 h-3.5 theme-text-secondary" />
-                  Founder-led
+                  Personally led
                 </div>
               </div>
             </div>

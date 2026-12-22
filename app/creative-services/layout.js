@@ -24,7 +24,7 @@ export const metadata = serviceMetadata({
   ],
   ogTitle: "Creative Design Services in Greater Noida | Marketing Potter",
   ogDescription:
-    "Ad creatives, social media design, reels and branding from a founder-led agency in Greater Noida, Delhi NCR — built to support calls, WhatsApp chats and enquiries.",
+    "Ad creatives, social media design, reels and branding from a focused digital tech agency in Greater Noida, Delhi NCR — built to support calls, WhatsApp chats and enquiries.",
 });
 
 const schemaGraph = serviceSchemaGraph({

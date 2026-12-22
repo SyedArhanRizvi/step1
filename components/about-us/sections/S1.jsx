@@ -58,7 +58,7 @@ export default function S1() {
               <strong className="font-semibold text-white">
                 Marketing Potter
               </strong>{" "}
-              is a founder-led digital marketing agency in Greater Noida,
+              is a focused digital marketing agency in Greater Noida,
               serving businesses across Noida, Delhi NCR and India. We help
               local businesses get more calls, WhatsApp chats and form
               enquiries through SEO services, Google Ads, Meta Ads and fast,

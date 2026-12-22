@@ -43,11 +43,11 @@ export default function SeoContent() {
           Most business owners in Greater Noida, Noida and Delhi NCR do not
           need more impressions. They need the phone to ring, WhatsApp chats
           to start and enquiry forms to arrive from people who can actually
-          buy. Marketing Potter is a founder-led digital marketing agency in
+          buy. Marketing Potter is a focused digital marketing agency in
           Greater Noida serving businesses across India, online and by
-          appointment. Strategy, tracking and reporting stay with the
-          founder, with specialist freelancers brought in where a project
-          needs them, and every account and dataset stays in your name.
+          appointment. Strategy, tracking and reporting are led personally,
+          with specialists brought in where a project needs them, and every
+          account and dataset stays in your name.
         </p>
         <p className="mt-3 leading-relaxed text-[#011120]/75">
           We do not guarantee rankings, lead counts or revenue, because no
