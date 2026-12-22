@@ -216,9 +216,9 @@ export default function S2({ serviceData }) {
 
             {/* CAPABILITIES CARDS GRID (Key Features) */}
             <div className="mb-12">
-              <h2 className="text-xs font-mono font-bold uppercase tracking-[0.14em] theme-text-primary mb-6">
+              <p className="text-xs font-mono font-bold uppercase tracking-[0.14em] theme-text-primary mb-6">
                 Key Features
-              </h2>
+              </p>
 
               <div className="grid gap-5 sm:grid-cols-2">
                 {capabilities.map((cap, cIdx) => {
