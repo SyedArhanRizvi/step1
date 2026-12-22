@@ -7,7 +7,7 @@ import { FiArrowUpRight, FiCheckCircle, FiCpu, FiShield, FiZap, FiBookOpen } fro
 export default function S3() {
   return (
     <section className="w-full theme-bg-light py-20 sm:py-28 lg:py-36 px-5 sm:px-10 lg:px-16 font-inter-tight theme-text-dark overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px] space-y-28 sm:space-y-36 lg:space-y-48">
+      <div className="mx-auto w-full mp-container space-y-28 sm:space-y-36 lg:space-y-48">
         
         {/* ========================================================================= */}
         {/* STORY BLOCK 1: CUSTOM AI BRAND MODELS (Editorial Split with Metric Cards) */}

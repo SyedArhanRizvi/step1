@@ -30,7 +30,7 @@ export default function S1() {
       />
 
       {/* 1366px CONTAINER WRAPPER */}
-      <div className="relative z-10 mx-auto w-full max-w-[1366px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* ---------------------------------------------------------------------------- */}
           {/* LEFT COLUMN: COPY, CTAs & CLEAN VALUE PILLARS                              */}
@@ -134,7 +134,7 @@ export default function S1() {
               {/* BOTTOM INFO BAR INSIDE SQUARE FRAME WIDTH */}
               <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/[0.06] p-3.5 backdrop-blur-md">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl theme-gradient-btn text-white">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full theme-gradient-btn text-white">
                     <FiTrendingUp className="h-4 w-4" />
                   </div>
                   <div>

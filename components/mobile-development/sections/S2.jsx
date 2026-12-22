@@ -44,7 +44,7 @@ export default function S2({
 }) {
   return (
     <section className="relative w-full theme-bg-light py-12 sm:py-16 lg:py-24 px-4 sm:px-8 lg:px-14 xl:px-16 font-inter-tight theme-text-dark overflow-x-clip">
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-start">
           {/* LEFT SIDE: Editorial Story & Primary CTA */}
           <div className="lg:col-span-6 lg:sticky lg:top-24 flex flex-col space-y-5 sm:space-y-6">

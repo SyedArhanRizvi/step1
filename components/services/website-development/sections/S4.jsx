@@ -141,7 +141,7 @@ const SERVICES_DATA = [
 export default function S4() {
   return (
     <section className="w-full background-color font-inter-tight py-16 sm:py-24 px-4 sm:px-8 lg:px-12 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full mp-container">
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16">
           <h2 className="text-4xl sm:text-6xl lg:text-7xl theme-text-dark font-light tracking-tight mb-4">

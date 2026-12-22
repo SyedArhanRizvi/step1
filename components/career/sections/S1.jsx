@@ -21,7 +21,7 @@ export default function S1() {
       </div>
 
       {/* MAIN CONTAINER */}
-      <div className="relative z-10 mx-auto w-full max-w-[1400px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         <div className="flex flex-col items-center text-center max-w-4xl mx-auto">
           
           {/* BADGE */}

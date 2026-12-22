@@ -45,7 +45,7 @@ const DUMMY_ARTICLES = [
 export default function S8({ articles = DUMMY_ARTICLES }) {
   return (
     <section className="w-full background-color2 font-inter-tight text-[#091e1c] py-16 sm:py-20 lg:py-24 px-5 sm:px-10 lg:px-14">
-      <div className="mx-auto w-full max-w-[1340px]">
+      <div className="mx-auto w-full mp-container">
     {/* Section Header */}
 <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
   <span className="text-xs uppercase tracking-widest font-semibold text-[#0a211f]/70 block mb-3">

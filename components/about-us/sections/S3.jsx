@@ -26,7 +26,7 @@ export default function S3() {
 
   return (
     <section className="relative w-full background-color2 theme-text-dark font-inter-tight py-20 lg:py-32 px-5 sm:px-8 lg:px-12 border-t border-[#011120]/10">
-      <div className="mx-auto w-full max-w-[1280px]">
+      <div className="mx-auto w-full mp-container">
         {/* CENTERED HEADER SECTION */}
         <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-16 sm:mb-24">
           {/* UPPERCASE SUB-TAG */}

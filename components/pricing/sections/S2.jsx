@@ -266,7 +266,7 @@ User Notes: ${formData.message || "N/A"}
 
   return (
     <section id="pricing-tiers" className="relative w-full background-color2 normal-text font-inter-tight py-20 lg:py-32 px-5 sm:px-8 lg:px-12 border-t border-[#0a211f]/10 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full mp-container">
         
         {/* HERO OUTCOME POSITIONING HEADER */}
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16 lg:mb-24">

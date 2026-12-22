@@ -96,7 +96,7 @@ export default function S1({
       <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
 
       {/* MAIN HERO CONTENT */}
-      <div className="mx-auto w-full max-w-[1340px] px-5 sm:px-10 lg:px-14 relative z-10 my-auto">
+      <div className="mx-auto w-full mp-container relative z-10 my-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
           {/* LEFT COLUMN: Hero Copy & CTA */}

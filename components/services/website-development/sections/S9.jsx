@@ -35,7 +35,7 @@ export default function S9({ statsData = STATS }) {
       {/* Optional Theme Radial Background Glow */}
       <div className="absolute inset-0 theme-hero-radial pointer-events-none" />
 
-      <div className="mx-auto w-full max-w-[1340px] relative z-10">
+      <div className="mx-auto w-full mp-container relative z-10">
         
         {/* Section Header / Value Proposition (Centered) */}
         <div className="mb-14 sm:mb-20 max-w-2xl mx-auto text-center">

@@ -20,7 +20,7 @@ export default function S6() {
     <div className="w-full normal-text font-inter-tight overflow-hidden">
       {/* SECTION MAIN HEADER - Soft Warm Cream Canvas */}
       <section className="w-full py-20 lg:py-28 px-5 sm:px-10 lg:px-16 border-b border-[#011120]/10 bg-[#F7F9F2] relative">
-        <div className="mx-auto w-full max-w-[1366px] text-center space-y-4 relative z-10">
+        <div className="mx-auto w-full mp-container text-center space-y-4 relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ad459e]/10 border border-[#ad459e]/20 text-[#ad459e] text-xs font-mono font-bold tracking-widest uppercase mb-2">
             <FiStar className="w-3.5 h-3.5" />
             <span>CREATIVE DESIGN SERVICES</span>
@@ -49,9 +49,9 @@ export default function S6() {
         id="branding-identity"
         className="scroll-mt-24 w-full min-h-screen py-16 lg:py-24 px-5 sm:px-10 lg:px-16 flex items-center border-b border-white/10 relative bg-[#011120] text-white"
       >
-        <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#FF6B6B]/15 text-[#FF6B6B] text-xs font-mono font-bold tracking-wider uppercase border border-[#FF6B6B]/30">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FF6B6B]/15 text-[#FF6B6B] text-xs font-mono font-bold tracking-wider uppercase border border-[#FF6B6B]/30">
               <FiAward className="w-4 h-4" />
               <span>01. BRANDING & IDENTITY DESIGN</span>
             </div>
@@ -103,7 +103,7 @@ export default function S6() {
             <div className="pt-4">
               <Link
                 href="/contact-us?service=branding-identity"
-                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-xl transition-all duration-300 group shadow-lg"
+                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full transition-all duration-300 group shadow-lg"
               >
                 <span>Explore Branding Strategy</span>
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -133,7 +133,7 @@ export default function S6() {
         id="graphic-design"
         className="scroll-mt-24 w-full min-h-screen py-16 lg:py-24 px-5 sm:px-10 lg:px-16 flex items-center border-b border-[#011120]/10 relative bg-[#FFF5EF]"
       >
-        <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden border border-[#fa9756]/30 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
@@ -146,7 +146,7 @@ export default function S6() {
           </div>
 
           <div className="lg:col-span-7 space-y-6 order-1 lg:order-2">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#fa9756]/15 text-[#D97706] text-xs font-mono font-bold tracking-wider uppercase border border-[#fa9756]/30">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#fa9756]/15 text-[#D97706] text-xs font-mono font-bold tracking-wider uppercase border border-[#fa9756]/30">
               <FiTablet className="w-4 h-4" />
               <span>02. GRAPHIC DESIGN SERVICES</span>
             </div>
@@ -211,7 +211,7 @@ export default function S6() {
             <div className="pt-4">
               <Link
                 href="/contact-us?service=graphic-design"
-                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-xl shadow-md transition-all duration-300 group"
+                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full shadow-md transition-all duration-300 group"
               >
                 <span>View Graphic Capabilities</span>
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -229,9 +229,9 @@ export default function S6() {
         id="logo-design"
         className="scroll-mt-24 w-full min-h-screen py-16 lg:py-24 px-5 sm:px-10 lg:px-16 flex items-center border-b border-white/10 relative bg-[#0D1117] text-white"
       >
-        <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#C084FC]/15 text-[#C084FC] text-xs font-mono font-bold tracking-wider uppercase border border-[#C084FC]/30">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#C084FC]/15 text-[#C084FC] text-xs font-mono font-bold tracking-wider uppercase border border-[#C084FC]/30">
               <FiPenTool className="w-4 h-4" />
               <span>03. LOGO & BRAND MARK DESIGN</span>
             </div>
@@ -296,7 +296,7 @@ export default function S6() {
             <div className="pt-4">
               <Link
                 href="/contact-us?service=logo-design"
-                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-xl shadow-md transition-all duration-300 group"
+                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full shadow-md transition-all duration-300 group"
               >
                 <span>Explore Logo Process</span>
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -326,7 +326,7 @@ export default function S6() {
         id="print-advertising-design"
         className="scroll-mt-24 w-full min-h-screen py-16 lg:py-24 px-5 sm:px-10 lg:px-16 flex items-center border-b border-[#011120]/10 relative bg-[#F5F7FA]"
       >
-        <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden border border-[#1E3A8A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
@@ -339,7 +339,7 @@ export default function S6() {
           </div>
 
           <div className="lg:col-span-7 space-y-6 order-1 lg:order-2">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#1E3A8A]/10 text-[#1E3A8A] text-xs font-mono font-bold tracking-wider uppercase border border-[#1E3A8A]/25">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#1E3A8A]/10 text-[#1E3A8A] text-xs font-mono font-bold tracking-wider uppercase border border-[#1E3A8A]/25">
               <FiPrinter className="w-4 h-4" />
               <span>04. PRINT ADVERTISING DESIGN</span>
             </div>
@@ -404,7 +404,7 @@ export default function S6() {
             <div className="pt-4">
               <Link
                 href="/contact-us?service=print-advertising-design"
-                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-xl shadow-md transition-all duration-300 group"
+                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full shadow-md transition-all duration-300 group"
               >
                 <span>Explore Print Capabilities</span>
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -422,7 +422,7 @@ export default function S6() {
         id="packaging-design"
         className="scroll-mt-24 w-full min-h-screen py-16 lg:py-24 px-5 sm:px-10 lg:px-16 flex items-center border-b border-[#011120]/10 relative bg-[#F2F7F4]"
       >
-        <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden border border-[#0D5C3A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
@@ -435,7 +435,7 @@ export default function S6() {
           </div>
 
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#0D5C3A]/10 text-[#0D5C3A] text-xs font-mono font-bold tracking-wider uppercase border border-[#0D5C3A]/25">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#0D5C3A]/10 text-[#0D5C3A] text-xs font-mono font-bold tracking-wider uppercase border border-[#0D5C3A]/25">
               <FiPackage className="w-4 h-4" />
               <span>05. PACKAGING & SYSTEM DESIGN</span>
             </div>
@@ -500,7 +500,7 @@ export default function S6() {
             <div className="pt-4">
               <Link
                 href="/contact-us?service=packaging-design"
-                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-xl shadow-md transition-all duration-300 group"
+                className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full shadow-md transition-all duration-300 group"
               >
                 <span>Explore Packaging Process</span>
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -516,7 +516,7 @@ export default function S6() {
       <section className="w-full py-24 px-5 sm:px-10 lg:px-16 bg-[#011120] text-white border-t border-white/10 relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-[#ad459e]/20 blur-[130px] pointer-events-none rounded-full" />
 
-        <div className="mx-auto w-full max-w-[1366px] text-center flex flex-col items-center space-y-6 relative z-10">
+        <div className="mx-auto w-full mp-container text-center flex flex-col items-center space-y-6 relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ad459e]/15 border border-[#ad459e]/30 text-[#fa9756] text-xs font-mono font-bold tracking-widest uppercase mb-2">
             <FiStar className="w-3.5 h-3.5" />
             <span>LET'S BUILD SOMETHING EXTRAORDINARY</span>
@@ -537,7 +537,7 @@ export default function S6() {
           <div className="pt-4">
             <Link
               href="/contact-us?service=creative-services"
-              className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-9 inline-flex items-center gap-2 rounded-xl transition-all duration-300 group shadow-xl"
+              className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-9 inline-flex items-center gap-2 rounded-full transition-all duration-300 group shadow-xl"
             >
               <span>Start Your Creative Project</span>
               <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

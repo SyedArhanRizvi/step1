@@ -107,7 +107,7 @@ export default function S3() {
       {/* AMBIENT BACKGROUND GLOW */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] lg:w-[1000px] h-[600px] lg:h-[1000px] bg-gradient-to-tr from-[#d8ff85]/20 via-[#EEE2CA]/25 to-transparent blur-[140px] rounded-full pointer-events-none -z-0" />
 
-      <div className="w-full max-w-[1500px] mx-auto relative z-10 space-y-12 sm:space-y-16">
+      <div className="w-full mp-container mx-auto relative z-10 space-y-12 sm:space-y-16">
         
         {/* HEADER BLOCK */}
         <div className="px-4 sm:px-8 lg:px-16 text-center space-y-4 max-w-4xl mx-auto relative">

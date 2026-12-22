@@ -120,7 +120,7 @@ export default function ContactPage() {
     <main className="relative w-full overflow-x-clip background-color2 font-inter-tight text-[#0a211f]">
       {/* HERO */}
       <section className="px-4 pt-12 pb-10 sm:px-8 sm:pt-16 lg:px-12 lg:pt-20 lg:pb-16">
-        <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="min-w-0">
             <p className="mb-4 flex items-center gap-3 text-xs font-mono font-bold uppercase tracking-[0.25em] text-[#0a211f]/60">
               Contact Marketing Potter
@@ -190,7 +190,7 @@ export default function ContactPage() {
 
       {/* QUICK CONTACT */}
       <section className="px-4 pb-12 sm:px-8 lg:px-12 lg:pb-16" aria-label="Quick contact options">
-        <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-4 sm:grid-cols-3">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 gap-4 sm:grid-cols-3">
           {[
             { label: "Call now", value: "+91 76683 62967", href: "tel:+917668362967", icon: FiPhoneCall },
             { label: "WhatsApp now", value: "Chat on WhatsApp", href: "https://wa.me/917668362967", icon: FiMessageSquare },
@@ -224,7 +224,7 @@ export default function ContactPage() {
 
       {/* WHAT HAPPENS NEXT */}
       <section className="px-4 pb-12 sm:px-8 lg:px-12 lg:pb-16">
-        <div className="mx-auto w-full max-w-[1280px]">
+        <div className="mx-auto w-full mp-container">
           <h2 className="mp-h2 font-semibold">What happens after you contact us?</h2>
           <p className="mp-body mt-3 max-w-3xl text-[#0a211f]/75">
             No sales pressure and no jargon. Whether you need local SEO in
@@ -263,7 +263,7 @@ export default function ContactPage() {
 
       {/* FORM + DETAILS */}
       <section className="px-4 pb-14 sm:px-8 lg:px-12 lg:pb-20">
-        <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 items-start gap-8 lg:grid-cols-12">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-start gap-8 lg:grid-cols-12">
           <div className="min-w-0 rounded-3xl border border-[#0a211f]/15 bg-white p-5 shadow-xl sm:p-8 lg:col-span-7 lg:p-10">
             {submitted ? (
               <div className="py-12 text-center">

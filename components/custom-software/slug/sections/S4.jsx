@@ -84,7 +84,7 @@ export default function S4({ data }) {
 
   return (
     <section className="w-full background-color2 font-inter-tight normal-text py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 border-b border-[#0a211f]/10 relative">
-      <div className="mx-auto w-full max-w-[1500px]">
+      <div className="mx-auto w-full mp-container">
         {/* Parent container establishing the boundary for sticky behavior */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start relative">
           

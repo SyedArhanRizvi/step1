@@ -187,7 +187,7 @@ export default function S3({
 
   return (
     <section className="w-full bg-[#f9f9f6] text-[#0a211f] font-inter-tight py-12 sm:py-16 lg:py-20 px-5 sm:px-10 lg:px-16 relative">
-      <div className="mx-auto w-full max-w-[1366px] space-y-8 lg:space-y-10">
+      <div className="mx-auto w-full mp-container space-y-8 lg:space-y-10">
         
         {/* TOP TOOLBAR & CONTROLS */}
         <div className="flex flex-col space-y-4">

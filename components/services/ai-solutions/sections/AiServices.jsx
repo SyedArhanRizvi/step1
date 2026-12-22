@@ -137,7 +137,7 @@ export default function AiServicesSlider() {
   return (
     <section className="relative w-full theme-bg-light font-inter-tight theme-text-dark select-none overflow-hidden py-14 sm:py-20 lg:py-24 border-b border-[#011120]/15">
       {/* SECTION HEADER */}
-      <div className="mx-auto w-full max-w-[1366px] px-4 sm:px-8 lg:px-10 text-center mb-10 sm:mb-12 lg:mb-14">
+      <div className="mx-auto w-full mp-container text-center mb-10 sm:mb-12 lg:mb-14">
         <span className="text-[11px] sm:text-xs font-semibold tracking-[0.25em] uppercase theme-text-primary block mb-3">
           EXPLORE OUR CAPABILITIES
         </span>
@@ -151,7 +151,7 @@ export default function AiServicesSlider() {
       </div>
 
       {/* MOBILE & TABLET (< lg): Extra-Tall Glass Cards With Default Blur */}
-      <div className="mx-auto w-full max-w-[1366px] px-4 sm:px-8 lg:hidden">
+      <div className="mx-auto w-full mp-container lg:hidden">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
           {AI_SERVICES.map((item) => (
             <Link

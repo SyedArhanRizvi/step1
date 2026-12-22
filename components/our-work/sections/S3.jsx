@@ -34,7 +34,7 @@ export default function S3() {
       <div className="relative flex min-h-screen w-full items-center border-b border-[#011120]/10 px-5 py-16 sm:px-8 md:px-12 lg:py-20">
         <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
-        <div className="relative z-10 mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="relative z-10 mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column: Editorial Copy & CTAs */}
           <div className="flex flex-col gap-5 sm:gap-6 lg:col-span-6">
             <div className="flex flex-wrap items-center gap-3">
@@ -158,7 +158,7 @@ export default function S3() {
       {/* ROW 2: TOP MEDICAL EQUIPMENTS (Custom Catalog & Admin Platform - Meerut / India)  */}
       {/* -------------------------------------------------------------------------------- */}
       <div className="relative flex min-h-screen w-full items-center border-b border-[#011120]/10 bg-[#011120]/[0.02] px-5 py-16 sm:px-8 md:px-12 lg:py-20">
-        <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column: Full-Fit Video + Bottom Info Bar */}
           <div className="relative order-2 lg:order-1 lg:col-span-6">
             <div className="overflow-hidden rounded-3xl border theme-border-accent theme-bg-dark p-2.5 sm:p-3 shadow-2xl transition-[border-color,box-shadow] duration-500 hover:border-[#ad459e]/60">
@@ -197,7 +197,7 @@ export default function S3() {
                     Custom Catalog &amp; Admin System
                   </p>
                 </div>
-                <span className="shrink-0 rounded-xl theme-gradient-btn px-3 py-1.5 text-xs font-bold text-white">
+                <span className="shrink-0 rounded-full theme-gradient-btn px-3 py-1.5 text-xs font-bold text-white">
                   B2B / B2C Portal
                 </span>
               </div>
@@ -273,7 +273,7 @@ export default function S3() {
       {/* ROW 3: SOPHISTICATE DECOR (Website + Meta & Google Ads - Gurugram)                */}
       {/* -------------------------------------------------------------------------------- */}
       <div className="relative flex min-h-screen w-full items-center border-b border-[#011120]/10 px-5 py-16 sm:px-8 md:px-12 lg:py-20">
-        <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column */}
           <div className="flex flex-col gap-5 sm:gap-6 lg:col-span-5">
             <div className="flex flex-wrap items-center gap-3">
@@ -382,7 +382,7 @@ export default function S3() {
       {/* ROW 4: LACRAF MOBILE APP (Kashmir Artisan B2B & B2C App + Admin - Image Only)     */}
       {/* -------------------------------------------------------------------------------- */}
       <div className="relative flex min-h-screen w-full items-center border-b border-[#011120]/10 bg-[#011120]/[0.02] px-5 py-16 sm:px-8 md:px-12 lg:py-20">
-        <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column: Exact 375x811 Smartphone Mockup Frame */}
           <div className="order-2 flex justify-center lg:order-1 lg:col-span-6">
             <div className="relative mx-auto w-full max-w-[290px] sm:max-w-[315px]">
@@ -501,7 +501,7 @@ export default function S3() {
       {/* ROW 5: RAG CHATBOT (Left Content / Right Terminal Console Frame)                 */}
       {/* -------------------------------------------------------------------------------- */}
       <div className="relative flex min-h-screen w-full items-center border-b border-[#011120]/10 px-5 py-16 sm:px-8 md:px-12 lg:py-20">
-        <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column */}
           <div className="flex flex-col gap-5 sm:gap-6 lg:col-span-6">
             <div className="flex items-center gap-3">
@@ -604,7 +604,7 @@ export default function S3() {
       {/* ROW 6: DR. AAZMA CLINIC (Portfolio Website + Social Media - Noida)                */}
       {/* -------------------------------------------------------------------------------- */}
       <div className="relative flex min-h-screen w-full items-center bg-[#011120]/[0.02] px-5 py-16 sm:px-8 md:px-12 lg:py-20">
-        <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Column: Full-Fit Browser Video */}
           <div className="order-2 lg:order-1 lg:col-span-6">
             <div className="overflow-hidden rounded-3xl border theme-border-accent theme-bg-dark p-2.5 sm:p-3 shadow-2xl transition-[border-color,box-shadow] duration-500 hover:border-[#ad459e]/60">

@@ -148,7 +148,7 @@ export default function S8({
 
   return (
     <section className="bg-[#F7F9F2] text-[#011120] relative w-full overflow-hidden py-12 sm:py-16 lg:py-20 px-5 sm:px-8 lg:px-12 font-inter-tight border-b border-[#011120]/10">
-      <div className="relative z-10 mx-auto w-full max-w-[1400px] space-y-10 sm:space-y-12">
+      <div className="relative z-10 mx-auto w-full mp-container space-y-10 sm:space-y-12">
         
         {/* HEADER SECTION */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#011120]/10 pb-6">

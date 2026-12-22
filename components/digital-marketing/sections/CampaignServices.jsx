@@ -132,7 +132,7 @@ export default function CampaignServices() {
       ref={sectionRef}
       className="background-color2 font-inter-tight relative w-full overflow-x-clip px-5 py-16 text-[#011120] sm:px-8 sm:py-24 lg:px-12 lg:py-32"
     >
-      <div className="mx-auto w-full max-w-[1280px]">
+      <div className="mx-auto w-full mp-container">
         {/* ───────── HEADER ───────── */}
         <div className="mb-12 grid grid-cols-1 gap-6 sm:mb-16 lg:mb-20 lg:grid-cols-12 lg:items-end lg:gap-12">
           <h2 className="text-[1.9rem] font-semibold leading-[1.12] tracking-[-0.03em] sm:text-4xl lg:col-span-7 lg:text-[3rem]">

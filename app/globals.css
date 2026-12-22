@@ -64,8 +64,17 @@ script[type="application/ld+json"] {
 }
 
 /* ---------------- Typography ---------------- */
+/* Legacy class kept as an alias so older components render in Inter. */
 .font-inter-tight {
-  font-family: var(--font-inter-tight);
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+}
+
+.font-montserrat {
+  font-family: var(--font-montserrat), Montserrat, system-ui, sans-serif;
 }
 
 .font-instrument-serif {
@@ -320,4 +329,99 @@ textarea {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* ---------------- Design system consistency (2026-12-22) ----------------
+   Single source of truth:
+   - Headings: Montserrat, weight 600
+   - Body/paragraphs: Inter, weight 400
+   - Section container: .mp-container, max-width 1280px,
+     padding 16px / 24px (sm) / 32px (lg)
+   - Buttons/CTAs: pill radius (9999px), Inter 600
+   Instrument Serif remains only as a decorative italic accent
+   (.font-instrument-serif) inside headings/CTAs. */
+:root {
+  --mp-font-heading: var(--font-montserrat), Montserrat, system-ui, sans-serif;
+  --mp-font-body: var(--font-inter), Inter, system-ui, sans-serif;
+  --mp-container-max: 1280px;
+  --mp-btn-radius: 9999px;
+}
+
+body {
+  font-family: var(--mp-font-body);
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6,
+.mp-h1, .mp-h2, .mp-h3 {
+  font-family: var(--mp-font-heading) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em;
+}
+
+h1, .mp-h1 { letter-spacing: -0.02em; }
+h3, h4, h5, h6, .mp-h3 { line-height: 1.3; }
+
+/* Decorative serif accent inside headings keeps its own family/weight. */
+h1 .font-instrument-serif,
+h2 .font-instrument-serif,
+h3 .font-instrument-serif,
+.font-instrument-serif {
+  font-family: var(--font-instrument-serif), Georgia, serif !important;
+  font-weight: 400 !important;
+}
+
+p, li, td, th, label, input, select, textarea,
+.mp-body, .mp-para {
+  font-family: var(--mp-font-body);
+}
+
+p, .mp-body, .mp-para {
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Eyebrow/badge labels previously used font-mono; align to Inter. */
+.font-mono {
+  font-family: var(--mp-font-body) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em;
+}
+
+/* One section container everywhere. */
+.mp-container {
+  width: 100%;
+  max-width: var(--mp-container-max) !important;
+  margin-inline: auto;
+  padding-inline: 1rem !important;
+}
+
+@media (min-width: 640px) {
+  .mp-container { padding-inline: 1.5rem !important; }
+}
+
+@media (min-width: 1024px) {
+  .mp-container { padding-inline: 2rem !important; }
+}
+
+/* One button radius everywhere (inputs/cards keep their own radius). */
+button,
+input[type="submit"],
+input[type="button"],
+.theme-gradient-btn,
+.mp-btn {
+  border-radius: var(--mp-btn-radius) !important;
+  font-family: var(--mp-font-body);
+  font-weight: 600;
+}
+
+a.theme-gradient-btn,
+a.mp-btn {
+  border-radius: var(--mp-btn-radius) !important;
+}
+
+/* Container provides the gutter; avoid double section padding. */
+section:has(.mp-container) {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
 }

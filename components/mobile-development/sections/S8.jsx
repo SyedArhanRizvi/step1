@@ -92,7 +92,7 @@ export default function S8() {
         }}
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1440px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         {/* HEADER SECTION */}
         <div className="mb-12 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:mb-20">
           <div className="max-w-3xl">

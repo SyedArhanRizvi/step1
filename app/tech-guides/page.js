@@ -17,7 +17,7 @@ const CARDS = [
 export default function Page() {
   return (
     <main className="background-color2 theme-text-dark font-inter-tight py-20 lg:py-28 px-5 sm:px-8 lg:px-12">
-      <div className="mx-auto w-full max-w-[1280px]">
+      <div className="mx-auto w-full mp-container">
         <p className="text-xs font-mono font-bold uppercase tracking-[0.25em] theme-text-muted mb-4">
           Marketing Potter · Guides
         </p>

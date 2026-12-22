@@ -47,7 +47,7 @@ export default function S1({
 
   return (
     <section className="w-full background-color2 normal-text font-inter-tight py-16 sm:py-20 lg:py-24 px-5 sm:px-10 lg:px-16 relative">
-      <div className="mx-auto w-full max-w-[1366px] space-y-12 lg:space-y-16">
+      <div className="mx-auto w-full mp-container space-y-12 lg:space-y-16">
         
         {/* HERO SECTION HEADER */}
         <div className="flex flex-col items-center text-center space-y-3 max-w-2xl mx-auto">

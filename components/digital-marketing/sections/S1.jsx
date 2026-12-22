@@ -12,7 +12,7 @@ export default function S1() {
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#fa9756]/15 rounded-full blur-[120px] pointer-events-none" />
 
       {/* 1400px CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px] relative z-10">
+      <div className="mx-auto w-full mp-container relative z-10">
         
         {/* HERO MAIN GRID */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
