@@ -47,7 +47,7 @@ const AI_SOLUTIONS_DATA = {
     },
     {
       label: "Chatbots",
-      subtitle: "Conversational AI assistants available 24/7",
+      subtitle: "Conversational AI assistants for websites and WhatsApp",
       href: "/ai-solutions/chatbots",
       icon: FiMessageSquare,
     },
@@ -269,8 +269,8 @@ export default function S1({
                     </em>
                   </h3>
                   <p className="text-xs sm:text-sm text-white/70 leading-relaxed">
-                    Send us your requirement and our AI engineering team will
-                    prepare an architectural roadmap for you.
+                    Send us your requirement and we will review it and
+                    reply with the next steps for your workflow.
                   </p>
                 </div>
 
@@ -286,8 +286,8 @@ export default function S1({
                       Inquiry Received!
                     </h4>
                     <p className="text-xs sm:text-sm text-white/75 max-w-xs">
-                      Our AI consultants are reviewing your details. Expect a
-                      reply within 4 business hours.
+                      Thanks — your enquiry has been received. We will
+                      reply on the contact details you shared.
                     </p>
                   </div>
                 ) : (

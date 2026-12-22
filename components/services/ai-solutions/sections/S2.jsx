@@ -34,7 +34,7 @@ const DEFAULT_AI_SERVICES = [
   },
   {
     label: "Chatbots",
-    subtitle: "Conversational AI assistants available 24/7",
+    subtitle: "Conversational AI assistants for websites and WhatsApp",
     href: "/ai-solutions/chatbots",
     icon: FiMessageSquare,
   },
@@ -135,10 +135,10 @@ export default function S2({
               <div className="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-[#011120]/80 backdrop-blur-md border border-white/10 shadow-lg flex items-center justify-between">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-[#fa9756]">
-                    Research by McKinsey Global Institute
+                    Start with one workflow
                   </p>
                   <p className="text-sm font-medium text-white">
-                    Up to 70% of employee tasks could be automated with existing technologies.
+                    Map the bottleneck first, automate the smallest useful version, and measure it against your current process.
                   </p>
                 </div>
                 <span className="w-3 h-3 rounded-full bg-[#fa9756] shadow-[0_0_8px_#fa9756] animate-pulse shrink-0" />
