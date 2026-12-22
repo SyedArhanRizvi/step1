@@ -10,11 +10,13 @@ import S8 from "./sections/S8";
 import S9 from "./sections/S9";
 import S10 from "./sections/S10";
 import { WEBSITE_DEVELOPMENT_FAQS } from "@/data/website-development-faq";
+import SeoIntro from "./sections/SeoIntro";
 
 function WebsitePage() {
   return (
     <>
       <S1></S1>
+      <SeoIntro slug="hub" />
       
       <S3></S3>
       <S5></S5>

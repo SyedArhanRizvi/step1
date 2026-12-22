@@ -13,8 +13,8 @@ export default function S1() {
       <div className="absolute inset-0 z-0">
         <img loading="lazy" decoding="async"
           src="/website-development/service/best-web-development.jpg"
-          alt="Website development services by Marketing Potter, creating responsive, SEO-friendly websites for businesses in Delhi NCR."
-          title="Website Development Company in Delhi NCR | Marketing Potter"
+          alt="Website development services by Marketing Potter, creating responsive, SEO-friendly websites for businesses in Greater Noida, Delhi NCR."
+          title="Website Development Company in Greater Noida | Marketing Potter"
           className="w-full h-full object-cover object-center opacity-70 filter brightness-[0.75] contrast-[1.1]"
         />
 
@@ -37,7 +37,7 @@ export default function S1() {
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-7xl font-normal leading-[1.05] tracking-tight mb-6 sm:mb-8">
             Website Development Company in{" "}
             <span className="font-serif italic font-light text-white">
-              Delhi NCR
+              Greater Noida
             </span>
           </h1>
 
@@ -46,8 +46,9 @@ export default function S1() {
             Great code disappears into the experience. As a{" "}
             <strong>website development company</strong> built on SEO-first
             architecture, we blend fast-loading, search-optimized builds with
-            clean design, so your website doesn't just look good, it ranks,
-            loads instantly, and converts visitors into customers.
+            clean design, so your website is fast, mobile-first and
+            built to support calls, WhatsApp chats and genuine enquiries
+            across Delhi NCR and India.
           </p>
 
           {/* Primary Call to Action Button */}
