@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
-/* JSON-LD structured data: source only, never visible in UI */
-script[type="application/ld+json"],
-div[hidden][aria-hidden="true"] {
+/* JSON-LD structured data: source only, never visible in UI.
+   Browsers do not render <script> content; this guard keeps it hidden
+   even if a CSS reset or utility sets display on script elements. */
+script[type="application/ld+json"] {
   display: none !important;
   visibility: hidden !important;
   width: 0 !important;
