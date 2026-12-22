@@ -124,18 +124,21 @@ export function serviceSchemaGraph({ title, description, path, serviceName, serv
 }
 
 export function JsonLd({ graph }) {
-  // JSON-LD lives in page source only. The hidden wrapper + CSS guard in
-  // globals.css guarantee the raw JSON can never render in the UI, even if
-  // a browser/CSS reset exposes <script> elements.
+  // JSON-LD structured data: source only, never visible UI.
+  // Next.js App Router has no metadata API for ld+json and React only
+  // hoists <title>/<meta>/<link> (and async src scripts) into <head>, so
+  // per-page schema is rendered as a native script tag in the page, as
+  // Next.js docs recommend. Browsers never render <script> content; the
+  // inline display:none plus the globals.css guard keep it hidden even
+  // under CSS resets. Do NOT wrap in a div or use next/script (that would
+  // remove it from the server-rendered source crawlers read).
   return (
-    <div hidden aria-hidden="true" style={{ display: "none" }}>
-      <script
-        type="application/ld+json"
-        style={{ display: "none" }}
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(graph).replace(/</g, "\\u003c"),
-        }}
-      />
-    </div>
+    <script
+      type="application/ld+json"
+      style={{ display: "none" }}
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(graph).replace(/</g, "\\u003c"),
+      }}
+    />
   );
 }

@@ -1,4 +1,11 @@
 import Link from "next/link";
+import {
+  SeoShell,
+  SeoHeading,
+  SeoCard,
+  RelatedPills,
+  seoLinkClass,
+} from "@/components/seo/SeoSection";
 
 // Keyword intro + internal links for the website development hub and inner
 // service pages. Focused agency, Greater Noida / Delhi NCR, serving India;
@@ -133,47 +140,40 @@ const CONTENT = {
 export default function SeoIntro({ slug = "hub" }) {
   const content = CONTENT[slug] || CONTENT.hub;
   return (
-    <section className="relative w-full background-color2 theme-text-dark font-inter-tight py-16 sm:py-20 lg:py-24 px-5 sm:px-8 lg:px-12">
-      <div className="mx-auto w-full max-w-[1000px]">
-        <h2 className="mp-h2 font-semibold tracking-tight mb-6">{content.heading}</h2>
+    <SeoShell eyebrow="Website development">
+      <SeoHeading>{content.heading}</SeoHeading>
+      <div className="mt-4 grid gap-5 lg:grid-cols-2 lg:gap-10">
         {content.intro.map((paragraph) => (
-          <p key={paragraph.slice(0, 32)} className="mp-body theme-text-muted mb-5">
+          <p key={paragraph.slice(0, 32)} className="mp-body text-[#011120]/75">
             {paragraph}
           </p>
         ))}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10">
-          {content.points.map(([title, text]) => (
-            <div key={title}>
-              <h3 className="mp-h3 font-semibold tracking-tight mb-2">{title}</h3>
-              <p className="mp-body theme-text-muted">{text}</p>
-            </div>
-          ))}
-        </div>
-        <p className="mp-body theme-text-muted mt-10">
-          Explore{" "}
-          {content.links.map(([href, label], index) => (
-            <span key={href}>
-              {index > 0 && (index === content.links.length - 1 ? " and " : ", ")}
-              <Link href={href} className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-                {label}
-              </Link>
-            </span>
-          ))}
-          , or{" "}
-          <Link href="/contact-us" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            contact Marketing Potter
-          </Link>{" "}
-          on WhatsApp at{" "}
-          <a href="https://wa.me/917668362967" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            +91 76683 62967
-          </a>{" "}
-          or email{" "}
-          <a href="mailto:contact.marketingpotter@gmail.com" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            contact.marketingpotter@gmail.com
-          </a>
-          .
-        </p>
       </div>
-    </section>
+      <div className="mt-12 grid gap-6 sm:grid-cols-3">
+        {content.points.map(([title, text]) => (
+          <SeoCard key={title} title={title}>
+            <p>{text}</p>
+          </SeoCard>
+        ))}
+      </div>
+      <RelatedPills
+        links={content.links.map(([href, label]) => ({ href, label }))}
+      />
+      <p className="mp-body mt-8 text-[#011120]/75">
+        Or{" "}
+        <Link href="/contact-us" className={seoLinkClass}>
+          contact Marketing Potter
+        </Link>{" "}
+        on WhatsApp at{" "}
+        <a href="https://wa.me/917668362967" className={seoLinkClass}>
+          +91 76683 62967
+        </a>{" "}
+        or email{" "}
+        <a href="mailto:contact.marketingpotter@gmail.com" className={seoLinkClass}>
+          contact.marketingpotter@gmail.com
+        </a>
+        .
+      </p>
+    </SeoShell>
   );
 }
