@@ -26,7 +26,7 @@ export default function S1() {
       </div>
 
       {/* Main Content Area */}
-      <div className="relative z-10 mx-auto w-full max-w-[1366px] px-6 sm:px-10 md:px-12 lg:px-16 py-20 lg:py-28 flex flex-col justify-between">
+      <div className="relative z-10 mx-auto w-full mp-container py-20 lg:py-28 flex flex-col justify-between">
         <div className="max-w-xl xl:max-w-2xl">
           {/* Subtitle / Category Label */}
           <span className="block text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-white/70 mb-4 sm:mb-6">

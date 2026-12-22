@@ -26,7 +26,7 @@ const EXPECTATIONS = [
 export default function S9() {
   return (
     <section className="relative w-full background-color2 theme-text-dark font-inter-tight py-20 lg:py-28 px-5 sm:px-8 lg:px-12 border-t border-[#011120]/10">
-      <div className="mx-auto w-full max-w-[1280px]">
+      <div className="mx-auto w-full mp-container">
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-14">
           <span className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] theme-text-muted font-mono mb-4">
             Working with Marketing Potter

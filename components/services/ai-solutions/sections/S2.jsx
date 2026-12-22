@@ -73,7 +73,7 @@ export default function S2({
 }) {
   return (
     <section className="relative w-full theme-bg-light py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 font-inter-tight theme-text-dark overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* LEFT SIDE: Storytelling Copy & AI Value Highlights */}
           <div className="lg:col-span-6 flex flex-col justify-between space-y-8 lg:pr-4">

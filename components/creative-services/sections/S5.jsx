@@ -59,7 +59,7 @@ export default function S5() {
   return (
     <section className="w-full theme-bg-light theme-text-dark font-inter-tight py-20 lg:py-32 px-5 sm:px-10 lg:px-16 border-b theme-border-accent relative overflow-hidden">
       {/* SECTION HEADER */}
-      <div className="mx-auto w-full max-w-[1400px] text-center space-y-4 mb-14 lg:mb-20">
+      <div className="mx-auto w-full mp-container text-center space-y-4 mb-14 lg:mb-20">
         <span className="text-xs font-mono font-bold tracking-[0.2em] theme-text-muted uppercase">
           OUR CREATIVE DESIGN PROCESS
         </span>
@@ -81,7 +81,7 @@ export default function S5() {
       </div>
 
       {/* BENTO GRID */}
-      <div className="mx-auto w-full max-w-[1400px] grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
+      <div className="mx-auto w-full mp-container grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
         {/* CARD 1: 01 · DISCOVERY (Col 7) */}
         <div
           className={`rounded-3xl p-6 sm:p-8 flex flex-col justify-between overflow-hidden shadow-sm transition-transform duration-300 hover:-translate-y-1 border ${PROCESS_CARDS[0].borderColor} ${PROCESS_CARDS[0].bgColor} ${PROCESS_CARDS[0].colSpan}`}
@@ -179,7 +179,7 @@ export default function S5() {
       </div>
 
       {/* BOTTOM CTA BUTTON */}
-      <div className="mx-auto w-full max-w-[1400px] mt-12 text-center">
+      <div className="mx-auto w-full mp-container mt-12 text-center">
         <Link
           href="/creative-services"
           className="theme-gradient-btn font-bold text-xs sm:text-sm py-4 px-8 inline-flex items-center gap-2 rounded-full shadow-lg transition-all duration-300 group"

@@ -139,7 +139,7 @@ export default function S5() {
         className="pointer-events-none absolute top-1/3 -right-24 h-80 w-80 rounded-full bg-[#fa9756]/[0.08] blur-3xl"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         {/* ───────── TOP ROW: LEFT HEADING + RIGHT PARAGRAPH ───────── */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start pb-10 sm:pb-12 lg:pb-14 border-b border-[#011120]/10">
           {/* Left: label + headline */}

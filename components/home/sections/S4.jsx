@@ -7,7 +7,7 @@ import Link from "next/link";
 function S4() {
   return (
     <section className="relative w-full overflow-hidden theme-bg-light px-5 pb-16 sm:px-8 sm:pb-20 md:px-12 md:pb-28 theme-text-dark">
-      <div className="mx-auto flex w-full max-w-[1366px] flex-col-reverse items-center gap-10 lg:flex-row lg:items-stretch lg:gap-16">
+      <div className="mx-auto flex w-full mp-container flex-col-reverse items-center gap-10 lg:flex-row lg:items-stretch lg:gap-16">
         
         {/* ---------------- Image Left Side ---------------- */}
         <div className="relative w-full flex justify-center items-center overflow-hidden lg:w-[46%]">

@@ -25,7 +25,7 @@ export default function S3({
 
   return (
     <section className="relative w-full background-color2 py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-14 overflow-hidden font-inter-tight">
-      <div className="mx-auto w-full max-w-[1340px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
           {/* LEFT COLUMN: Content Hierarchy */}

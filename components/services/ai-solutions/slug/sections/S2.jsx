@@ -50,7 +50,7 @@ export default function S2({
 
   return (
     <section className="w-full theme-bg-light py-20 sm:py-28 lg:py-36 px-5 sm:px-10 lg:px-16 font-inter-tight theme-text-dark border-t border-[#011120]/10 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px] space-y-24 sm:space-y-32">
+      <div className="mx-auto w-full mp-container space-y-24 sm:space-y-32">
         {/* ========================================================================= */}
         {/* STORY HEADER: CHAPTER INTRO & PROBLEM VS SOLUTION */}
         {/* ========================================================================= */}

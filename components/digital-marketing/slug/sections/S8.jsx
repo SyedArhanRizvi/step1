@@ -71,7 +71,7 @@ export default function S8({ faqData = DEFAULT_FAQ_DATA }) {
       {/* Subtle Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[35rem] h-[35rem] bg-[#ad459e]/5 rounded-full blur-[130px] pointer-events-none" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px] space-y-10 sm:space-y-12">
+      <div className="relative z-10 mx-auto w-full mp-container space-y-10 sm:space-y-12">
         {/* ========================================================================= */}
         {/* TOP HEADER: EYEBROW & HEADING LEFT | 2-LINE PARAGRAPH RIGHT + TOP BORDER */}
         {/* ========================================================================= */}

@@ -40,7 +40,7 @@ export default function S1() {
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#d8ff85]/30 rounded-full blur-[120px] pointer-events-none -z-0" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#e3a92b]/15 rounded-full blur-[100px] pointer-events-none -z-0" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
           {/* LEFT SIDE: ATTRACTIVE & CATCHY PRICING HERO CONTENT */}

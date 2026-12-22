@@ -29,7 +29,7 @@ export default function S5() {
       {/* Subtle Theme Radial Glow */}
       <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1366px] ">
+      <div className="relative z-10 mx-auto w-full mp-container ">
         {/* Section Header */}
         <div className="mb-14 flex max-w-3xl flex-col gap-4 sm:mb-16 md:mb-24">
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#ad459e]/25 bg-white/75 px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] theme-text-muted">

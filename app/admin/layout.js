@@ -33,7 +33,7 @@ export default function AdminLayout({ children }) {
   return (
     <main className="min-h-screen background-color2 font-inter-tight text-[#0a211f]">
       <header className="sticky top-0 z-40 border-b border-[#0a211f]/10 bg-white/90 backdrop-blur">
-        <div className="mx-auto flex w-full max-w-[1280px] flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-8">
+        <div className="mx-auto flex w-full mp-container flex-wrap items-center justify-between gap-3 py-4 ">
           <Link href="/admin" className="text-lg font-bold">Marketing Potter <span className="theme-gradient-text">Admin</span></Link>
           <nav className="flex flex-wrap items-center gap-2 text-sm font-semibold">
             <Link href="/admin" className="rounded-full px-4 py-2 hover:bg-[#0a211f]/5">Dashboard</Link>
@@ -44,7 +44,7 @@ export default function AdminLayout({ children }) {
           </nav>
         </div>
       </header>
-      <div className="mx-auto w-full max-w-[1280px] px-4 py-8 sm:px-8">{children}</div>
+      <div className="mx-auto w-full mp-container py-8 ">{children}</div>
     </main>
   );
 }

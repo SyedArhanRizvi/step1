@@ -86,7 +86,7 @@ export default function S11() {
       />
       <div className="pointer-events-none absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-[#8dfdba]/10 blur-[120px]" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1440px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         {/* SECTION HEADER */}
         <div className="mb-16 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:mb-24">
           <div className="max-w-3xl">

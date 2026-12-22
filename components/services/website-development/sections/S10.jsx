@@ -118,7 +118,7 @@ export default function S10({ faqs = FAQ_ITEMS }) {
       {/* Background Radial Accent Glow */}
       <div className="absolute inset-0 theme-hero-radial pointer-events-none" />
 
-      <div className="mx-auto w-full max-w-[1340px] relative z-10">
+      <div className="mx-auto w-full mp-container relative z-10">
         {/* Section Header */}
         <div className="mb-12 sm:mb-16 max-w-3xl">
           <span className="text-xs uppercase tracking-widest font-semibold text-[var(--color-secondary)] block mb-3">

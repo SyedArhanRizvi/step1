@@ -42,7 +42,7 @@ const PROJECT_STATS = [
 export default function S6() {
   return (
     <section className="relative w-full background-color2 py-20 sm:py-28 lg:py-36 px-5 sm:px-10 lg:px-16 font-inter-tight normal-text overflow-hidden border-t border-t-[#0a211f]/20">
-      <div className="mx-auto w-full max-w-[1366px] space-y-16 sm:space-y-24">
+      <div className="mx-auto w-full mp-container space-y-16 sm:space-y-24">
         
         {/* Top Section Header */}
         <div className="text-center max-w-4xl mx-auto space-y-4">

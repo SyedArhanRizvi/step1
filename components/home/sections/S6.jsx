@@ -41,7 +41,7 @@ export default function S6() {
   return (
     <section className="w-full bg-[#F7F9F2] px-5 py-16 sm:px-8 sm:py-20 md:px-12 md:py-28 theme-text-dark">
       {/* Container wrapper locked to max 1366px */}
-      <div className="mx-auto flex w-full max-w-[1366px] flex-col items-center gap-12 sm:gap-16">
+      <div className="mx-auto flex w-full mp-container flex-col items-center gap-12 sm:gap-16">
         
         {/* ---------------- Header Section ---------------- */}
         <div className="flex flex-col items-center text-center gap-3 max-w-2xl">

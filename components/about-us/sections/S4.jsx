@@ -138,7 +138,7 @@ export default function S4() {
 
   return (
     <section className="relative w-full background-color2 theme-text-dark font-inter-tight py-20 lg:py-32 px-5 sm:px-8 lg:px-12 border-t border-[#011120]/10 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1400px]">
+      <div className="mx-auto w-full mp-container">
         {/* CENTERED HEADER */}
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16 sm:mb-20">
           <span className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] theme-text-muted font-mono mb-3">
@@ -261,7 +261,7 @@ export default function S4() {
                 View Marketing Funnels
                 <FiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
-              <span className="p-3 rounded-2xl theme-gradient-btn text-white">
+              <span className="p-3 rounded-full theme-gradient-btn text-white">
                 <Icon1 className="w-5 h-5" />
               </span>
             </div>

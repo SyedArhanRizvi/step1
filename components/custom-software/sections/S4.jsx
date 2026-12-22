@@ -50,7 +50,7 @@ export default function S4() {
       {/* AMBIENT BACKGROUND GLOW */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] lg:w-[900px] h-[600px] lg:h-[900px] bg-gradient-to-br from-[#EEE2CA]/40 via-[#d8ff85]/15 to-transparent blur-[160px] rounded-full pointer-events-none -z-0" />
 
-      <div className="w-full max-w-[1500px] mx-auto px-4 sm:px-8 lg:px-16 relative z-10 space-y-16 lg:space-y-24">
+      <div className="w-full mp-container mx-auto relative z-10 space-y-16 lg:space-y-24">
         
         {/* SECTION HEADER (Matches Reference Center-Aligned Serif Header) */}
         <div className="text-center space-y-3 max-w-4xl mx-auto">

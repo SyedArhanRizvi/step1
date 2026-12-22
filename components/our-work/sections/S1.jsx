@@ -340,7 +340,7 @@ export default function S1() {
       {/* Subtle Theme Radial Glow */}
       <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 md:gap-12 lg:grid-cols-[1.02fr_1fr] lg:gap-12 xl:gap-16">
+      <div className="relative z-10 mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 md:gap-12 lg:grid-cols-[1.02fr_1fr] lg:gap-12 xl:gap-16">
         {/* Left Content Column */}
         <div className="z-10 flex max-w-2xl flex-col gap-5 sm:gap-6 lg:gap-7">
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#ad459e]/25 bg-white/75 px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] theme-text-muted">

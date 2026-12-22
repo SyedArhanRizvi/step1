@@ -41,7 +41,7 @@ const FEATURES = [
 export default function S5() {
   return (
     <section className="relative w-full background-color2 theme-text-dark font-inter-tight pt-16 sm:pt-20 lg:pt-28 px-5 sm:px-8 lg:px-12 border-t border-[#011120]/10 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         {/* SECTION HEADER */}
         <div className="flex flex-col items-start max-w-3xl mb-12 sm:mb-16">
           <div className="flex items-center gap-3 mb-4">

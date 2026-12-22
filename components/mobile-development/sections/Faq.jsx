@@ -16,7 +16,7 @@ export default function Faq() {
 
   return (
     <section className="relative w-full theme-bg-light py-16 sm:py-24 lg:py-32 px-4 sm:px-8 lg:px-16 font-inter-tight theme-text-dark border-t theme-border-accent overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px] space-y-12 sm:space-y-16">
+      <div className="mx-auto w-full mp-container space-y-12 sm:space-y-16">
         
         {/* SECTION HEADER */}
         <div className="text-center max-w-3xl mx-auto space-y-4">

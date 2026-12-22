@@ -150,7 +150,7 @@ export default function Footer({
       />
 
       {/* Main Content Container */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1366px] flex-col px-6 pt-12 pb-8 sm:px-10 lg:px-14">
+      <div className="relative z-10 mx-auto flex w-full mp-container flex-col pt-12 pb-8 ">
         {/* Top Hero Section */}
         <div className="flex flex-col items-center justify-center text-center ">
           <p className="text-[2.25rem] sm:text-[3.2rem] md:text-[3.8rem] lg:text-[4.4rem] font-inter-tight leading-[1.05] tracking-tight text-white max-w-4xl">
@@ -273,7 +273,7 @@ export default function Footer({
                 />
                 <button
                   type="submit"
-                  className="h-9 shrink-0 rounded-[50px] cursor-pointer theme-gradient-btn px-3.5 text-xs font-semibold"
+                  className="h-9 shrink-0 rounded-full cursor-pointer theme-gradient-btn px-3.5 text-xs font-semibold"
                 >
                   Notify Me
                 </button>

@@ -47,7 +47,7 @@ export default function S5({
 
   return (
     <section className="w-full background-color2 font-inter-tight text-[#091e1c] py-20 sm:py-28 lg:py-36 px-4 sm:px-8 lg:px-16 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1360px]">
+      <div className="mx-auto w-full mp-container">
         <div className="space-y-16">
           {/* Header Section */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[#0a211f]/15 pb-8">

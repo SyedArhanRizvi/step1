@@ -56,7 +56,7 @@ export default function S3({
 
   return (
     <section className="w-full background-color2 py-24 sm:py-32 px-6 sm:px-12 lg:px-20 font-inter-tight normal-text border-t border-[#0a211f]/10">
-      <div className="mx-auto w-full max-w-[1280px] space-y-24">
+      <div className="mx-auto w-full mp-container space-y-24">
         
         {/* ========================================================================= */}
         {/* 1. EDITORIAL HEADER */}
@@ -213,7 +213,7 @@ export default function S3({
             {directPhone && (
               <a
                 href={`tel:${directPhone.replace(/[^0-9+]/g, '')}`}
-                className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-white text-[#0a211f] font-semibold text-sm hover:bg-emerald-300 transition-colors shadow-lg"
+                className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white text-[#0a211f] font-semibold text-sm hover:bg-emerald-300 transition-colors shadow-lg"
               >
                 <FiPhoneCall className="w-4 h-4" />
                 <span>{directPhone}</span>
@@ -223,7 +223,7 @@ export default function S3({
             {contactHref && (
               <Link
                 href={contactHref}
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-medium text-sm transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white font-medium text-sm transition-colors"
               >
                 <FiMail className="w-4 h-4" />
                 <span>Book Architecture Call</span>

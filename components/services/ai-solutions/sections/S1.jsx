@@ -35,7 +35,7 @@ export default function S1({
       </div>
 
       {/* Main Container */}
-      <div className="relative z-10 mx-auto w-full max-w-[1366px] px-6 sm:px-10 md:px-12 lg:px-16 pt-20 pb-20 lg:pb-28 flex flex-col justify-between h-full">
+      <div className="relative z-10 mx-auto w-full mp-container pt-20 pb-20 lg:pb-28 flex flex-col justify-between h-full">
         <div className="max-w-2xl xl:max-w-4xl space-y-6 sm:space-y-8">
           
           {/* Live Status Badge & Category */}

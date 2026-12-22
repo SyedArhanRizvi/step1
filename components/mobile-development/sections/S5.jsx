@@ -394,7 +394,7 @@ export default function S5() {
 
   return (
     <section className="relative w-full theme-bg-light theme-hero-radial py-14 sm:py-20 lg:py-28 px-4 sm:px-8 lg:px-16 font-inter-tight theme-text-dark overflow-x-clip">
-      <div className="mx-auto w-full max-w-[1366px] space-y-10 sm:space-y-14 lg:space-y-16">
+      <div className="mx-auto w-full mp-container space-y-10 sm:space-y-14 lg:space-y-16">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto space-y-4 sm:space-y-5">
           <span className="inline-flex items-center gap-2 rounded-full theme-badge bg-white/75 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] uppercase">

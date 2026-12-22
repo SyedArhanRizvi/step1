@@ -58,7 +58,7 @@ export default function S1() {
       <div className="absolute top-1/3 left-0 w-[250px] sm:w-[450px] h-[250px] sm:h-[450px] bg-[#0a211f]/5 blur-[100px] rounded-full pointer-events-none -z-0 -translate-x-1/2" />
 
       {/* MAIN HERO CONTAINER */}
-      <div className="w-full max-w-[1500px] mx-auto px-4 sm:px-8 lg:px-16 relative z-10 my-auto">
+      <div className="w-full mp-container mx-auto relative z-10 my-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
           {/* LEFT HERO CONTENT */}

@@ -470,7 +470,7 @@ export default function Meta({ metaData }) {
         className="pointer-events-none absolute -right-24 top-20 h-[22rem] w-[22rem] rounded-full bg-[#fa9756]/15 blur-[120px]"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         {/* Section Heading */}
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#011120]/15 bg-white/90 px-3.5 py-1.5 shadow-xs backdrop-blur">
