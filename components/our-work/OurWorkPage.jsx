@@ -8,16 +8,16 @@ import { GENERAL_SERVICES } from "@/lib/enquiry-services";
 import S7 from "./sections/S7";
 import S8 from "./sections/S8";
 import S9 from "./sections/S9";
-import S5 from "./sections/S5";
 import WorkSeoContent from "./sections/WorkSeoContent";
+import CustomerStories from "@/components/customer-stories/CustomerStories";
 
 function OurWorkPage() {
   return (
     <>
       <S1></S1> {/* OK */} 
       <S2></S2> {/* OK */} 
-      <S5></S5> {/* OK */} 
-      <S3></S3> {/* OK */} 
+      <S3></S3> {/* OK */}
+      <CustomerStories /> 
       {/* <S4></S4>  */}
       <S6 servicesOptions={GENERAL_SERVICES} source="general-enquiry" selectPlaceholder="Select a service"></S6>
       <S8></S8>

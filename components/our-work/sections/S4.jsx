@@ -157,7 +157,7 @@ export default function S4() {
           Portfolio Showcase
         </span>
 
-        <h2 className="text-[2.5rem] normal-text leading-[1.05] font-inter-tight sm:text-[3.6rem] md:text-[4.2rem]">
+        <h2 className=" normal-text leading-[1.05] font-inter-tight">
           Crafted with purpose,{" "}
           <em className="font-instrument-serif italic font-normal">
             built to inspire

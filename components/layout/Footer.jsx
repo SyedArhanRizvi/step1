@@ -105,12 +105,7 @@ const MAIN_NAV = [
   { label: "Careers", href: "/career" },
 ];
 
-export default function Footer({
-  backgroundImage = "/creative-services/Purple-Lit Creative Studio Workspace.jpg",
-  backgroundImageAlt = "",
-  backgroundImageTitle = undefined,
-}) {
-  const safeBgUrl = encodeURI(backgroundImage);
+export default function Footer() {
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
 
@@ -132,28 +127,12 @@ export default function Footer({
   };
 
   return (
-    <footer className="relative w-full theme-text-light overflow-hidden bg-[#011120]">
-      {/* Background Image Layer */}
-      <Image
-        src={safeBgUrl}
-        alt={backgroundImageAlt}
-        aria-hidden="true"
-        fill
-        sizes="100vw"
-        className="pointer-events-none absolute inset-0 z-0 object-cover object-center"
-      />
-
-      {/* Theme Blue Overlay Layer */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-b from-[#011120]/80 via-[#011120]/88 to-[#011120]/95"
-      />
-
+    <footer className="relative w-full theme-text-light overflow-hidden bg-[#011120]" style={{ backgroundColor: "#011120", backgroundImage: "none" }}>
       {/* Main Content Container */}
       <div className="relative z-10 mx-auto flex w-full mp-container flex-col pt-12 pb-8 ">
         {/* Top Hero Section */}
         <div className="flex flex-col items-center justify-center text-center ">
-          <p className="text-[2.25rem] sm:text-[3.2rem] md:text-[3.8rem] lg:text-[4.4rem] font-inter-tight leading-[1.05] tracking-tight text-white max-w-4xl">
+          <p className="mp-h2 leading-[1.15] tracking-tight text-white max-w-4xl">
             Your{" "}
             <em className="font-instrument-serif font-normal italic theme-gradient-text">
               digital growth
@@ -292,7 +271,7 @@ export default function Footer({
           {/* Logo & Copyright */}
           <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
             <Image
-              src="/logo/marketing-potter.jpg"
+              src="/logo/marketing-potter-transparent.svg"
               alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
               width={140}
               height={40}
