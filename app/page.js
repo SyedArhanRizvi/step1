@@ -147,7 +147,10 @@ function page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
+        style={{ display: "none" }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c"),
+        }}
       />
       <Home />
     </>

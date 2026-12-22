@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/* JSON-LD structured data: source only, never visible in UI */
+script[type="application/ld+json"] {
+  display: none !important;
+}
+
+
 /* ---------------- Global Theme Color Variables ---------------- */
 :root {
   --bg-dark: #011120;
@@ -194,16 +200,26 @@ li {
   overflow-wrap: break-word;
 }
 
-.mp-h1 {
-  font-size: clamp(2rem, 8vw, 3.75rem);
-  line-height: 1.08;
+/* Typography consistency (Syed spec, 2026-12-22):
+   xl (>=1280px): hero H1 52px, section H2 48px, supporting para 18px.
+   Below xl, standard responsive steps down. */
+.mp-h1,
+h1:not(.mp-h2):not(.mp-h3) {
+  font-size: 28px !important;
+  line-height: 1.15;
   letter-spacing: -0.02em;
 }
 
-.mp-h2 {
-  font-size: clamp(1.625rem, 5.5vw, 2.75rem);
+.mp-h2,
+h2:not(.mp-h3) {
+  font-size: 26px !important;
   line-height: 1.15;
   letter-spacing: -0.015em;
+}
+
+.prose h2 {
+  font-size: 24px !important;
+  line-height: 1.25;
 }
 
 .mp-h3 {
@@ -211,9 +227,66 @@ li {
   line-height: 1.25;
 }
 
-.mp-body {
-  font-size: clamp(1rem, 2.8vw, 1.125rem);
-  line-height: 1.65;
+.mp-body,
+.mp-para,
+p.text-base,
+p.text-lg,
+p.sm\:text-base,
+p.sm\:text-lg,
+p.sm\:text-xl,
+p.lg\:text-base,
+p.lg\:text-lg,
+p.lg\:text-xl {
+  font-size: 16px !important;
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .mp-h1,
+  h1:not(.mp-h2):not(.mp-h3) { font-size: 32px !important; }
+  .mp-h2,
+  h2:not(.mp-h3) { font-size: 30px !important; }
+}
+
+@media (min-width: 768px) {
+  .mp-h1,
+  h1:not(.mp-h2):not(.mp-h3) { font-size: 38px !important; }
+  .mp-h2,
+  h2:not(.mp-h3) { font-size: 34px !important; }
+}
+
+@media (min-width: 1024px) {
+  .mp-h1,
+  h1:not(.mp-h2):not(.mp-h3) { font-size: 44px !important; }
+  .mp-h2,
+  h2:not(.mp-h3) { font-size: 40px !important; }
+  .mp-body,
+  .mp-para,
+  p.text-base,
+  p.text-lg,
+  p.sm\:text-base,
+  p.sm\:text-lg,
+  p.sm\:text-xl,
+  p.lg\:text-base,
+  p.lg\:text-lg,
+  p.lg\:text-xl { font-size: 17px !important; }
+}
+
+@media (min-width: 1280px) {
+  .mp-h1,
+  h1:not(.mp-h2):not(.mp-h3) { font-size: 52px !important; }
+  .mp-h2,
+  h2:not(.mp-h3) { font-size: 48px !important; }
+  .mp-body,
+  .mp-para,
+  p.text-base,
+  p.text-lg,
+  p.sm\:text-base,
+  p.sm\:text-lg,
+  p.sm\:text-xl,
+  p.lg\:text-base,
+  p.lg\:text-lg,
+  p.lg\:text-xl { font-size: 18px !important; }
 }
 
 /* Comfortable tap targets and no iOS zoom on form focus */
