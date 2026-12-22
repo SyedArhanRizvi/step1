@@ -644,9 +644,9 @@ export default function Navbar() {
             <Image
               src="/logo/marketing-potter-transparent.svg"
               alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
-              width={140}
-              height={40}
-              className="h-10 w-auto object-contain sm:h-12 lg:h-14"
+              width={200}
+              height={46}
+              className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
               priority
             />
           </Link>
@@ -743,9 +743,9 @@ export default function Navbar() {
             <Image
               src="/logo/marketing-potter-transparent.svg"
               alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
-              width={120}
-              height={36}
-              className="h-8 w-auto object-contain sm:h-9"
+              width={200}
+              height={46}
+              className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
             />
           </Link>
           <button
