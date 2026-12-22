@@ -11,7 +11,7 @@ export default function S1() {
       <div className="absolute inset-0 z-0">
         <img loading="lazy" decoding="async"
           src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000"
-          alt="Marketing Potter Team Collaboration"
+          alt="Marketing Potter team collaborating on SEO, web development and AI projects in Greater Noida" title="Careers at Marketing Potter — digital tech agency in Delhi NCR"
           className="w-full h-full object-cover object-center opacity-25 scale-105 transform transition-transform duration-1000"
         />
 

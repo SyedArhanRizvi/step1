@@ -13,7 +13,7 @@ const blogs = [
         to build production-grade applications with a modern JavaScript stack.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Modern web development workspace" />
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Modern web development workspace" title="Modern web development workspace | Marketing Potter blog" />
 
       <h2>Why Architecture Matters</h2>
       <p>
@@ -29,7 +29,7 @@ const blogs = [
         caching and many production-ready features.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Code editor" />
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Code editor used for website development and custom software projects" title="Code editor | Marketing Potter blog" />
 
       <h2>Backend Development</h2>
       <p>
@@ -84,7 +84,7 @@ const blogs = [
         understanding how its architecture works instead of only learning syntax.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1200&q=80" alt="React development" />
+      <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1200&q=80" alt="React development for fast, modern business websites and web apps" title="React development | Marketing Potter blog" />
 
       <h2>Components</h2>
       <p>
@@ -98,7 +98,7 @@ const blogs = [
         React provides hooks such as useState and useReducer for managing local state.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Developer working on React application" />
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Developer working on React application" title="Developer working on React application | Marketing Potter blog" />
 
       <h2>Rendering</h2>
       <p>
@@ -144,7 +144,7 @@ const blogs = [
         so search engines can crawl, understand and index its content effectively.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="SEO analytics dashboard" />
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="SEO analytics dashboard" title="SEO analytics dashboard | Marketing Potter blog" />
 
       <h2>Website Performance</h2>
       <p>
@@ -158,7 +158,7 @@ const blogs = [
         about your pages, products, articles and organizations.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="SEO analytics" />
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="SEO analytics dashboard showing Google rankings and organic traffic growth" title="SEO analytics | Marketing Potter blog" />
 
       <h2>Technical Checklist</h2>
       <p>
@@ -205,7 +205,7 @@ const blogs = [
         debugging, testing and documentation.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence concept" />
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence concept" title="Artificial intelligence concept | Marketing Potter blog" />
 
       <h2>AI Coding Assistants</h2>
       <p>
@@ -220,7 +220,7 @@ const blogs = [
         intelligent search, summarization, recommendation and conversational experiences.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence technology" />
+      <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence technology" title="Artificial intelligence technology | Marketing Potter blog" />
 
       <h2>The Future</h2>
       <p>
@@ -261,7 +261,7 @@ const blogs = [
         Express provides a lightweight framework for routing and middleware.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Backend server infrastructure" />
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Backend server infrastructure" title="Backend server infrastructure | Marketing Potter blog" />
 
       <h2>API Architecture</h2>
       <p>
@@ -275,7 +275,7 @@ const blogs = [
         return consistent responses to clients.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Cloud infrastructure" />
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Cloud infrastructure for scalable websites, apps and custom software" title="Cloud infrastructure | Marketing Potter blog" />
 
       <h2>Security</h2>
       <p>
@@ -321,7 +321,7 @@ const blogs = [
         is still essential for production applications.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Database server" />
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Database server infrastructure for secure custom software applications" title="Database server | Marketing Potter blog" />
 
       <h2>Embedding vs Referencing</h2>
       <p>
@@ -335,7 +335,7 @@ const blogs = [
         MongoDB to find documents more efficiently.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Technology hardware" />
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Technology hardware behind modern software and AI solutions" title="Technology hardware | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -375,7 +375,7 @@ const blogs = [
         to transform raw data into useful insights.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Data analytics dashboard" />
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Data analytics dashboard" title="Data analytics dashboard | Marketing Potter blog" />
 
       <h2>Data Collection</h2>
       <p>
@@ -389,7 +389,7 @@ const blogs = [
         anomalies and missing values.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=1200&q=80" alt="Data visualization" />
+      <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=1200&q=80" alt="Data visualisation dashboard for business reporting and decision making" title="Data visualization | Marketing Potter blog" />
 
       <h2>Machine Learning</h2>
       <p>
@@ -429,7 +429,7 @@ const blogs = [
         speed and reliability of software delivery.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Cloud computing" />
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Cloud computing services for scalable business software and websites" title="Cloud computing | Marketing Potter blog" />
 
       <h2>Continuous Integration</h2>
       <p>
@@ -443,7 +443,7 @@ const blogs = [
         making environments more consistent.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80" alt="DevOps workflow" />
+      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80" alt="DevOps workflow for reliable website and app deployment" title="DevOps workflow | Marketing Potter blog" />
 
       <h2>Continuous Deployment</h2>
       <p>
@@ -483,7 +483,7 @@ const blogs = [
         Applications need to verify who users are before allowing access to protected resources.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=80" alt="Cyber security login concept" />
+      <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=80" alt="Cyber security login concept" title="Cyber security login concept | Marketing Potter blog" />
 
       <h2>Sessions</h2>
       <p>
@@ -535,7 +535,7 @@ const blogs = [
         Performance should therefore be treated as a core engineering concern.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80" alt="Performance optimization code" />
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80" alt="Performance optimization code" title="Performance optimization code | Marketing Potter blog" />
 
       <h2>Image Optimization</h2>
       <p>
@@ -549,7 +549,7 @@ const blogs = [
         into smaller chunks when possible.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Laptop displaying website" />
+      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Business website displayed on a laptop — responsive web design" title="Laptop displaying website | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -589,7 +589,7 @@ const blogs = [
         why it is happening and what actions should be taken next.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Business analytics dashboard" />
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Business analytics dashboard" title="Business analytics dashboard | Marketing Potter blog" />
 
       <h2>Descriptive Analytics</h2>
       <p>
@@ -603,7 +603,7 @@ const blogs = [
         based on historical information.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Business team discussing analytics" />
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Business team discussing analytics" title="Business team discussing analytics | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -642,7 +642,7 @@ const blogs = [
         experiences that are intuitive, accessible and useful.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80" alt="UI UX design workspace" />
+      <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80" alt="UI UX design workspace" title="UI UX design workspace | Marketing Potter blog" />
 
       <h2>User Experience</h2>
       <p>
@@ -656,7 +656,7 @@ const blogs = [
         interfaces quickly.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80" alt="Digital interface design" />
+      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80" alt="Digital interface design" title="Digital interface design | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -695,7 +695,7 @@ const blogs = [
         over the internet instead of managing every physical server themselves.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Cloud infrastructure" />
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Cloud infrastructure for scalable websites, apps and custom software" title="Cloud infrastructure | Marketing Potter blog" />
 
       <h2>Scalability</h2>
       <p>
@@ -708,7 +708,7 @@ const blogs = [
         reproducible and easier to manage.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Cloud server infrastructure" />
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Cloud server infrastructure" title="Cloud server infrastructure | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -748,7 +748,7 @@ const blogs = [
         platforms using shared code.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80" alt="Mobile application development" />
+      <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80" alt="Mobile application development" title="Mobile application development | Marketing Potter blog" />
 
       <h2>Cross Platform Development</h2>
       <p>
@@ -762,7 +762,7 @@ const blogs = [
         memory usage and network conditions.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Mobile device application" />
+      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Mobile application interface on a smartphone for business users" title="Mobile device application | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -801,7 +801,7 @@ const blogs = [
         Semantic search attempts to understand the meaning behind user queries.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence hardware" />
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Artificial intelligence hardware" title="Artificial intelligence hardware | Marketing Potter blog" />
 
       <h2>Embeddings</h2>
       <p>
@@ -815,7 +815,7 @@ const blogs = [
         based on semantic similarity.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="AI semantic search" />
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="AI semantic search" title="AI semantic search | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -854,7 +854,7 @@ const blogs = [
         backend systems and external services.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="API development code" />
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="API development code" title="API development code | Marketing Potter blog" />
 
       <h2>Resource-Based URLs</h2>
       <p>
@@ -868,7 +868,7 @@ const blogs = [
         succeeded or failed.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="API developer workspace" />
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="API developer workspace" title="API developer workspace | Marketing Potter blog" />
 
       <h2>Versioning</h2>
       <p>
@@ -907,7 +907,7 @@ const blogs = [
         Applications should be designed with security from the beginning.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80" alt="Cybersecurity technology" />
+      <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80" alt="Cybersecurity technology" title="Cybersecurity technology | Marketing Potter blog" />
 
       <h2>Input Validation</h2>
       <p>
@@ -921,7 +921,7 @@ const blogs = [
         should be used to protect user credentials.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=80" alt="Security developer" />
+      <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=80" alt="Cyber security practices for websites, apps and custom software" title="Security developer | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -961,7 +961,7 @@ const blogs = [
         AI automation can reduce manual effort and help employees focus on higher-value work.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="AI automation concept" />
+      <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="AI automation concept" title="AI automation concept | Marketing Potter blog" />
 
       <h2>Workflow Automation</h2>
       <p>
@@ -975,7 +975,7 @@ const blogs = [
         where incorrect automation could create business risks.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="Generative AI technology" />
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="Generative AI technology for chatbots, content and automation" title="Generative AI technology | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>
@@ -1015,7 +1015,7 @@ const blogs = [
         social media, paid advertising, content and email marketing.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing strategy" />
+      <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing strategy for SEO, Google Ads and lead generation" title="Digital marketing strategy | Marketing Potter blog" />
 
       <h2>Audience Research</h2>
       <p>
@@ -1028,7 +1028,7 @@ const blogs = [
         Valuable content can attract users, build trust and support the entire marketing funnel.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1200&q=80" alt="Marketing team" />
+      <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1200&q=80" alt="Digital marketing team planning SEO and advertising campaigns" title="Marketing team | Marketing Potter blog" />
 
       <h2>Measurement</h2>
       <p>
@@ -1068,7 +1068,7 @@ const blogs = [
         Teams must validate problems, understand users and prioritize features.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Product development team" />
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Product development team" title="Product development team | Marketing Potter blog" />
 
       <h2>Idea Validation</h2>
       <p>
@@ -1082,7 +1082,7 @@ const blogs = [
         before building complex features.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80" alt="Product planning" />
+      <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80" alt="Product planning for website, app and software development projects" title="Product planning | Marketing Potter blog" />
 
       <h2>Iteration</h2>
       <p>
@@ -1122,7 +1122,7 @@ const blogs = [
         Architecture decisions therefore have a major impact on long-term scalability.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Software infrastructure" />
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Software infrastructure for custom business applications" title="Software infrastructure | Marketing Potter blog" />
 
       <h2>Separation of Concerns</h2>
       <p>
@@ -1136,7 +1136,7 @@ const blogs = [
         when used correctly.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Scalable cloud architecture" />
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Scalable cloud architecture" title="Scalable cloud architecture | Marketing Potter blog" />
 
       <h2>Horizontal Scaling</h2>
       <p>
@@ -1181,7 +1181,7 @@ const blogs = [
         the right audience and builds trust over time.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="Content creation workspace" />
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="Content creation workspace" title="Content creation workspace | Marketing Potter blog" />
 
       <h2>Content Planning</h2>
       <p>
@@ -1193,7 +1193,7 @@ const blogs = [
         Search-focused content should answer user intent instead of simply repeating keywords.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="Writer working on content" />
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="Writer working on content" title="Writer working on content | Marketing Potter blog" />
 
       <h2>Distribution</h2>
       <p>
@@ -1233,7 +1233,7 @@ const blogs = [
         technical excellence, strong leadership and clear ownership.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Engineering team collaboration" />
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Engineering team collaboration" title="Engineering team collaboration | Marketing Potter blog" />
 
       <h2>Clear Ownership</h2>
       <p>
@@ -1247,7 +1247,7 @@ const blogs = [
         help maintain quality as applications grow.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Technology team meeting" />
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Technology team meeting" title="Technology team meeting | Marketing Potter blog" />
 
       <h2>Continuous Learning</h2>
       <p>
@@ -1287,7 +1287,7 @@ const blogs = [
         A strong testing strategy combines multiple testing levels.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" alt="Software testing code" />
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" alt="Software testing code" title="Software testing code | Marketing Potter blog" />
 
       <h2>Unit Testing</h2>
       <p>
@@ -1299,7 +1299,7 @@ const blogs = [
         Integration tests verify that different parts of the application work correctly together.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Testing application code" />
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Software testing and quality assurance for apps and websites" title="Testing application code | Marketing Potter blog" />
 
       <h2>End-to-End Testing</h2>
       <p>
@@ -1344,7 +1344,7 @@ const blogs = [
         and make predictions without explicitly programming every decision.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Machine learning hardware" />
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Machine learning hardware" title="Machine learning hardware | Marketing Potter blog" />
 
       <h2>Training Data</h2>
       <p>
@@ -1358,7 +1358,7 @@ const blogs = [
         determine how well a model performs.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="Machine learning concept" />
+      <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&q=80" alt="Machine learning concept behind AI automation for businesses" title="Machine learning concept | Marketing Potter blog" />
 
       <h2>Deployment</h2>
       <p>
@@ -1398,7 +1398,7 @@ const blogs = [
         only solve the problem but also make their solutions understandable.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Developer writing clean code" />
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Developer writing clean code" title="Developer writing clean code | Marketing Potter blog" />
 
       <h2>Meaningful Names</h2>
       <p>
@@ -1412,7 +1412,7 @@ const blogs = [
         Smaller units are easier to test and reason about.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Clean software code" />
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Clean software code" title="Clean software code | Marketing Potter blog" />
 
       <h2>Refactoring</h2>
       <p>
@@ -1453,7 +1453,7 @@ const blogs = [
         search intent and internal linking.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="SEO performance dashboard" />
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="SEO performance dashboard" title="SEO performance dashboard | Marketing Potter blog" />
 
       <h2>Topic Clusters</h2>
       <p>
@@ -1467,7 +1467,7 @@ const blogs = [
         whether they are researching, comparing or preparing to buy.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="SEO content planning" />
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="SEO content planning" title="SEO content planning | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>

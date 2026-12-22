@@ -131,7 +131,7 @@ export default function S3() {
                 <div className="w-full rounded-xl overflow-hidden border border-[#011120]/10 bg-[#011120]/5">
                   <img
                     src={encodeURI(pillar.image)}
-                    alt={pillar.title}
+                    alt={`${pillar.title} services in Greater Noida — Marketing Potter digital marketing`} title={`${pillar.title} services`}
                     loading="lazy"
                     decoding="async"
                     className="block w-full h-auto"
@@ -231,7 +231,7 @@ export default function S3() {
                 <img loading="lazy" decoding="async"
                   key={active.id}
                   src={encodeURI(active.image)}
-                  alt={active.title}
+                  alt={`${active.title} services in Delhi NCR for more calls and enquiries`} title={`${active.title} services in Delhi NCR`}
                   decoding="async"
                   className="block w-full h-auto animate-[fadeIn_0.5s_ease]"
                 />

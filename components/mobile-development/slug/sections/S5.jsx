@@ -22,7 +22,7 @@ const DEFAULT_S5_DATA = {
       title: "Clean Architecture vs. Monolithic Bloat",
       tag: "Runtime Architecture",
       imageTag: "image_agent_tag_13223616342336442530",
-      imageAlt: "Clean native architecture vs monolithic software structure",
+      imageAlt: "Native and cross-platform mobile app architecture for fast performance",
       ourWay: "Modular MVVM/MVI with Hilt dependency injection, isolated feature modules, and strict protocol boundaries.",
       othersWay: "Monolithic, tightly coupled spaghetti code that crashes on updates and scales poorly under load.",
       metric: "Tested Before Release",
@@ -33,7 +33,7 @@ const DEFAULT_S5_DATA = {
       title: "120Hz Vulkan Canvas vs. Laggy WebViews",
       tag: "Rendering Engine",
       imageTag: "image_agent_tag_13223616342336443044",
-      imageAlt: "High frame rate UI rendering performance preview",
+      imageAlt: "Fast, smooth mobile app UI performance for Android and iOS users",
       ourWay: "Native Jetpack Compose accelerated via Skia & Vulkan APIs for constant 60–120 FPS fluid motion.",
       othersWay: "Hybrid WebViews masked as native apps, leading to frame drops, battery drain, and sluggish scrolling.",
       metric: "120 FPS Native",
@@ -44,7 +44,7 @@ const DEFAULT_S5_DATA = {
       title: "R8 Obfuscation vs. Plain Bytecode",
       tag: "Security & Hardening",
       imageTag: "image_agent_tag_13223616342336442787",
-      imageAlt: "Encrypted mobile code and security profiling",
+      imageAlt: "Secure mobile app development with data protection best practices",
       ourWay: "Hardened R8/ProGuard rules, EncryptedSharedPreferences, biometric keystores, and anti-reverse engineering.",
       othersWay: "Standard compiled binaries easily decompiled with default reverse-engineering utilities.",
       metric: "Banking-Grade Security",
@@ -55,7 +55,7 @@ const DEFAULT_S5_DATA = {
       title: "Automated Fastlane CI/CD vs. Manual Releases",
       tag: "Deployment Pipeline",
       imageTag: "image_agent_tag_13223616342336443301",
-      imageAlt: "Automated deployment pipeline on mobile device",
+      imageAlt: "Mobile app testing and deployment pipeline for reliable releases",
       ourWay: "Continuous testing, automated Play Store staging tracks, LeakCanary profiling, and automated builds.",
       othersWay: "Manual APK compilation, untested production pushes, and delayed bug fixes.",
       metric: "< 8 Min CI Deployment",
@@ -177,7 +177,7 @@ export default function S5({ serviceData }) {
               <div className="relative h-48 sm:h-56 w-full rounded-[20px] overflow-hidden mb-7 bg-[#0a211f]/[0.03]">
                 <img loading="lazy" decoding="async"
                   src={active.imageTag}
-                  alt={active.imageAlt}
+                  alt={`${active.imageAlt} — mobile app development services in Delhi NCR`} title={active.imageAlt}
                   className="h-full w-full object-cover"
                 />
                 <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">

@@ -171,7 +171,7 @@ export default function ContactPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/contact-us/contact-hero.svg"
-                alt="Marketing Potter shaping digital growth for a local business — pottery craft with call, WhatsApp, search and enquiry growth icons"
+                alt="Contact Marketing Potter in Greater Noida for SEO, Google Ads and website enquiries on call or WhatsApp" title="Contact Marketing Potter — digital tech agency in Greater Noida"
                 width={1200}
                 height={900}
                 loading="eager"

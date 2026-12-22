@@ -35,7 +35,7 @@ const DEFAULT_S3_DATA = {
   ],
   imageSrc:
     "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=1200",
-  imageAlt: "Off-Page SEO Business Impact",
+  imageAlt: "SEO services impact — more Google visibility, calls and enquiries for local businesses",
   roiTag: "BUSINESS ROI IMPACT",
   roiImpactText: "Boost Domain Equity & Referral Revenue by up to 68%",
 };
@@ -96,7 +96,7 @@ export default function S3({ serviceImpactData = DEFAULT_S3_DATA }) {
                 <img loading="lazy" decoding="async"
                   src={data.imageSrc}
                   alt={data.imageAlt}
-                  title={data.imageAlt}
+                  title={`${data.imageAlt} | Marketing Potter`}
                   className="w-full h-full object-cover object-center filter brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
                 />
               </div>

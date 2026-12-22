@@ -49,7 +49,7 @@ export default function S3({ data }) {
             <div className="absolute inset-0 z-0">
               <img loading="lazy" decoding="async"
                 src={content.row1.videoThumbnail}
-                alt="Custom software planning and development"
+                alt="Custom software planning and development process for businesses in Greater Noida and Delhi NCR" title="Custom software development process"
                 className="w-full h-full object-cover object-center opacity-50 scale-105 group-hover:scale-100 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a211f] via-[#0a211f]/40 to-transparent" />
@@ -160,7 +160,7 @@ export default function S3({ data }) {
             <div className="absolute inset-0 z-0">
               <img loading="lazy" decoding="async"
                 src={content.row2.showcaseImage}
-                alt="Custom software development"
+                alt="Custom software development services in India — CRM, ERP, dashboards and automation" title="Custom software development services in India"
                 className="w-full h-full object-cover object-center opacity-65"
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-[#0a211f]/80 via-transparent to-transparent" />

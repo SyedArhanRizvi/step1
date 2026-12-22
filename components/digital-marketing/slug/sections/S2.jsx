@@ -16,7 +16,7 @@ const DEFAULT_S2_DATA = {
   ctaLink: "/contact-us",
   imageSrc:
     "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200",
-  imageAlt: "Off-Page SEO Strategy & Digital PR Team",
+  imageAlt: "Off-page SEO and link building strategy for higher Google rankings in Delhi NCR",
   highlights: [],
 };
 
@@ -93,7 +93,7 @@ export default function S2({ introData = DEFAULT_S2_DATA }) {
                 <img loading="lazy" decoding="async"
                   src={data.imageSrc}
                   alt={data.imageAlt}
-                  title={data.imageAlt}
+                  title={`${data.imageAlt} | Marketing Potter`}
                   className="w-full h-full object-cover object-center filter brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
                 />
 

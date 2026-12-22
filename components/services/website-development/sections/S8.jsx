@@ -77,7 +77,7 @@ export default function S8({ articles = DUMMY_ARTICLES }) {
               <div className="relative w-full aspect-[16/10] rounded-[14px] overflow-hidden border border-[#0a211f]/10 shadow-xs mb-5 bg-white">
                 <img loading="lazy" decoding="async"
                   src={article.image}
-                  alt={article.title}
+                  alt={`${article.title} — website development insights by Marketing Potter`} title={article.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
               </div>

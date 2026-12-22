@@ -129,7 +129,7 @@ export default function S1() {
               <div className="w-full h-full rounded-t-[92px] rounded-b-[1.5rem] overflow-hidden relative">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
-                  alt="Custom ERP and dashboard software"
+                  alt="Custom ERP and dashboard software development in Greater Noida for business operations" title="Custom ERP software development in Greater Noida"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a211f]/80 via-transparent to-transparent" />
@@ -147,7 +147,7 @@ export default function S1() {
               <div className="w-full h-full rounded-[1.5rem] overflow-hidden relative">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
-                  alt="CRM Analytics Interface"
+                  alt="CRM software development in Delhi NCR with sales pipeline and customer analytics" title="CRM development services in Delhi NCR"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute top-2 left-2 bg-[#0a211f]/90 text-[#d8ff85] text-[9px] font-mono font-bold px-2 py-0.5 rounded-full">
@@ -161,7 +161,7 @@ export default function S1() {
               <div className="w-full h-full rounded-[1.5rem] overflow-hidden relative">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&q=80&w=800"
-                  alt="Business Automation Workflow"
+                  alt="Business automation software in India to reduce manual work and speed up operations" title="Business automation software development"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute bottom-2 left-2 right-2 bg-white/90 backdrop-blur-sm p-2 rounded-xl text-[#0a211f]">

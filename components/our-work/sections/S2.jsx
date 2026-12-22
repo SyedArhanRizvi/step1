@@ -17,7 +17,7 @@ export default function S2() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src="/portfolio/Marketing Potter_ Neon Digital Agency Hub.jpg"
-              alt="Marketing Potter at work"
+              alt="Marketing Potter digital tech agency at work on SEO, websites and apps in Greater Noida" title="Our work — Marketing Potter, Greater Noida"
               decoding="async"
               className="h-full w-full object-cover transform-gpu [backface-visibility:hidden] will-change-transform transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
             />

@@ -96,7 +96,7 @@ export default function S11() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={blog.img}
-              alt={blog.titlePrefix}
+              alt={`${blog.titlePrefix} — Marketing Potter digital marketing blog`} title={blog.titlePrefix}
               className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105"
             />
           </div>

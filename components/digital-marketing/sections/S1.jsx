@@ -62,7 +62,7 @@ export default function S1() {
               <div className="relative w-full h-[280px] xs:h-[320px] sm:h-[360px] lg:h-[400px] rounded-[24px] overflow-hidden shadow-2xl border border-white/15 group">
                 <img loading="lazy" decoding="async"
                   src="/digital-marketing/Digital Marketing Growth in a Modern Office.jpg"
-                  alt="Digital marketing agency in Greater Noida planning SEO and ads campaigns"
+                  alt="Digital marketing agency in Greater Noida planning SEO, Google Ads and Meta Ads campaigns" title="Digital marketing agency in Greater Noida | Marketing Potter"
                   className="w-full h-full object-cover object-center filter brightness-[0.95] transition-transform duration-700 group-hover:scale-105"
                 />
                 

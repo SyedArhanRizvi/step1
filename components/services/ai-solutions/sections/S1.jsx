@@ -21,7 +21,7 @@ export default function S1({
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img loading="lazy" decoding="async"
           src={bgImage}
-          alt="Artificial Intelligence Network"
+          alt="AI solutions company in Greater Noida — AI automation, chatbots and agents for businesses" title="AI solutions in Greater Noida | Marketing Potter"
           className="w-full h-full object-cover object-right lg:object-center opacity-30 mix-blend-luminosity filter contrast-[1.2]"
         />
 

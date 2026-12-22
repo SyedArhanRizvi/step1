@@ -192,7 +192,7 @@ export default function S2({ data }) {
           <div className="absolute inset-0 z-0">
             <img loading="lazy" decoding="async"
               src={content.showcaseImage}
-              alt="Custom CRM Engineering Platform"
+              alt="Custom software platform built for CRM, ERP and business automation workflows in India" title="Custom software development platform | Marketing Potter"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0a211f]/90 via-black/20 to-black/30" />
