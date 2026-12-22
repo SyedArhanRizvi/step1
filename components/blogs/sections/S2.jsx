@@ -74,7 +74,7 @@ export default function S2({
             >
               <img loading="lazy" decoding="async"
                 src={featuredArticle.image}
-                alt={featuredArticle.titlePrefix || "Featured AI Article"}
+                alt={`${featuredArticle.titlePrefix || "Featured AI article"} — Marketing Potter blog`} title={featuredArticle.titlePrefix || "Featured article"}
                 className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
               />
             </Link>
@@ -100,7 +100,7 @@ export default function S2({
                 <div className="flex items-center gap-3 pt-3">
                   <img loading="lazy" decoding="async"
                     src={featuredArticle.author.avatar}
-                    alt={featuredArticle.author.name}
+                    alt={`${featuredArticle.author.name}, Marketing Potter blog author`} title={featuredArticle.author.name}
                     className="w-9 h-9 rounded-full object-cover border border-white/20"
                   />
                   <div className="flex flex-col">
@@ -127,7 +127,7 @@ export default function S2({
                 >
                   <img loading="lazy" decoding="async"
                     src={article.image}
-                    alt={article.title}
+                    alt={`${article.title} — digital marketing article by Marketing Potter`} title={article.title}
                     className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                   />
                 </Link>

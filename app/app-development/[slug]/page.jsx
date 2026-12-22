@@ -1,20 +1,16 @@
-"use client"
+import { notFound } from "next/navigation";
 import MobileDevSlugPage from "@/components/mobile-development/slug/MobileDevSlugPage";
-import React from "react";
-import mobileDevelopmentServices from "@/services/mobileDevelopment";
+import { mobileAppInnerServiceMeta } from "@/data/mobile-app-dev-meta";
 
-async function page({ params }) {
+export default async function Page({ params }) {
   const { slug } = await params;
-  const pageData = mobileDevelopmentServices.filter((ob) => ob.slug === slug);
-  const data = pageData[0];
-  if (!data || data === undefined) {
-    return notFound();
-  }
-  return (
-    <>
-      <MobileDevSlugPage data={data}/>
-    </>
-  );
-}
+  const exists = mobileAppInnerServiceMeta.some((item) => item.slug === slug);
 
-export default page;
+  if (!exists) {
+    notFound();
+  }
+
+  // Pass only the slug: the service data contains icon components,
+  // which cannot cross the server/client boundary as props.
+  return <MobileDevSlugPage slug={slug} />;
+}

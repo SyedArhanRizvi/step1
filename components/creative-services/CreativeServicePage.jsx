@@ -8,6 +8,7 @@ import S6 from './sections/S6'
 import S7 from './sections/S7'
 import S8 from './sections/S8'
 import S9 from './sections/S9'
+import SeoContent from './sections/SeoContent'
 
 function CreativeServicePage() {
   return (
@@ -18,6 +19,7 @@ function CreativeServicePage() {
     <S5></S5>
     {/* <S4></S4> */}
     <S6></S6>
+    <SeoContent></SeoContent>
     <S7></S7>
     <S8></S8>
     {/* <S9></S9> */}

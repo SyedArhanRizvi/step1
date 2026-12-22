@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import S1 from "./sections/S1";
 import S2 from "./sections/S2";
@@ -8,10 +9,15 @@ import S6 from "./sections/S6";
 import S7 from "./sections/S7";
 import S8 from "./sections/S8";
 import S9 from "./sections/S9";
+import SeoFaqSection from "../SeoFaqSection";
+import { getCustomSoftwareMeta } from "@/data/custom-software-inner-services-meta";
+import customSoftwareServices from "@/services/customSoftwares";
 
-function CSTMSoftwareSlug({ data }) {
+function CSTMSoftwareSlug({ slug }) {
+  const data = customSoftwareServices.find((obj) => obj.slug === slug);
   const { section1, section2, section3, section4, section6 } = data;
-  
+  const meta = getCustomSoftwareMeta(data.slug);
+
   return (
     <>
       <S1 data={section1}></S1>
@@ -20,7 +26,8 @@ function CSTMSoftwareSlug({ data }) {
       <S4 data={section4}></S4>
       <S5></S5>
       <S6 data={section6}></S6>
-      <S7></S7>
+      <SeoFaqSection meta={meta} />
+      <S7 slug={slug}></S7>
       <S8></S8>
       <S9></S9>
     </>

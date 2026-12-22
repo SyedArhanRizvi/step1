@@ -5,12 +5,12 @@ import Link from "next/link";
 import { FiArrowUpRight, FiCpu } from "react-icons/fi";
 
 export default function S1({
-  category = "INTELLIGENT SYSTEMS. REAL BUSINESS GROWTH.",
-  titlePrefix = "Turn Complex Business Workflows Into",
-  titleItalic = "Intelligent AI Automations.",
+  category = "GREATER NOIDA, DELHI NCR — SERVING INDIA",
+  titlePrefix = "AI Solutions & Automation",
+  titleItalic = "Services in India",
   titleSuffix = "",
-  description = "Turn time-consuming tasks into intelligent, automated workflows with AI solutions built around your business needs. AI agents work around the clock, AI workflow automation streamlines complex operations, and machine learning models transform business data into actionable insights. With custom AI development, predictive analytics, and seamless AI integration, Marketing Potter helps businesses to reduce manual effort, improve productivity, and unlock new opportunities for growth.",
-  primaryCtaText = "Explore AI Capabilities",
+  description = "AI automation, AI agents, chatbots, RAG development and LLM integration from Greater Noida, Delhi NCR — built around one real workflow at a time, with human approval where decisions matter.",
+  primaryCtaText = "Discuss Your Workflow",
   primaryCtaHref = "/contact-us",
   badgeText = "AI AUTOMATION & DEVELOPMENT",
   bgImage = "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1600&auto=format&fit=crop",
@@ -21,7 +21,7 @@ export default function S1({
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img loading="lazy" decoding="async"
           src={bgImage}
-          alt="Artificial Intelligence Network"
+          alt="AI solutions company in Greater Noida — AI automation, chatbots and agents for businesses" title="AI solutions in Greater Noida | Marketing Potter"
           className="w-full h-full object-cover object-right lg:object-center opacity-30 mix-blend-luminosity filter contrast-[1.2]"
         />
 

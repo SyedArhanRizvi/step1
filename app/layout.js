@@ -198,7 +198,7 @@ export const metadata = {
         url: "/marketing-potter-og.jpg",
         width: 1200,
         height: 630,
-        alt: "Marketing Potter - Digital Growth and Engineering Agency",
+        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
         type: "image/jpeg",
       },
     ],
@@ -213,7 +213,7 @@ export const metadata = {
     images: [
       {
         url: "/marketing-potter-og.jpg",
-        alt: "Marketing Potter - Digital Growth and Engineering Agency",
+        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
       },
     ],
   },

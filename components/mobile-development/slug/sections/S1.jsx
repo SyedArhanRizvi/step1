@@ -119,7 +119,7 @@ export default function AndroidAppDevelopmentHero({
             {technologies && technologies.length > 0 && (
               <div className="pt-6 border-t theme-border-accent space-y-2">
                 <span className="text-[10px]  font-bold uppercase tracking-wider theme-text-muted block">
-                  CORE ANDROID TECHNOLOGIES USED:
+                  CORE TECHNOLOGIES USED:
                 </span>
                 <div className="flex flex-wrap gap-2">
                   {technologies.map((tech, idx) => (
@@ -140,7 +140,7 @@ export default function AndroidAppDevelopmentHero({
             <div className="lg:col-span-5 relative w-full aspect-[4/5] max-h-[560px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent group mx-auto">
               <img loading="lazy" decoding="async"
                 src={heroImageSrc}
-                alt="Native Android App Development Showcase"
+                alt={`${h1Title || "Mobile app development"} ${h1Highlight || ""} services in Greater Noida, Delhi NCR — Marketing Potter`} title={`${h1Title || "Mobile app development"} ${h1Highlight || ""} services | Marketing Potter`}
                 className="w-full h-full object-cover object-center filter brightness-[0.96] contrast-[1.02] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>

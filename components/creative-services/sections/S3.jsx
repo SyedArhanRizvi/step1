@@ -6,8 +6,8 @@ import { FiArrowUpRight, FiCheckCircle } from "react-icons/fi";
 
 const DEFAULT_CONTENT = {
   sectionTag: "STRATEGIC BRAND IDENTITY DESIGN",
-  titlePrefix: "Your Brand Deserves",
-  titleItalic: "More Than Generic Design",
+  titlePrefix: "Branding & creative design",
+  titleItalic: "for growing businesses",
   headline:
     "Creative visual assets are often the very first touchpoint where your business meets your market. Distinction is a genuine competitive advantage, especially when you're competing for attention in a crowded space.",
   paragraph:
@@ -93,8 +93,8 @@ export default function S3() {
             <div className="relative w-full aspect-[4/3] sm:aspect-[14/10] rounded-[20px] sm:rounded-[28px] overflow-hidden theme-bg-dark">
               <img loading="lazy" decoding="async"
                 src={DEFAULT_CONTENT.imageSrc}
-                alt="Brand Identity Design Showcase"
-                title="Brand Identity Design Showcase"
+                alt="Brand identity design services in Greater Noida — logo, colours and guidelines for growing brands"
+                title="Brand identity design services in Greater Noida"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 

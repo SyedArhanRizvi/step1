@@ -251,7 +251,7 @@ export default function S4() {
                     {/* Decorative blurred backdrop fills any side space */}
                     <img loading="lazy" decoding="async"
                       src={pillar.mainImage}
-                      alt=""
+                      alt="" aria-hidden="true"
                       aria-hidden="true"
                       className="absolute inset-0 h-full w-full object-cover scale-125 blur-2xl opacity-60 pointer-events-none select-none"
                     />

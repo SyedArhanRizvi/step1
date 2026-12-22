@@ -41,7 +41,7 @@ export const metadata = {
         url: LOGO_URL,
         width: 627,
         height: 150,
-        alt: "Marketing Potter — digital marketing agency in Greater Noida, Delhi NCR",
+        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, web, apps and AI",
       },
     ],
   },
@@ -49,7 +49,7 @@ export const metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [LOGO_URL],
+    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
 };
 
@@ -145,10 +145,14 @@ const schemaGraph = {
 function page() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
-      />
+      
+        <script
+          type="application/ld+json"
+        style={{ display: "none" }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c"),
+          }}
+        />
       <Home />
     </>
   );

@@ -31,16 +31,16 @@ const DEFAULT_APPROACHES = [
     features: [
       "The sweet spot: AI does the heavy lifting, humans refine strategy",
       "Handle more enquiries without adding manual follow-up work",
-      "Human-led oversight ensures 100% brand alignment",
+      "Human-led oversight keeps output on-brand",
       "Custom RAG & LLM layers tuned to your business data",
-      "Maximum ROI for growing enterprises",
+      "Measured against a baseline you agree upfront",
     ],
   },
   {
     id: "human-only",
     title: "Human-Only",
     subtitle:
-      "100% manual effort. High-touch output, but slower and harder to scale.",
+      "Fully manual effort. High-touch output, but slower and harder to scale.",
     cardBg: "bg-white/5 border border-white/10 text-white",
     borderStyle: "hover:border-[#fa9756]/50 transition-all duration-300",
     badge: null,
@@ -58,7 +58,7 @@ export default function S4({
   eyebrow = "CHOOSE YOUR AI APPROACH",
   titlePrefix = "Your AI,",
   titleItalic = "your rules",
-  description = "We deliver best AI solutions to suit your requirements. Whether you require fully automated AI processes, human assisted model building, or a mix of both.",
+  description = "Choose fully automated steps for routine work, human-assisted AI where judgement matters, or a mix of both — scoped to your workflow.",
   approaches = DEFAULT_APPROACHES,
 }) {
   return (

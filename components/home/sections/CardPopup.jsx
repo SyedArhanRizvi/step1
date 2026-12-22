@@ -61,7 +61,7 @@ export default function CardPopup({ card, onClose }) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img loading="lazy" decoding="async"
             src={card.img}
-            alt={card.title}
+            alt={`${card.title} services in Greater Noida — Marketing Potter`} title={card.title}
             className="h-full w-full object-cover"
           />
         </div>

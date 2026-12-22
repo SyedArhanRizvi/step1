@@ -81,9 +81,9 @@ export default function S10({ faqs = FAQ_ITEMS }) {
           className="w-full flex items-center justify-between text-left gap-4 group focus:outline-none"
           aria-expanded={isOpen}
         >
-          <span className="text-base sm:text-lg lg:text-xl font-medium text-[var(--text-light)] group-hover:text-[var(--color-secondary)] transition-colors leading-snug">
+          <h3 className="text-base sm:text-lg lg:text-xl font-medium text-[var(--text-light)] group-hover:text-[var(--color-secondary)] transition-colors leading-snug text-left">
             {faq.question}
-          </span>
+          </h3>
           <span
             className={`text-2xl font-light text-[var(--text-light)]/80 transition-transform duration-300 shrink-0 ${
               isOpen

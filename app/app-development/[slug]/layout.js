@@ -1,84 +1,57 @@
-import { SITE_URL, mobileAppInnerServiceMeta } from "@/data/mobile-app-dev-meta";
+import { mobileAppInnerServiceMeta } from "@/data/mobile-app-dev-meta";
+import { JsonLd, serviceMetadata, serviceSchemaGraph } from "@/lib/seo-service";
+
+function findPageMeta(slug) {
+  return mobileAppInnerServiceMeta.find((item) => item.slug === slug);
+}
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-
-  const pageMeta = mobileAppInnerServiceMeta.find(
-    (item) => item.slug === slug
-  );
+  const pageMeta = findPageMeta(slug);
 
   if (!pageMeta) {
-    return {
-      title: "Mobile App Development | Marketing Potter",
+    return serviceMetadata({
+      title: "Mobile App Development in Greater Noida | Marketing Potter",
       description:
-        "Explore mobile app development services from Marketing Potter.",
-    };
+        "Explore Android, iOS and cross-platform mobile app development services from Marketing Potter in Greater Noida, Delhi NCR, serving businesses across India.",
+      path: "/app-development",
+    });
   }
 
-  const canonicalUrl = new URL(pageMeta.path, SITE_URL).toString();
-
-  const ogImageUrl = pageMeta.ogImage
-    ? new URL(pageMeta.ogImage, SITE_URL).toString()
-    : undefined;
-
-  return {
-    metadataBase: new URL(SITE_URL),
-
+  return serviceMetadata({
     title: pageMeta.metaTitle,
     description: pageMeta.metaDescription,
     keywords: pageMeta.metaKeywords,
-
-    alternates: {
-      canonical: canonicalUrl,
-    },
-
-    openGraph: {
-      title: pageMeta.metaTitle,
-      description: pageMeta.metaDescription,
-      url: canonicalUrl,
-      siteName: "Marketing Potter",
-      locale: "en_IN",
-      type: "website",
-      ...(ogImageUrl && {
-        images: [
-          {
-            url: ogImageUrl,
-            alt: pageMeta.ogImageAlt,
-            width: 1200,
-            height: 630,
-          },
-        ],
-      }),
-    },
-
-    twitter: {
-      card: "summary_large_image",
-      title: pageMeta.metaTitle,
-      description: pageMeta.metaDescription,
-      ...(ogImageUrl && {
-        images: [
-          {
-            url: ogImageUrl,
-            alt: pageMeta.ogImageAlt,
-          },
-        ],
-      }),
-    },
-
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-        "max-video-preview": -1,
-      },
-    },
-  };
+    path: pageMeta.path,
+  });
 }
 
-export default function MobileDevelopmentSlugLayout({ children }) {
-  return <>{children}</>;
+export default async function MobileDevelopmentSlugLayout({ children, params }) {
+  const { slug } = await params;
+  const pageMeta = findPageMeta(slug);
+
+  if (!pageMeta) {
+    return <>{children}</>;
+  }
+
+  const schemaGraph = serviceSchemaGraph({
+    title: pageMeta.metaTitle,
+    description: pageMeta.metaDescription,
+    path: pageMeta.path,
+    serviceName: pageMeta.serviceName,
+    serviceType: pageMeta.serviceType,
+    faqs: pageMeta.faqs,
+    breadcrumbs: [
+      { name: "Home", path: "/" },
+      { name: "Mobile App Development", path: "/app-development" },
+      { name: pageMeta.serviceName, path: pageMeta.path },
+    ],
+  });
+
+  return (
+    <>
+      <JsonLd graph={schemaGraph} />
+      {children}
+    </>
+  );
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+import { GENERAL_SERVICES } from "@/lib/enquiry-services";
 
 import React, { useContext, useEffect, useRef, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
@@ -29,20 +30,7 @@ import { PopupFormContext } from "@/context/Form.Context";
 /*  CONFIG                                                                    */
 /* -------------------------------------------------------------------------- */
 
-const SERVICES = [
-  "Website Development",
-  "SEO Service",
-  "Digital Marketing",
-  "AI Solution",
-  "Creative Services",
-  "Others",
-];
-
-// Your logo (put the file in /public). Shown on a white chip so both
-// dark and light logos stay visible. If the file is missing, a text
-// wordmark is shown instead.
-const LOGO_SRC = "/logo/marketing-potter.jpg";
-const LOGO_ALT = "Marketing Potter";
+const SERVICES = [...GENERAL_SERVICES, "Others"];
 
 // Which side the offer panel starts on (desktop). Clicking the
 // "Prefer email?" button always swaps the two sides.
@@ -262,7 +250,6 @@ function PopupForm({ onClose, onSubmit }) {
   const time = useOfferCountdown();
 
   const [emailMode, setEmailMode] = useState(false);
-  const [logoFailed, setLogoFailed] = useState(false);
   const [status, setStatus] = useState("idle"); // idle | loading | success | error
   const [errors, setErrors] = useState({});
   const [values, setValues] = useState({
@@ -772,24 +759,6 @@ function PopupForm({ onClose, onSubmit }) {
               <div className="pointer-events-none absolute -bottom-32 -left-24 h-72 w-72 rounded-full bg-[#fa9756]/15 blur-3xl" />
 
               <div className="relative z-10 my-auto flex flex-col gap-6">
-                {/* Logo */}
-                <div className="inline-flex self-start ">
-                  {logoFailed ? (
-                    <span className="font-instrument-serif text-xl italic leading-none text-[#011120]">
-                      Marketing{" "}
-                      <span className="theme-gradient-text">Potter</span>
-                    </span>
-                  ) : (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img loading="lazy" decoding="async"
-                      src={LOGO_SRC}
-                      alt={LOGO_ALT}
-                      onError={() => setLogoFailed(true)}
-                      className="h-9 w-auto max-w-[190px] object-contain sm:h-10"
-                    />
-                  )}
-                </div>
-
                 {/* One heading + one paragraph */}
                 <div className="space-y-3">
                   <p className="text-[2rem] font-light leading-[1.1] tracking-tight sm:text-[2.2rem]">

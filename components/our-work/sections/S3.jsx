@@ -412,7 +412,7 @@ export default function S3() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img loading="lazy" decoding="async"
                     src={MEDIA_ASSETS.lacrafAppImage}
-                    alt="LaCraf Kashmir Handicrafts Mobile App Interface"
+                    alt="LaCraf Kashmir handicrafts mobile app interface — app development work by Marketing Potter" title="LaCraf mobile app — Marketing Potter work"
                     width={375}
                     height={811}
                     decoding="async"

@@ -23,10 +23,10 @@ const SOFTWARE_SERVICES = [
   },
   {
     label: "ERP Development",
-    subtitle: "Unified enterprise resource planning systems",
+    subtitle: "Inventory, purchase, sales and GST billing in one system",
     href: "/custom-software/erp-development",
     icon: FiDatabase,
-    badge: "Enterprise",
+    badge: "Phased",
   },
   {
     label: "Business Automation",
@@ -74,18 +74,15 @@ export default function S1() {
 
             {/* MAIN HEADLINE WITH LIGHT FONT WEIGHT & HIGHLIGHT TEXT */}
             <h1 className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-light tracking-tight text-[#0a211f] leading-[1.05]">
-              Tailored business software built for{" "}
+              Custom Software Development Company in{" "}
               <em className="font-instrument-serif italic font-normal text-[#184d43]">
-                infinite{" "}
-                <span className="font-sans font-light not-italic underline decoration-[#d8ff85] decoration-wavy decoration-2">
-                  scale.
-                </span>
+                Greater Noida
               </em>
             </h1>
 
             {/* SUBTITLE */}
             <p className="text-base sm:text-lg lg:text-xl text-[#0a211f]/75 font-light leading-relaxed max-w-2xl">
-              Eliminate operational bottlenecks with bespoke CRM, ERP, and real-time dashboard systems engineered specifically around your workflows.
+              CRM, ERP, business automation and dashboard development built around your workflows — based in Greater Noida, Delhi NCR, serving businesses across India online or by appointment.
             </p>
 
             {/* ACTION BUTTONS */}
@@ -94,15 +91,15 @@ export default function S1() {
                 href="/contact-us"
                 className="highlight-button-styling inline-flex items-center gap-3 font-semibold py-3.5 sm:py-4 px-6 sm:px-8 text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-xl"
               >
-                <span>Architect Your Software</span>
+                <span>Get a Scoped Quote</span>
                 <FiArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5" />
               </Link>
 
               <Link
-                href="/custom-software"
+                href="/custom-software/crm-development"
                 className="normal-button inline-flex items-center gap-2 py-3.5 sm:py-4 px-6 sm:px-8 text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
-                <span>Explore Solutions</span>
+                <span>Explore CRM Development</span>
               </Link>
             </div>
 
@@ -110,15 +107,15 @@ export default function S1() {
             <div className="pt-6 border-t border-[#0a211f]/15 flex flex-wrap items-center gap-4 sm:gap-6 text-xs font-mono text-[#0a211f]/80">
               <div className="flex items-center gap-2">
                 <FiCheckCircle className="text-[#184d43] w-4 h-4" />
-                <span>Zero Monthly License Rent</span>
+                <span>No Per-Seat Licence Fees From Us</span>
               </div>
               <div className="flex items-center gap-2">
                 <FiCpu className="text-[#184d43] w-4 h-4" />
-                <span>High Throughput Architecture</span>
+                <span>Built in Phases, Scoped in Writing</span>
               </div>
               <div className="flex items-center gap-2">
                 <FiShield className="text-[#184d43] w-4 h-4" />
-                <span>Enterprise Grade Security</span>
+                <span>Role-Based Access & Backups</span>
               </div>
             </div>
 
@@ -132,7 +129,7 @@ export default function S1() {
               <div className="w-full h-full rounded-t-[92px] rounded-b-[1.5rem] overflow-hidden relative">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
-                  alt="Enterprise Dashboard System"
+                  alt="Custom ERP and dashboard software development in Greater Noida for business operations" title="Custom ERP software development in Greater Noida"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a211f]/80 via-transparent to-transparent" />
@@ -150,7 +147,7 @@ export default function S1() {
               <div className="w-full h-full rounded-[1.5rem] overflow-hidden relative">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
-                  alt="CRM Analytics Interface"
+                  alt="CRM software development in Delhi NCR with sales pipeline and customer analytics" title="CRM development services in Delhi NCR"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute top-2 left-2 bg-[#0a211f]/90 text-[#d8ff85] text-[9px] font-mono font-bold px-2 py-0.5 rounded-full">
@@ -164,12 +161,12 @@ export default function S1() {
               <div className="w-full h-full rounded-[1.5rem] overflow-hidden relative">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&q=80&w=800"
-                  alt="Business Automation Workflow"
+                  alt="Business automation software in India to reduce manual work and speed up operations" title="Business automation software development"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute bottom-2 left-2 right-2 bg-white/90 backdrop-blur-sm p-2 rounded-xl text-[#0a211f]">
                   <p className="text-[10px] font-mono font-bold uppercase">Automated Workflows</p>
-                  <p className="text-[11px] font-medium text-[#0a211f]/70">Zero Manual Data Entry</p>
+                  <p className="text-[11px] font-medium text-[#0a211f]/70">Less Manual Data Entry</p>
                 </div>
               </div>
             </div>

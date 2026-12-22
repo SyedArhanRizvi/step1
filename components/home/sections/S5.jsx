@@ -84,7 +84,7 @@ export default function S5() {
                 <img loading="lazy" decoding="async"
                   src={card.img}
                   alt={card.alt}
-                  title={card.title}
+                  title={`${card.title} | Marketing Potter`}
                   className="h-full w-full cursor-pointer object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
               </div>
@@ -110,7 +110,7 @@ export default function S5() {
                     </p>
                     <Link
                       href={card.link}
-                      title={card.title}
+                      title={`${card.title} | Marketing Potter`}
                       className="hover:underline cursor-pointer italic text-xs sm:text-[16px] theme-gradient-text"
                     >
                       Learn More

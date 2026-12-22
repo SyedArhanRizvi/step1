@@ -18,16 +18,16 @@ const mobileDevelopmentServices = [
     slug: "android-apps",
     section1: {
       chapterNumber: "ANDROID APP DEVELOPMENT SERVICES",
-      titlePrefix: "Android App Development",
-      highlightedTitle: "Company",
+      titlePrefix: "Android App Development Company in",
+      highlightedTitle: "Greater Noida",
       tagline:
         "Looking to develop an Android app for your startup, business, or enterprise? Marketing Potter provides custom Android app development services. We create bespoke Android apps based around your users, business, and product requirements. From product planning, UI/UX design, native Android development, API integration, testing, and Google Play support, we create an Android app based around your specific requirements.",
       companyInfo:
-        "Marketing Potter is an India-based company focused on helping businesses create maintainable, secure Android applications.",
+        "Marketing Potter is a founder-led digital tech agency in Greater Noida, Delhi NCR, serving businesses in Noida and across India online or by appointment, focused on maintainable, secure Android applications.",
       primaryCtaText: "Talk About Your Android App",
       primaryCtaHref: "/contact-us",
       secondaryCtaText: "Find Out More About Our Process",
-      secondaryCtaHref: "/services/mobile/roadmap",
+      secondaryCtaHref: "/app-development",
       techBadges: [
         "Kotlin",
         "Jetpack Compose",
@@ -509,20 +509,20 @@ const mobileDevelopmentServices = [
     slug: "ios-apps",
     section1: {
       chapterNumber: "NATIVE iOS APP DEVELOPMENT SERVICES",
-      titlePrefix: "iOS App Development",
-      highlightedTitle: "Built Around Apple",
+      titlePrefix: "iOS App Development Company in",
+      highlightedTitle: "Greater Noida",
 
       tagline:
         "Scalable architecture, seamless performance, and pixel-perfect interfaces built to meet Apple's ecosystem standards. Marketing Potter help you develop iOS apps for startups, scaling businesses and established products. We create native iOS apps, using Swift, designing native iOS interfaces, integrating with platforms, testing across devices and preparing for App Store submission.",
 
       companyInfo:
-        "Marketing Potter are a digital growth and engineering agency based in India. We help businesses design and build iOS apps that have a clear product focus, clean Swift code and a carefully considered approach to Apple.",
+        "Marketing Potter is a founder-led digital tech agency in Greater Noida, Delhi NCR, serving businesses in Noida and across India online or by appointment. We help businesses design and build iOS apps with a clear product focus and clean Swift code.",
 
       primaryCtaText: "Discuss Your iOS App",
       primaryCtaHref: "/contact-us",
       secondaryCtaText: "See How We Develop iOS Apps",
 
-      secondaryCtaHref: "/services/mobile/roadmap",
+      secondaryCtaHref: "/app-development",
 
       techBadges: [
         "Swift",
@@ -1071,7 +1071,7 @@ const mobileDevelopmentServices = [
     section1: {
       chapterNumber: "CROSS-PLATFORM MOBILE APP DEVELOPMENT",
 
-      titlePrefix: "Cross-Platform App Development for",
+      titlePrefix: "Cross-Platform App Development Company in Greater Noida for",
 
       highlightedTitle: "iOS & Android",
 

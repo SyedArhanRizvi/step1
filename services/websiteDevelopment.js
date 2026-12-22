@@ -9,9 +9,9 @@ const websiteDevelopmentServices = [
     section1: {
       tagline: "WEB DESIGN & DEVELOPMENT SERVICES",
 
-      titlePrefix: "Business Website",
-      titleItalic: "Development",
-      titleSuffix: "Around Your Goals",
+      titlePrefix: "Business Website Development in",
+      titleItalic: "Greater Noida",
+      titleSuffix: "",
 
       description:
         "Searching for a professional website for your business? Marketing Potter is a web design and development agency in Delhi NCR, India, building fast, responsive and SEO-ready business websites that showcase your services, build credibility, and make it easier for customers to get in touch.",
@@ -20,10 +20,10 @@ const websiteDevelopmentServices = [
       primaryCtaHref: "#contact",
 
       marqueeItems: [
-        "Trusted by 250+ Small & Mid-Size Businesses",
-        "Next.js & Headless CMS Certified",
-        "Google Core Web Vitals Optimized",
-        "99.9% Uptime Guarantee",
+        "Mobile-First Business Websites",
+        "WhatsApp & Enquiry Forms",
+        "Clear Service Pages",
+        "Greater Noida, Delhi NCR",
         "SEO-First Development Process",
         "Mobile-First Responsive Design",
       ],
@@ -360,8 +360,8 @@ const websiteDevelopmentServices = [
     slug: "portfolio-website",
     section1: {
       tagline: "PORTFOLIO WEBSITE DESIGN AND DEVELOPMENT",
-      titlePrefix: "Portfolio Website Development to",
-      titleItalic: "Elevate Your Work",
+      titlePrefix: "Portfolio Website Development in",
+      titleItalic: "Delhi NCR",
       titleSuffix: "",
       description:
         "Your portfolio is your online introduction, and Marketing Potter designs and develops your portfolio website to showcase your skills, experience, and best work in a manner that is uniquely you. Attract clients, employers, and colleagues by helping them understand, explore, and connect with your work. We work with professionals and creative businesses, based in Delhi NCR, India, and across the globe.",
@@ -391,7 +391,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/portfolio-website/Neon creative portfolio workspace.jpg",
-      imageAlt: "A Creative Portfolio Website That Makes Your Work Memorable",
+      imageAlt: "Portfolio website design in Greater Noida to showcase work and win enquiries",
     },
     section4: {
       eyebrow: "YOUR SKILLS DESERVE TO BE SEEN",
@@ -587,19 +587,19 @@ const websiteDevelopmentServices = [
     slug: "ecommerce-website",
     section1: {
       tagline: "E-COMMERCE DEVELOPMENT AGENCY IN INDIA",
-      titlePrefix: "Looking for an",
-      titleItalic: "eCommerce Development Agency",
-      titleSuffix: "in India to Build Your Online Store?",
+      titlePrefix: "Ecommerce Website Development in",
+      titleItalic: "Delhi NCR",
+      titleSuffix: "",
       description:
         "Marketing Potter designs and develops e-commerce sites around your products, customers, and business goals. We can help you build a responsive, SEO-friendly online store with well-designed product pages, great user experience, and the necessary functionality to do business online.",
       primaryCtaText: "Discuss Your E-commerce Project",
       primaryCtaHref: "#contact",
       marqueeItems: [
-        "Trusted by Online Retailers",
-        "Shopify, Magento & Custom Stack Experts",
-        "Secure & PCI-DSS Compliant Checkouts",
+        "Shopify, Magento & Custom Stores",
+        "UPI, Cards & COD Options",
+        "Shipping & Order Management",
         "SEO-Friendly Product & Category Pages",
-        "Real-Time Inventory Sync",
+        "Inventory & Order Tools",
         "Designed for Growth & Conversion",
       ],
       heroVisualImage:
@@ -618,7 +618,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/ecommerce-development/Futuristic Online Shopping Experience.jpg",
-      imageAlt: "E-Commerce Website Development Showcase",
+      imageAlt: "Ecommerce website development in Delhi NCR for online stores and growing brands",
     },
     section4: {
       eyebrow: "E-COMMERCE DEVELOPMENT SERVICES",
@@ -867,19 +867,19 @@ const websiteDevelopmentServices = [
     slug: "landing-pages",
     section1: {
       tagline: "HIGH-CONVERTING LANDING PAGE DESIGN & DEVELOPMENT",
-      titlePrefix: "Need a Landing Page That",
-      titleItalic: "Converts Ad Spend",
-      titleSuffix: "Into Enquiries?",
+      titlePrefix: "Landing Page Design Services in",
+      titleItalic: "Delhi NCR",
+      titleSuffix: "",
       description:
         "Looking to use Google Ads or Meta Ads but need to avoid the costs of a dedicated website and still provide a focused page focused on your offer and audience? Marketing Potter designs and builds affordable mobile landing pages around your offer, audience, and campaign focus to provide a targeted page designed to explain your value proposition and help potential customers get in touch with your business.",
       primaryCtaText: "Get a Free Landing Page Consultation",
       primaryCtaHref: "#contact",
       marqueeItems: [
-        "Trusted for 500+ Campaign Launches",
-        "A/B Tested Conversion Frameworks",
-        "Sub-1s Load Times on Mobile Ads",
+        "One Offer, One Clear Action",
+        "Ad-to-Page Message Match",
+        "Fast, Mobile-First Pages",
         "Built for Google & Meta Ad Traffic",
-        "Rapid 5-Day Turnaround",
+        "Tracked Calls & WhatsApp",
         "Conversion Rate Optimization Built-In",
       ],
       heroVisualImage:
@@ -899,7 +899,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/landing-page/Modern Marketing Analytics Workspace.png",
-      imageAlt: "Landing Page Development Showcase",
+      imageAlt: "Landing page design in Greater Noida for Google Ads, Meta Ads and lead generation",
     },
     section4: {
       eyebrow: "ENGINEERED FOR CONVERSION AND SPEED",
@@ -1123,9 +1123,9 @@ const websiteDevelopmentServices = [
     slug: "custom-web-applications",
     section1: {
       tagline: "CUSTOM WEB APPLICATION DEVELOPMENT",
-      titlePrefix: "Connect Your Tools.",
-      titleItalic: "Automate Your Workflows.",
-      titleSuffix: "Move Faster.",
+      titlePrefix: "Custom Web Application Development in",
+      titleItalic: "Delhi NCR",
+      titleSuffix: "",
       description:
         "When your business tools aren't working together, you spend more time switching between them and duplicating information than it takes to actually get work done. Marketing Potter builds custom software and system integrations that connect your tools, automate repetitive tasks and simplify operations. Whether you need business dashboards, internal tools, customer portals or third-party system integration, we help you build connected solutions that make your team more productive and efficient.",
       primaryCtaText: "Need To Consulting",
@@ -1159,7 +1159,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
         imageSrc:
         "/website-development/custom-web-app/Custom Software Benefits at a Glance.png",
-      imageAlt: "Custom Web App Development",
+      imageAlt: "Custom web application development in Delhi NCR for business workflows",
     },
 
     section4: {
@@ -1446,9 +1446,9 @@ const websiteDevelopmentServices = [
     slug: "saas-platforms",
     section1: {
       tagline: "SAAS PRODUCT DEVELOPMENT COMPANY",
-      titlePrefix: "Turn Your SaaS Idea",
-      titleItalic: "Into a Product",
-      titleSuffix: "Built to Scale.",
+      titlePrefix: "SaaS Development Company in",
+      titleItalic: "Delhi NCR",
+      titleSuffix: "",
       description:
         "Looking for a SaaS development company to turn your idea into a real-world application? Marketing Potter helps founders and businesses to build SaaS products by focusing on product planning, scalable architecture, and custom software development. We build products from initial MVP to a complete-scale software-as-a-service product according to your users' needs, business goals, and product vision.",
       primaryCtaText: "Schedule a Free Meeting",
@@ -1478,7 +1478,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/saas-development/Collaborative SaaS Product Roadmap Meeting.png",
-      imageAlt: "SaaS Product Development and Software Engineering",
+      imageAlt: "SaaS platform development in India — scalable software product engineering",
     },
 
     section4: {

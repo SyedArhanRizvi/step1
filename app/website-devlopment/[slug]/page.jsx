@@ -1,5 +1,6 @@
 import WebDevServicesPage from "@/components/services/website-development/slug/WebDevServicesPage";
 import React from "react";
+import { notFound } from "next/navigation";
 import websiteDevelopmentServices from "@/services/websiteDevelopment";
 
 async function page({ params }) {

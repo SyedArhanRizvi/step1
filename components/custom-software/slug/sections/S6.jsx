@@ -6,17 +6,17 @@ import { FiArrowUpRight, FiZap, FiCode, FiShield, FiTrendingUp } from "react-ico
 
 const DEFAULT_DIFFERENTIATORS = {
   sectionTag: "WHY WE ARE DIFFERENT",
-  titlePrefix: "The best return on",
-  titleItalic: "your investment",
+  titlePrefix: "Honest scope,",
+  titleItalic: "clear ownership",
   features: [
     {
       id: "code-base",
-      statNumber: "100%",
+      statNumber: "Own",
       statLabel: "",
-      title: "Proprietary Codebase",
+      title: "Code Ownership Agreed Upfront",
       description:
-        "Zero monthly per-seat licensing fees. Get 100% full IP source code ownership and total operational control from day one.",
-      linkText: "Explore Architecture Standards",
+        "No per-seat licence fees from us. Source-code, IP, hosting and data-access terms are agreed in writing before development begins.",
+      linkText: "Explore Custom Software",
       href: "/custom-software",
       icon: FiCode,
     },
@@ -26,7 +26,7 @@ const DEFAULT_DIFFERENTIATORS = {
       statLabel: "",
       title: "Velocity & Scalability",
       description:
-        "High-performance microservices and modern Next.js 15 SSR architecture built to outpace legacy SaaS platforms by multiples.",
+        "Modern Next.js and Node.js architecture, built in phases and planned around your users and data volume.",
       linkText: "Schedule Tech Consultation",
       href: "/contact-us",
       icon: FiZap,
@@ -49,8 +49,8 @@ const DEFAULT_DIFFERENTIATORS = {
       title: "Built Around Payback",
       description:
         "We scope software around the manual work, subscriptions and delays it should reduce, so the business case is clear before development.",
-      linkText: "View Case Studies",
-      href: "/our-work",
+      linkText: "Get a Scoped Quote",
+      href: "/contact-us",
       icon: FiTrendingUp,
     },
   ],

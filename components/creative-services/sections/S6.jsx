@@ -27,16 +27,16 @@ export default function S6() {
           </div>
 
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight theme-text-dark leading-[1.12] max-w-4xl mx-auto">
-            Deep-Dive Into Our{" "}
+            Creative services: branding, graphic design,{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
-              Specialized Creative Capabilities
+              logo, print &amp; packaging
             </em>
           </h2>
 
           <p className="theme-text-muted text-base sm:text-lg lg:text-xl font-normal leading-relaxed max-w-3xl mx-auto">
             We don't just design visuals; we build strategic creative design
             that supports your brand's growth. Every asset is built to command
-            attention and turn casual visitors into loyal customers.
+            attention and help visitors understand your offer and take the next step.
           </p>
         </div>
       </section>
@@ -56,12 +56,12 @@ export default function S6() {
               <span>01. BRANDING & IDENTITY DESIGN</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light leading-tight text-white">
+            <h3 className="text-3xl sm:text-5xl lg:text-6xl font-light leading-tight text-white">
               Crafting Visual Identities That{" "}
               <span className="font-instrument-serif italic text-[#FF6B6B] underline decoration-[#FF6B6B]/40 underline-offset-8">
                 Build Real Brand Trust
               </span>
-            </h2>
+            </h3>
 
             <p className="text-white/80 text-base sm:text-lg leading-relaxed font-normal">
               A brand is far more than a logo-it's how your business is
@@ -115,8 +115,8 @@ export default function S6() {
             <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
                 src="/creative-services/Modern Brand Identity Workspace.jpg"
-                alt="BRANDING & IDENTITY DESIGN Service In Delhi NCR - India"
-                title="BRANDING & IDENTITY DESIGN Service In Delhi NCR - India"
+                alt="Branding and identity design services in Delhi NCR"
+                title="Branding services in Delhi NCR | Marketing Potter"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/80 via-transparent to-transparent" />
@@ -138,8 +138,8 @@ export default function S6() {
             <div className="relative rounded-3xl overflow-hidden border border-[#fa9756]/30 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
                 src="/creative-services/Vibrant Graphic Design Workspace Illustration.jpg"
-                alt="BEST GRAPHIC DESIGN SERVICES IN DELHI NCR - INDIA"
-                title="BEST GRAPHIC DESIGN SERVICES IN DELHI NCR - INDIA"
+                alt="Graphic design services in Noida and Delhi NCR"
+                title="Graphic design services in Noida | Marketing Potter"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
@@ -151,12 +151,12 @@ export default function S6() {
               <span>02. GRAPHIC DESIGN SERVICES</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light text-[#2A1810] leading-tight">
+            <h3 className="text-3xl sm:text-5xl lg:text-6xl font-light text-[#2A1810] leading-tight">
               High-Impact Graphic Design{" "}
               <span className="font-instrument-serif italic text-[#D97706] bg-[#fa9756]/10 px-2 py-0.5 rounded border-b-2 border-[#D97706]">
                 Built for Conversion
               </span>
-            </h2>
+            </h3>
 
             <p className="text-[#5C4235] text-base sm:text-lg leading-relaxed font-normal">
               In a fast-moving digital landscape, your visuals need to stop the
@@ -190,7 +190,7 @@ export default function S6() {
                   <span>CASE STUDY</span>
                 </div>
                 <p className="text-xs text-[#2A1810] font-medium group-hover:text-[#ad459e] transition-colors">
-                  Scaling paid ad CTR by 3.2x through custom graphic suites →
+                  How ad creatives support Meta Ads campaigns →
                 </p>
               </Link>
 
@@ -236,12 +236,12 @@ export default function S6() {
               <span>03. LOGO & BRAND MARK DESIGN</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light text-white leading-tight">
+            <h3 className="text-3xl sm:text-5xl lg:text-6xl font-light text-white leading-tight">
               Custom Logo Design That{" "}
               <span className="font-instrument-serif italic text-[#C084FC] underline decoration-[#C084FC]/40 underline-offset-8">
                 Builds a Lasting Brand
               </span>
-            </h2>
+            </h3>
 
             <p className="text-white/80 text-base sm:text-lg leading-relaxed font-normal">
               Your logo is the visual anchor of your entire brand identity. Our
@@ -275,7 +275,7 @@ export default function S6() {
                   <span>CASE STUDY</span>
                 </div>
                 <p className="text-xs text-white/90 font-medium group-hover:text-[#C084FC] transition-colors">
-                  Crafting a minimalist icon for a global fintech pioneer →
+                  What a practical logo and brand identity includes →
                 </p>
               </Link>
 
@@ -308,8 +308,8 @@ export default function S6() {
             <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
                 src="/creative-services/Modern Logo Branding Workspace.jpg"
-                alt="BEST LOGO & BRAND MARK DESIGN SERVICES IN DELHI NCR - INDIA"
-                title="BEST LOGO & BRAND MARK DESIGN SERVICES IN DELHI NCR - INDIA"
+                alt="Logo design services in Greater Noida, Delhi NCR"
+                title="Logo design services in Greater Noida | Marketing Potter"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/80 via-transparent to-transparent" />
@@ -331,8 +331,8 @@ export default function S6() {
             <div className="relative rounded-3xl overflow-hidden border border-[#1E3A8A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
                 src="/creative-services/Vibrant Print Advertising Studio Mockup.jpg"
-                alt="BEST PRINT ADVERTISING DESIGN SERVICES IN DELHI NCR - INDIA"
-                title="BEST PRINT ADVERTISING DESIGN SERVICES IN DELHI NCR - INDIA"
+                alt="Print advertising design — brochures, flyers and banners"
+                title="Print advertising design services"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
@@ -344,12 +344,12 @@ export default function S6() {
               <span>04. PRINT ADVERTISING DESIGN</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light text-[#0F172A] leading-tight">
+            <h3 className="text-3xl sm:text-5xl lg:text-6xl font-light text-[#0F172A] leading-tight">
               High-Impact Print Collateral That{" "}
               <span className="font-instrument-serif italic text-[#1E3A8A] bg-[#1E3A8A]/10 px-2 py-0.5 rounded border-b-2 border-[#1E3A8A]">
                 Leaves a Tangible Mark
               </span>
-            </h2>
+            </h3>
 
             <p className="text-[#334155] text-base sm:text-lg leading-relaxed font-normal">
               From executive brochures and trade show displays to magazine
@@ -383,7 +383,7 @@ export default function S6() {
                   <span>CASE STUDY</span>
                 </div>
                 <p className="text-xs text-[#0F172A] font-medium group-hover:text-[#1E3A8A] transition-colors">
-                  Designing flagship exhibition collateral for B2B enterprises →
+                  Print-ready brochures, flyers and banners for local businesses →
                 </p>
               </Link>
 
@@ -427,8 +427,8 @@ export default function S6() {
             <div className="relative rounded-3xl overflow-hidden border border-[#0D5C3A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
                 src="/creative-services/Eco-Friendly Packaging Design Studio.jpg"
-                alt="BEST PACKAGING & SYSTEM DESIGN SERVICES IN DELHI NCR - INDIA"
-                title="BEST PACKAGING & SYSTEM DESIGN SERVICES IN DELHI NCR - INDIA"
+                alt="Packaging design services for growing brands in India"
+                title="Packaging design services"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
@@ -440,12 +440,12 @@ export default function S6() {
               <span>05. PACKAGING & SYSTEM DESIGN</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light text-[#0A2E1D] leading-tight">
+            <h3 className="text-3xl sm:text-5xl lg:text-6xl font-light text-[#0A2E1D] leading-tight">
               Premium Packaging Design That{" "}
               <span className="font-instrument-serif italic text-[#0D5C3A] bg-[#0D5C3A]/10 px-2 py-0.5 rounded border-b-2 border-[#0D5C3A]">
                 Commands Shelf Presence
               </span>
-            </h2>
+            </h3>
 
             <p className="text-[#2C4F3E] text-base sm:text-lg leading-relaxed font-normal">
               Packaging is your product’s physical handshake with the customer.
@@ -479,7 +479,7 @@ export default function S6() {
                   <span>CASE STUDY</span>
                 </div>
                 <p className="text-xs text-[#0A2E1D] font-medium group-hover:text-[#0D5C3A] transition-colors">
-                  Engineering sustainable unboxing for a premier D2C brand →
+                  Packaging artwork that matches your brand identity →
                 </p>
               </Link>
 

@@ -36,31 +36,31 @@ export default function S2() {
 
             {/* Main Title */}
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight text-[#0a211f] leading-[1.1]">
-              Off-the-shelf software <br />
+              When off-the-shelf software <br />
               <em className="font-instrument-serif italic font-normal text-[#184d43]">
-                holds your growth back.
+                does not fit your workflow.
               </em>
             </h2>
 
             {/* Paragraph Text */}
             <div className="space-y-4 text-base sm:text-lg text-[#0a211f]/80 font-light leading-relaxed">
               <p>
-                Generic SaaS platforms force your team to adapt to rigid workflows, charge expensive recurring license fees per user, and lock your critical operational data inside third-party silos.
+                Ready-made SaaS can be the right choice for standard processes. It becomes a problem when your team adapts its workflow to the tool, per-user fees keep rising, or your data is split across disconnected systems.
               </p>
               <p className="text-sm sm:text-base text-[#0a211f]/70">
-                We design custom enterprise software engineered strictly around your business processes-delivering total operational ownership, zero monthly licensing fees, and infinite scalability.
+                We design custom software around your business processes, with source-code ownership, hosting and support terms agreed in writing before development begins. If a ready-made product fits you better, we will say so during scoping.
               </p>
             </div>
 
             {/* Row 1 Stats Grid */}
             <div className="grid grid-cols-2 gap-4 pt-4">
               <div className="p-4 rounded-2xl bg-white/60 border border-[#0a211f]/10 backdrop-blur-sm">
-                <span className="text-2xl sm:text-3xl font-bold text-[#0a211f]">100%</span>
-                <p className="text-xs text-[#0a211f]/70 font-mono mt-1">IP & Code Ownership</p>
+                <span className="text-2xl sm:text-3xl font-bold text-[#0a211f]">Own</span>
+                <p className="text-xs text-[#0a211f]/70 font-mono mt-1">IP & Code Terms Agreed Upfront</p>
               </div>
               <div className="p-4 rounded-2xl bg-white/60 border border-[#0a211f]/10 backdrop-blur-sm">
-                <span className="text-2xl sm:text-3xl font-bold text-[#0a211f]">0₹ / $0</span>
-                <p className="text-xs text-[#0a211f]/70 font-mono mt-1">Per-User License Rent</p>
+                <span className="text-2xl sm:text-3xl font-bold text-[#0a211f]">No</span>
+                <p className="text-xs text-[#0a211f]/70 font-mono mt-1">Per-Seat Licence Fees From Us</p>
               </div>
             </div>
 
@@ -88,7 +88,7 @@ export default function S2() {
               <div className="relative rounded-2xl overflow-hidden h-36 sm:h-44 group">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
-                  alt="Custom Dashboard Analytics"
+                  alt="Custom dashboard development in Greater Noida showing business reports and KPIs" title="Dashboard development services in Greater Noida"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
@@ -101,7 +101,7 @@ export default function S2() {
               <div className="relative rounded-2xl overflow-hidden h-40 sm:h-48 group col-span-2 sm:col-span-1">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600"
-                  alt="Custom CRM Automation"
+                  alt="Custom CRM automation software for lead tracking and customer follow-ups in Delhi NCR" title="Custom CRM development in Delhi NCR"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#0a211f] text-[10px] font-mono font-bold px-2.5 py-1 rounded-full">
@@ -119,7 +119,7 @@ export default function S2() {
                   Built on modern Next.js, Node.js, and scalable cloud infrastructure.
                 </p>
                 <div className="text-[10px] font-mono text-[#d8ff85] pt-2">
-                  ✓ Enterprise Modular Stack
+                  ✓ Modular, Phased Build
                 </div>
               </div>
 
@@ -128,7 +128,7 @@ export default function S2() {
 
         </div>
 
-        {/* ROW 2: HOW WE BUILD & CASE STUDIES (Left Video Showcase | Right Content) */}
+        {/* ROW 2: HOW WE BUILD (Left Visual | Right Content) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
           {/* LEFT VISUAL: VIDEO SHOWCASE CARD WITH PLAY OVERLAY */}
@@ -136,7 +136,7 @@ export default function S2() {
             <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[440px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white group">
               <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
-                alt="Engineering Process Video Preview"
+                alt="Custom software development process at Marketing Potter — planning, building and testing" title="How Marketing Potter builds custom software"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-[#0a211f]/30 group-hover:bg-[#0a211f]/20 transition-colors duration-300" />
@@ -151,18 +151,18 @@ export default function S2() {
                 </button>
               </div>
 
-              {/* Floating Case Study Overlay Pill */}
+              {/* Floating Overlay Pill */}
               <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-[#0a211f]/10 flex items-center justify-between shadow-xl">
                 <div>
                   <span className="text-[10px] font-mono font-bold uppercase text-[#184d43]">
-                    Featured Case Study
+                    Start With One Module
                   </span>
                   <p className="text-xs sm:text-sm font-bold text-[#0a211f]">
-                    Enterprise Logistics Automation Portal
+                    CRM, ERP, automation or dashboards — scoped in phases
                   </p>
                 </div>
                 <Link
-                  href="/customer-stories"
+                  href="/contact-us"
                   className="p-2.5 rounded-xl background-color text-white hover:bg-[#d8ff85] hover:text-[#0a211f] transition-colors"
                 >
                   <FiArrowUpRight className="w-4 h-4" />
@@ -184,15 +184,15 @@ export default function S2() {
 
             {/* Main Title */}
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight text-[#0a211f] leading-[1.1]">
-              How we construct <br />
+              How we build <br />
               <em className="font-instrument-serif italic font-normal text-[#184d43]">
-                high-impact software.
+                custom software, in phases.
               </em>
             </h2>
 
             {/* Paragraph Text */}
             <p className="text-base sm:text-lg text-[#0a211f]/80 font-light leading-relaxed">
-              We bridge the gap between complex software engineering and seamless user experience. Every system is custom-architected through deep workflow mapping, rapid prototyping, and automated CI/CD deployment pipelines.
+              Every system starts with workflow mapping, a written scope for the first phase, and regular demos — so your team tests working software with real data before further modules are added.
             </p>
 
             {/* Interlinking Bullet Features */}
@@ -203,7 +203,7 @@ export default function S2() {
                 </div>
                 <div>
                   <h3 className="text-sm font-bold text-[#0a211f]">Workflow Discovery & Mapping</h3>
-                  <p className="text-xs text-[#0a211f]/70">We document your team's exact daily tasks to eliminate all redundant steps.</p>
+                  <p className="text-xs text-[#0a211f]/70">We document your team's daily tasks and where work gets duplicated or stuck.</p>
                 </div>
               </div>
 
@@ -213,18 +213,18 @@ export default function S2() {
                 </div>
                 <div>
                   <h3 className="text-sm font-bold text-[#0a211f]">Modular System Architecture</h3>
-                  <p className="text-xs text-[#0a211f]/70">Built with microservices and API-first design to plug directly into your current tech ecosystem.</p>
+                  <p className="text-xs text-[#0a211f]/70">Modules and integrations planned around the tools you already use, where APIs allow.</p>
                 </div>
               </div>
             </div>
 
-            {/* CTA Buttons & Case Studies Interlinking */}
+            {/* CTA Buttons & Interlinking */}
             <div className="flex flex-wrap items-center gap-4 pt-4">
               <Link
-                href="/customer-stories"
+                href="/contact-us"
                 className="highlight-button-styling inline-flex items-center gap-2.5 font-semibold py-3.5 px-6 text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-xl"
               >
-                <span>Explore Case Studies</span>
+                <span>Discuss Your Requirement</span>
                 <FiArrowUpRight className="w-4 h-4" />
               </Link>
 
@@ -232,7 +232,7 @@ export default function S2() {
                 href="/about-us"
                 className="normal-button inline-flex items-center gap-2 py-3.5 px-6 text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
-                <span>Our Process</span>
+                <span>About Marketing Potter</span>
               </Link>
             </div>
 

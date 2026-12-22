@@ -7,10 +7,12 @@ export const mobileAppInnerServiceMeta = [
     path: "/app-development/android-apps",
 
     // SEO metadata
-    metaTitle: "Android App Development Company in India | Marketing Potter",
+    metaTitle: "Android App Development in Greater Noida | Marketing Potter",
+    serviceName: "Android App Development",
+    serviceType: "Android app development services",
 
     metaDescription:
-      "Build a custom Android app with Marketing Potter. Get Kotlin development, UI/UX, API integration, testing, Google Play launch support, and maintenance.",
+      "Android app development company in Greater Noida, Delhi NCR. Custom Kotlin apps with UI/UX, APIs, testing and Google Play launch support across India.",
 
     metaKeywords: [
       "android app development company",
@@ -32,11 +34,10 @@ export const mobileAppInnerServiceMeta = [
       "make application for Android",
       "Google Play app launch support",
       "Android app maintenance",
-      "top app development companies",
-    ],
+      ],
 
     // Social sharing image
-    ogImage: "/images/og/android-app-development.jpg",
+    ogImage: "/logo/marketing-potter.jpg",
 
     ogImageAlt:
       "Marketing Potter Android app development services using Kotlin and native Android technologies",
@@ -181,10 +182,12 @@ export const mobileAppInnerServiceMeta = [
     path: "/app-development/ios-apps",
 
     // SEO metadata
-    metaTitle: "iOS App Development Company in India | Marketing Potter",
+    metaTitle: "iOS App Development in Greater Noida | Marketing Potter",
+    serviceName: "iOS App Development",
+    serviceType: "iOS app development services",
 
     metaDescription:
-      "Build a custom iOS app with Marketing Potter. Get Swift and SwiftUI development, UI/UX design, API integration, testing, App Store preparation, and maintenance.",
+      "iOS app development company in Greater Noida, Delhi NCR. Custom Swift and SwiftUI apps with UI/UX, APIs, testing and App Store preparation, serving India-wide.",
 
     metaKeywords: [
       "iOS app development company",
@@ -218,7 +221,7 @@ export const mobileAppInnerServiceMeta = [
     ],
 
     // Social sharing image
-    ogImage: "/images/og/ios-app-development.jpg",
+    ogImage: "/logo/marketing-potter.jpg",
 
     ogImageAlt:
       "Marketing Potter iOS app development services featuring Swift, SwiftUI, native iOS design, testing, and App Store preparation",
@@ -327,11 +330,12 @@ export const mobileAppInnerServiceMeta = [
   path: "/app-development/cross-platform-apps",
 
   // SEO metadata
-  metaTitle:
-    "Cross-Platform App Development Company | Marketing Potter",
+  metaTitle: "Cross-Platform App Development in India | Marketing Potter",
+  serviceName: "Cross-Platform App Development",
+  serviceType: "Cross-platform mobile app development services",
 
   metaDescription:
-    "Build cross-platform iOS and Android apps with Marketing Potter. Get Flutter or React Native development, API integration, testing, and launch support.",
+    "Cross-platform app development in Greater Noida, Delhi NCR. Flutter and React Native apps for iOS and Android with APIs, testing and store launch support.",
 
   metaKeywords: [
     "cross platform mobile app development company",
@@ -363,7 +367,7 @@ export const mobileAppInnerServiceMeta = [
   ],
 
   // Social sharing image
-  ogImage: "/images/og/cross-platform-app-development.jpg",
+  ogImage: "/logo/marketing-potter.jpg",
 
   ogImageAlt:
     "Marketing Potter cross-platform mobile app development for iOS and Android using Flutter and React Native",
@@ -500,4 +504,109 @@ export const mobileAppInnerServiceMeta = [
       },
     ],
 },
+];
+
+// Hub page (/app-development) metadata + FAQs. Single source of truth:
+// the visible FAQ section and the FAQPage schema both read from here.
+export const mobileAppHubMeta = {
+  path: "/app-development",
+  metaTitle: "Mobile App Development in Greater Noida | Marketing Potter",
+  metaDescription:
+    "Mobile app development company in Greater Noida, Delhi NCR: Android, iOS and cross-platform apps, MVPs, APIs and store launch for businesses across India.",
+  serviceName: "Mobile App Development",
+  serviceType: "Mobile app development services",
+  metaKeywords: [
+    "mobile app development company in Greater Noida",
+    "mobile app development company in Noida",
+    "mobile app development company in Delhi NCR",
+    "mobile app development company in India",
+    "mobile app development services",
+    "custom mobile app development",
+    "android app development",
+    "iOS app development",
+    "cross-platform app development",
+    "React Native app development",
+    "Flutter app development",
+    "MVP app development",
+    "mobile app development cost in India",
+    "business app development",
+  ],
+};
+
+export const mobileAppHubFaqs = [
+  {
+    id: "1",
+    question: "What mobile app development services does Marketing Potter provide?",
+    answer: "Marketing Potter provides all the services needed to create a mobile app. This includes product planning, UI/UX design, Android app development, iOS app development, React Native development, cross-platform development, backend development, API integration, testing, and deployment. We also add AI, admin dashboards, optimisation, and ongoing maintenance to your application, depending on your project requirements.",
+  },
+  {
+    id: "2",
+    question: "How much will it cost to develop a mobile app in India?",
+    answer: "This depends on many factors, such as how many features you require, how complex your design is, which platforms you want to develop for, what backend features you need, which integrations you require, your security requirements, and whether you need ongoing maintenance. We discuss your requirements and app objectives to provide a breakdown of your mobile application development costs.",
+  },
+  {
+    id: "3",
+    question: "How long will it take to create a mobile application?",
+    answer: "This depends on how many features you want. A simple MVP takes less time to develop than a complex application with multiple roles, live communication, and complex business processes. We provide key milestones and an estimated timeframe for your project.",
+  },
+  {
+    id: "4",
+    question: "Can Marketing Potter provide Android and iOS app development?",
+    answer: "Yes. Marketing Potter provides Android app development and iOS app development for your startup, business, or existing company. Android apps use technologies such as Kotlin and Jetpack Compose, while iOS apps are developed natively using Swift and SwiftUI. We also provide cross-platform development using React Native and Flutter.",
+  },
+  {
+    id: "5",
+    question: "Should I go for native or cross-platform app development?",
+    answer: "If you need your application to run natively within the operating system and utilise specific device features, native app development is suitable for you. If you need similar features for Android and iOS, cross-platform app development using React Native or Flutter is a suitable choice. We determine which development approach best suits your application based on your features, performance requirements, budget, target platforms, and maintenance needs.",
+  },
+  {
+    id: "6",
+    question: "Can Marketing Potter provide React Native app development?",
+    answer: "Yes. Marketing Potter provides React Native app development for your business. Using React Native, we develop reusable components and application logic. We also implement native modules for specific features. We use JavaScript or TypeScript to develop your application, incorporating API integrations, performance optimisation, and device testing to create a maintainable app based on your product requirements.",
+  },
+  {
+    id: "7",
+    question: "How should I choose a mobile app development company in India?",
+    answer: "Compare how clearly each company understands your business requirements, its relevant technical expertise, and how it breaks down the development process and deliverables. Ask how it handles design, technology selection, security, testing, source code ownership, communication, and ongoing support, and what is excluded from the quote. At Marketing Potter, we start by discussing your product requirements and priorities for developing your app.",
+  },
+  {
+    id: "8",
+    question: "Can Marketing Potter build MVP apps?",
+    answer: "Yes. Marketing Potter builds MVP apps. We identify the problem you want to solve, your target audience, the essential features you need, and the required user journeys before developing the application. MVP apps provide a working version of your product to users, allowing you to gather feedback and plan future improvements. We determine the features according to your product's technical requirements, development costs, and timeline.",
+  },
+  {
+    id: "9",
+    question: "What features can Marketing Potter provide for custom mobile app development?",
+    answer: "Marketing Potter builds custom mobile apps with features such as user registration, authentication, user profiles, dashboards, push notifications, payment gateways, search and filters, booking, live tracking, messaging, and admin panels. We also provide AI assistants, analytics, subscriptions, and third-party integrations. We develop your app based on your business model, target audience, and agreed project deliverables.",
+  },
+  {
+    id: "10",
+    question: "Can Marketing Potter integrate payment gateways, maps, and APIs?",
+    answer: "Yes. Marketing Potter integrates payment gateways, maps, notification systems, CRM platforms, and third-party APIs. We integrate online payments, map tracking, booking systems, delivery services, and customer information according to your project requirements. We use APIs provided by your chosen suppliers, with authentication and integration functionality defined by the agreed project scope.",
+  },
+  {
+    id: "11",
+    question: "How does Marketing Potter improve security and performance for mobile apps?",
+    answer: "We implement appropriate authentication, role-based permissions, secure API integrations, input validation, dependency updates, and application testing. We also optimise APIs, improve data handling, optimise images, analyse crashes, and test on supported devices. We implement security measures and performance improvements based on your app's features, sensitive data, and expected usage.",
+  },
+  {
+    id: "12",
+    question: "Can Marketing Potter help me publish my mobile app on Google Play and the Apple App Store?",
+    answer: "Yes. Marketing Potter helps you prepare your app for publishing. We create release builds, check functionality, and gather the required information for your app store listing. Publishing your app on Google Play and the Apple App Store requires compliance with their testing, policy, and approval processes. We prepare the technical deliverables and submission information required for the review process, while final approval remains with the respective platform.",
+  },
+  {
+    id: "13",
+    question: "Can Marketing Potter provide post-launch maintenance for mobile apps?",
+    answer: "Yes. Marketing Potter provides post-launch maintenance for your mobile app. This includes fixing bugs, updating dependencies, improving security, reviewing performance, maintaining compatibility, and enhancing features. These services help keep your apps up to date with supported operating system versions and changes to your business requirements. We define the maintenance deliverables, response times, and costs before the support arrangement begins.",
+  },
+  {
+    id: "14",
+    question: "What industries can Marketing Potter develop mobile apps for?",
+    answer: "Marketing Potter develops mobile apps for e-commerce, healthcare, real estate, communications, food ordering, restaurant bookings, cab bookings, local businesses, trading, CRM, HRMS, and business management. We design your solution around your industry, target audience, integrations, and reporting requirements. We provide features such as online payments, booking, property listings, live tracking, messaging, staff management, and dashboards according to your project requirements.",
+  },
+  {
+    id: "15",
+    question: "Can Marketing Potter provide mobile app development in Greater Noida, Noida and Delhi NCR?",
+    answer: "Yes. Marketing Potter is a founder-led digital tech agency based in Greater Noida, Delhi NCR, serving businesses in Noida, Ghaziabad, Delhi NCR and across India, with meetings online or by appointment. We provide Android, iOS, React Native, Flutter and cross-platform app development, backend integrations, and custom business apps. We agree the scope, communication process and project milestones before development begins.",
+  },
 ];

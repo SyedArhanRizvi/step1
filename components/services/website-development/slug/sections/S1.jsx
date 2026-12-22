@@ -7,15 +7,15 @@ import { FiArrowUpRight, FiStar, FiCheckCircle } from "react-icons/fi";
 // Default Marquee Items (fallback when no data provided)
 const DEFAULT_MARQUEE_ITEMS = [
   {
-    text: "Trusted by 250+ Small & Mid-Size Businesses",
+    text: "Personally Led, Greater Noida, Delhi NCR",
     icon: "star",
   },
   {
-    text: "Next.js & Headless CMS Certified",
+    text: "Mobile-First Responsive Design",
     icon: "check",
   },
   {
-    text: "Google Core Web Vitals Optimized",
+    text: "SEO-Friendly Page Structure",
     icon: "check",
   },
   {
@@ -27,7 +27,7 @@ const DEFAULT_MARQUEE_ITEMS = [
     icon: "check",
   },
   {
-    text: "Mobile-First Responsive Design",
+    text: "WhatsApp & Enquiry Options",
     icon: "check",
   },
 ];
@@ -152,7 +152,7 @@ export default function S1({
                 {heroVisualImage && (
                   <img loading="lazy" decoding="async"
                     src={heroVisualImage}
-                    alt={titlePrefix || "Hero visual dynamic image"}
+                    alt={`${titlePrefix || "Website development"} services in Greater Noida, Delhi NCR — Marketing Potter`} title={titlePrefix || "Website development services"}
                     className="w-full h-full object-cover"
                   />
                 )}

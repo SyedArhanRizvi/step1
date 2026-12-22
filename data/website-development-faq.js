@@ -1,9 +1,9 @@
 export const WEBSITE_DEVELOPMENT_FAQS = [
   {
     id: 1,
-    question: "How much does website development cost in Delhi NCR?",
+    question: "How much does website development cost in Greater Noida and Delhi NCR?",
     answer:
-      "The cost of website development in Delhi NCR varies significantly depending on your specific requirements, quantity and complexity of pages, design and technical specifications, integrations and other factors. A business website, e-commerce store or custom web application have substantially different development needs. At Marketing Potter, we will design a proposal based on your specific requirements, desired features and scope of work for website development.",
+      "The cost of website development in Greater Noida and Delhi NCR varies significantly depending on your specific requirements, quantity and complexity of pages, design and technical specifications, integrations and other factors. A business website, e-commerce store or custom web application have substantially different development needs. At Marketing Potter, we will design a proposal based on your specific requirements, desired features and scope of work for website development.",
   },
   {
     id: 2,
@@ -49,8 +49,8 @@ export const WEBSITE_DEVELOPMENT_FAQS = [
   },
   {
     id: 9,
-    question: "Do you offer website development services outside Delhi NCR?",
+    question: "Do you offer website development services outside Greater Noida and Delhi NCR?",
     answer:
-      "Yes, as website development and digital marketing agencies based in Delhi NCR, we provide our services to companies that are located outside the Delhi NCR region. We welcome inbound inquiries from website owners and business developers across India and international clients. All details, including project timelines and requirements will be discussed individually.",
+      "Yes. Marketing Potter is based in Greater Noida, Delhi NCR and works online with businesses across India, with meetings online or by appointment. All details, including project timelines and requirements will be discussed individually.",
   },
 ];

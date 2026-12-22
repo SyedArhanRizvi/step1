@@ -11,15 +11,15 @@ import {
 } from "react-icons/fi";
 
 const DEFAULT_SERVICE_DATA = {
-  badge: "COMPLETE SEO ARCHITECTURE",
-  titlePrefix: "SEO Services in Delhi NCR",
+  badge: "SEO SERVICES IN GREATER NOIDA",
+  titlePrefix: "SEO Services in Greater Noida",
   titleHighlight: "Every Discipline. One Growth Engine.",
   description:
-    "Marketing Potter is an SEO company in Delhi NCR offering complete SEO services, on-page SEO, off-page SEO, technical SEO, local SEO, and full SEO audits, unified into one system built to help your website rank higher and convert better, not just generate traffic.",
+    "Marketing Potter is an SEO company in Greater Noida, Delhi NCR offering complete SEO services, on-page SEO, off-page SEO, technical SEO, local SEO, and full SEO audits, unified into one system built to help your website rank higher and convert better, not just generate traffic.",
   ctaPrimaryText: "Get a Free SEO Audit →",
   ctaPrimaryLink: "/contact-us",
-  ctaSecondaryText: "See Our SEO Case Studies",
-  ctaSecondaryLink: "/customer-stories",
+  ctaSecondaryText: "See SEO Pricing",
+  ctaSecondaryLink: "/pricing",
   stats: [
     { value: "SEO", label: "Technical & On-Page Fixes" },
     { value: "Ads", label: "Google & Meta Campaigns" },
@@ -111,8 +111,8 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
               <div className="relative w-full h-[320px] xs:h-[380px] sm:h-[420px] lg:h-[460px] rounded-2xl overflow-hidden shadow-2xl border border-white/15 group">
                 <img loading="lazy" decoding="async"
                   src={data.heroImages.main}
-                  alt={data.titlePrefix + " " + data.titleHighlight}
-                  title={data.titlePrefix + " " + data.titleHighlight}
+                  alt={`${data.titlePrefix} ${data.titleHighlight} services in Greater Noida, Delhi NCR — Marketing Potter`}
+                  title={`${data.titlePrefix} ${data.titleHighlight} services | Marketing Potter`}
                   className="w-full h-full object-cover object-center filter brightness-[0.9] transition-transform duration-700 group-hover:scale-105"
                 />
               </div>

@@ -96,8 +96,8 @@ export default function S1() {
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img loading="lazy" decoding="async"
           src="/creative-services/Neon-lit graphic design studio.jpg"
-          alt="Best Creative Agency In Delhi NCR"
-          title="Best Creative Agency In Delhi NCR"
+          alt="Creative design services in Greater Noida — ad creatives, social media design and branding"
+          title="Creative design services in Greater Noida"
           className="w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 theme-hero-radial bg-black/40" />
@@ -116,15 +116,15 @@ export default function S1() {
 
             {/* Heading */}
             <h1 className="text-3xl sm:text-5xl lg:text-5xl xl:text-[3.75rem] font-light tracking-tight leading-[1.08] theme-text-light">
-              Expert creative design is your{" "}
+              Creative design services in Greater Noida for{" "}
               <em className="font-instrument-serif italic font-normal theme-gradient-accent-text">
-                best first impression
+                ads, social media &amp; branding
               </em>
             </h1>
 
             {/* Subtitle */}
             <p className="theme-text-light text-sm sm:text-base lg:text-base xl:text-lg font-medium leading-relaxed max-w-xl">
-              Get polished, impactful visual assets designed to captivate audiences and elevate your brand identity. Our network of brand strategists, visual designers and animators helps your business make a strong first impression.
+              Ad creatives, social media posts, reels and branding that support your marketing and enquiries. Based in Greater Noida, Delhi NCR, with designer specialists when your project needs them — serving businesses across India online or by appointment.
             </p>
 
             {/* Call To Action Buttons */}
@@ -133,11 +133,11 @@ export default function S1() {
                 href="/contact-us"
                 className="theme-gradient-btn font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-lg transition-all duration-300"
               >
-                <span>Book a Creative Demo</span>
+                <span>Discuss Your Creative Needs</span>
                 <FiArrowUpRight className="w-3.5 h-3.5" />
               </Link>
 <Link
-  href="tel:7668362967"
+  href="tel:+917668362967"
   className="theme-bg-light theme-text-dark font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-md border theme-border-accent hover:opacity-90 transition-all duration-300"
 >
   <span>Call Now</span>

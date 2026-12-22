@@ -189,7 +189,7 @@ export default function S3({
           <div className="space-y-4 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>DIRECT FOUNDER ACCESS</span>
+              <span>DIRECT ACCESS</span>
             </div>
 
             <h3 className="text-3xl sm:text-5xl font-light tracking-tight">
