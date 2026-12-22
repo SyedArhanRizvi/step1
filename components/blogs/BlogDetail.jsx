@@ -48,20 +48,14 @@ export default function BlogDetail({
     if (typeof rawAuthor === "object" && rawAuthor !== null) {
       return {
         name: rawAuthor.name || rawAuthor.author_name || "Arhan Rizvi",
-        image:
-          rawAuthor.image ||
-          rawAuthor.avatar ||
-          blog.authorImage ||
-          "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=300",
+        image: rawAuthor.image || rawAuthor.avatar || blog.authorImage || null,
         role: rawAuthor.role || rawAuthor.profession || "Full Stack Engineer",
       };
     }
 
     return {
       name: typeof blog.author === "string" && blog.author.trim() ? blog.author : "Arhan Rizvi",
-      image:
-        blog.authorImage ||
-        "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=300",
+      image: blog.authorImage || null,
       role: blog.authorRole || blog.profession || "Full Stack Engineer",
     };
   };
@@ -157,7 +151,7 @@ export default function BlogDetail({
               {safeCategories.map((cat, idx) => (
                 <Link
                   key={idx}
-                  href={`/blog?category=${encodeURIComponent(cat?.name || "")}`}
+                  href="/blogs"
                   className="flex items-center justify-between text-xs sm:text-sm py-1.5 px-2 rounded-xl hover:bg-[#0a211f]/5 transition-colors text-[#0a211f]/80 hover:text-[#0a211f]"
                 >
                   <span>{cat?.name || "Category"}</span>
@@ -182,7 +176,9 @@ export default function BlogDetail({
                 {formattedReadTime}
               </span>
               <span>•</span>
-              <span>{blog.created_at ? new Date(blog.created_at).toLocaleDateString() : blog.publishedAt || blog.date || "Recent"}</span>
+              <span>{blog.publishedAt || blog.created_at || blog.date
+                  ? new Date(blog.publishedAt || blog.created_at || blog.date).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })
+                  : "Recent"}</span>
             </div>
 
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-[#0a211f]">
@@ -192,11 +188,17 @@ export default function BlogDetail({
             {/* Author Meta Bar */}
             <div className="flex items-center justify-between border-y border-[#0a211f]/10 py-3 mt-4">
               <div className="flex items-center gap-3">
-                <img loading="lazy" decoding="async"
-                  src={author.image}
-                  alt={`${author.name}, author at Marketing Potter digital tech agency`} title={author.name}
-                  className="w-10 h-10 rounded-full object-cover border border-[#0a211f]/20"
-                />
+                {author.image ? (
+                  <img loading="lazy" decoding="async"
+                    src={author.image}
+                    alt={`${author.name}, author at Marketing Potter digital tech agency`} title={author.name}
+                    className="w-10 h-10 rounded-full object-cover border border-[#0a211f]/20"
+                  />
+                ) : (
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#011120] text-sm font-semibold text-white" aria-hidden="true">
+                    {author.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
+                  </span>
+                )}
                 <div>
                   <h4 className="text-xs sm:text-sm font-semibold text-[#0a211f]">
                     {author.name}
@@ -226,7 +228,7 @@ export default function BlogDetail({
             <div className="overflow-hidden rounded-2xl aspect-[16/9] w-full bg-[#0a211f]/5 border border-[#0a211f]/10">
               <img loading="lazy" decoding="async"
                 src={blogImage}
-                alt={`${blogTitle} — Marketing Potter digital marketing blog`} title={blogTitle}
+                alt={blog.imageAlt || `${blogTitle} — Marketing Potter digital marketing blog`} title={blog.imageTitle || blogTitle}
                 className="w-full h-full object-cover"
               />
             </div>

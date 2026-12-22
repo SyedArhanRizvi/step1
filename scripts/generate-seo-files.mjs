@@ -53,7 +53,7 @@ const SERVICE_SLUGS = {
 
 function staticBlogSlugs() {
   const slugs = new Set();
-  for (const file of ["blogs/data.js", "blogs-json/single-blogs.js"]) {
+  for (const file of ["public/blogs/blogs.js", "blogs/data.js", "blogs-json/single-blogs.js"]) {
     const p = join(root, file);
     if (!existsSync(p)) continue;
     const text = readFileSync(p, "utf8");
