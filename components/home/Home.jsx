@@ -36,7 +36,7 @@ function Home() {
         heading="Latest insights for growing businesses"
         intro="Practical reading on digital marketing, websites and AI from Marketing Potter in Greater Noida, Delhi NCR."
       />
-      <S11></S11>
+      {/* <S11></S11> */}
     </>
   );
 }
