@@ -11,15 +11,15 @@ import {
 } from "react-icons/fi";
 
 const DEFAULT_SERVICE_DATA = {
-  badge: "COMPLETE SEO ARCHITECTURE",
-  titlePrefix: "SEO Services in Delhi NCR",
+  badge: "SEO SERVICES IN GREATER NOIDA",
+  titlePrefix: "SEO Services in Greater Noida",
   titleHighlight: "Every Discipline. One Growth Engine.",
   description:
-    "Marketing Potter is an SEO company in Delhi NCR offering complete SEO services, on-page SEO, off-page SEO, technical SEO, local SEO, and full SEO audits, unified into one system built to help your website rank higher and convert better, not just generate traffic.",
+    "Marketing Potter is an SEO company in Greater Noida, Delhi NCR offering complete SEO services, on-page SEO, off-page SEO, technical SEO, local SEO, and full SEO audits, unified into one system built to help your website rank higher and convert better, not just generate traffic.",
   ctaPrimaryText: "Get a Free SEO Audit →",
   ctaPrimaryLink: "/contact-us",
-  ctaSecondaryText: "See Our SEO Case Studies",
-  ctaSecondaryLink: "/customer-stories",
+  ctaSecondaryText: "See SEO Pricing",
+  ctaSecondaryLink: "/pricing",
   stats: [
     { value: "SEO", label: "Technical & On-Page Fixes" },
     { value: "Ads", label: "Google & Meta Campaigns" },

@@ -13,35 +13,35 @@ const DEFAULT_WHY_CHOOSE_US = {
   steps: [
     {
       number: 1,
-      title: "Strategic Consulting & Discovery",
+      title: "Discovery & Workflow Mapping",
       description:
-        "Round-the-clock advisory to align on business requirements, architecture blueprints, data schemas, and pipeline objectives before writing a single line of code.",
+        "A scoping discussion to align on business requirements, workflows, data and objectives before writing code.",
       icon: FiClock,
     },
     {
       number: 2,
       title: "Modular UX/UI & System Architecture",
       description:
-        "Designing intuitive enterprise dashboards, dynamic customer portals, and low-friction sales workflows tailored specifically to your internal team operations.",
+        "Designing intuitive dashboards, dynamic customer portals, and low-friction sales workflows tailored specifically to your internal team operations.",
       icon: FiLayout,
     },
     {
       number: 3,
-      title: "Agile Development & High-Velocity Sprints",
+      title: "Phased Development With Demos",
       description:
-        "Building clean, production-grade CRM solutions in Next.js, Node.js, and scalable cloud databases with continuous integration and rapid delivery cycles.",
+        "Building CRM modules in Next.js and Node.js with regular demos so you can give feedback early.",
       icon: FiCode,
     },
     {
       number: 4,
-      title: "Dynamic AI & Automation Integration",
+      title: "Automation & Integration",
       description:
-        "Embedding predictive lead scoring algorithms, automated workflow triggers, and real-time bi-directional ERP data synchronization.",
+        "Adding automated workflow triggers, follow-up reminders and ERP data synchronisation where your scope needs them.",
       icon: FiCpu,
     },
     {
       number: 5,
-      title: "Seamless Deployment & Support",
+      title: "Deployment, Training & Support",
       description:
         "Server setup, careful database migration, source-code handover as agreed, and post-launch monitoring under your support plan.",
       icon: FiZap,

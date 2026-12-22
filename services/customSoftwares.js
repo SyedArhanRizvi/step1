@@ -40,24 +40,24 @@ const customSoftwareServices = [
   {
     slug: "crm-development",
     section1: {
-      badgeText: "Enterprise CRM Engineering",
-      title: "Transforming Customer Relationships Into Infinite Growth",
+      badgeText: "Founder-Led CRM Development",
+      title: "CRM Development Services in India",
       quote:
-        '"Building scalable custom CRM systems isn\'t just about managing data-it\'s about empowering sales teams to execute with precision. It is about believing in automated workflows and knowing your business pipeline will perform flawlessly tomorrow." - Operations Lead',
-      primaryCtaText: "Get Started",
+        "A custom CRM built around your lead sources, pipeline stages and follow-up routine, so enquiries stop getting lost between phones, spreadsheets and chat threads. Founder-led development from Greater Noida, Delhi NCR, serving businesses across India.", 
+      primaryCtaText: "Get a Scoped Quote",
       primaryCtaLink: "/contact-us",
-      secondaryCtaText: "Contact Us",
-      secondaryCtaLink: "#demo",
+      secondaryCtaText: "All Custom Software",
+      secondaryCtaLink: "/custom-software",
       heroImage:
         "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=1600",
       statCard1: {
-        label: "Lead Conversion Rate",
-        value: "+48.2%",
+        label: "Lead Capture & Pipeline",
+        value: "Built Around Your Process",
         icon: FiTrendingUp,
       },
       statCard2: {
-        label: "Pipeline Health",
-        value: "99.4% Active",
+        label: "Follow-Up Reminders",
+        value: "WhatsApp & Email",
         icon: FiActivity,
       },
     },
@@ -67,26 +67,26 @@ const customSoftwareServices = [
       titleItalic: "high-converting",
       titleSuffix: "revenue pipelines",
       description:
-        "Off-the-shelf CRM solutions fail due to rigid operational constraints, bloated per-seat pricing, and fragmented lead tracking. We solve this by engineering bespoke, enterprise-grade CRM architectures that streamline sales workflows and scale seamlessly with your operations. ",
-      mainLinkText: "Explore custom software architectures",
-      mainLinkHref: "/custom-software-services",
+        "Off-the-shelf CRM solutions fail due to rigid operational constraints, bloated per-seat pricing, and fragmented lead tracking. We solve this by engineering custom CRM systems that streamline sales workflows and grow with your operations.",
+      mainLinkText: "Explore all custom software services",
+      mainLinkHref: "/custom-software",
       featureCard1: {
         icon: FiZap,
-        title: "Real-Time Pipeline & Lead Scoring Guarantee",
-        text: "Eliminate manual data entry with automated workflow triggers, multi-channel lead capture, and predictive deal scoring in Next.js and Node.js.",
+        title: "Pipeline Tracking & Follow-Up Reminders",
+        text: "Reduce manual entry with lead capture, assignment rules, automated follow-up reminders and pipeline tracking in Next.js and Node.js.",
         linkText: "Explore CRM Tech Stack",
-        linkHref: "/tech-stack",
+        linkHref: "/contact-us",
       },
       featureCard2: {
         icon: FiShield,
-        title: "Omnichannel Data Sync & Enterprise Security",
-        text: "Built-in bi-directional ERP integration, granular role-based access control (RBAC), and automated audit logs ensure 100% data integrity.",
-        linkText: "See Security Standards",
-        linkHref: "/security",
+        title: "Data Sync & Role-Based Access",
+        text: "Built-in bi-directional ERP integration, granular role-based access control (RBAC), and audit logs help keep records traceable.",
+        linkText: "About Marketing Potter",
+        linkHref: "/about-us",
       },
       capabilitiesTitle: "EXPLORE CRM CAPABILITIES",
-      viewAllLinkText: "View All Capabilities",
-      viewAllLinkHref: "/capabilities",
+      viewAllLinkText: "View All Custom Software",
+      viewAllLinkHref: "/custom-software",
       capabilities: [
         {
           label: "Sales Automation",
@@ -96,7 +96,7 @@ const customSoftwareServices = [
         },
         {
           label: "Lead Scoring Engines",
-          badge: "PROPRIETARY",
+          badge: "CUSTOM",
           icon: FiCpu,
           href: "/custom-software/crm-development",
         },
@@ -121,23 +121,23 @@ const customSoftwareServices = [
       ],
       showcaseImage:
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1400",
-      topBadgeText: "TESTED ON 100K+ CONCURRENT LEADS",
-      metricSubtitle: "CRM REVENUE IMPACT",
-      metricTitle: "+46% average boost in quarterly deal velocity",
-      caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/customer-stories",
+      topBadgeText: "SCOPED AROUND YOUR SALES PROCESS",
+      metricSubtitle: "CUSTOM CRM",
+      metricTitle: "Leads, pipeline and follow-ups in one place",
+      caseStudyButtonText: "Talk to Us",
+      caseStudyLink: "/contact-us",
     },
     section3: {
       row1: {
-        tag: "03 // OUR ENGINEERING DNA",
-        titlePrefix: "The custom software partner your enterprise",
-        titleItalic: "has been asking for",
+        tag: "03 // HOW WE WORK",
+        titlePrefix: "The custom software partner your business",
+        titleItalic: "actually needs",
         titleSuffix: "",
         description:
-          "Most businesses struggle with rigid off-the-shelf platforms that limit scalability. Our senior full-stack architects solve real-world operational bottlenecks by engineering bespoke, high-performance systems tailored precisely to your workflows.",
+          "Most businesses struggle with rigid off-the-shelf platforms that limit scalability. As a founder-led agency, we solve operational bottlenecks by engineering custom systems tailored to your workflows, bringing in specialist freelancers where a project needs them.",
         subText:
-          "See us as an extension of your core team, freeing your internal resources to focus on high-impact business growth and strategic execution.",
-        ctaText: "Book a Demo",
+          "You deal directly with the founder, with specialist freelancers brought in where a project needs them.",
+        ctaText: "Discuss Your Requirement",
         ctaLink: "/contact-us",
         videoThumbnail:
           "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200",
@@ -145,17 +145,17 @@ const customSoftwareServices = [
       row2: {
         tag: "EXPERT PROBLEM-SOLVING",
         titlePrefix: "Beyond standard code.",
-        titleItalic: "AI-first architecture,",
+        titleItalic: "practical architecture,",
         titleSuffix: "built to eliminate operational friction.",
         description:
-          "What happens when you redesign how business software is built? By merging rigorous agile engineering with cutting-edge automation, your team experiences fewer deployment bugs, razor-sharp pipeline visibility, and stronger data integrity.",
+          "What happens when you redesign how business software is built? By combining careful engineering with practical automation, your team gets clearer pipeline visibility and more reliable records.",
         bulletPoints: [
-          "Zero vendor lock-in with 100% IP & source code ownership",
-          "Sub-second query response times under high concurrency",
-          "Automated CI/CD pipelines with rigorous 99.9% uptime SLAs",
+          "Source-code and IP ownership agreed in writing",
+          "Performance planned around your users and data volume",
+          "Tested releases with backups and support terms agreed upfront",
         ],
-        ctaText: "Explore Our Methodology",
-        ctaLink: "/methodology",
+        ctaText: "About Marketing Potter",
+        ctaLink: "/about-us",
         showcaseImage:
           "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=1200",
       },
@@ -165,92 +165,92 @@ const customSoftwareServices = [
       titlePrefix: "Engineered for clarity,",
       titleItalic: "built for scale",
       subtitle:
-        "We replace rigid SaaS templates with bespoke, high-performance software. From 24/7 technical consulting to rapid modular development, here is how our working methodology powers your growth.",
+        "We replace rigid SaaS templates with bespoke, high-performance software. From discovery to modular development, here is how our working process supports your growth.",
       steps: [
         {
           number: 1,
-          title: "24/7 Strategic Consulting & Discovery",
+          title: "Discovery & Workflow Mapping",
           description:
-            "Round-the-clock advisory to align on business requirements, architecture blueprints, data schemas, and pipeline objectives before writing a single line of code.",
+            "A scoping discussion to align on business requirements, workflows, data and pipeline objectives before writing code.",
           icon: FiClock,
         },
         {
           number: 2,
           title: "Modular UX/UI & System Architecture",
           description:
-            "Designing intuitive enterprise dashboards, dynamic customer portals, and low-friction sales workflows tailored specifically to your internal team operations.",
+            "Designing intuitive dashboards, dynamic customer portals, and low-friction sales workflows tailored specifically to your internal team operations.",
           icon: FiLayout,
         },
         {
           number: 3,
-          title: "Agile Development & High-Velocity Sprints",
+          title: "Phased Development With Demos",
           description:
-            "Building clean, production-grade CRM solutions in Next.js, Node.js, and scalable cloud databases with continuous integration and rapid delivery cycles.",
+            "Building clean, production-grade CRM solutions in Next.js, Node.js, and scalable cloud databases with regular demos so you can give feedback early.",
           icon: FiCode,
         },
         {
           number: 4,
-          title: "Dynamic AI & Automation Integration",
+          title: "Automation & Integration",
           description:
-            "Embedding predictive lead scoring algorithms, automated workflow triggers, and real-time bi-directional ERP data synchronization.",
+            "Adding automated workflow triggers, follow-up reminders and ERP data synchronisation where your scope needs them.",
           icon: FiCpu,
         },
         {
           number: 5,
-          title: "Seamless Deployment & Dedicated SLAs",
+          title: "Deployment, Training & Support",
           description:
-            "Full server optimization, zero-downtime database migrations, 100% IP code transfer, and continuous 24/7 post-launch SLA monitoring.",
+            "Deployment, data migration checks, team training and post-launch support on terms agreed in writing.",
           icon: FiZap,
         },
       ],
     },
     section6: {
       sectionTag: "WHY WE ARE DIFFERENT",
-      titlePrefix: "The best return on",
-      titleItalic: "your investment",
+      titlePrefix: "Honest scope,",
+      titleItalic: "clear ownership",
       features: [
         {
           id: "code-base",
-          statNumber: "100%",
+          statNumber: "Own",
           statLabel: "",
-          title: "Proprietary Codebase",
+          title: "Code Ownership Agreed Upfront",
           description:
-            "Zero monthly per-seat licensing fees. Get 100% full IP source code ownership and total operational control from day one.",
-          linkText: "Explore Architecture Standards",
+            "No per-seat licence fees from us for software built for you. Source-code, IP, hosting and data-access terms are agreed in writing before development begins.",
+          linkText: "Explore Custom Software",
           href: "/custom-software",
           icon: FiCode,
         },
         {
           id: "performance",
-          statNumber: "10x",
+          statNumber: "Modular",
           statLabel: "",
-          title: "Velocity & Scalability",
+          title: "Built in Phases",
           description:
-            "High-performance microservices and modern Next.js 15 SSR architecture built to outpace legacy SaaS platforms by multiples.",
-          linkText: "Schedule Tech Consultation",
+            "Start with the module that solves the most painful problem, use it with real data, then add further modules in agreed phases instead of one large, risky launch.",
+          linkText: "Schedule a Scoping Call",
           href: "/contact-us",
           icon: FiZap,
         },
         {
           id: "uptime",
-          statNumber: "99.9%",
+          statNumber: "Cloud",
           statLabel: "",
-          title: "Guaranteed SLA Uptime",
+          title: "Hosting, Backups & Support",
           description:
-            "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted 24/7 business continuity.",
-          linkText: "Review Enterprise SLAs",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+          linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
         },
         {
           id: "payback",
-          statNumber: "6",
-          statLabel: "Months",
-          title: "Accelerated ROI Payback",
+          statNumber: "Scoped",
+          statLabel: "",
+          title: "Clear Business Case First",
           description:
-            "Eliminate redundant SaaS subscriptions and automate internal workflows to recoup total software development costs in under half a year.",
-          linkText: "View Case Studies",
-          href: "/our-work",
+            "We scope software around the manual work, subscriptions and delays it should reduce, with a written phase-wise estimate before you commit to development.",
+          linkText: "Get a Scoped Quote",
+          href: "/contact-us",
           icon: FiTrendingUp,
         },
       ],
@@ -263,24 +263,24 @@ const customSoftwareServices = [
   {
     slug: "erp-development",
     section1: {
-      badgeText: "Enterprise ERP Engineering",
-      title: "One System Running Every Part of Your Business",
+      badgeText: "Founder-Led ERP Development",
+      title: "ERP Software Development in India",
       quote:
-        '"A real ERP isn\'t a bigger spreadsheet - it\'s the difference between guessing what your business is doing and knowing exactly what it\'s doing, in real time." - Systems Architect',
-      primaryCtaText: "Get Started",
+        "Custom ERP modules for inventory, purchase, sales and GST billing on one shared set of data, built in phases starting with the process that causes the most errors today.", 
+      primaryCtaText: "Get a Scoped Quote",
       primaryCtaLink: "/contact-us",
-      secondaryCtaText: "Contact Us",
-      secondaryCtaLink: "#demo",
+      secondaryCtaText: "All Custom Software",
+      secondaryCtaLink: "/custom-software",
       heroImage:
         "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&q=80&w=1600",
       statCard1: {
-        label: "Operational Efficiency",
-        value: "+52%",
+        label: "Inventory, Sales & Billing",
+        value: "One Shared System",
         icon: FiTrendingUp,
       },
       statCard2: {
-        label: "Real-Time Data Sync",
-        value: "100% Live",
+        label: "Delivery Approach",
+        value: "Built in Phases",
         icon: FiActivity,
       },
     },
@@ -291,25 +291,25 @@ const customSoftwareServices = [
       titleSuffix: "operational command center",
       description:
         "Generic ERP platforms force your business to bend around their workflow, not the other way around. We engineer bespoke ERP systems that unify inventory, finance, HR, and supply chain data into a single source of truth, built around how your business actually operates.",
-      mainLinkText: "Explore custom software architectures",
-      mainLinkHref: "/custom-software-services",
+      mainLinkText: "Explore all custom software services",
+      mainLinkHref: "/custom-software",
       featureCard1: {
         icon: FiLayers,
         title: "Unified Inventory & Financial Sync",
         text: "Real-time inventory tracking, automated financial reconciliation, and multi-warehouse stock visibility built directly into Next.js and Node.js dashboards.",
         linkText: "Explore ERP Tech Stack",
-        linkHref: "/tech-stack",
+        linkHref: "/contact-us",
       },
       featureCard2: {
         icon: FiShield,
         title: "Role-Based Access & Audit-Ready Records",
         text: "Granular permissions across departments, automated compliance logging, and encrypted data pipelines keep every transaction fully traceable.",
-        linkText: "See Security Standards",
-        linkHref: "/security",
+        linkText: "About Marketing Potter",
+        linkHref: "/about-us",
       },
       capabilitiesTitle: "EXPLORE ERP CAPABILITIES",
-      viewAllLinkText: "View All Capabilities",
-      viewAllLinkHref: "/capabilities",
+      viewAllLinkText: "View All Custom Software",
+      viewAllLinkHref: "/custom-software",
       capabilities: [
         {
           label: "Inventory & Warehouse Control",
@@ -319,7 +319,7 @@ const customSoftwareServices = [
         },
         {
           label: "Financial Reconciliation Engine",
-          badge: "PROPRIETARY",
+          badge: "CUSTOM",
           icon: FiTrendingUp,
           href: "/custom-software/business-automation",
         },
@@ -344,23 +344,23 @@ const customSoftwareServices = [
       ],
       showcaseImage:
         "https://images.unsplash.com/photo-1553413077-190083ec01ff?auto=format&fit=crop&q=80&w=1400",
-      topBadgeText: "TESTED ACROSS 50+ WAREHOUSE LOCATIONS",
-      metricSubtitle: "ERP OPERATIONAL IMPACT",
-      metricTitle: "+52% reduction in manual reconciliation time",
-      caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/customer-stories",
+      topBadgeText: "MODULES BUILT IN PHASES",
+      metricSubtitle: "CUSTOM ERP",
+      metricTitle: "Inventory, purchase, sales and billing on shared data",
+      caseStudyButtonText: "Talk to Us",
+      caseStudyLink: "/contact-us",
     },
     section3: {
       row1: {
-        tag: "03 // OUR ENGINEERING DNA",
+        tag: "03 // HOW WE WORK",
         titlePrefix: "The custom software partner your operations",
-        titleItalic: "team has been waiting for",
+        titleItalic: "team actually needs",
         titleSuffix: "",
         description:
-          "Off-the-shelf ERP suites lock you into someone else's idea of how your business should run. Our senior full-stack architects build ERP systems mapped precisely to your actual inventory, finance, and staffing workflows - not a generic template.",
+          "Off-the-shelf ERP suites lock you into someone else's idea of how your business should run. As a founder-led agency, we build ERP systems mapped to your actual inventory, finance, and staffing workflows — not a generic template — bringing in specialist freelancers where a project needs them.",
         subText:
-          "See us as an extension of your operations team, freeing your staff from manual reconciliation to focus on decisions that actually grow the business.",
-        ctaText: "Book a Demo",
+          "You deal directly with the founder, so scope, demos and decisions stay clear throughout the project.",
+        ctaText: "Discuss Your Requirement",
         ctaLink: "/contact-us",
         videoThumbnail:
           "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1200",
@@ -373,12 +373,12 @@ const customSoftwareServices = [
         description:
           "What happens when every department finally works off the same numbers? By merging modern cloud architecture with automated data sync, your team gets fewer reconciliation errors, faster month-end closes, and inventory counts you can actually trust.",
         bulletPoints: [
-          "Zero vendor lock-in with 100% IP & source code ownership",
-          "Real-time inventory sync across every connected location",
-          "Automated month-end reconciliation with full audit trails",
+          "Source-code and IP ownership agreed in writing",
+          "Inventory visibility across your connected locations",
+          "Reconciliation support with audit trails",
         ],
-        ctaText: "Explore Our Methodology",
-        ctaLink: "/methodology",
+        ctaText: "About Marketing Potter",
+        ctaLink: "/about-us",
         showcaseImage:
           "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&q=80&w=1200",
       },
@@ -392,9 +392,9 @@ const customSoftwareServices = [
       steps: [
         {
           number: 1,
-          title: "24/7 Strategic Consulting & Discovery",
+          title: "Discovery & Workflow Mapping",
           description:
-            "Round-the-clock advisory to map your inventory flows, financial processes, and departmental workflows before writing a single line of code.",
+            "A scoping discussion to map your inventory flows, financial processes and departmental workflows before writing code.",
           icon: FiClock,
         },
         {
@@ -406,9 +406,9 @@ const customSoftwareServices = [
         },
         {
           number: 3,
-          title: "Agile Development & High-Velocity Sprints",
+          title: "Phased Development With Demos",
           description:
-            "Building clean, production-grade ERP modules in Next.js, Node.js, and scalable cloud databases with continuous delivery cycles.",
+            "Building clean, production-grade ERP modules in Next.js, Node.js, and scalable cloud databases with regular demos so you can give feedback early.",
           icon: FiCode,
         },
         {
@@ -420,60 +420,60 @@ const customSoftwareServices = [
         },
         {
           number: 5,
-          title: "Seamless Deployment & Dedicated SLAs",
+          title: "Deployment, Training & Support",
           description:
-            "Full server optimization, zero-downtime migrations, 100% IP code transfer, and continuous post-launch SLA monitoring.",
+            "Deployment, migration checks, team training and post-launch support on terms agreed in writing.",
           icon: FiZap,
         },
       ],
     },
     section6: {
       sectionTag: "WHY WE ARE DIFFERENT",
-      titlePrefix: "The best return on",
-      titleItalic: "your investment",
+      titlePrefix: "Honest scope,",
+      titleItalic: "clear ownership",
       features: [
         {
           id: "code-base",
-          statNumber: "100%",
+          statNumber: "Own",
           statLabel: "",
-          title: "Proprietary Codebase",
+          title: "Code Ownership Agreed Upfront",
           description:
-            "Zero monthly per-seat licensing fees. Get full IP source code ownership and total operational control from day one.",
-          linkText: "Explore Architecture Standards",
+            "No per-seat licence fees from us for software built for you. Source-code, IP, hosting and data-access terms are agreed in writing before development begins.",
+          linkText: "Explore Custom Software",
           href: "/custom-software",
           icon: FiCode,
         },
         {
           id: "performance",
-          statNumber: "10x",
+          statNumber: "Modular",
           statLabel: "",
-          title: "Velocity & Scalability",
+          title: "Built in Phases",
           description:
-            "High-performance microservices and modern Next.js architecture built to outpace legacy ERP suites by multiples.",
-          linkText: "Schedule Tech Consultation",
+            "Start with the module that solves the most painful problem, use it with real data, then add further modules in agreed phases instead of one large, risky launch.",
+          linkText: "Schedule a Scoping Call",
           href: "/contact-us",
           icon: FiZap,
         },
         {
           id: "uptime",
-          statNumber: "99.9%",
+          statNumber: "Cloud",
           statLabel: "",
-          title: "Guaranteed SLA Uptime",
+          title: "Hosting, Backups & Support",
           description:
-            "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted business continuity.",
-          linkText: "Review Enterprise SLAs",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+          linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
         },
         {
           id: "payback",
-          statNumber: "6",
-          statLabel: "Months",
-          title: "Accelerated ROI Payback",
+          statNumber: "Scoped",
+          statLabel: "",
+          title: "Clear Business Case First",
           description:
-            "Eliminate redundant software subscriptions and manual reconciliation to recoup total development costs in under half a year.",
-          linkText: "View Case Studies",
-          href: "/our-work",
+            "We scope software around the manual work, subscriptions and delays it should reduce, with a written phase-wise estimate before you commit to development.",
+          linkText: "Get a Scoped Quote",
+          href: "/contact-us",
           icon: FiTrendingUp,
         },
       ],
@@ -486,24 +486,24 @@ const customSoftwareServices = [
   {
     slug: "business-automation",
     section1: {
-      badgeText: "Enterprise Automation Engineering",
-      title: "Turning Manual Busywork Into Systems That Run Themselves",
+      badgeText: "Founder-Led Business Automation",
+      title: "Business Automation Services in India",
       quote:
-        '"The real cost of manual processes isn\'t the time they take - it\'s the decisions that never get made because your team is buried in data entry instead of strategy." - Automation Lead',
-      primaryCtaText: "Get Started",
+        "Connect your CRM, ERP, website forms, spreadsheets and WhatsApp so routine steps — assignment, approvals, reminders and reports — happen without copy-paste.", 
+      primaryCtaText: "Get a Scoped Quote",
       primaryCtaLink: "/contact-us",
-      secondaryCtaText: "Contact Us",
-      secondaryCtaLink: "#demo",
+      secondaryCtaText: "All Custom Software",
+      secondaryCtaLink: "/custom-software",
       heroImage:
         "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&q=80&w=1600",
       statCard1: {
-        label: "Manual Hours Saved",
-        value: "1,200+/mo",
+        label: "Workflow Automation",
+        value: "Less Manual Entry",
         icon: FiClock,
       },
       statCard2: {
-        label: "Process Accuracy",
-        value: "99.8%",
+        label: "Approvals & Alerts",
+        value: "Logged & Traceable",
         icon: FiActivity,
       },
     },
@@ -514,25 +514,25 @@ const customSoftwareServices = [
       titleSuffix: "business systems",
       description:
         "Every department running its own spreadsheet, its own tool, and its own manual process is how errors and bottlenecks quietly pile up. We engineer custom automation layers that connect your existing systems and remove repetitive manual entry, without forcing a costly platform migration.",
-      mainLinkText: "Explore custom software architectures",
-      mainLinkHref: "/custom-software-services",
+      mainLinkText: "Explore all custom software services",
+      mainLinkHref: "/custom-software",
       featureCard1: {
         icon: FiZap,
         title: "Cross-System Workflow Triggers",
         text: "Automated handoffs between your CRM, ERP, and internal tools remove manual re-entry and keep every system updated in real time.",
         linkText: "Explore Automation Tech Stack",
-        linkHref: "/tech-stack",
+        linkHref: "/contact-us",
       },
       featureCard2: {
         icon: FiShield,
         title: "Audit-Ready Process Logging",
         text: "Every automated action is logged, timestamped, and traceable, so compliance and finance teams always know exactly what happened and why.",
-        linkText: "See Security Standards",
-        linkHref: "/security",
+        linkText: "About Marketing Potter",
+        linkHref: "/about-us",
       },
       capabilitiesTitle: "EXPLORE AUTOMATION CAPABILITIES",
-      viewAllLinkText: "View All Capabilities",
-      viewAllLinkHref: "/capabilities",
+      viewAllLinkText: "View All Custom Software",
+      viewAllLinkHref: "/custom-software",
       capabilities: [
         {
           label: "Workflow Orchestration",
@@ -542,7 +542,7 @@ const customSoftwareServices = [
         },
         {
           label: "System-to-System Integration",
-          badge: "PROPRIETARY",
+          badge: "CUSTOM",
           icon: FiDatabase,
           href: "/custom-software/business-automation",
         },
@@ -567,23 +567,23 @@ const customSoftwareServices = [
       ],
       showcaseImage:
         "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1400",
-      topBadgeText: "TESTED ACROSS 30+ INTEGRATED SYSTEMS",
-      metricSubtitle: "AUTOMATION IMPACT",
-      metricTitle: "+65% reduction in manual processing time",
-      caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/customer-stories",
+      topBadgeText: "CONNECT THE TOOLS YOU ALREADY USE",
+      metricSubtitle: "BUSINESS AUTOMATION",
+      metricTitle: "Approvals, reminders and sync without copy-paste",
+      caseStudyButtonText: "Talk to Us",
+      caseStudyLink: "/contact-us",
     },
     section3: {
       row1: {
-        tag: "03 // OUR ENGINEERING DNA",
+        tag: "03 // HOW WE WORK",
         titlePrefix: "The custom software partner your operations",
-        titleItalic: "team has been asking for",
+        titleItalic: "team actually needs",
         titleSuffix: "",
         description:
-          "Most businesses patch together automation with brittle no-code tools that break under real complexity. Our senior full-stack architects build automation directly into your systems' architecture, engineered to handle exceptions, not just the happy path.",
+          "Most businesses patch together automation with brittle no-code tools that break under real complexity. As a founder-led agency, we build automation into your systems' architecture, designed to handle exceptions, not just the happy path.",
         subText:
-          "See us as an extension of your operations team, freeing your staff from repetitive tasks to focus on decisions that actually need a human.",
-        ctaText: "Book a Demo",
+          "You deal directly with the founder, so scope, demos and decisions stay clear throughout the project.",
+        ctaText: "Discuss Your Requirement",
         ctaLink: "/contact-us",
         videoThumbnail:
           "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&q=80&w=1200",
@@ -596,12 +596,12 @@ const customSoftwareServices = [
         description:
           "What happens when your systems finally talk to each other properly? By merging rigorous software engineering with workflow automation, your team experiences fewer broken handoffs, faster processing times, and data you can trust across every tool.",
         bulletPoints: [
-          "Zero vendor lock-in with 100% IP & source code ownership",
-          "Sub-second workflow execution under high transaction volume",
+          "Source-code and IP ownership agreed in writing",
+          "Workflow speed planned around your transaction volume",
           "Automated error handling with human-in-the-loop fallbacks",
         ],
-        ctaText: "Explore Our Methodology",
-        ctaLink: "/methodology",
+        ctaText: "About Marketing Potter",
+        ctaLink: "/about-us",
         showcaseImage:
           "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200",
       },
@@ -615,9 +615,9 @@ const customSoftwareServices = [
       steps: [
         {
           number: 1,
-          title: "24/7 Strategic Consulting & Discovery",
+          title: "Discovery & Workflow Mapping",
           description:
-            "Round-the-clock advisory to map your existing systems, manual processes, and integration points before writing a single line of code.",
+            "A scoping discussion to map your existing systems, manual processes and integration points before writing code.",
           icon: FiClock,
         },
         {
@@ -629,9 +629,9 @@ const customSoftwareServices = [
         },
         {
           number: 3,
-          title: "Agile Development & High-Velocity Sprints",
+          title: "Phased Development With Demos",
           description:
-            "Building clean, production-grade automation logic in Next.js, Node.js, and scalable cloud infrastructure with continuous delivery cycles.",
+            "Building clean, production-grade automation logic in Next.js, Node.js, and scalable cloud infrastructure with regular demos so you can give feedback early.",
           icon: FiCode,
         },
         {
@@ -643,60 +643,60 @@ const customSoftwareServices = [
         },
         {
           number: 5,
-          title: "Seamless Deployment & Dedicated SLAs",
+          title: "Deployment, Training & Support",
           description:
-            "Full server optimization, zero-downtime rollouts, 100% IP code transfer, and continuous post-launch SLA monitoring.",
+            "Phased rollout, team training and post-launch support on terms agreed in writing.",
           icon: FiZap,
         },
       ],
     },
     section6: {
       sectionTag: "WHY WE ARE DIFFERENT",
-      titlePrefix: "The best return on",
-      titleItalic: "your investment",
+      titlePrefix: "Honest scope,",
+      titleItalic: "clear ownership",
       features: [
         {
           id: "code-base",
-          statNumber: "100%",
+          statNumber: "Own",
           statLabel: "",
-          title: "Proprietary Codebase",
+          title: "Code Ownership Agreed Upfront",
           description:
-            "Zero monthly per-seat licensing fees. Get full IP source code ownership and total operational control from day one.",
-          linkText: "Explore Architecture Standards",
+            "No per-seat licence fees from us for software built for you. Source-code, IP, hosting and data-access terms are agreed in writing before development begins.",
+          linkText: "Explore Custom Software",
           href: "/custom-software",
           icon: FiCode,
         },
         {
           id: "performance",
-          statNumber: "10x",
+          statNumber: "Modular",
           statLabel: "",
-          title: "Velocity & Scalability",
+          title: "Built in Phases",
           description:
-            "High-performance microservices and modern Next.js architecture built to outpace brittle no-code automation tools by multiples.",
-          linkText: "Schedule Tech Consultation",
+            "Start with the module that solves the most painful problem, use it with real data, then add further modules in agreed phases instead of one large, risky launch.",
+          linkText: "Schedule a Scoping Call",
           href: "/contact-us",
           icon: FiZap,
         },
         {
           id: "uptime",
-          statNumber: "99.9%",
+          statNumber: "Cloud",
           statLabel: "",
-          title: "Guaranteed SLA Uptime",
+          title: "Hosting, Backups & Support",
           description:
-            "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted business continuity.",
-          linkText: "Review Enterprise SLAs",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+          linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
         },
         {
           id: "payback",
-          statNumber: "6",
-          statLabel: "Months",
-          title: "Accelerated ROI Payback",
+          statNumber: "Scoped",
+          statLabel: "",
+          title: "Clear Business Case First",
           description:
-            "Eliminate redundant tools and manual processing to recoup total development costs in under half a year.",
-          linkText: "View Case Studies",
-          href: "/our-work",
+            "We scope software around the manual work, subscriptions and delays it should reduce, with a written phase-wise estimate before you commit to development.",
+          linkText: "Get a Scoped Quote",
+          href: "/contact-us",
           icon: FiTrendingUp,
         },
       ],
@@ -709,24 +709,24 @@ const customSoftwareServices = [
   {
     slug: "dashboard-development",
     section1: {
-      badgeText: "Enterprise Analytics Engineering",
-      title: "Turning Raw Data Into Decisions You Can Act On Today",
+      badgeText: "Founder-Led Dashboard Development",
+      title: "Dashboard Development Services in India",
       quote:
-        '"A dashboard nobody checks is just a chart nobody trusts. Real analytics infrastructure means the numbers update themselves, and the people who need them actually look." - Data Systems Lead',
-      primaryCtaText: "Get Started",
+        "Custom dashboards connected to your CRM, ERP and business data, designed around the decisions you make daily — with role-based views for each team.", 
+      primaryCtaText: "Get a Scoped Quote",
       primaryCtaLink: "/contact-us",
-      secondaryCtaText: "Contact Us",
-      secondaryCtaLink: "#demo",
+      secondaryCtaText: "All Custom Software",
+      secondaryCtaLink: "/custom-software",
       heroImage:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1600",
       statCard1: {
-        label: "Decision Speed",
-        value: "3.5x Faster",
+        label: "Live KPI Views",
+        value: "Sales & Operations",
         icon: FiActivity,
       },
       statCard2: {
-        label: "Live Data Accuracy",
-        value: "99.9%",
+        label: "Role-Based Access",
+        value: "Right Team, Right View",
         icon: FiTrendingUp,
       },
     },
@@ -737,25 +737,25 @@ const customSoftwareServices = [
       titleSuffix: "decision-making command centers",
       description:
         "Static spreadsheets and generic BI templates show you what happened last week, not what's happening right now. We engineer custom dashboards wired directly into your live systems, so every number on screen reflects reality the moment it changes.",
-      mainLinkText: "Explore custom software architectures",
-      mainLinkHref: "/custom-software-services",
+      mainLinkText: "Explore all custom software services",
+      mainLinkHref: "/custom-software",
       featureCard1: {
         icon: FiActivity,
         title: "Live Data Pipelines & Custom Visualizations",
         text: "Real-time charts, drill-down reports, and role-specific views built directly on top of your actual data sources in Next.js and Node.js.",
         linkText: "Explore Dashboard Tech Stack",
-        linkHref: "/tech-stack",
+        linkHref: "/contact-us",
       },
       featureCard2: {
         icon: FiShield,
         title: "Role-Based Views & Secure Data Access",
         text: "Granular permissions ensure each team only sees the metrics relevant to them, with encrypted pipelines protecting sensitive figures.",
-        linkText: "See Security Standards",
-        linkHref: "/security",
+        linkText: "About Marketing Potter",
+        linkHref: "/about-us",
       },
       capabilitiesTitle: "EXPLORE DASHBOARD CAPABILITIES",
-      viewAllLinkText: "View All Capabilities",
-      viewAllLinkHref: "/capabilities",
+      viewAllLinkText: "View All Custom Software",
+      viewAllLinkHref: "/custom-software",
       capabilities: [
         {
           label: "Executive KPI Dashboards",
@@ -765,7 +765,7 @@ const customSoftwareServices = [
         },
         {
           label: "Custom Data Visualization Engines",
-          badge: "PROPRIETARY",
+          badge: "CUSTOM",
           icon: FiLayers,
           href: "/custom-software/dashboard-development",
         },
@@ -790,23 +790,23 @@ const customSoftwareServices = [
       ],
       showcaseImage:
         "https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&q=80&w=1400",
-      topBadgeText: "TESTED ACROSS 1M+ DAILY DATA POINTS",
-      metricSubtitle: "DASHBOARD DECISION IMPACT",
-      metricTitle: "+3.5x faster time-to-decision across leadership teams",
-      caseStudyButtonText: "Read Case Study",
-      caseStudyLink: "/customer-stories",
+      topBadgeText: "CONNECTED TO YOUR BUSINESS DATA",
+      metricSubtitle: "CUSTOM DASHBOARDS",
+      metricTitle: "Live numbers for daily decisions, not stale reports",
+      caseStudyButtonText: "Talk to Us",
+      caseStudyLink: "/contact-us",
     },
     section3: {
       row1: {
-        tag: "03 // OUR ENGINEERING DNA",
+        tag: "03 // HOW WE WORK",
         titlePrefix: "The custom software partner your data",
-        titleItalic: "team has been waiting for",
+        titleItalic: "team actually needs",
         titleSuffix: "",
         description:
-          "Generic BI tools force you into someone else's chart types and someone else's refresh schedule. Our senior full-stack architects build dashboards wired directly to your live data, engineered around the decisions your team actually needs to make.",
+          "Generic BI tools force you into someone else's chart types and someone else's refresh schedule. As a founder-led agency, we build dashboards connected to your business data, designed around the decisions your team actually needs to make.",
         subText:
-          "See us as an extension of your data team, freeing your analysts from manual report-building to focus on the insights that actually move the business.",
-        ctaText: "Book a Demo",
+          "You deal directly with the founder, so the metrics, views and access rules stay clear throughout the project.",
+        ctaText: "Discuss Your Requirement",
         ctaLink: "/contact-us",
         videoThumbnail:
           "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=1200",
@@ -819,12 +819,12 @@ const customSoftwareServices = [
         description:
           "What happens when your dashboards update themselves? By merging modern frontend engineering with real-time data pipelines, your team gets fewer stale reports, faster decisions, and full confidence in the numbers on screen.",
         bulletPoints: [
-          "Zero vendor lock-in with 100% IP & source code ownership",
-          "Sub-second refresh rates on live operational metrics",
-          "Automated alerting the moment key metrics drift off target",
+          "Source-code and IP ownership agreed in writing",
+          "Refresh frequency agreed around your data sources",
+          "Threshold alerts when key metrics need attention",
         ],
-        ctaText: "Explore Our Methodology",
-        ctaLink: "/methodology",
+        ctaText: "About Marketing Potter",
+        ctaLink: "/about-us",
         showcaseImage:
           "https://images.unsplash.com/photo-1571677246347-5040036b95cc?auto=format&fit=crop&q=80&w=1200",
       },
@@ -838,9 +838,9 @@ const customSoftwareServices = [
       steps: [
         {
           number: 1,
-          title: "24/7 Strategic Consulting & Discovery",
+          title: "Discovery & Workflow Mapping",
           description:
-            "Round-the-clock advisory to map the metrics that actually matter to each team before writing a single line of code.",
+            "A scoping discussion to map the metrics that actually matter to each team before writing code.",
           icon: FiClock,
         },
         {
@@ -852,9 +852,9 @@ const customSoftwareServices = [
         },
         {
           number: 3,
-          title: "Agile Development & High-Velocity Sprints",
+          title: "Phased Development With Demos",
           description:
-            "Building clean, production-grade dashboards in Next.js, Node.js, and scalable cloud databases with continuous delivery cycles.",
+            "Building clean, production-grade dashboards in Next.js, Node.js, and scalable cloud databases with regular demos so you can give feedback early.",
           icon: FiCode,
         },
         {
@@ -866,60 +866,60 @@ const customSoftwareServices = [
         },
         {
           number: 5,
-          title: "Seamless Deployment & Dedicated SLAs",
+          title: "Deployment, Training & Support",
           description:
-            "Full server optimization, zero-downtime migrations, 100% IP code transfer, and continuous post-launch SLA monitoring.",
+            "Deployment, migration checks, team training and post-launch support on terms agreed in writing.",
           icon: FiZap,
         },
       ],
     },
     section6: {
       sectionTag: "WHY WE ARE DIFFERENT",
-      titlePrefix: "The best return on",
-      titleItalic: "your investment",
+      titlePrefix: "Honest scope,",
+      titleItalic: "clear ownership",
       features: [
         {
           id: "code-base",
-          statNumber: "100%",
+          statNumber: "Own",
           statLabel: "",
-          title: "Proprietary Codebase",
+          title: "Code Ownership Agreed Upfront",
           description:
-            "Zero monthly per-seat licensing fees. Get full IP source code ownership and total operational control from day one.",
-          linkText: "Explore Architecture Standards",
+            "No per-seat licence fees from us for software built for you. Source-code, IP, hosting and data-access terms are agreed in writing before development begins.",
+          linkText: "Explore Custom Software",
           href: "/custom-software",
           icon: FiCode,
         },
         {
           id: "performance",
-          statNumber: "10x",
+          statNumber: "Modular",
           statLabel: "",
-          title: "Velocity & Scalability",
+          title: "Built in Phases",
           description:
-            "High-performance microservices and modern Next.js architecture built to render live dashboards faster than legacy BI platforms.",
-          linkText: "Schedule Tech Consultation",
+            "Start with the module that solves the most painful problem, use it with real data, then add further modules in agreed phases instead of one large, risky launch.",
+          linkText: "Schedule a Scoping Call",
           href: "/contact-us",
           icon: FiZap,
         },
         {
           id: "uptime",
-          statNumber: "99.9%",
+          statNumber: "Cloud",
           statLabel: "",
-          title: "Guaranteed SLA Uptime",
+          title: "Hosting, Backups & Support",
           description:
-            "Engineered on fault-tolerant cloud infrastructure to ensure high availability, zero data loss, and uninterrupted business continuity.",
-          linkText: "Review Enterprise SLAs",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+          linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
         },
         {
           id: "payback",
-          statNumber: "6",
-          statLabel: "Months",
-          title: "Accelerated ROI Payback",
+          statNumber: "Scoped",
+          statLabel: "",
+          title: "Clear Business Case First",
           description:
-            "Eliminate redundant BI subscriptions and manual report-building to recoup total development costs in under half a year.",
-          linkText: "View Case Studies",
-          href: "/our-work",
+            "We scope software around the manual work, subscriptions and delays it should reduce, with a written phase-wise estimate before you commit to development.",
+          linkText: "Get a Scoped Quote",
+          href: "/contact-us",
           icon: FiTrendingUp,
         },
       ],

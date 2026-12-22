@@ -39,11 +39,11 @@ const aiSolutions = [
     slug: "ai-automation",
     section1: {
       tagline: "CUSTOM AI AUTOMATION SOLUTIONS",
-      titlePrefix: "Transform Complex Workflows With",
-      titleItalic: "Intelligent AI Automation",
+      titlePrefix: "AI Automation",
+      titleItalic: "Services in India",
       titleSuffix: "",
       description:
-        "Tired of time-consuming manual work and complex business processes slowing your team down? Marketing Potter helps businesses streamline operations with intelligent AI automation solutions designed to handle repetitive tasks, connect workflows, and simplify multi-step processes. Our AI engineers develop custom automation workflows and intelligent agents that work with your existing systems to reduce manual effort, improve operational efficiency, and maintain consistent output quality. From routine task automation to complex workflow orchestration, we help you spend less time managing processes and more time growing your business.",
+        "Tired of time-consuming manual work and complex business processes slowing your team down? Marketing Potter helps businesses streamline operations with intelligent AI automation solutions designed to handle repetitive tasks, connect workflows, and simplify multi-step processes. We develop custom automation workflows and intelligent agents that work with your existing systems to reduce manual effort, improve operational efficiency, and maintain consistent output quality. From routine task automation to complex workflow orchestration, we help you spend less time managing processes and more time growing your business.",
       backgroundImage:
         "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1600&auto=format&fit=crop",
       serviceName: "AI Automation",
@@ -90,7 +90,7 @@ const aiSolutions = [
           title: "Invoice and Expense Processing on Autopilot",
           description:
             "Use intelligent automation to streamline your invoice processing, expense management and financial input processes. With AI you can extract important information from your invoices and receipts, classify your expenses, match them to your purchase orders and identify any incomplete information or discrepancies. The process can then be automated to send the documents to be approved, add to your accounts and alert the right people. This will reduce the amount of manual work needed for your regular finance processes whilst still ensuring that people are involved where needed.",
-          stat: "80% Faster",
+          stat: "Checked",
           statLabel: "Invoice Turnaround",
           icon: FiFileText,
         },
@@ -100,7 +100,7 @@ const aiSolutions = [
           title: "Automate Support Workflows and Ticket Triage",
           description:
             "Simplify your customer support process. AI can analyse incoming email, chats and support requests to determine the nature of the request, categorise it, and prioritise it amongst your teams. Workflows can pull up relevant knowledge base information, suggest replies, update the status of a ticket and automatically notify customers. Complex or sensitive requests can be escalated to your human agents so your support team can quickly resolve requests and offer a more consistent experience.",
-          stat: "60% Fewer",
+          stat: "Routed",
           statLabel: "Manual Handoffs",
           icon: FiRefreshCw,
         },
@@ -110,7 +110,7 @@ const aiSolutions = [
           title: "Intelligent Employee Onboarding Workflows",
           description:
             "Simplify your onboarding process by streamlining your recruitment, documentation, approvals and communication processes. Once a candidate accepts their role, you can automatically begin gathering documents, sending onboarding forms, notifying HR and IT, creating tasks and scheduling orientation. With AI assistance using official company resources, you can help organise any documents sent in and answer standard policy related questions. This keeps everyone up to date, reduces any repeat admin work and makes starting a new role easier for new employees. However it does mean that sensitive employment decisions are passed onto authorised people.",
-          stat: "3x Faster",
+          stat: "Guided",
           statLabel: "Onboarding Cycle",
           icon: FiUsers,
         },
@@ -120,7 +120,7 @@ const aiSolutions = [
           title: "AI-Powered Lead Qualification and CRM Automation",
           description:
             "Turn incoming enquiries into organised sales opportunities without relying on manual data entry and repetitive follow-ups. AI can analyse lead forms, emails, and conversations to extract customer details, identify intent, summarise requirements, and categorise leads against your predefined qualification criteria. Automated workflows can create or update CRM records, assign leads to the right sales representatives, schedule follow-up reminders, and trigger personalised outreach for review or delivery. Give your sales team clearer priorities, faster lead handling, and more time to focus on building relationships and closing deals.",
-          stat: "45% Higher",
+          stat: "Prompt",
           statLabel: "Lead Response Rate",
           icon: FiTarget,
         },
@@ -275,8 +275,8 @@ const aiSolutions = [
     slug: "rag-development",
     section1: {
       tagline: "CUSTOM RAG DEVELOPMENT & AI KNOWLEDGE SOLUTIONS",
-      titlePrefix: "Build Smarter AI Applications With",
-      titleItalic: "Custom Retrieval-Augmented Generation (RAG)",
+      titlePrefix: "RAG Development",
+      titleItalic: "Services in India",
       titleSuffix: "",
       description:
         "Your business has valuable information, but finding the right answers across documents, databases, and internal systems can slow everything down. Retrieval-Augmented Generation (RAG) makes that knowledge accessible to AI applications by connecting large language models (LLMs) with your own business data. Our custom RAG development solutions help businesses build intelligent AI chatbots, knowledge assistants, and document search systems that retrieve relevant information and deliver context-aware answers. Turn scattered business knowledge into a smarter resource for your customers and team.",
@@ -308,7 +308,7 @@ const aiSolutions = [
       storyParagraph2:
         "Get business insights in minutes. RAG-based AI solutions reduce the time it takes to access information whilst removing repetitive processes and helping teams to be more efficient. Whether it's helping your team respond to customer queries or discovering key business insights you'll be able to reduce the time spent searching. Being able to get your hands on the right information faster will allow your decision makers to act quickly, uncover new opportunities and make data driven decisions.",
       overviewContext:
-        "There is no point having a separate AI tool if you are not solving a business problem. At Marketing Potter we work with our engineers to understand business needs, find the right opportunity and build custom RAG tools that help business owners to get better business insights. Let us help you find the right AI solution to improve your customer support and make your business more efficient.",
+        "There is no point having a separate AI tool if you are not solving a business problem. At Marketing Potter we work to understand business needs, find the right opportunity and build custom RAG tools that help business owners to get better business insights. Let us help you find the right AI solution to improve your customer support and make your business more efficient.",
       capabilities: [
         "Beyond Traditional AI Development",
         "Business-First AI Engineering",
@@ -489,8 +489,8 @@ const aiSolutions = [
     slug: "ai-agents",
     section1: {
       tagline: "AI AGENTS THAT WORK BEYOND AUTOMATION",
-      titlePrefix: "Stop Managing Every Task. Let Intelligent AI Agents",
-      titleItalic: "Take the Lead",
+      titlePrefix: "AI Agent Development",
+      titleItalic: "Company in India",
       titleSuffix: "",
       description:
         "The nature of business is changing. Being able to respond quickly is providing an edge. Manual processes will take up a lot of time. Intelligent AI agents can process information, organize, and manage your workflow throughout your business. With Marketing Potter we can help you implement bespoke AI agent solutions to help you streamline your processes, become more responsive, and get your business ready for the next step. Start working smarter with the systems you build.",
@@ -520,7 +520,7 @@ const aiSolutions = [
       storyParagraph1:
         "Business are changing faster than ever before. Many companies are starting to look at using AI agents to help manage their customers. Whilst innovative companies are finding new ways to reduce manual tasks and increase efficiency, businesses which are still using traditional methods may get left behind. Every day lost doing repetitive tasks can be used to innovate, improve customers and grow your business. AI is a brilliant opportunity to improve your business. Don’t miss out. How long are you going to wait?",
       storyParagraph2:
-        "By combining artificial intelligence engineering and business strategies, Marketing Potter provides solutions that solve problems in your business. Our engineers build bespoke AI agents by using large language models, APIs, tools, contextual data and automating workflows to help you complete tasks that would typically take many steps to complete manually. Whether it is processing orders for your e-commerce platform, managing real estate enquires, simplifying healthcare admin or improving your sales process, we will create bespoke AI solutions to match your business. This means you will have a more integrated operation with less repetitive tasks, quicker processes and an increased ability to grow.",
+        "By combining artificial intelligence engineering and business strategies, Marketing Potter provides solutions that solve problems in your business. We build bespoke AI agents by using large language models, APIs, tools, contextual data and automating workflows to help you complete tasks that would typically take many steps to complete manually. Whether it is processing orders for your e-commerce platform, managing real estate enquires, simplifying healthcare admin or improving your sales process, we will create bespoke AI solutions to match your business. This means you will have a more integrated operation with less repetitive tasks, quicker processes and an increased ability to grow.",
       overviewContext:
         "At Marketing Potter, we go beyond individual AI tools and provide AI Agent creation, end-to-end software engineering, API integration and digital growth solutions that will allow you to build your own tech stack. We take a software engineering approach to AI and bring everything together in a unified solution. We offer custom AI agents, business automation, web applications and digital growth solutions to help your business build their infrastructure to stand out in an increasingly AI driven market. Don’t just use another AI tool, build an intelligent foundation for your business.",
       capabilities: [
@@ -756,9 +756,9 @@ const aiSolutions = [
     slug: "chatbots",
     section1: {
       tagline: "CUSTOM AI CHATBOT DEVELOPMENT COMPANY",
-      titlePrefix: "Build AI Chatbots That Turn",
-      titleItalic: "Conversations",
-      titleSuffix: "Into Business Opportunities",
+      titlePrefix: "AI Chatbot Development",
+      titleItalic: "in Delhi NCR",
+      titleSuffix: "",
       description:
         "Are you still manually handling customer interactions? Enhance the customer experience by using AI chatbot development. We create smart chatbots to analyse customer questions, provide accurate answers, reduce repetitive support tasks, and keep your business available 24/7.",
       backgroundImage:
@@ -817,7 +817,7 @@ const aiSolutions = [
           title: "Connect Business Systems & Make Smarter Decisions",
           description:
             "Integrate directly with your CRM, website, database, e-commerce, and booking systems. Fetch real-time information, trigger actions, and use chatbot analytics to spot trends and identify areas for improvement.",
-          stat: "100%",
+          stat: "Captured",
           statLabel: "Connected Ecosystem",
           icon: FiDatabase,
         },
@@ -999,9 +999,9 @@ const aiSolutions = [
     slug: "llm-integration",
     section1: {
       tagline: "AI-POWERED SOFTWARE DEVELOPMENT & LLM INTEGRATION",
-      titlePrefix: "Build Smarter AI-Powered Software With Custom",
-      titleItalic: "LLM",
-      titleSuffix: "Integration Solutions",
+      titlePrefix: "LLM Integration",
+      titleItalic: "Services in India",
+      titleSuffix: "",
       description:
         "Looking to build AI powered software or add intelligent features or functions to your current applications? Our custom LLM integration services can help you turn your business concepts and traditional software solutions into smart solutions. We can help you integrate large language models into your existing solutions or build new AI powered applications to help automate processes, improve user experience and open up new opportunities.",
       backgroundImage:

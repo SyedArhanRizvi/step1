@@ -8,7 +8,7 @@ const SERVICES_ITEMS = [
   {
     id: "android",
     number: "01",
-    label: "Android Apps",
+    label: "Android App Development",
     subtitle: "Native Android Development",
     description:
       "Intuitive, high-performance Android applications built with Kotlin and Jetpack Compose-featuring smooth data sync, push notifications, and scalable backends.",
@@ -20,7 +20,7 @@ const SERVICES_ITEMS = [
   {
     id: "ios",
     number: "02",
-    label: "iOS Apps",
+    label: "iOS App Development",
     subtitle: "Native iOS Development",
     description:
       "Clean, secure iPhone and iPad experiences engineered with Swift and SwiftUI, following Apple’s Human Interface Guidelines for fluid interactions.",
@@ -32,7 +32,7 @@ const SERVICES_ITEMS = [
   {
     id: "cross-platform",
     number: "03",
-    label: "Cross-Platform",
+    label: "Cross-Platform App Development",
     subtitle: "iOS & Android from One Codebase",
     description:
       "Cost-effective mobile apps built with React Native and Flutter-cutting duplicate effort and speeding up updates without compromising native feel.",
@@ -61,9 +61,9 @@ export default function S7() {
             </div>
 
             <h2 className="text-2xl font-semibold leading-[1.1] tracking-tight sm:text-3xl lg:text-4xl xl:text-[60px]">
-              Mobile products{" "}
+              Mobile App Development{" "}
               <span className="font-instrument-serif italic font-normal theme-gradient-text">
-                built to move.
+                Services
               </span>
             </h2>
           </div>

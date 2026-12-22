@@ -1,16 +1,21 @@
-"use client";
 import CSTMSoftwareSlug from "@/components/custom-software/slug/CSTMSoftwareSlug";
 import React from "react";
+import { notFound } from "next/navigation";
 import customSoftwareServices from "@/services/customSoftwares";
+
+export function generateStaticParams() {
+  return customSoftwareServices.map((service) => ({ slug: service.slug }));
+}
 
 async function page({ params }) {
   const { slug } = await params;
-  const pageData = customSoftwareServices.filter((obj) => obj.slug.match(slug));
-  const data = pageData[0];
-  if (!data || data === undefined) {
-    return notFound();
+  const data = customSoftwareServices.find((obj) => obj.slug === slug);
+  if (!data) {
+    notFound();
   }
-  return <CSTMSoftwareSlug data={data} />;
+  // Pass only the slug: service data contains icon components that
+  // cannot cross the server/client boundary as props.
+  return <CSTMSoftwareSlug slug={slug} />;
 }
 
 export default page;

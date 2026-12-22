@@ -65,9 +65,9 @@ export default function S5() {
         </span>
 
         <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight theme-text-dark leading-[1.12] max-w-4xl mx-auto">
-          Design That Works as Hard as{" "}
+          Our creative design process: from brief to{" "}
           <em className="font-instrument-serif italic font-normal theme-text-primary">
-            Your SEO Strategy Does
+            ad-ready assets
           </em>
         </h2>
 

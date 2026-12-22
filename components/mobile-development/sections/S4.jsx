@@ -20,8 +20,8 @@ const APPROACH_CARDS = [
       "Selecting the right technology stack affects your application's performance, development cost, maintenance, and scalability. Marketing Potter assesses the features you want to implement, your target platform, integration requirements, budget, and long-term goals.",
     detailParagraph:
       "Depending on your project requirements, Marketing Potter develops cross-platform apps with React Native or Flutter, native iOS apps with Swift, and native Android apps with Kotlin. Backend services use suitable technologies such as Node.js, PostgreSQL, or MongoDB.",
-    interlinkHref: "/services/mobile/tech-stack",
-    interlinkLabel: "Find Your Perfect Tech Stack Here ",
+    interlinkHref: "/app-development/cross-platform-apps",
+    interlinkLabel: "Compare Cross-Platform App Development ",
   },
   {
     step: "02",
@@ -31,8 +31,8 @@ const APPROACH_CARDS = [
       "Your application's performance depends on how well its codebase, networking, databases, media, and backend are implemented. Marketing Potter identifies bottlenecks, optimises API requests, removes unnecessary processes, improves media loading, and tests the application across all supported devices.",
     detailParagraph:
       "Marketing Potter tests your application across key user journeys and under the expected workload. This helps improve the app's responsiveness and usability.",
-    interlinkHref: "/services/mobile/performance-optimization",
-    interlinkLabel: "Improve Your App Performance Here ",
+    interlinkHref: "/app-development/android-apps",
+    interlinkLabel: "Explore Android App Development ",
   },
   {
     step: "03",
@@ -53,8 +53,8 @@ const APPROACH_CARDS = [
       "When launching your app, it is important to help users find your product, understand its benefits, and move from interest to installation or enquiry.",
     detailParagraph:
       "Marketing Potter provides an app visibility strategy supported by digital marketing. App Store Optimisation (ASO) improves your app store listing through its description, images, keywords, and other relevant elements. Marketing Potter also provides SEO, Answer Engine Optimisation (AEO), and Generative Engine Optimisation (GEO) to improve the discoverability of related landing pages, product pages, and helpful content. Marketing Potter tailors the marketing strategy to your audience, business model, and launch goals.",
-    interlinkHref: "/services/mobile/app-marketing",
-    interlinkLabel: "Plan Your App Launch Strategy Here ",
+    interlinkHref: "/digital-marketing",
+    interlinkLabel: "Plan Your App Launch Marketing ",
   },
 ];
 

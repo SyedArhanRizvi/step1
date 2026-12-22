@@ -7,10 +7,10 @@ import { FiArrowUpRight, FiCheckCircle } from "react-icons/fi";
 const DIFFERENTIATORS_STATS = [
   {
     id: "stat-1",
-    metric: "100%",
-    title: "Custom Code Base",
+    metric: "Own",
+    title: "Code Ownership Agreed Upfront",
     description:
-      "Startups and enterprises choose us for zero monthly per-seat licensing fees and 100% proprietary source code ownership from day one.",
+      "No per-seat licence fees from us for software built for you. Source-code, IP, hosting and data-access terms are agreed in writing before development begins.",
     linkText: "Explore our architecture standards",
     href: "/contact-us",
   },
@@ -19,7 +19,7 @@ const DIFFERENTIATORS_STATS = [
     metric: "Fast",
     title: "Performance & Velocity",
     description:
-      "Custom software systems built with Next.js 15, Node.js, and optimized database pipelines delivered with maximum speed and security.",
+      "Custom software built with modern web technology such as Next.js and Node.js, with performance planned around your users and data.",
     linkText: "Schedule a tech stack consultation",
     href: "/contact-us",
   },
@@ -58,9 +58,9 @@ export default function S4() {
             WHY WE ARE DIFFERENT
           </span>
           <h2 className="text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-[#0a211f] leading-[1.08]">
-            The best return on{" "}
+            Honest scope,{" "}
             <em className="font-instrument-serif italic font-normal text-[#184d43]">
-              your investment
+              clear ownership
             </em>
           </h2>
         </div>
@@ -114,13 +114,13 @@ export default function S4() {
               <span>READY TO ELEVATE YOUR TECH STACK?</span>
             </div>
             <h3 className="text-3xl sm:text-5xl font-light tracking-tight leading-tight">
-              Ready to build custom software that{" "}
+              Ready to discuss custom software for{" "}
               <em className="font-instrument-serif italic text-[#d8ff85]">
-                drives real growth?
+                your workflow?
               </em>
             </h3>
             <p className="text-xs sm:text-sm text-white/70 font-light leading-relaxed">
-              Book a direct strategy call with our engineering leaders to analyze your existing workflow and receive a custom development proposal within 48 hours.
+              Book a scoping call to walk through your current workflow. We will outline a first phase and a written estimate — or tell you if a ready-made product fits better.
             </p>
           </div>
 
@@ -129,7 +129,7 @@ export default function S4() {
               href="/contact-us"
               className="highlight-button-styling w-full sm:w-auto text-center inline-flex items-center justify-center gap-3 font-semibold py-4 px-8 text-xs uppercase tracking-wider transition-all duration-300 shadow-lg"
             >
-              <span>Schedule Strategy Call</span>
+              <span>Book a Scoping Call</span>
               <FiArrowUpRight className="w-4 h-4" />
             </Link>
 

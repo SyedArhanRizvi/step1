@@ -13,19 +13,19 @@ import {
 
 const MOBILE_INNER_PAGES = [
   {
-    label: "Android Apps",
+    label: "Android App Development",
     subtitle: "Native Android applications engineered for performance",
     href: "/app-development/android-apps",
     icon: FiSmartphone,
   },
   {
-    label: "iOS Apps",
+    label: "iOS App Development",
     subtitle: "Sleek iOS applications built for Apple ecosystems",
     href: "/app-development/ios-apps",
     icon: FiSmartphone,
   },
   {
-    label: "Cross Platform Apps",
+    label: "Cross-Platform App Development",
     subtitle: "Single codebase solutions for maximum efficiency",
     href: "/app-development/cross-platform-apps",
     icon: FiRepeat,
@@ -77,21 +77,24 @@ export default function S1() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.07] border border-white/15 backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-emerald-400 shrink-0" />
               <span className="text-[11px] sm:text-xs font-mono tracking-wider uppercase text-white/85">
-                Mobile App Development · Delhi NCR
+                Mobile App Development · Greater Noida, Delhi NCR
               </span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl xl:text-6xl font-light tracking-tight text-white leading-[1.08]">
-              Mobile App Development Built for{" "}
+              Mobile App Development Company in{" "}
               <em className="font-instrument-serif italic font-normal pr-2 text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-pink-200 to-amber-200">
-                Scale & Growth {" "}
+                Greater Noida{" "}
               </em>
             </h1>
 
             <p className="text-sm sm:text-base lg:text-[17px] text-white/75 font-light leading-relaxed max-w-2xl">
-              From first-version MVPs to full-scale mobile products, Marketing
-              Potter designs and engineers intuitive applications around your
-              users, performance goals, and long-term roadmap.
+              Marketing Potter is a founder-led mobile app development company
+              in Greater Noida, Delhi NCR, serving businesses in Noida and
+              across India online or by appointment. From first-version MVPs
+              to full-scale mobile products, we design and engineer Android,
+              iOS and cross-platform applications around your users,
+              performance goals, and long-term roadmap.
             </p>
 
             <div className="pt-1 flex flex-wrap items-center gap-4">
@@ -114,9 +117,9 @@ export default function S1() {
                   <div key={pillar.title} className="space-y-1.5">
                     <div className="flex items-center gap-2">
                       <Icon className={`w-4 h-4 shrink-0 ${pillar.accent}`} />
-                      <h2 className="text-xs sm:text-sm font-medium text-white">
+                      <p className="text-xs sm:text-sm font-medium text-white">
                         {pillar.title}
-                      </h2>
+                      </p>
                     </div>
                     <p className="text-xs text-white/60 leading-relaxed">
                       {pillar.description}
@@ -136,7 +139,7 @@ export default function S1() {
                     Specializations
                   </p>
                   <h2 className="text-lg sm:text-xl font-medium text-white mt-0.5">
-                    Mobile Development
+                    Android, iOS &amp; Cross-Platform App Development Services
                   </h2>
                 </div>
                 <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-white/10 text-white/80">

@@ -38,7 +38,7 @@ export default function S2({
   titleItalic = "Real Business Needs",
   storyProblem = "Mobile application development goes far beyond designing screens and navigation. Behind every responsive interface, application logic, database operations, API integrations, authentication, and network requests work together to deliver a reliable user experience.",
   storySolution = "Marketing Potter approaches app development as a complete engineering process, covering product planning, UI/UX design, technology selection, backend architecture, application testing, and deployment. The focus is on building applications that work reliably across supported devices, handle expected user demand, protect sensitive data, and remain maintainable as business requirements evolve.",
-  storyTarget = "For businesses looking for a mobile app development company in Delhi NCR, Marketing Potter combines product-focused development with practical engineering to transform ideas into functional digital products.",
+  storyTarget = "For businesses looking for a mobile app development company in Greater Noida, Noida or Delhi NCR, Marketing Potter combines product-focused development with practical engineering to transform ideas into functional digital products, serving clients across India online or by appointment.",
   imageSrc = "/app-development/Neon Mobile App Development Studio.jpg",
   highlights = DEFAULT_HIGHLIGHT_POINTS,
 }) {
@@ -87,8 +87,8 @@ export default function S2({
             <div className="relative w-full aspect-[4/5] max-h-[520px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent group mx-auto">
               <img loading="lazy" decoding="async"
                 src={imageSrc}
-                alt="Best Mobile App Development Agency In Delhi NCR, India - Marketing Potter"
-                title="Best Mobile App Development Agency In Delhi NCR, India - Marketing Potter"
+                alt="Mobile app development company in Greater Noida, Delhi NCR - Marketing Potter"
+                title="Mobile app development company in Greater Noida, Delhi NCR - Marketing Potter"
                 className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.02] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 

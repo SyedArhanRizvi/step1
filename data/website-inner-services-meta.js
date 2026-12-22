@@ -6,13 +6,16 @@ export const websiteInnerServicesMeta = [
   {
     slug: "business-website",
 
+    serviceName: "Business Website Development",
+    serviceType: "Business Website Design and Development",
+
     path: "/website-devlopment/business-website",
 
     // SEO metadata
-    metaTitle: "Business Website Development in Delhi NCR | Marketing Potter",
+    metaTitle: "Business Website Development, Greater Noida | Marketing Potter",
 
     metaDescription:
-      "Get a professional business website built for speed, mobile users and search visibility. Marketing Potter serves businesses in Delhi NCR and across India.",
+      "Get a mobile-first business website in Greater Noida, Delhi NCR with clear services, WhatsApp and enquiry forms, built to support calls and genuine enquiries.",
 
     metaKeywords: [
       "business website development",
@@ -102,7 +105,7 @@ export const websiteInnerServicesMeta = [
     metaTitle: "Portfolio Website Development in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Build a professional portfolio website with custom design, responsive layouts, project showcases and SEO-friendly content. Marketing Potter serves Delhi NCR and India.",
+      "Portfolio website development in Delhi NCR for freelancers and professionals — showcase your work clearly and make it easy for clients to enquire.",
 
     metaKeywords: [
       "portfolio website development",
@@ -226,10 +229,10 @@ export const websiteInnerServicesMeta = [
     serviceType: "E-commerce Website Design and Development",
 
     // SEO metadata
-    metaTitle: "E-commerce Development Agency in India | Marketing Potter",
+    metaTitle: "Ecommerce Website Development in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Build a fast, SEO-friendly online store with Shopify, Magento, or custom e-commerce development. Marketing Potter helps businesses in India sell online.",
+      "Ecommerce website development in Delhi NCR and India — mobile-first online stores with UPI payments, shipping and product SEO. Request a scoped quote.",
 
     metaKeywords: [
       "ecommerce development agency in India",
@@ -360,10 +363,10 @@ export const websiteInnerServicesMeta = [
     serviceType: "Landing Page Design and Development",
 
     // SEO metadata
-    metaTitle: "Landing Page Development in Delhi NCR | Marketing Potter",
+    metaTitle: "Landing Page Design Services in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Get affordable, high-converting landing page design and development for Google Ads, Meta Ads and lead generation. Serving Delhi NCR and businesses across India.",
+      "Landing page design in Delhi NCR for Google Ads and Meta Ads — one offer, fast mobile pages, WhatsApp and tracked enquiry forms. Request a quote.",
 
     metaKeywords: [
       "landing page development",
@@ -487,10 +490,10 @@ export const websiteInnerServicesMeta = [
 
     // SEO metadata
     metaTitle:
-      "Custom Software Development Agency in Delhi NCR | Marketing Potter",
+      "Custom Web Application Development, Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Looking for a software development agency? Marketing Potter builds custom web applications, business software, dashboards and scalable digital systems in Delhi NCR and across India.",
+      "Custom web application development in Delhi NCR — dashboards, portals and business software around your workflow. Discuss your requirements with us.",
 
     metaKeywords: [
       "software development agency",
@@ -651,10 +654,10 @@ export const websiteInnerServicesMeta = [
     serviceType: "SaaS Platform and Software-as-a-Service Development",
 
     // SEO metadata
-    metaTitle: "SaaS Development Company in India | Marketing Potter",
+    metaTitle: "SaaS Development Company in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Marketing Potter develops scalable SaaS platforms, B2B SaaS products, custom MVPs, and software-as-a-service solutions for startups and businesses.",
+      "SaaS development in Delhi NCR and India — MVP, multi-tenant platforms, subscriptions and dashboards, scoped honestly around your product. Talk to us.",
 
     metaKeywords: [
       "SaaS development company",
