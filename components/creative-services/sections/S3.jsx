@@ -6,8 +6,8 @@ import { FiArrowUpRight, FiCheckCircle } from "react-icons/fi";
 
 const DEFAULT_CONTENT = {
   sectionTag: "STRATEGIC BRAND IDENTITY DESIGN",
-  titlePrefix: "Your Brand Deserves",
-  titleItalic: "More Than Generic Design",
+  titlePrefix: "Branding & creative design",
+  titleItalic: "for growing businesses",
   headline:
     "Creative visual assets are often the very first touchpoint where your business meets your market. Distinction is a genuine competitive advantage, especially when you're competing for attention in a crowded space.",
   paragraph:
