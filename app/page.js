@@ -145,13 +145,15 @@ const schemaGraph = {
 function page() {
   return (
     <>
-      <script
-        type="application/ld+json"
+      <div hidden aria-hidden="true" style={{ display: "none" }}>
+        <script
+          type="application/ld+json"
         style={{ display: "none" }}
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c"),
-        }}
-      />
+          }}
+        />
+      </div>
       <Home />
     </>
   );
