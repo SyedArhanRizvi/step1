@@ -1,6 +1,7 @@
 "use client";
 
 import { submitEnquiry, ENQUIRY_ERROR_MESSAGE } from "@/lib/enquiry";
+import { GENERAL_SERVICES } from "@/lib/enquiry-services";
 
 import React, { useContext, useEffect, useRef, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
@@ -29,14 +30,7 @@ import { PopupFormContext } from "@/context/Form.Context";
 /*  CONFIG                                                                    */
 /* -------------------------------------------------------------------------- */
 
-const SERVICES = [
-  "Website Development",
-  "SEO Service",
-  "Digital Marketing",
-  "AI Solution",
-  "Creative Services",
-  "Others",
-];
+const SERVICES = [...GENERAL_SERVICES, "Others"];
 
 // Your logo (put the file in /public). Shown on a white chip so both
 // dark and light logos stay visible. If the file is missing, a text

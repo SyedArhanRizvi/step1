@@ -6,6 +6,7 @@ import S4 from "./sections/S4";
 import S5 from "./sections/S5";
 import S9 from "./sections/S9";
 import S6 from "../services/website-development/sections/S6";
+import { DIGITAL_SERVICES } from "@/lib/enquiry-services";
 import S8 from "./sections/S8";
 import CampaignServices from "./sections/CampaignServices";
 import SeoContent from "./SeoContent";
@@ -21,7 +22,7 @@ function DigitalMarketingPage() {
       <CampaignServices />
       <S5></S5>
       <div className="">
-        <S6></S6>
+        <S6 servicesOptions={DIGITAL_SERVICES} source="digital-marketing" selectPlaceholder="Select a marketing service"></S6>
       </div>
       <SeoContent />
       <S8

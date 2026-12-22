@@ -27,7 +27,7 @@ function CSTMSoftwareSlug({ slug }) {
       <S5></S5>
       <S6 data={section6}></S6>
       <SeoFaqSection meta={meta} />
-      <S7></S7>
+      <S7 slug={slug}></S7>
       <S8></S8>
       <S9></S9>
     </>

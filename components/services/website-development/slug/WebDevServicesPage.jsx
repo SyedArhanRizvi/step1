@@ -24,7 +24,7 @@ function WebDevServicesPage({ data }) {
       <S5 {...section5}></S5>
       <S6></S6>
       <S7></S7>
-      <S8></S8>
+      <S8 slug={data.slug}></S8>
       <S10 faqs={faq}></S10>
     </>
   );

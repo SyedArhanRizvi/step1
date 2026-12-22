@@ -15,25 +15,20 @@ import {
   FiArrowUpRight,
 } from "react-icons/fi";
 
-const DEFAULT_SERVICES = [
-  "Business Website",
-  "Corporate Website",
-  "Portfolio Website",
-  "E-Commerce Website",
-  "Landing Pages",
-  "Custom Web Applications",
-  "SaaS Platforms",
-];
+import { WEBSITE_SERVICES } from "@/lib/enquiry-services";
 
 export default function S6({
-  servicesOptions = DEFAULT_SERVICES,
+  servicesOptions = WEBSITE_SERVICES,
+  defaultService = "",
+  source = "website-development",
+  selectPlaceholder = "Select a service",
   formImage = "/form-section.jpg",
 }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
-    service: "",
+    service: defaultService,
     message: "",
   });
 
@@ -44,9 +39,9 @@ export default function S6({
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await submitEnquiry({ source: "website-development", ...formData });
+      await submitEnquiry({ source, ...formData });
       alert("Thank you! Your enquiry has been received. We will get back to you shortly.");
-      setFormData({ name: "", email: "", phone: "", service: "", message: "" });
+      setFormData({ name: "", email: "", phone: "", service: defaultService, message: "" });
     } catch {
       alert(ENQUIRY_ERROR_MESSAGE);
     }
@@ -247,7 +242,7 @@ export default function S6({
                     className="w-full bg-transparent border-b-2 border-[var(--color-primary)] focus:border-[var(--color-primary)]/80 py-1.5 lg:py-1 text-sm sm:text-base theme-text-dark outline-none transition-colors cursor-pointer [&>option]:bg-white [&>option]:text-[#111827]"
                   >
                     <option value="" disabled>
-                      Select a web service
+                      {selectPlaceholder}
                     </option>
                     {servicesOptions.map((opt, index) => (
                       <option key={index} value={opt}>

@@ -9,6 +9,7 @@ import SeoContent from "./SeoContent";
 import PPC from "./sections/PPC";
 import Meta from "./sections/Meta";
 import { digitalMarketingInnerMeta } from "@/data/digital-marketing-inner-services-meta";
+import { DIGITAL_SERVICES, SERVICE_BY_SLUG } from "@/lib/enquiry-services";
 
 function DMSlugPage({ data, slug }) {
   const { section1, section2, section3, section4, section8 } = data;
@@ -30,7 +31,7 @@ function DMSlugPage({ data, slug }) {
       )}
 
       {(slug === "meta-ads-agency") && <Meta />}
-      <S6></S6>
+      <S6 servicesOptions={DIGITAL_SERVICES} defaultService={SERVICE_BY_SLUG[slug] || ""} source={`digital-marketing/${slug}`} selectPlaceholder="Select a marketing service"></S6>
       <SeoContent content={meta?.seoContent} />
       <S8 faqData={faqData}></S8>
     </>
