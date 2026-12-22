@@ -273,9 +273,9 @@ export default function Footer() {
             <Image
               src="/logo/marketing-potter-transparent.svg"
               alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
-              width={140}
-              height={40}
-              className="h-11 w-auto object-contain"
+              width={200}
+              height={46}
+              className="h-auto w-[200px] max-w-[200px] object-contain"
               priority
             />
             <span className="text-[11px] text-white/60">
