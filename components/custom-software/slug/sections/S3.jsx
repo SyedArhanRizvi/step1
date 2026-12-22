@@ -6,30 +6,30 @@ import { FiPlay, FiArrowUpRight, FiCheckCircle, FiCpu } from "react-icons/fi";
 
 const DEFAULT_S3_DATA = {
   row1: {
-    tag: "03 // OUR ENGINEERING DNA",
-    titlePrefix: "The custom software partner your enterprise",
+    tag: "03 // HOW WE WORK",
+    titlePrefix: "The custom software partner your business",
     titleItalic: "has been asking for",
     titleSuffix: "",
     description:
-      "Most businesses struggle with rigid off-the-shelf platforms that limit scalability. Our senior full-stack architects solve real-world operational bottlenecks by engineering bespoke, high-performance systems tailored precisely to your workflows.",
-    subText: "See us as an extension of your core team, freeing your internal resources to focus on high-impact business growth and strategic execution.",
-    ctaText: "Book a Demo",
+      "As a founder-led agency, we solve operational bottlenecks with custom systems tailored to your workflows, bringing in specialist freelancers where a project needs them.",
+    subText: "You deal directly with the founder, with specialist freelancers brought in where a project needs them.",
+    ctaText: "Discuss Your Requirement",
     ctaLink: "/contact-us",
     videoThumbnail: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200",
   },
   row2: {
     tag: "EXPERT PROBLEM-SOLVING",
     titlePrefix: "Beyond standard code.",
-    titleItalic: "AI-first architecture,",
-    titleSuffix: "built to eliminate operational friction.",
-    description: "What happens when you redesign how business software is built? By merging rigorous agile engineering with cutting-edge automation, your team experiences fewer deployment bugs, razor-sharp pipeline visibility, and stronger data integrity.",
+    titleItalic: "practical architecture,",
+    titleSuffix: "built around your workflow.",
+    description: "Careful engineering plus practical automation gives your team clearer visibility and more reliable records, without replacing tools that already work.",
     bulletPoints: [
-      "Zero vendor lock-in with 100% IP & source code ownership",
-      "Sub-second query response times under high concurrency",
+      "Source-code and IP ownership agreed in writing",
+      "Performance planned around your users and data volume",
       "Automated deployment pipelines with backups and monitoring"
     ],
-    ctaText: "Explore Our Methodology",
-    ctaLink: "/methodology",
+    ctaText: "About Marketing Potter",
+    ctaLink: "/about-us",
     showcaseImage: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=1200",
   }
 };
@@ -49,7 +49,7 @@ export default function S3({ data }) {
             <div className="absolute inset-0 z-0">
               <img loading="lazy" decoding="async"
                 src={content.row1.videoThumbnail}
-                alt="Engineering Team Collaboration"
+                alt="Custom software planning and development"
                 className="w-full h-full object-cover object-center opacity-50 scale-105 group-hover:scale-100 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a211f] via-[#0a211f]/40 to-transparent" />
@@ -160,7 +160,7 @@ export default function S3({ data }) {
             <div className="absolute inset-0 z-0">
               <img loading="lazy" decoding="async"
                 src={content.row2.showcaseImage}
-                alt="Expert Software Development Team"
+                alt="Custom software development"
                 className="w-full h-full object-cover object-center opacity-65"
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-[#0a211f]/80 via-transparent to-transparent" />
@@ -170,10 +170,10 @@ export default function S3({ data }) {
             <div className="absolute bottom-6 left-6 right-6 z-10 bg-white/95 backdrop-blur-md p-5 sm:p-6 rounded-[20px] shadow-2xl flex items-center justify-between gap-4 border border-white/40">
               <div className="space-y-1">
                 <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#0a211f]/60">
-                  Verified Engineering Standard
+                  Founder-Led, Honest Scope
                 </span>
                 <p className="text-sm sm:text-base font-bold text-[#0a211f]">
-                  100% In-House Senior Developers & Architects
+                  Founder-Led Development, Specialists Where Needed
                 </p>
               </div>
               <div className="w-10 h-10 rounded-full bg-[#0a211f] text-[#d8ff85] flex items-center justify-center shrink-0">

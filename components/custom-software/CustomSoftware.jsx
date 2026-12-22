@@ -5,8 +5,9 @@ import S3 from "./sections/S3";
 import S4 from "./sections/S4";
 import S5 from "./sections/S5";
 import S6 from "./sections/S6";
-import S7 from "./sections/S7";
 import S8 from "./sections/S8";
+import SeoFaqSection from "./SeoFaqSection";
+import { customSoftwareHubMeta } from "@/data/custom-software-inner-services-meta";
 
 function CustomSoftware() {
   return (
@@ -17,7 +18,7 @@ function CustomSoftware() {
       <S4></S4>
       <div className="background-color2 pt-20 lg:pt-32"><S5></S5></div>
       <S6></S6>
-      <S7></S7>
+      <SeoFaqSection meta={customSoftwareHubMeta} />
       <S8></S8>
     </>
   );

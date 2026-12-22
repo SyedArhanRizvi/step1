@@ -18,7 +18,7 @@ const SOFTWARE_SERVICES = [
     label: "CRM Systems",
     title: "Customized CRM Solutions",
     description:
-      "Engineered to match your exact sales cycle. Manage pipelines, automate lead tracking, and generate real-time customer intelligence.",
+      "Built around your sales cycle: lead capture, pipeline stages, follow-up reminders and sales reports.",
     href: "/custom-software/crm-development",
     icon: FiTrello,
     badge: "Sales & Leads",
@@ -30,7 +30,7 @@ const SOFTWARE_SERVICES = [
     label: "ERP Platforms",
     title: "Unified ERP Systems",
     description:
-      "Connect inventory, HR, payroll, supply chain, and procurement into a single unified high-performance cloud backbone.",
+      "Connect inventory, purchase, sales, GST billing and reports on one shared set of data, module by module.",
     href: "/custom-software/erp-development",
     icon: FiDatabase,
     badge: "Core Operations",
@@ -42,7 +42,7 @@ const SOFTWARE_SERVICES = [
     label: "Business Automation",
     title: "End-to-End Automation",
     description:
-      "Eliminate manual data entry, connect disconnected software platforms, and run automated operational workflows 24/7.",
+      "Connect disconnected tools and automate approvals, reminders, sync and reports — with exceptions routed to a person.",
     href: "/custom-software/business-automation",
     icon: FiZap,
     badge: "Efficiency Engine",
@@ -52,9 +52,9 @@ const SOFTWARE_SERVICES = [
   {
     id: "dashboard",
     label: "Custom Dashboards",
-    title: "Real-Time Data Analytics",
+    title: "Live KPI Dashboards",
     description:
-      "Turn complex data streams into high-speed, interactive visual dashboards for rapid executive decision-making.",
+      "Turn CRM, ERP and business data into clear dashboards for daily decisions, with role-based views.",
     href: "/custom-software/dashboard-development",
     icon: FiActivity,
     badge: "Real-Time BI",
@@ -64,7 +64,7 @@ const SOFTWARE_SERVICES = [
   {
     id: "cloud",
     label: "Cloud Architecture",
-    title: "Enterprise Cloud Systems",
+    title: "Hosting & Support Planning",
     description:
       "Cloud architecture planned for reliability, backups and scaling as your usage grows.",
     href: "/custom-software",
@@ -116,19 +116,19 @@ export default function S3() {
           <div className="inline-flex items-center gap-2 bg-[#0a211f]/5 border border-[#0a211f]/15 px-4 py-1.5 rounded-full shadow-sm mb-2">
             <span className="w-2 h-2 rounded-full bg-[#184d43] animate-pulse" />
             <span className="text-xs font-mono font-bold uppercase tracking-widest text-[#0a211f]">
-              Empower Your Business With Custom Software
+              Custom Software Services in Greater Noida & Across India
             </span>
           </div>
 
           <h2 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#0a211f] leading-[1.05]">
-            Engineered Software for{" "}
+            Custom CRM, ERP, Automation & Dashboards for{" "}
             <em className="font-instrument-serif italic font-normal text-[#184d43]">
-              Unmatched Growth
+              Your Workflow
             </em>
           </h2>
 
           <p className="text-base sm:text-lg text-[#0a211f]/80 font-medium max-w-2xl mx-auto pt-1 leading-relaxed">
-            Replace fragmented SaaS tools with tailor-made enterprise software designed specifically around your operational workflow.
+            Replace fragmented spreadsheets and tools with software designed around your operational workflow — scoped honestly, built in phases.
           </p>
 
           {/* Annotation 1 */}
@@ -139,7 +139,7 @@ export default function S3() {
           {/* Annotation 2 */}
           <div className="hidden xl:flex absolute -right-20 top-6 flex-col items-center pointer-events-none">
             <span className="font-instrument-serif italic text-[#184d43] text-lg leading-none">
-              Zero Per-Seat Rent
+              No Per-Seat Fees From Us
             </span>
             <svg
               className="w-6 h-6 text-[#0a211f]/40 -rotate-45 mt-1"
@@ -249,7 +249,7 @@ export default function S3() {
           </div>
 
           <p className="text-xs font-mono font-medium text-[#0a211f]/60">
-            Hover over the infinite slider to pause and select any software module
+            Select a software service to see what it covers
           </p>
         </div>
 
