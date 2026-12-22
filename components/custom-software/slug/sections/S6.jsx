@@ -66,7 +66,7 @@ export default function S6({ data }) {
       {/* Subtle Background Radial Glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-gradient-to-b from-[#d8ff85]/15 via-[#EEE2CA]/20 to-transparent blur-[140px] pointer-events-none -z-0" />
 
-      <div className="mx-auto w-full max-w-[1400px] relative z-10 space-y-14 lg:space-y-20">
+      <div className="mx-auto w-full mp-container relative z-10 space-y-14 lg:space-y-20">
         
         {/* SECTION HEADER */}
         <div className="text-center space-y-4 max-w-4xl mx-auto">

@@ -200,7 +200,7 @@ export default function S1({
       </div>
 
       {/* MAIN HERO CONTENT */}
-      <div className="mx-auto w-full max-w-[1366px] px-4 sm:px-8 lg:px-16 relative z-10 my-auto">
+      <div className="mx-auto w-full mp-container relative z-10 my-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-14 xl:gap-16 items-center">
           {/* LEFT COLUMN */}
           <div className="lg:col-span-7 flex flex-col items-start space-y-5 sm:space-y-7 min-w-0">
@@ -374,7 +374,7 @@ export default function S1({
 
                     <button
                       type="submit"
-                      className="w-full theme-gradient-btn inline-flex items-center justify-center gap-2.5 py-3 sm:py-3.5 px-6 rounded-xl font-semibold text-sm text-white transition-all shadow-lg shadow-[#ad459e]/20 hover:shadow-[#ad459e]/40 hover:brightness-110 active:scale-[0.99] mt-1 group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#061526]"
+                      className="w-full theme-gradient-btn inline-flex items-center justify-center gap-2.5 py-3 sm:py-3.5 px-6 rounded-full font-semibold text-sm text-white transition-all shadow-lg shadow-[#ad459e]/20 hover:shadow-[#ad459e]/40 hover:brightness-110 active:scale-[0.99] mt-1 group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-2 focus-visible:ring-offset-[#061526]"
                     >
                       <span>Request Technical Roadmap</span>
                       <FiSend className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -389,7 +389,7 @@ export default function S1({
 
       {/* INFINITE AI SOLUTIONS MARQUEE */}
       <div className="w-full relative z-10 pt-10 sm:pt-14">
-        <div className="mx-auto w-full max-w-[1366px] px-4 sm:px-8 lg:px-16 mb-3 flex items-center justify-between gap-4">
+        <div className="mx-auto w-full mp-container mb-3 flex items-center justify-between gap-4">
           <Link
             href={AI_SOLUTIONS_DATA.link}
             title={`${AI_SOLUTIONS_DATA.title} - ${AI_SOLUTIONS_DATA.subtitle}`}

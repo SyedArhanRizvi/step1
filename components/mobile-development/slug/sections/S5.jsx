@@ -98,7 +98,7 @@ export default function S5({ serviceData }) {
   return (
     <section className="background-color2 relative w-full overflow-hidden pt-16 pb-16 sm:pt-20 sm:pb-28 font-inter-tight">
       {/* 1400px MAX CONTAINER WRAPPER */}
-      <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto w-full mp-container ">
 
         {/* SECTION EYEBROW ROW */}
         <div className="mb-12 flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#0a211f]/8">

@@ -67,7 +67,7 @@ export default function S7() {
 
   return (
     <section className="w-full bg-[var(--bg-dark)] font-inter-tight text-[var(--text-light)] py-16 sm:py-20 lg:py-28 px-5 sm:px-10 lg:px-16 relative">
-      <div className="mx-auto w-full max-w-[1340px]">
+      <div className="mx-auto w-full mp-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start relative">
       {/* LEFT SIDE: Sticky Header */}
 <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-4 lg:pr-6">

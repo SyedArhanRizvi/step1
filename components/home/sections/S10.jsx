@@ -43,7 +43,7 @@ export default function S10() {
   return (
     <section className="w-full background-color2 px-5 pb-16 sm:px-8 sm:pb-20 md:px-12 md:pb-28 theme-text-dark">
       {/* Container wrapper locked to max 1366px */}
-      <div className="mx-auto flex w-full max-w-[1366px] flex-col gap-12 sm:gap-16">
+      <div className="mx-auto flex w-full mp-container flex-col gap-12 sm:gap-16">
         {/* ---------------- Header Section ---------------- */}
         <div className="flex flex-col items-center text-center gap-3 max-w-4xl mx-auto">
           <span className="text-[11px] font-semibold uppercase tracking-[0.2em] theme-text-dark opacity-75">

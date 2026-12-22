@@ -16,7 +16,7 @@ const INDUSTRIES = [
 export default function S2() {
   return (
     <section className="relative w-full background-color2 theme-text-dark font-inter-tight py-20 lg:py-32 px-5 sm:px-8 lg:px-12 border-t border-[#011120]/10 overflow-hidden">
-      <div className="mx-auto w-full max-w-[1366px]">
+      <div className="mx-auto w-full mp-container">
         {/* MAIN 2-COLUMN LAYOUT */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* LEFT COLUMN: EDITORIAL CONTENT & LINKS */}

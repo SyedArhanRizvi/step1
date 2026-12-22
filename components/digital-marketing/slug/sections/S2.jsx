@@ -29,7 +29,7 @@ export default function S2({ introData = DEFAULT_S2_DATA }) {
       <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-[#ad459e]/5 rounded-full blur-[130px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#fa9756]/5 rounded-full blur-[110px] pointer-events-none" />
 
-      <div className="mx-auto w-full max-w-[1400px] relative z-10">
+      <div className="mx-auto w-full mp-container relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* LEFT CONTENT SECTION (COL 6) */}
           <div className="lg:col-span-6 flex flex-col items-start z-10 space-y-4 sm:space-y-5">

@@ -296,7 +296,7 @@ export default function S1() {
   return (
     <section className="relative min-h-screen w-full overflow-hidden theme-bg-dark theme-hero-radial px-5 py-7 sm:px-8 sm:py-10 md:px-12 md:py-16 theme-text-light">
       {/* Container wrapper locked to max 1366px */}
-      <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-10 md:grid-cols-[1.05fr_1fr] md:gap-12 lg:gap-16">
+      <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-10 md:grid-cols-[1.05fr_1fr] md:gap-12 lg:gap-16">
         {/* ---------------- Copy ---------------- */}
         <div className="flex max-w-3xl flex-col gap-7 z-10">
           <span className="inline-flex w-fit items-center gap-2 rounded-full theme-badge px-3.5 py-1.5 text-[12.5px] uppercase tracking-[0.14em]">

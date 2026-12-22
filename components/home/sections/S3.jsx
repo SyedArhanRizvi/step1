@@ -7,7 +7,7 @@ export default function S3() {
   return (
     <section className="w-full theme-bg-light px-5 pb-16 sm:px-8 sm:pb-20 md:px-12 md:pb-28 theme-text-dark">
       {/* Container wrapper locked to max 1366px */}
-      <div className="mx-auto grid w-full max-w-[1366px] grid-cols-1 items-center gap-12 lg:grid-cols-2 md:gap-16 lg:gap-24">
+      <div className="mx-auto grid w-full mp-container grid-cols-1 items-center gap-12 lg:grid-cols-2 md:gap-16 lg:gap-24">
         {/* ---------------- Left Content Column ---------------- */}
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left gap-6 sm:gap-8">
           {/* Top Label & Line Divider */}

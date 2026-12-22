@@ -39,7 +39,7 @@ export default function S3({ data }) {
 
   return (
     <section className="w-full background-color2 normal-text font-inter-tight py-20 lg:py-32 px-4 sm:px-8 lg:px-16 border-b border-[#0a211f]/10 overflow-hidden">
-      <div className="max-w-[1500px] mx-auto space-y-24 lg:space-y-36">
+      <div className="mp-container mx-auto space-y-24 lg:space-y-36">
         
         {/* ROW 1: Media/Video Card Left, Content Right */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">

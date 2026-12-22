@@ -47,7 +47,7 @@ export default function S5() {
       />
 
       {/* Container wrapper locked to max 1366px */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1366px] flex-col gap-12 sm:gap-16">
+      <div className="relative z-10 mx-auto flex w-full mp-container flex-col gap-12 sm:gap-16">
         {/* ---------------- Header Section ---------------- */}
         <div className="flex flex-col items-center text-center gap-4 max-w-3xl mx-auto">
           {/* Badge Pill */}

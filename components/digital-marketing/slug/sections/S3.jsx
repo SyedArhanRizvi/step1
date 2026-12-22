@@ -49,7 +49,7 @@ export default function S3({ serviceImpactData = DEFAULT_S3_DATA }) {
       <div className="absolute top-0 left-0 w-[450px] h-[450px] bg-[#ad459e]/5 rounded-full blur-[130px] pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#fa9756]/5 rounded-full blur-[110px] pointer-events-none" />
 
-      <div className="mx-auto w-full max-w-[1400px] space-y-8 lg:space-y-12 relative z-10">
+      <div className="mx-auto w-full mp-container space-y-8 lg:space-y-12 relative z-10">
 
         {/* ========================================================================= */}
         {/* TOP HEADER: EYEBROW & TITLE LEFT | DESCRIPTION RIGHT */}

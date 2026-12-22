@@ -49,7 +49,7 @@ export default function S4({ teamImpactData }) {
       {/* Ambient light */}
       <div className="pointer-events-none absolute -top-32 left-1/2 h-[24rem] w-[40rem] -translate-x-1/2 rounded-full bg-[#ad459e]/15 blur-[130px]" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1280px]">
+      <div className="relative z-10 mx-auto w-full mp-container">
         {/* HEADING (FIXED CLIPPING & BOUNDS) */}
         <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-16">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 backdrop-blur">

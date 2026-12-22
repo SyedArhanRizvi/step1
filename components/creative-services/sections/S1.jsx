@@ -104,11 +104,11 @@ export default function S1() {
       </div>
 
       {/* HERO MAIN CONTENT */}
-      <div className="relative z-10 flex-1 min-h-0 w-full max-w-[1450px] mx-auto px-5 sm:px-10 lg:px-16 pt-8 pb-6 lg:py-6 flex items-center lg:overflow-hidden">
+      <div className="relative z-10 flex-1 min-h-0 w-full mp-container mx-auto pt-8 pb-6 lg:py-6 flex items-center lg:overflow-hidden">
         <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-3.5 sm:space-y-4 lg:space-y-4 xl:space-y-5">
             {/* Top Tag Pill */}
-            <div className="inline-flex items-center gap-2 theme-badge px-3.5 py-1 rounded-full theme-bg-light shadow-sm">
+            <div className="inline-flex items-center gap-2 theme-badge .5 py-1 rounded-full theme-bg-light shadow-sm">
               <span className="text-[11px] font-mono font-bold uppercase tracking-widest theme-text-secondary">
                 CREATIVE SERVICES & BRANDING
               </span>
@@ -131,14 +131,14 @@ export default function S1() {
             <div className="flex flex-wrap items-center gap-3.5 pt-1.5 lg:pt-2">
               <Link
                 href="/contact-us"
-                className="theme-gradient-btn font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-lg transition-all duration-300"
+                className="theme-gradient-btn font-bold text-xs sm:text-[13px] py-3 inline-flex items-center gap-2 rounded-full shadow-lg transition-all duration-300"
               >
                 <span>Discuss Your Creative Needs</span>
                 <FiArrowUpRight className="w-3.5 h-3.5" />
               </Link>
 <Link
   href="tel:+917668362967"
-  className="theme-bg-light theme-text-dark font-bold text-xs sm:text-[13px] py-3 px-6 lg:px-7 inline-flex items-center gap-2 rounded-full shadow-md border theme-border-accent hover:opacity-90 transition-all duration-300"
+  className="theme-bg-light theme-text-dark font-bold text-xs sm:text-[13px] py-3 inline-flex items-center gap-2 rounded-full shadow-md border theme-border-accent hover:opacity-90 transition-all duration-300"
 >
   <span>Call Now</span>
 </Link>
@@ -151,7 +151,7 @@ export default function S1() {
       <div className="relative z-10 shrink-0 w-full overflow-hidden py-3 border-t theme-border-accent bg-black/20 backdrop-blur-md">
         <div
           ref={marqueeRef}
-          className="flex flex-nowrap gap-3.5 sm:gap-5 px-4 w-max will-change-transform"
+          className="flex flex-nowrap gap-3.5 sm:gap-5 w-max will-change-transform"
           onMouseEnter={() => tweenRef.current?.pause()}
           onMouseLeave={() => tweenRef.current?.play()}
         >
@@ -163,7 +163,7 @@ export default function S1() {
             <Link
               key={`${item.href}-${idx}`}
               href={item.href}
-              className="group relative shrink-0 flex items-center gap-2 theme-bg-light hover:theme-gradient-btn theme-text-dark hover:theme-text-light px-4 py-2.5 rounded-full transition-all duration-300 shadow-md border theme-border-accent cursor-pointer"
+              className="group relative shrink-0 flex items-center gap-2 theme-bg-light hover:theme-gradient-btn theme-text-dark hover:theme-text-light py-2.5 rounded-full transition-all duration-300 shadow-md border theme-border-accent cursor-pointer"
             >
               <span className="text-xs font-bold tracking-tight whitespace-nowrap theme-text-dark group-hover:text-white">
                 {item.label}

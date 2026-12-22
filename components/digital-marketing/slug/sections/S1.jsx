@@ -48,7 +48,7 @@ export default function S1({ serviceData = DEFAULT_SERVICE_DATA }) {
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#ad459e]/15 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[450px] h-[450px] bg-[#fa9756]/15 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="mx-auto w-full max-w-[1400px] relative z-10">
+      <div className="mx-auto w-full mp-container relative z-10">
         {/* HERO MAIN GRID */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* LEFT CONTENT COLUMN (COL 7) */}

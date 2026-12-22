@@ -1,13 +1,21 @@
-import { Inter_Tight, Instrument_Serif } from "next/font/google";
+import { Inter, Montserrat, Instrument_Serif } from "next/font/google";
 
 import "./globals.css";
 import { PopupFProvider } from "@/context/Form.Context";
 import SiteChrome from "@/components/SiteChrome";
 import TrafficTracker from "@/components/TrafficTracker";
 
-const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
+
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
@@ -233,7 +241,8 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
       className={`
-        ${interTight.variable}
+        ${inter.variable}
+        ${montserrat.variable}
         ${instrumentSerif.variable}
         h-full
         antialiased

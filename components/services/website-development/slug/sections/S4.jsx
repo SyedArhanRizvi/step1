@@ -15,7 +15,7 @@ export default function S4({
 }) {
   return (
     <section className="relative w-full theme-bg-light theme-text-dark border-t border-t-[#9a9a9a31] pt-16 sm:pt-24 lg:pt-32 pb-8 px-5 sm:px-10 lg:px-14 overflow-hidden font-inter-tight">
-      <div className="mx-auto w-full max-w-[1240px]">
+      <div className="mx-auto w-full mp-container">
 
         {/* TOP SECTION HEADER */}
         {(eyebrow || titlePrefix || titleItalic || titleSuffix || description || primaryCtaText) && (
