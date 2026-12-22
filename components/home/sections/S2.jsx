@@ -444,9 +444,9 @@ export default function S2() {
             ENDLESS CAPABILITIES
           </span>
           <h2 className="text-[2.2rem] sm:text-[3.2rem] lg:text-[4rem] font-inter-tight leading-[1.08] theme-text-dark font-bold">
-            Digital support for <br />
+            Digital marketing services for <br />
             <em className="font-instrument-serif theme-text-primary not-italic font-normal">
-              every stage of growth.
+              every stage of business growth.
             </em>
           </h2>
         </div>

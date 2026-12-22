@@ -165,6 +165,7 @@ export default function S7({
                   { name: "Email Us", icon: FiSend, href: "mailto:contact.marketingpotter@gmail.com" },
                   { name: "LinkedIn", icon: FiLinkedin, href: "https://www.linkedin.com/in/the-marketing-potter" },
                   { name: "Instagram", icon: FiInstagram, href: "https://www.instagram.com/marketingpotter/" },
+                  { name: "Facebook", icon: FiFacebook, href: "https://www.facebook.com/marketingpotter.in" },
                 ].map((s) => (
                   <a
                     key={s.name}

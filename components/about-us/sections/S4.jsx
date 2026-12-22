@@ -146,9 +146,9 @@ export default function S4() {
           </span>
 
           <h2 className="text-[2.6rem] sm:text-[3.6rem] lg:text-[4.4rem] leading-[1.04] tracking-[-0.03em] font-semibold theme-text-dark mb-4">
-            Full-spectrum firepower for{" "}
+            Digital marketing and website services for{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
-              every growth stage
+              every growth stage of your business
             </em>
           </h2>
 

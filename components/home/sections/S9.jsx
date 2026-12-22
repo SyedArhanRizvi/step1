@@ -32,7 +32,7 @@ export default function S9() {
             Working with Marketing Potter
           </span>
           <h2 className="text-[2.4rem] sm:text-[3.4rem] lg:text-[4rem] leading-[1.05] tracking-[-0.03em] font-semibold theme-text-dark">
-            Honest marketing,{" "}
+            Why businesses choose Marketing Potter: honest marketing,{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
               built around enquiries.
             </em>

@@ -60,7 +60,7 @@ export default function S5() {
 
           {/* Main Headline */}
           <h2 className="text-[2.2rem] sm:text-[3.2rem] lg:text-[4.2rem] font-inter-tight font-bold leading-[1.1] tracking-tight theme-text-light">
-            The Strategies That{" "}
+            Lead generation strategies that{" "}
             <span className="theme-gradient-text inline-block pb-1">
               <em className="font-instrument-serif font-normal italic pr-1">
                 Transform

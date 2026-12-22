@@ -51,9 +51,9 @@ export default function S10() {
           </span>
 
           <h2 className="text-[2.2rem] sm:text-[3.2rem] lg:text-[4.2rem] font-inter-tight leading-[1.06] tracking-tight theme-text-dark">
-            We Don't Just Chase Rankings. <br className="hidden sm:inline" />
+            SEO and ads reporting you can understand. <br className="hidden sm:inline" />
             <em className="font-instrument-serif font-normal italic theme-text-primary">
-              We Build Digital Growth That Lasts.
+              Enquiries first, vanity metrics never.
             </em>
           </h2>
         </div>

@@ -10,6 +10,7 @@ import S8 from "./sections/S8";
 import S9 from "./sections/S9";
 import S10 from "./sections/S10";
 import S11 from "./sections/S11";
+import SeoContent from "./sections/SeoContent";
 
 function Home() {
   return (
@@ -24,6 +25,7 @@ function Home() {
       <S8></S8>
       <S9></S9>
       <S10></S10>
+      <SeoContent></SeoContent>
       <S11></S11>
     </>
   );

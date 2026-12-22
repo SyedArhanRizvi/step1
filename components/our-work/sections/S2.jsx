@@ -44,9 +44,9 @@ export default function S2() {
 
           {/* Main Title */}
           <h2 className="text-[2rem] leading-[1.08] font-semibold tracking-tight theme-text-dark sm:text-[2.75rem] md:text-[3.1rem] lg:text-[3.4rem] xl:text-[60px]">
-            We trim the noise to execute{" "}
+            Websites and campaigns built to{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
-              high-impact digital work
+              turn searches into enquiries
             </em>
             .
           </h2>

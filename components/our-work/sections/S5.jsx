@@ -38,9 +38,9 @@ export default function S5() {
           </span>
 
           <h2 className="text-[2.1rem] leading-[1.06] font-semibold tracking-tight theme-text-dark sm:text-[2.9rem] lg:text-[3.6rem] xl:text-[60px]">
-            Data-backed campaigns,{" "}
+            SEO and paid-media campaigns,{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
-              unrivaled SERP authority
+              reported in plain language
             </em>
           </h2>
 

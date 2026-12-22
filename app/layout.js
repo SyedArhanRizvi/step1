@@ -1,10 +1,9 @@
 import { Inter_Tight, Instrument_Serif } from "next/font/google";
 
 import "./globals.css";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
 import { PopupFProvider } from "@/context/Form.Context";
-import Form from "@/components/modal/Form";
+import SiteChrome from "@/components/SiteChrome";
+import TrafficTracker from "@/components/TrafficTracker";
 
 const interTight = Inter_Tight({
   variable: "--font-inter-tight",
@@ -242,20 +241,9 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
         <PopupFProvider>
-          <Navbar />
-          <Form />
-          {children}
-
-          <Footer />
-
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
-            }}
-          />
+          <SiteChrome>{children}</SiteChrome>
         </PopupFProvider>
-      </body>
+      <TrafficTracker /></body>
     </html>
   );
 }

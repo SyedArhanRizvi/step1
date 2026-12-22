@@ -8,12 +8,12 @@ export default function S11() {
     {
       id: "blog-1",
       category: "WORK WITH THE BEST",
-      titlePrefix: "World-class talent ",
-      titleItalic: "setting a higher standard",
+      titlePrefix: "Founder-led digital marketing, ",
+      titleItalic: "with specialists when you need them",
       subheading:
         "Work with a founder-led studio and specialist freelancers — designers, strategists, copywriters and creatives — matched to your project.",
       description:
-        "Recruited from the world's leading brands and agencies, they bring deep craft, sharp judgment, and AI-first fluency to every project. A dedicated project manager ensures alignment, continuity, and momentum from brief to final delivery.",
+        "You always know who is working on your account. Marketing Potter is led by a software engineer in Greater Noida, with SEO experts, paid-media specialists, designers and copywriters brought in as freelancers when a project needs them.",
       href: "/blogs",
       bgColor: "bg-[#1d1918]",
       textColor: "text-[#f8a58d]",
@@ -25,12 +25,12 @@ export default function S11() {
     {
       id: "blog-2",
       category: "SPEED AND SCALE ON SPEED DIAL",
-      titlePrefix: "Your creative team ",
-      titleItalic: "deserves better than burnout",
+      titlePrefix: "Start small, measure enquiries, ",
+      titleItalic: "then scale what works",
       subheading:
-        "In-house creative teams are the beating heart of enterprise brands, but with endless demands and limited bandwidth even the best teams need a hand.",
+        "You do not need a big retainer or a long lock-in to test digital marketing. Start with one channel, track every call and WhatsApp enquiry, and grow from real numbers.",
       description:
-        "There's a better way to ease your team's stress, and it's not another agency or more freelancers.",
+        "Your ad accounts, website, analytics and data stay in your name. We report cost per enquiry in plain language, so you can decide with confidence.",
       href: "/blogs",
       bgColor: "bg-[#1a3832]",
       textColor: "text-[#8dfdba]",

@@ -20,6 +20,7 @@ import {
   FiLoader,
   FiLinkedin,
   FiInstagram,
+  FiFacebook,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { PopupFormContext } from "@/context/Form.Context";
@@ -81,6 +82,11 @@ const SOCIALS = [
     label: "Instagram",
     href: "https://www.instagram.com/marketingpotter/",
     Icon: FiInstagram,
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/marketingpotter.in",
+    Icon: FiFacebook,
   },
 ];
 
@@ -212,12 +218,12 @@ function SuccessView({ name, emailMode, onClose }) {
         </svg>
       </motion.div>
       <div className="space-y-1.5">
-        <h3 className="text-2xl font-light tracking-tight text-[#011120]">
+        <p className="text-2xl font-light tracking-tight text-[#011120]">
           Thank you,{" "}
           <em className="theme-gradient-text font-instrument-serif font-normal italic">
             {name.trim().split(" ")[0]}!
           </em>
-        </h3>
+        </p>
         <p className="mx-auto max-w-xs text-sm leading-relaxed text-[#495464]">
           We&apos;ve received your request and will reach out to you on your{" "}
           {emailMode ? "email" : "phone number"} shortly.
@@ -492,7 +498,7 @@ function PopupForm({ onClose, onSubmit }) {
                         <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#fa9756]" />
                         Get a free quote
                       </span>
-                      <h2
+                      <p
                         id="popup-form-title"
                         className="mt-3 text-[1.6rem] font-light leading-[1.1] tracking-tight text-[#011120] sm:text-3xl"
                       >
@@ -500,7 +506,7 @@ function PopupForm({ onClose, onSubmit }) {
                         <em className="theme-gradient-text font-instrument-serif font-normal italic">
                           your business
                         </em>
-                      </h2>
+                      </p>
                       <p className="mt-1.5 text-[13px] leading-snug text-[#495464]">
                         Tell us about your project and we&apos;ll get back to
                         you with the right plan.
@@ -786,13 +792,13 @@ function PopupForm({ onClose, onSubmit }) {
 
                 {/* One heading + one paragraph */}
                 <div className="space-y-3">
-                  <h3 className="text-[2rem] font-light leading-[1.1] tracking-tight sm:text-[2.2rem]">
+                  <p className="text-[2rem] font-light leading-[1.1] tracking-tight sm:text-[2.2rem]">
                     Hurry! Get{" "}
                     <em className="theme-gradient-text font-instrument-serif font-normal italic">
                       20% off
                     </em>{" "}
                     your first project.
-                  </h3>
+                  </p>
                   <p className="max-w-sm text-sm leading-relaxed text-white/75 sm:text-[15px]">
                     Websites, SEO and ads built to bring real enquiries, not
                     just traffic. Send your enquiry today and we&apos;ll get

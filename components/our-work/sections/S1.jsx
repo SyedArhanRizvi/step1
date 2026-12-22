@@ -345,24 +345,22 @@ export default function S1() {
         <div className="z-10 flex max-w-2xl flex-col gap-5 sm:gap-6 lg:gap-7">
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#ad459e]/25 bg-white/75 px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] theme-text-muted">
             <span className="h-1.5 w-1.5 rounded-full theme-badge-dot" />
-            End-to-End Solutions
+            Our Work — SEO, Ads & Websites
           </span>
 
           <h1 className="text-[2rem] leading-[1.08] font-semibold tracking-tight theme-text-dark sm:text-[2.75rem] md:text-[3.1rem] lg:text-[3.4rem] xl:text-[60px]">
-            Custom solutions for{" "}
+            Our digital marketing work:{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
-              unmatched
-            </em>
-            <br className="hidden sm:inline" /> digital growth
-            <sup className="ml-0.5 text-[0.34em] font-semibold tracking-normal theme-text-primary">
-              TM
-            </sup>
+              SEO, Google Ads, Meta Ads
+            </em>{" "}
+            &amp; websites that generate enquiries
           </h1>
 
           <p className="max-w-lg text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
-            Explore our comprehensive offerings spanning website engineering,
-            mobile app development, artificial intelligence, and result-focused
-            marketing campaigns.
+            See how Marketing Potter, a digital marketing agency in Greater
+            Noida, Delhi NCR, approaches local SEO, paid advertising, landing
+            pages and business websites — every project tracked by calls,
+            WhatsApp chats and genuine enquiries.
           </p>
 
           <div className="mt-1 flex flex-wrap items-center gap-4 sm:gap-5">
