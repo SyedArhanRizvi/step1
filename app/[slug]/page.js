@@ -1,76 +1,153 @@
 import { notFound } from "next/navigation";
 import singleBlogs from "@/blogs-json/single-blogs";
+import staticBlogs from "@/public/blogs/blogs";
 import BlogDetail from "@/components/blogs/BlogDetail";
 import { getPublishedDbBlogs, getPublishedDbBlog } from "@/lib/public-blogs";
 
-export const dynamic = "force-dynamic"; 
+export const dynamic = "force-dynamic";
 
-// 1. Dynamic SEO Metadata (Server Side)
+const SITE_URL = (process.env.SITE_URL || "https://marketingpotter.com").replace(/\/$/, "");
+
+async function findBlog(slug) {
+  return (
+    staticBlogs.find((b) => b.slug === slug) ||
+    singleBlogs.find((b) => b.slug === slug) ||
+    (await getPublishedDbBlog(slug))
+  );
+}
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const blog = singleBlogs.find((b) => b.slug === slug) || (await getPublishedDbBlog(slug));
-
+  const blog = await findBlog(slug);
   if (!blog) return { title: "Blog Not Found" };
-
+  const title = blog.metaTitle || blog.longTitle || blog.shortTitle || `${blog.title} | Blog`;
+  const description = blog.metaDescription || blog.highlight || blog.excerpt || blog.description || "Read our latest insights";
+  const image = blog.highlightImage
+    ? blog.highlightImage.startsWith("http")
+      ? blog.highlightImage
+      : `${SITE_URL}${blog.highlightImage}`
+    : `${SITE_URL}/logo/marketing-potter.jpg`;
   return {
-    title: blog.metaTitle || blog.longTitle || blog.shortTitle || `${blog.title} | Blog`,
-    description: blog.metaDescription || blog.highlight || blog.excerpt || blog.description || "Read our latest insights",
+    title,
+    description,
     keywords: blog.metaKeywords || blog.tags || [],
+    alternates: { canonical: `${SITE_URL}/${slug}` },
+    openGraph: {
+      title,
+      description,
+      url: `${SITE_URL}/${slug}`,
+      type: "article",
+      publishedTime: blog.publishedAt || undefined,
+      authors: [blog.author || "Arhan Rizvi"],
+      images: [{ url: image, alt: blog.imageAlt || title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
+    },
   };
 }
 
-// 2. Main Page Server Component
 export default async function BlogDetailPage({ params }) {
   const { slug } = await params;
+  const blog = await findBlog(slug);
+  if (!blog) return notFound();
 
-  // Fetch Dynamic Target Article
-  const blog = singleBlogs.find((item) => item.slug === slug) || (await getPublishedDbBlog(slug));
-
-  if (!blog) {
-    return notFound();
-  }
-
-  // Compute Category Counts dynamically from dataset
   const dbBlogs = await getPublishedDbBlogs();
-  const allBlogs = [...dbBlogs, ...singleBlogs.filter((b) => !dbBlogs.some((d) => d.slug === b.slug))];
+  const seen = new Set();
+  const allBlogs = [...staticBlogs, ...dbBlogs, ...singleBlogs].filter((b) => {
+    if (!b.slug || seen.has(b.slug)) return false;
+    seen.add(b.slug);
+    return true;
+  });
+
   const categoryCounts = allBlogs.reduce((acc, currentBlog) => {
     const cat = currentBlog.category || "General";
     acc[cat] = (acc[cat] || 0) + 1;
     return acc;
   }, {});
-
   const dynamicCategories = Object.keys(categoryCounts).map((catName) => ({
     name: catName,
     count: categoryCounts[catName],
   }));
 
-  // Fetch Latest Articles (Excluding active blog)
-  const latestBlogs = allBlogs
-    .filter((b) => b.slug !== slug)
-    .slice(0, 3);
-
-  // Fetch Related Articles by Category or Matching Tags
+  const latestBlogs = allBlogs.filter((b) => b.slug !== slug).slice(0, 3);
   const relatedBlogs = allBlogs
     .filter(
       (b) =>
         b.slug !== slug &&
-        (b.category === blog.category ||
-          b.tags?.some((t) => blog.tags?.includes(t)))
+        (b.category === blog.category || b.tags?.some((t) => blog.tags?.includes(t)))
     )
     .slice(0, 3);
-
   const finalRelatedBlogs =
-    relatedBlogs.length > 0
-      ? relatedBlogs
-      : allBlogs.filter((b) => b.slug !== slug).slice(0, 3);
+    relatedBlogs.length > 0 ? relatedBlogs : allBlogs.filter((b) => b.slug !== slug).slice(0, 3);
 
-  // Pass calculated data directly into Client Component
+  const image = blog.highlightImage
+    ? blog.highlightImage.startsWith("http")
+      ? blog.highlightImage
+      : `${SITE_URL}${blog.highlightImage}`
+    : `${SITE_URL}/logo/marketing-potter.jpg`;
+
+  const schemaGraph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": `${SITE_URL}/${slug}#article`,
+        headline: blog.longTitle || blog.shortTitle,
+        description: blog.metaDescription || blog.highlight,
+        image,
+        author: { "@type": "Person", name: blog.author || "Arhan Rizvi" },
+        publisher: {
+          "@type": "Organization",
+          name: "Marketing Potter",
+          logo: { "@type": "ImageObject", url: `${SITE_URL}/logo/marketing-potter.jpg` },
+        },
+        datePublished: blog.publishedAt || undefined,
+        mainEntityOfPage: `${SITE_URL}/${slug}`,
+        articleSection: blog.category,
+        keywords: (blog.metaKeywords || blog.tags || []).join(", "),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+          { "@type": "ListItem", position: 2, name: "Blogs", item: `${SITE_URL}/blogs` },
+          { "@type": "ListItem", position: 3, name: blog.shortTitle || blog.longTitle, item: `${SITE_URL}/${slug}` },
+        ],
+      },
+      ...(Array.isArray(blog.faqs) && blog.faqs.length
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: blog.faqs.map((f) => ({
+                "@type": "Question",
+                name: f.question,
+                acceptedAnswer: { "@type": "Answer", text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ],
+  };
+
   return (
-    <BlogDetail
-      blog={blog}
-      dynamicCategories={dynamicCategories}
-      latestBlogs={latestBlogs}
-      finalRelatedBlogs={finalRelatedBlogs}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        style={{ display: "none" }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c"),
+        }}
+      />
+      <BlogDetail
+        blog={blog}
+        dynamicCategories={dynamicCategories}
+        latestBlogs={latestBlogs}
+        finalRelatedBlogs={finalRelatedBlogs}
+      />
+    </>
   );
 }

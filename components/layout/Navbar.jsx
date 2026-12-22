@@ -243,30 +243,25 @@ const SERVICE_CATEGORIES = [
 
 const WHY_US_ITEMS = [
   {
-    id: "real-butchers",
-    title: "Real Butchers of the Market: Organic Enquiries",
-    subtitle: "How organic search strategies drive predictable lead pipelines",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=700&auto=format&fit=crop",
-    link: "/real-butchers-of-the-market-organic-enquiries",
+    id: "mp-digital-tech-agency",
+    title: "Marketing Potter: Digital Tech Agency in Greater Noida",
+    subtitle: "Who we are, what we do, and how we turn impressions into enquiries",
+    image: "/blogs/banners/marketing-potter-digital-tech-agency.svg",
+    link: "/marketing-potter-digital-tech-agency-greater-noida",
   },
   {
-    id: "boost-reach",
-    title: "Boost Your Business Reach",
-    subtitle:
-      "Actionable frameworks for multi-channel growth and audience expansion",
-    image:
-      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=700&auto=format&fit=crop",
-    link: "/boost-your-business-reach",
+    id: "what-agency-does",
+    title: "What Does a Digital Tech Agency Actually Do?",
+    subtitle: "SEO, ads, websites and AI explained simply — plus questions to ask",
+    image: "/blogs/banners/what-does-digital-tech-agency-do.svg",
+    link: "/what-does-a-digital-tech-agency-do",
   },
   {
-    id: "why-different",
-    title: "Why Marketing Potter Is Different",
-    subtitle:
-      "Our performance-first approach to strategy, craft, and digital ROI",
-    image:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=700&auto=format&fit=crop",
-    link: "/why-the-marketing-butchers-is-different",
+    id: "marketing-technology-one-roof",
+    title: "From Impressions to Enquiries",
+    subtitle: "Why visits do not become enquiries, and how we fix the chain",
+    image: "/blogs/banners/marketing-technology-under-one-roof.svg",
+    link: "/marketing-and-technology-under-one-roof",
   },
 ];
 
