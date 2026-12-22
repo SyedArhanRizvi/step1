@@ -111,7 +111,7 @@ const schemaGraph = {
 export default function AboutUsLayout({ children }) {
   return (
     <>
-      <div hidden aria-hidden="true" style={{ display: "none" }}><script type="application/ld+json" style={{ display: "none" }} dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c") }} /></div>
+      <script type="application/ld+json" style={{ display: "none" }} dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c") }} />
       {children}
     </>
   );

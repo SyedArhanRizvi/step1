@@ -1,5 +1,11 @@
 import React from "react";
 import Link from "next/link";
+import {
+  SeoShell,
+  SeoHeading,
+  SeoCard,
+  seoLinkClass,
+} from "@/components/seo/SeoSection";
 
 // Keyword-focused SEO content for the /digital-marketing hub:
 // Greater Noida intent, honest positioning, internal links to every
@@ -34,12 +40,13 @@ const SERVICES = [
 
 export default function SeoContent() {
   return (
-    <section className="w-full bg-[#F7F9F2] font-inter-tight text-[#011120] px-5 py-14 sm:px-8 lg:px-12 lg:py-20 border-b border-[#011120]/10">
-      <div className="mx-auto w-full max-w-[1100px]">
-        <h2 className="text-2xl sm:text-4xl font-bold tracking-tight leading-tight">
-          Digital marketing agency in Greater Noida, measured in enquiries
-        </h2>
-        <p className="mt-4 leading-relaxed text-[#011120]/75">
+    <SeoShell eyebrow="Digital marketing services">
+      <SeoHeading>
+        Digital marketing agency in Greater Noida,{" "}
+        <span className="theme-gradient-text">measured in enquiries</span>
+      </SeoHeading>
+      <div className="mt-4 grid gap-5 lg:grid-cols-2 lg:gap-10">
+        <p className="mp-body text-[#011120]/75">
           Most business owners in Greater Noida, Noida and Delhi NCR do not
           need more impressions. They need the phone to ring, WhatsApp chats
           to start and enquiry forms to arrive from people who can actually
@@ -49,42 +56,42 @@ export default function SeoContent() {
           with specialists brought in where a project needs them, and every
           account and dataset stays in your name.
         </p>
-        <p className="mt-3 leading-relaxed text-[#011120]/75">
+        <p className="mp-body text-[#011120]/75">
           We do not guarantee rankings, lead counts or revenue, because no
           honest agency can. What we commit to is a clear scope, correct
           conversion tracking, and reporting that connects spend to calls,
           WhatsApp chats and enquiries so you can decide what to scale.
         </p>
-
-        <div className="mt-10 grid gap-8 md:grid-cols-2">
-          {SERVICES.map((service) => (
-            <div key={service.href}>
-              <h3 className="text-lg sm:text-xl font-bold">
-                <Link href={service.href} className="underline decoration-2 underline-offset-4">
-                  {service.heading}
-                </Link>
-              </h3>
-              <p className="mt-2 leading-relaxed text-[#011120]/75">{service.text}</p>
-            </div>
-          ))}
-          <div>
-            <h3 className="text-lg sm:text-xl font-bold">Pricing and getting started</h3>
-            <p className="mt-2 leading-relaxed text-[#011120]/75">
-              See our{" "}
-              <Link href="/pricing" className="font-semibold underline">digital marketing pricing</Link>{" "}
-              for current plans, or{" "}
-              <Link href="/contact-us" className="font-semibold underline">contact us</Link>{" "}
-              for a scope based on your goals. Call or WhatsApp{" "}
-              <a href="tel:+917668362967" className="font-semibold underline">+91 76683 62967</a>{" "}
-              or email{" "}
-              <a href="mailto:contact.marketingpotter@gmail.com" className="font-semibold underline">
-                contact.marketingpotter@gmail.com
-              </a>
-              .
-            </p>
-          </div>
-        </div>
       </div>
-    </section>
+
+      <div className="mt-12 grid gap-6 md:grid-cols-2">
+        {SERVICES.map((service) => (
+          <SeoCard key={service.href} title={service.heading} href={service.href}>
+            <p>{service.text}</p>
+          </SeoCard>
+        ))}
+        <SeoCard title="Pricing and getting started" href="/pricing">
+          <p>
+            See our{" "}
+            <Link href="/pricing" className={seoLinkClass}>
+              digital marketing pricing
+            </Link>{" "}
+            for current plans, or{" "}
+            <Link href="/contact-us" className={seoLinkClass}>
+              contact us
+            </Link>{" "}
+            for a scope based on your goals. Call or WhatsApp{" "}
+            <a href="tel:+917668362967" className={seoLinkClass}>
+              +91 76683 62967
+            </a>{" "}
+            or email{" "}
+            <a href="mailto:contact.marketingpotter@gmail.com" className={seoLinkClass}>
+              contact.marketingpotter@gmail.com
+            </a>
+            .
+          </p>
+        </SeoCard>
+      </div>
+    </SeoShell>
   );
 }

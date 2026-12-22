@@ -145,7 +145,7 @@ const schemaGraph = {
 function page() {
   return (
     <>
-      <div hidden aria-hidden="true" style={{ display: "none" }}>
+      
         <script
           type="application/ld+json"
         style={{ display: "none" }}
@@ -153,7 +153,6 @@ function page() {
           __html: JSON.stringify(schemaGraph).replace(/</g, "\\u003c"),
           }}
         />
-      </div>
       <Home />
     </>
   );
