@@ -348,7 +348,7 @@ export default function S1() {
             Our Work — SEO, Ads & Websites
           </span>
 
-          <h1 className="text-[2rem] leading-[1.08] font-semibold tracking-tight theme-text-dark sm:text-[2.75rem] md:text-[3.1rem] lg:text-[3.4rem] xl:text-[60px]">
+          <h1 className=" leading-[1.08] font-semibold tracking-tight theme-text-dark">
             Our digital marketing work:{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
               SEO, Google Ads, Meta Ads

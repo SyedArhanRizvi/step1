@@ -13,7 +13,7 @@ export const seoLinkClass =
 export function SeoShell({ eyebrow, children, className = "" }) {
   return (
     <section
-      className={`relative w-full overflow-hidden bg-[#F7F9F2] font-inter-tight text-[#011120] px-5 py-16 sm:px-10 lg:px-16 lg:py-24 ${className}`}
+      className={`relative w-full overflow-hidden bg-[#F7F9F2] font-inter-tight text-[#011120] py-16 lg:py-24 ${className}`}
     >
       <div
         aria-hidden="true"
@@ -23,7 +23,9 @@ export function SeoShell({ eyebrow, children, className = "" }) {
         aria-hidden="true"
         className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-[#fa9756]/10 blur-3xl"
       />
-      <div className="relative mx-auto w-full max-w-[1100px]">
+      {/* Site-standard container: 1280px max-width, same padding as
+          every other section (.mp-container in globals.css). */}
+      <div className="mp-container relative">
         {eyebrow ? (
           <span className="inline-flex items-center gap-2 rounded-full border border-[#ad459e]/30 bg-white/70 px-3.5 py-1.5 text-[12px] font-semibold uppercase tracking-[0.14em] text-[#ad459e]">
             <span className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756]" />
@@ -123,7 +125,7 @@ export function CtaPanel({ heading, children }) {
       />
       <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
-          <p className="text-2xl font-semibold tracking-tight sm:text-3xl">
+          <p className="mp-h3 tracking-tight">
             {heading}
           </p>
           <p className="mp-body mt-3 text-white/75">{children}</p>

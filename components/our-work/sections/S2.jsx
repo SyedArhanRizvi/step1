@@ -43,7 +43,7 @@ export default function S2() {
           </span>
 
           {/* Main Title */}
-          <h2 className="text-[2rem] leading-[1.08] font-semibold tracking-tight theme-text-dark sm:text-[2.75rem] md:text-[3.1rem] lg:text-[3.4rem] xl:text-[60px]">
+          <h2 className=" leading-[1.08] font-semibold tracking-tight theme-text-dark">
             Websites and campaigns built to{" "}
             <em className="font-instrument-serif italic font-normal theme-gradient-text">
               turn searches into enquiries

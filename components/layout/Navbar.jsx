@@ -243,30 +243,25 @@ const SERVICE_CATEGORIES = [
 
 const WHY_US_ITEMS = [
   {
-    id: "real-butchers",
-    title: "Real Butchers of the Market: Organic Enquiries",
-    subtitle: "How organic search strategies drive predictable lead pipelines",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=700&auto=format&fit=crop",
-    link: "/real-butchers-of-the-market-organic-enquiries",
+    id: "mp-digital-tech-agency",
+    title: "Marketing Potter: Digital Tech Agency in Greater Noida",
+    subtitle: "Who we are, what we do, and how we turn impressions into enquiries",
+    image: "/blogs/banners/marketing-potter-digital-tech-agency.svg",
+    link: "/marketing-potter-digital-tech-agency-greater-noida",
   },
   {
-    id: "boost-reach",
-    title: "Boost Your Business Reach",
-    subtitle:
-      "Actionable frameworks for multi-channel growth and audience expansion",
-    image:
-      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=700&auto=format&fit=crop",
-    link: "/boost-your-business-reach",
+    id: "what-agency-does",
+    title: "What Does a Digital Tech Agency Actually Do?",
+    subtitle: "SEO, ads, websites and AI explained simply — plus questions to ask",
+    image: "/blogs/banners/what-does-digital-tech-agency-do.svg",
+    link: "/what-does-a-digital-tech-agency-do",
   },
   {
-    id: "why-different",
-    title: "Why Marketing Potter Is Different",
-    subtitle:
-      "Our performance-first approach to strategy, craft, and digital ROI",
-    image:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=700&auto=format&fit=crop",
-    link: "/why-the-marketing-butchers-is-different",
+    id: "marketing-technology-one-roof",
+    title: "From Impressions to Enquiries",
+    subtitle: "Why visits do not become enquiries, and how we fix the chain",
+    image: "/blogs/banners/marketing-technology-under-one-roof.svg",
+    link: "/marketing-and-technology-under-one-roof",
   },
 ];
 
@@ -642,11 +637,11 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex shrink-0 items-center cursor-pointer">
             <Image
-              src="/logo/marketing-potter.jpg"
+              src="/logo/marketing-potter-transparent.svg"
               alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
-              width={140}
-              height={40}
-              className="h-10 w-auto object-contain sm:h-12 lg:h-14"
+              width={200}
+              height={46}
+              className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
               priority
             />
           </Link>
@@ -724,7 +719,7 @@ export default function Navbar() {
       </header>
 
       {/* Spacer for fixed header */}
-      <div aria-hidden="true" className="h-[65px] sm:h-[73px] lg:h-[89px]" />
+      <div aria-hidden="true" className="h-[65px] sm:h-[73px]" />
 
       {/* Mobile & Tablet Drawer */}
       <div
@@ -741,11 +736,11 @@ export default function Navbar() {
             className="flex shrink-0 items-center cursor-pointer"
           >
             <Image
-              src="/logo/marketing-potter.jpg"
+              src="/logo/marketing-potter-transparent.svg"
               alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
-              width={120}
-              height={36}
-              className="h-8 w-auto object-contain sm:h-9"
+              width={200}
+              height={46}
+              className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
             />
           </Link>
           <button

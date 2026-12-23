@@ -1,0 +1,7 @@
+# Marketing Potter — https://marketingpotter.com
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://marketingpotter.com/sitemap.xml

@@ -761,7 +761,7 @@ function PopupForm({ onClose, onSubmit }) {
               <div className="relative z-10 my-auto flex flex-col gap-6">
                 {/* One heading + one paragraph */}
                 <div className="space-y-3">
-                  <p className="text-[2rem] font-light leading-[1.1] tracking-tight sm:text-[2.2rem]">
+                  <p className="mp-h3 leading-[1.2] tracking-tight">
                     Hurry! Get{" "}
                     <em className="theme-gradient-text font-instrument-serif font-normal italic">
                       20% off

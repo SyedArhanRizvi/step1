@@ -40,11 +40,11 @@ export const metadata = {
 };
 
 const PROJECTS = [
-  "High-performance web and full-funnel growth for Comfortify",
-  "Custom equipment catalog and admin engine for Top Medical Equipments",
-  "Interior web and ad funnels for Sophisticate Decor",
-  "B2B and B2C artisan commerce ecosystem for LaCraf",
-  "High-trust medical portfolio and social presence for Dr. Aazma",
+  "KR Furniture — website and Google Ads campaigns, Delhi NCR",
+  "Sophisticate Decor — interior website with Meta and Google campaigns, Delhi NCR",
+  "Comfortify — website with Meta and Google campaigns, Delhi NCR",
+  "Dr Azmaa — portfolio website and Google campaign, Delhi NCR",
+  "Top Medical Equipments — ecommerce-type website, Delhi NCR",
 ];
 
 const schemaGraph = {

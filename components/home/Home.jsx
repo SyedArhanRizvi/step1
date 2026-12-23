@@ -11,6 +11,9 @@ import S9 from "./sections/S9";
 import S10 from "./sections/S10";
 import S11 from "./sections/S11";
 import SeoContent from "./sections/SeoContent";
+import CustomerStories from "@/components/customer-stories/CustomerStories";
+import BlogCards from "@/components/blogs/BlogCards";
+import staticBlogs from "@/public/blogs/blogs";
 
 function Home() {
   return (
@@ -25,8 +28,15 @@ function Home() {
       <S8></S8>
       <S9></S9>
       <S10></S10>
+      <CustomerStories />
       <SeoContent></SeoContent>
-      <S11></S11>
+      <BlogCards
+        blogs={staticBlogs.slice(0, 2)}
+        eyebrow="From Our Blog"
+        heading="Latest insights for growing businesses"
+        intro="Practical reading on digital marketing, websites and AI from Marketing Potter in Greater Noida, Delhi NCR."
+      />
+      {/* <S11></S11> */}
     </>
   );
 }
