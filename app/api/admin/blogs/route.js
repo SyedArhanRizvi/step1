@@ -28,7 +28,7 @@ export async function POST(req) {
   await connectDB();
   try {
     const blog = await Blog.create({
-      ...data, status, authorId: user._id,
+      ...data, status, authorId: /^[a-f\d]{24}$/i.test(String(user._id)) ? user._id : undefined,
       publishedAt: status === "published" ? new Date() : undefined,
     });
     return NextResponse.json({ blog }, { status: 201 });
