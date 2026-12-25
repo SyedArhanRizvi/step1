@@ -108,7 +108,7 @@ export default function S5() {
           >
             <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[0].image}
-              alt={`${PROCESS_CARDS[0].imageAlt} — creative design process by Marketing Potter in Greater Noida`}
+              alt={`${PROCESS_CARDS[0].imageAlt} - creative design process by Marketing Potter in Greater Noida`}
               title={PROCESS_CARDS[0].title}
               className="w-full h-full object-cover object-center"
             />
@@ -139,7 +139,7 @@ export default function S5() {
           >
             <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[1].image}
-              alt={`${PROCESS_CARDS[1].imageAlt} — creative design process by Marketing Potter in Delhi NCR`}
+              alt={`${PROCESS_CARDS[1].imageAlt} - creative design process by Marketing Potter in Delhi NCR`}
               title={PROCESS_CARDS[1].title}
               className="w-full h-full object-cover object-center"
             />
@@ -170,7 +170,7 @@ export default function S5() {
           >
             <img loading="lazy" decoding="async"
               src={PROCESS_CARDS[2].image}
-              alt={`${PROCESS_CARDS[2].imageAlt} — creative design process by Marketing Potter in India`}
+              alt={`${PROCESS_CARDS[2].imageAlt} - creative design process by Marketing Potter in India`}
               title={PROCESS_CARDS[2].title}
               className="w-full h-full object-cover object-center"
             />

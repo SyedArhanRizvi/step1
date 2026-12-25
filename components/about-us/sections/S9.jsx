@@ -1,57 +1,27 @@
 import Link from "next/link";
 import { ABOUT_FAQS as FAQS } from "@/lib/about-faqs";
 
+const LINKS = [["SEO services", "/digital-marketing/seo-services"], ["Google Ads", "/digital-marketing/google-ads-services"], ["Meta Ads", "/digital-marketing/meta-ads-agency"], ["Pricing", "/pricing"], ["Tech guides", "/tech-guides"]];
 
 export default function S9() {
   return (
-    <section className="relative w-full background-color2 theme-text-dark font-inter-tight py-20 lg:py-28 px-5 sm:px-8 lg:px-12 border-t border-[#011120]/10">
-      <div className="mx-auto w-full max-w-[1000px]">
-        <p className="text-xs font-mono font-bold uppercase tracking-[0.25em] theme-text-muted mb-4">
-          Frequently Asked Questions
-        </p>
-        <h2 className="text-3xl sm:text-5xl font-semibold tracking-tight mb-10">
-          About our digital marketing services in Delhi NCR
-        </h2>
-
-        <div className="space-y-4">
+    <section className="w-full bg-[#F7F9F2] px-4 py-16 text-[#011120] sm:px-6 lg:py-24">
+      <div className="reveal mx-auto w-full max-w-3xl">
+        <h2 className="text-center">About our digital marketing services in Delhi NCR</h2>
+        <div className="mt-10 border-b border-[#011120]/15">
           {FAQS.map((faq) => (
-            <details
-              key={faq.question}
-              className="rounded-2xl border border-[#011120]/10 bg-white/70 p-6"
-            >
-              <summary className="cursor-pointer text-base sm:text-lg font-bold theme-text-dark">
-                <h3 className="inline">{faq.question}</h3>
+            <details key={faq.question} className="group border-t border-[#011120]/15">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+                <h3>{faq.question}</h3>
+                <span aria-hidden="true" className="text-2xl text-[#ad459e] transition-transform group-open:rotate-45">+</span>
               </summary>
-              <p className="mt-3 text-sm sm:text-base leading-relaxed theme-text-muted">
-                {faq.answer}
-              </p>
+              <p className="pb-5 text-[#495464]">{faq.answer}</p>
             </details>
           ))}
         </div>
-
-        <p className="mt-10 text-sm sm:text-base theme-text-muted">
-          Explore our{" "}
-          <Link href="/digital-marketing/seo-services" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            SEO services
-          </Link>
-          ,{" "}
-          <Link href="/digital-marketing/google-ads-services" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            Google Ads
-          </Link>
-          ,{" "}
-          <Link href="/digital-marketing/meta-ads-agency" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            Meta Ads
-          </Link>{" "}
-          and{" "}
-          <Link href="/pricing" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            pricing
-          </Link>
-          , or read practical advice in our{" "}
-          <Link href="/tech-guides" className="font-semibold underline decoration-[#ad459e] decoration-2 underline-offset-4">
-            tech guides
-          </Link>
-          .
-        </p>
+        <nav aria-label="Explore more" className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-semibold">
+          {LINKS.map(([label, href]) => <Link key={href} href={href} className="underline decoration-[#ad459e] decoration-2 underline-offset-4">{label}</Link>)}
+        </nav>
       </div>
     </section>
   );

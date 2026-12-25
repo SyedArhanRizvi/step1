@@ -88,7 +88,7 @@ export default function S7() {
                 <div className="relative h-52 w-full overflow-hidden bg-[#011120] sm:h-60 lg:h-64">
                   <img
                     src={item.image}
-                    alt={`${item.label} — mobile app development services in Delhi NCR`} title={item.label}
+                    alt={`${item.label} - mobile app development services in Delhi NCR`} title={item.label}
                     loading="lazy"
                     decoding="async"
                     className="h-full w-full object-cover transform-gpu [backface-visibility:hidden] will-change-transform transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"

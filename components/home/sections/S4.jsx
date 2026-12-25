@@ -14,7 +14,7 @@ function S4() {
           <div className="relative aspect-video w-full overflow-hidden rounded-[14px] theme-border-accent border shadow-md">
             <Image
               src={'/home/s4/digital-marketing-&-creative-agency-delhi-ncr.jpg'}
-              alt="Digital marketing and creative agency in Delhi NCR — branding, SEO and ads that stand out" title="Creative digital marketing agency in Delhi NCR"
+              alt="Digital marketing and creative agency in Delhi NCR - branding, SEO and ads that stand out" title="Creative digital marketing agency in Delhi NCR"
               fill
               priority
               className="object-cover rounded-[14px]"

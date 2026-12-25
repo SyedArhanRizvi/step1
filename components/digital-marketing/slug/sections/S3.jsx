@@ -35,7 +35,7 @@ const DEFAULT_S3_DATA = {
   ],
   imageSrc:
     "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=1200",
-  imageAlt: "SEO services impact — more Google visibility, calls and enquiries for local businesses",
+  imageAlt: "SEO services impact - more Google visibility, calls and enquiries for local businesses",
   roiTag: "BUSINESS ROI IMPACT",
   roiImpactText: "Boost Domain Equity & Referral Revenue by up to 68%",
 };

@@ -6,8 +6,8 @@
 - Blogs: `/admin/blogs`, write: `/admin/blogs/new`, edit: `/admin/blogs/<id>/edit`
 
 ## Roles
-- **admin** — write, edit, publish/unpublish and delete blogs (deleting also removes the Cloudinary image).
-- **editor** — write and edit own blogs, saved as **drafts only**; admin publishes.
+- **admin** - write, edit, publish/unpublish and delete blogs (deleting also removes the Cloudinary image).
+- **editor** - write and edit own blogs, saved as **drafts only**; admin publishes.
 
 ## Login & security
 - There is no sign-up/account creation and no OTP step.

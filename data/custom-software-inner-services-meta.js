@@ -26,14 +26,14 @@ export const customSoftwareHubMeta = {
   ],
   ogImage: "/logo/marketing-potter.jpg",
   ogImageAlt:
-    "Marketing Potter — founder-led custom software development company in Greater Noida, Delhi NCR",
+    "Marketing Potter - founder-led custom software development company in Greater Noida, Delhi NCR",
   serviceName: "Custom Software Development",
   serviceType: "Custom software development",
   h1: "Custom Software Development Company in Greater Noida",
   seoContent: {
     heading: "Custom software development for businesses in Greater Noida, Delhi NCR and across India",
     paragraphs: [
-      "Marketing Potter is a founder-led digital tech agency based in Greater Noida, Delhi NCR. We build custom business software — CRM systems, ERP modules, workflow automation and reporting dashboards — around how your team actually works, instead of forcing your process into a ready-made product. Meetings are online or by appointment, and we serve businesses across India.",
+      "Marketing Potter is a founder-led digital tech agency based in Greater Noida, Delhi NCR. We build custom business software - CRM systems, ERP modules, workflow automation and reporting dashboards - around how your team actually works, instead of forcing your process into a ready-made product. Meetings are online or by appointment, and we serve businesses across India.",
       "Custom software makes sense when spreadsheets, WhatsApp threads and disconnected tools start costing you leads, stock accuracy or staff time, or when per-user SaaS pricing grows faster than the value you get. It is not always the right answer: if a proven off-the-shelf product already fits your workflow, we will say so during scoping rather than sell you a build you do not need.",
     ],
     subsections: [
@@ -43,10 +43,10 @@ export const customSoftwareHubMeta = {
       },
       {
         heading: "How a project runs: scope first, build in phases",
-        body: "Every project starts with understanding your current workflow — who does what, where data is entered twice, and where work gets stuck. We then agree a written scope for a first phase that solves the most painful problem, build it with regular demos, test it with your real data and users, and only then add further modules. Phased delivery keeps cost and risk controlled and means your team starts using working software early instead of waiting for one large launch.",
+        body: "Every project starts with understanding your current workflow - who does what, where data is entered twice, and where work gets stuck. We then agree a written scope for a first phase that solves the most painful problem, build it with regular demos, test it with your real data and users, and only then add further modules. Phased delivery keeps cost and risk controlled and means your team starts using working software early instead of waiting for one large launch.",
       },
       {
-        heading: "Cost, ownership and support — agreed in writing",
+        heading: "Cost, ownership and support - agreed in writing",
         body: "Cost depends on the number of modules, user roles, integrations and reports you need, so we quote after scoping rather than publishing a price that may not match your requirement. Source-code and IP ownership, hosting, backups and post-launch support terms are agreed in writing before development begins. There are no per-seat licence fees from us for software we build for you; third-party costs such as hosting, WhatsApp API or payment gateway charges, where used, are billed by those providers and explained upfront.",
       },
     ],
@@ -86,7 +86,7 @@ export const customSoftwareHubMeta = {
       id: 6,
       question: "Can you integrate with tools we already use, like Tally, WhatsApp or Google Sheets?",
       answer:
-        "Where the other tool provides an API or a supported export, yes — common integrations include website enquiry forms, WhatsApp notifications, email, spreadsheets and accounting or billing tools. We confirm what is technically possible during scoping, including any third-party charges, before quoting.",
+        "Where the other tool provides an API or a supported export, yes - common integrations include website enquiry forms, WhatsApp notifications, email, spreadsheets and accounting or billing tools. We confirm what is technically possible during scoping, including any third-party charges, before quoting.",
     },
     {
       id: 7,
@@ -123,7 +123,7 @@ export const customSoftwareInnerMeta = [
     seoContent: {
       heading: "Custom CRM software built around your sales process",
       paragraphs: [
-        "A custom CRM from Marketing Potter is built around your actual lead sources, pipeline stages and follow-up routine — not a generic template your team has to work around. Leads from your website, ads, calls, WhatsApp and walk-ins can be captured in one place, assigned to the right person, and tracked until they convert or close, so enquiries stop getting lost between phones, spreadsheets and chat threads.",
+        "A custom CRM from Marketing Potter is built around your actual lead sources, pipeline stages and follow-up routine - not a generic template your team has to work around. Leads from your website, ads, calls, WhatsApp and walk-ins can be captured in one place, assigned to the right person, and tracked until they convert or close, so enquiries stop getting lost between phones, spreadsheets and chat threads.",
         "We are a founder-led agency in Greater Noida, Delhi NCR, and build CRM systems for businesses across India, with discovery, demos and training handled online or by appointment.",
       ],
       subsections: [
@@ -164,7 +164,7 @@ export const customSoftwareInnerMeta = [
         id: 4,
         question: "Will our sales team find a custom CRM easy to use?",
         answer:
-          "The screens are designed around the tasks your team does daily — adding a lead, updating a stage, recording a follow-up — and we demo the system during development so feedback shapes the final version. Training and a simple handover are part of delivery, agreed in the scope.",
+          "The screens are designed around the tasks your team does daily - adding a lead, updating a stage, recording a follow-up - and we demo the system during development so feedback shapes the final version. Training and a simple handover are part of delivery, agreed in the scope.",
       },
       {
         id: 5,
@@ -204,16 +204,16 @@ export const customSoftwareInnerMeta = [
     seoContent: {
       heading: "Custom ERP software that connects inventory, purchase, sales and accounts",
       paragraphs: [
-        "A custom ERP brings the departments that currently run on separate spreadsheets — stock, purchase, sales, dispatch, billing and staff — onto one shared set of data, so everyone works from the same numbers. Marketing Potter builds ERP modules in phases for businesses in Greater Noida, Delhi NCR and across India, starting with the process that causes the most errors or delays today.",
+        "A custom ERP brings the departments that currently run on separate spreadsheets - stock, purchase, sales, dispatch, billing and staff - onto one shared set of data, so everyone works from the same numbers. Marketing Potter builds ERP modules in phases for businesses in Greater Noida, Delhi NCR and across India, starting with the process that causes the most errors or delays today.",
         "Building in phases matters: a focused first release covering, for example, orders, inventory and GST billing can be in daily use while purchase, production or HR modules are added next. That keeps cost controlled and lets your team validate each module with real data before the next phase is scoped.",
       ],
       subsections: [
         {
           heading: "ERP modules we can build",
-          body: "Modules can include inventory and warehouse stock by location, purchase orders and goods receipt, sales orders and dispatch, GST quotations and invoicing, customer and vendor records, HR and attendance basics, role-based access for each department, and management reports. The exact module list is scoped around your operation — a trader, a manufacturer and a service company rarely need the same ERP.",
+          body: "Modules can include inventory and warehouse stock by location, purchase orders and goods receipt, sales orders and dispatch, GST quotations and invoicing, customer and vendor records, HR and attendance basics, role-based access for each department, and management reports. The exact module list is scoped around your operation - a trader, a manufacturer and a service company rarely need the same ERP.",
         },
         {
-          heading: "What ERP software development costs — and what drives the price",
+          heading: "What ERP software development costs - and what drives the price",
           body: "ERP cost is driven by the number of modules, user roles and locations, data migration from spreadsheets or existing software, integrations such as Tally or payment tools, and reporting depth. A one-to-three-module first phase costs substantially less than a multi-department, multi-location system. Because of that range, we do not publish a single ERP price; we scope your modules and give a written phase-wise estimate, with hosting and support terms agreed upfront.",
         },
         {
@@ -233,7 +233,7 @@ export const customSoftwareInnerMeta = [
         id: 2,
         question: "Which ERP modules should we start with?",
         answer:
-          "Start with the process that hurts most — commonly orders, inventory and GST billing, or purchase and stock. Once that phase is in daily use and the data is trusted, add modules such as production, HR or dealer access in later phases.",
+          "Start with the process that hurts most - commonly orders, inventory and GST billing, or purchase and stock. Once that phase is in daily use and the data is trusted, add modules such as production, HR or dealer access in later phases.",
       },
       {
         id: 3,
@@ -285,7 +285,7 @@ export const customSoftwareInnerMeta = [
     seoContent: {
       heading: "Workflow automation that connects the tools your business already uses",
       paragraphs: [
-        "Most businesses do not need every system replaced — they need the systems they have to stop depending on copy-paste. Marketing Potter's business automation services connect your CRM, ERP, website forms, spreadsheets, email and WhatsApp so routine steps happen on their own: a new enquiry is assigned and acknowledged, an approved order creates the next task, a low-stock level alerts the right person, and a daily report is ready without someone building it by hand.",
+        "Most businesses do not need every system replaced - they need the systems they have to stop depending on copy-paste. Marketing Potter's business automation services connect your CRM, ERP, website forms, spreadsheets, email and WhatsApp so routine steps happen on their own: a new enquiry is assigned and acknowledged, an approved order creates the next task, a low-stock level alerts the right person, and a daily report is ready without someone building it by hand.",
         "We are based in Greater Noida, Delhi NCR and work with businesses across India online or by appointment. Automation is scoped workflow by workflow, starting with the repetitive task that eats the most staff time or causes the most errors.",
       ],
       subsections: [
@@ -320,7 +320,7 @@ export const customSoftwareInnerMeta = [
         id: 3,
         question: "Can you automate WhatsApp messages for leads and customers?",
         answer:
-          "Yes, using the WhatsApp Business API where appropriate — for example enquiry acknowledgement, follow-up reminders, quotation delivery and payment reminders. Message templates, opt-in rules and per-message provider charges are explained upfront so there are no surprises.",
+          "Yes, using the WhatsApp Business API where appropriate - for example enquiry acknowledgement, follow-up reminders, quotation delivery and payment reminders. Message templates, opt-in rules and per-message provider charges are explained upfront so there are no surprises.",
       },
       {
         id: 4,
@@ -338,7 +338,7 @@ export const customSoftwareInnerMeta = [
         id: 6,
         question: "How is automation different from your CRM and ERP development?",
         answer:
-          "CRM and ERP development builds the system your team works in; automation connects systems and removes manual steps between them. Many projects combine both — for example a custom CRM with automated lead assignment and WhatsApp follow-ups. See our CRM and ERP pages for those services.",
+          "CRM and ERP development builds the system your team works in; automation connects systems and removes manual steps between them. Many projects combine both - for example a custom CRM with automated lead assignment and WhatsApp follow-ups. See our CRM and ERP pages for those services.",
       },
     ],
   },
@@ -366,7 +366,7 @@ export const customSoftwareInnerMeta = [
     seoContent: {
       heading: "Custom dashboards that show live business numbers, not last week's spreadsheet",
       paragraphs: [
-        "A custom dashboard puts the numbers you run the business on — enquiries, sales pipeline, orders, stock, collections, team activity — in one screen that updates from your actual systems, instead of a spreadsheet someone prepares when they get time. Marketing Potter builds dashboards for owners and managers in Greater Noida, Delhi NCR and across India, connected to your CRM, ERP or other business data.",
+        "A custom dashboard puts the numbers you run the business on - enquiries, sales pipeline, orders, stock, collections, team activity - in one screen that updates from your actual systems, instead of a spreadsheet someone prepares when they get time. Marketing Potter builds dashboards for owners and managers in Greater Noida, Delhi NCR and across India, connected to your CRM, ERP or other business data.",
         "The dashboard is designed around decisions, not decoration: each view answers a specific question, such as which leads need follow-up today, which products are running low, or how this month's collections compare with target. Role-based access means each team sees the metrics relevant to them.",
       ],
       subsections: [
@@ -376,7 +376,7 @@ export const customSoftwareInnerMeta = [
         },
         {
           heading: "Where the data comes from",
-          body: "Dashboards are only as good as their data. We connect to your CRM, ERP, website enquiries, spreadsheets or other systems where an API or export is available, and agree how often data refreshes. If the underlying data is scattered or unreliable, we will flag that during scoping — sometimes the right first phase is fixing data capture, for example with a CRM, before building the dashboard on top.",
+          body: "Dashboards are only as good as their data. We connect to your CRM, ERP, website enquiries, spreadsheets or other systems where an API or export is available, and agree how often data refreshes. If the underlying data is scattered or unreliable, we will flag that during scoping - sometimes the right first phase is fixing data capture, for example with a CRM, before building the dashboard on top.",
         },
         {
           heading: "Dashboard cost and timeline factors",
@@ -389,7 +389,7 @@ export const customSoftwareInnerMeta = [
         id: 1,
         question: "What can a custom business dashboard show?",
         answer:
-          "Sales and pipeline, lead sources, orders and dispatch, inventory and low-stock alerts, collections and payment ageing, team activity and other KPIs — filtered by date, branch, team or product, with drill-down to underlying records where scoped.",
+          "Sales and pipeline, lead sources, orders and dispatch, inventory and low-stock alerts, collections and payment ageing, team activity and other KPIs - filtered by date, branch, team or product, with drill-down to underlying records where scoped.",
       },
       {
         id: 2,
@@ -419,7 +419,7 @@ export const customSoftwareInnerMeta = [
         id: 6,
         question: "Can the dashboard send alerts when numbers go off track?",
         answer:
-          "Yes, threshold alerts and scheduled summaries can be scoped — for example low stock, overdue follow-ups or collections below target — delivered by email or WhatsApp where suitable. Alert rules are agreed with you so they stay useful rather than noisy.",
+          "Yes, threshold alerts and scheduled summaries can be scoped - for example low stock, overdue follow-ups or collections below target - delivered by email or WhatsApp where suitable. Alert rules are agreed with you so they stay useful rather than noisy.",
       },
     ],
   },

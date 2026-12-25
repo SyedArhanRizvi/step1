@@ -237,7 +237,7 @@ const customSoftwareServices = [
           statLabel: "",
           title: "Hosting, Backups & Support",
           description:
-            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing - no uptime or outcome guarantees we cannot control.",
           linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
@@ -357,7 +357,7 @@ const customSoftwareServices = [
         titleItalic: "team actually needs",
         titleSuffix: "",
         description:
-          "Off-the-shelf ERP suites lock you into someone else's idea of how your business should run. As a founder-led agency, we build ERP systems mapped to your actual inventory, finance, and staffing workflows — not a generic template — bringing in specialist freelancers where a project needs them.",
+          "Off-the-shelf ERP suites lock you into someone else's idea of how your business should run. As a founder-led agency, we build ERP systems mapped to your actual inventory, finance, and staffing workflows - not a generic template - bringing in specialist freelancers where a project needs them.",
         subText:
           "You deal directly with the founder, so scope, demos and decisions stay clear throughout the project.",
         ctaText: "Discuss Your Requirement",
@@ -460,7 +460,7 @@ const customSoftwareServices = [
           statLabel: "",
           title: "Hosting, Backups & Support",
           description:
-            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing - no uptime or outcome guarantees we cannot control.",
           linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
@@ -489,7 +489,7 @@ const customSoftwareServices = [
       badgeText: "Founder-Led Business Automation",
       title: "Business Automation Services in India",
       quote:
-        "Connect your CRM, ERP, website forms, spreadsheets and WhatsApp so routine steps — assignment, approvals, reminders and reports — happen without copy-paste.", 
+        "Connect your CRM, ERP, website forms, spreadsheets and WhatsApp so routine steps - assignment, approvals, reminders and reports - happen without copy-paste.", 
       primaryCtaText: "Get a Scoped Quote",
       primaryCtaLink: "/contact-us",
       secondaryCtaText: "All Custom Software",
@@ -683,7 +683,7 @@ const customSoftwareServices = [
           statLabel: "",
           title: "Hosting, Backups & Support",
           description:
-            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing - no uptime or outcome guarantees we cannot control.",
           linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,
@@ -712,7 +712,7 @@ const customSoftwareServices = [
       badgeText: "Founder-Led Dashboard Development",
       title: "Dashboard Development Services in India",
       quote:
-        "Custom dashboards connected to your CRM, ERP and business data, designed around the decisions you make daily — with role-based views for each team.", 
+        "Custom dashboards connected to your CRM, ERP and business data, designed around the decisions you make daily - with role-based views for each team.", 
       primaryCtaText: "Get a Scoped Quote",
       primaryCtaLink: "/contact-us",
       secondaryCtaText: "All Custom Software",
@@ -906,7 +906,7 @@ const customSoftwareServices = [
           statLabel: "",
           title: "Hosting, Backups & Support",
           description:
-            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing — no uptime or outcome guarantees we cannot control.",
+            "Hosting, backups, monitoring and post-launch support are planned for your usage and agreed in writing - no uptime or outcome guarantees we cannot control.",
           linkText: "About Marketing Potter",
           href: "/about-us",
           icon: FiShield,

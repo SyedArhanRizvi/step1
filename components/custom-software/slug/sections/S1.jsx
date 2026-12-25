@@ -20,7 +20,7 @@ export default function S1({ data }) {
             {data?.heroImage && (
               <img loading="lazy" decoding="async"
                 src={data.heroImage}
-                alt={`${data?.title || "Custom software development"} services in Greater Noida, Delhi NCR — Marketing Potter`} title={data?.title || "Custom software development services"}
+                alt={`${data?.title || "Custom software development"} services in Greater Noida, Delhi NCR - Marketing Potter`} title={data?.title || "Custom software development services"}
                 className="w-full h-full object-cover object-center opacity-45 scale-105"
               />
             )}

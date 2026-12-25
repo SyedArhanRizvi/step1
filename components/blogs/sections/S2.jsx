@@ -74,7 +74,7 @@ export default function S2({
             >
               <img loading="lazy" decoding="async"
                 src={featuredArticle.image}
-                alt={`${featuredArticle.titlePrefix || "Featured AI article"} — Marketing Potter blog`} title={featuredArticle.titlePrefix || "Featured article"}
+                alt={`${featuredArticle.titlePrefix || "Featured AI article"} - Marketing Potter blog`} title={featuredArticle.titlePrefix || "Featured article"}
                 className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
               />
             </Link>
@@ -127,7 +127,7 @@ export default function S2({
                 >
                   <img loading="lazy" decoding="async"
                     src={article.image}
-                    alt={`${article.title} — digital marketing article by Marketing Potter`} title={article.title}
+                    alt={`${article.title} - digital marketing article by Marketing Potter`} title={article.title}
                     className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                   />
                 </Link>

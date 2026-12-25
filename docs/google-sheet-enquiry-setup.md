@@ -38,7 +38,7 @@ function doPost(e) {
 }
 ```
 
-For email alerts without slowing the form down, use the sheet's built-in notifications: **Tools → Notification settings → Add notification → Any changes are made → Email right away**. Do not add `MailApp.sendEmail` inside `doPost` — it makes the webhook response take 25+ seconds and forms time out even though the row was saved.
+For email alerts without slowing the form down, use the sheet's built-in notifications: **Tools → Notification settings → Add notification → Any changes are made → Email right away**. Do not add `MailApp.sendEmail` inside `doPost` - it makes the webhook response take 25+ seconds and forms time out even though the row was saved.
 
 ## 3. Deploy the web app
 

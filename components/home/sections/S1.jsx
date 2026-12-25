@@ -312,7 +312,7 @@ export default function S1() {
           </h1>
 
           <p className="max-w-xl font-inter-tight leading-relaxed theme-text-muted2 sm:text-lg">
-            Marketing Potter helps small businesses in Greater Noida, Noida and Delhi NCR get found on Google and turn searches into customers with <strong>SEO services, Google Ads, Meta Ads and landing pages</strong> — measured in calls and enquiries, not likes and impressions.
+            Marketing Potter helps small businesses in Greater Noida, Noida and Delhi NCR get found on Google and turn searches into customers with <strong>SEO services, Google Ads, Meta Ads and landing pages</strong> - measured in calls and enquiries, not likes and impressions.
           </p>
 
           <div className="mt-1 flex flex-wrap items-center gap-5">

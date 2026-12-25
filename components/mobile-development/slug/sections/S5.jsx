@@ -177,7 +177,7 @@ export default function S5({ serviceData }) {
               <div className="relative h-48 sm:h-56 w-full rounded-[20px] overflow-hidden mb-7 bg-[#0a211f]/[0.03]">
                 <img loading="lazy" decoding="async"
                   src={active.imageTag}
-                  alt={`${active.imageAlt} — mobile app development services in Delhi NCR`} title={active.imageAlt}
+                  alt={`${active.imageAlt} - mobile app development services in Delhi NCR`} title={active.imageAlt}
                   className="h-full w-full object-cover"
                 />
                 <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">

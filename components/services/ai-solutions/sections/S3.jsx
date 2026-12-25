@@ -18,7 +18,7 @@ export default function S3() {
             <div className="relative w-full h-[380px] sm:h-[480px] lg:h-[560px] rounded-[32px] overflow-hidden shadow-2xl border border-[#011120]/10 group">
               <img loading="lazy" decoding="async"
                 src="/ai-solutions/Custom LLMs, Secure Data Flow.png"
-                alt="LLM integration and custom AI models for businesses in India — Marketing Potter" title="LLM integration services in India"
+                alt="LLM integration and custom AI models for businesses in India - Marketing Potter" title="LLM integration services in India"
                 className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#011120]/80 via-[#011120]/20 to-transparent pointer-events-none" />
@@ -252,7 +252,7 @@ export default function S3() {
             <div className="relative w-full h-[280px] sm:h-[340px] rounded-2xl overflow-hidden">
               <img loading="lazy" decoding="async"
                 src="/ai-solutions/AI-Powered Collaboration in a Neon Office.png"
-                alt="AI integration strategy for businesses in Delhi NCR — automation, agents and chatbots" title="AI integration services in Delhi NCR"
+                alt="AI integration strategy for businesses in Delhi NCR - automation, agents and chatbots" title="AI integration services in Delhi NCR"
                 className="w-full h-full object-cover object-center"
               />
             

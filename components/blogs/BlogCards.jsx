@@ -1,45 +1,51 @@
 import Link from "next/link";
 
-export function BlogCard({ blog }) {
+const formatDate = (d) =>
+  new Date(`${d.slice(0, 10)}T00:00:00Z`).toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+export function BlogCard({ blog, featured = false }) {
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-[#011120]/10 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-      <Link href={`/${blog.slug}`} className="block aspect-[16/9] overflow-hidden bg-[#011120]">
+    <article className={`group relative flex h-full flex-col overflow-hidden rounded-3xl border border-[#011120]/10 bg-white transition duration-300 hover:border-[#ad459e]/50 hover:shadow-xl hover:shadow-[#ad459e]/10 focus-within:ring-2 focus-within:ring-[#ad459e] ${featured ? "lg:grid lg:grid-cols-[1.25fr_1fr]" : ""}`}>
+      <div className={`relative aspect-[16/9] overflow-hidden bg-[#011120] ${featured ? "lg:aspect-auto lg:min-h-[360px]" : ""}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          loading="lazy"
+          loading={featured ? "eager" : "lazy"}
           decoding="async"
           src={blog.highlightImage}
-          alt={blog.imageAlt || `${blog.shortTitle} — Marketing Potter blog`}
+          alt={blog.imageAlt || `${blog.shortTitle} - Marketing Potter blog`}
           title={blog.imageTitle || blog.shortTitle}
-          className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+          className="absolute inset-0 h-full! w-full object-cover transition duration-500 group-hover:scale-105"
         />
-      </Link>
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#ad459e]">
-          {blog.category} · {blog.readTime} min read
-        </p>
-        <h3 className="mt-2 text-[#011120]">
-          <Link href={`/${blog.slug}`} className="hover:text-[#ad459e]">
-            {blog.shortTitle}
-          </Link>
-        </h3>
-        <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#011120]/70">
-          {blog.highlight}
-        </p>
-        <p className="mt-4 text-xs text-[#011120]/50">
-          {blog.author} ·{" "}
-          {new Date(`${blog.publishedAt}T00:00:00`).toLocaleDateString("en-IN", {
-            day: "numeric",
-            month: "short",
-            year: "numeric",
-          })}
-        </p>
-        <Link
-          href={`/${blog.slug}`}
-          className="mt-4 inline-flex self-start rounded-full bg-[#011120] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#ad459e]"
-        >
-          Read article
-        </Link>
+      </div>
+      <div className={`flex flex-1 flex-col p-5 sm:p-6 ${featured ? "justify-center lg:p-10" : ""}`}>
+        <div className="flex flex-wrap items-center gap-3 text-xs text-[#495464]">
+          <span className="rounded-full bg-[#ad459e]/10 px-3 py-1 font-semibold text-[#ad459e]">{blog.category}</span>
+          {blog.readTime && <span>{blog.readTime} min read</span>}
+        </div>
+        {featured ? (
+          <h2 className="mt-4 text-[#011120]">
+            <Link href={`/${blog.slug}`} className="after:absolute after:inset-0">{blog.shortTitle}</Link>
+          </h2>
+        ) : (
+          <h3 className="mt-3 text-[#011120] group-hover:text-[#ad459e]">
+            <Link href={`/${blog.slug}`} className="after:absolute after:inset-0">{blog.shortTitle}</Link>
+          </h3>
+        )}
+        <p className="mt-3 line-clamp-3 text-sm text-[#495464]">{blog.highlight}</p>
+        <div className="mt-auto flex items-center justify-between gap-3 pt-5 text-xs text-[#495464]">
+          <span>
+            {blog.author}
+            {blog.publishedAt && <time dateTime={blog.publishedAt} className="block">{formatDate(blog.publishedAt)}</time>}
+          </span>
+          <span className="shrink-0 rounded-full bg-[#011120] px-4 py-2 font-semibold text-white transition group-hover:bg-[#ad459e]">
+            Read article
+          </span>
+        </div>
       </div>
     </article>
   );
@@ -49,13 +55,11 @@ export default function BlogCards({ blogs, heading, eyebrow, intro }) {
   return (
     <section className="w-full bg-[#F7F9F2] py-14 sm:py-20">
       <div className="mx-auto w-full mp-container">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#ad459e]">{eyebrow}</p>
+        {eyebrow && <p className="text-xs font-semibold text-[#ad459e]">{eyebrow}</p>}
         <h2 className="mt-3 max-w-3xl text-[#011120]">{heading}</h2>
-        {intro && <p className="mt-4 max-w-3xl leading-relaxed text-[#011120]/75">{intro}</p>}
+        {intro && <p className="mt-4 max-w-3xl text-[#495464]">{intro}</p>}
         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {blogs.map((blog) => (
-            <BlogCard key={blog.slug} blog={blog} />
-          ))}
+          {blogs.map((blog) => <BlogCard key={blog.slug} blog={blog} />)}
         </div>
       </div>
     </section>

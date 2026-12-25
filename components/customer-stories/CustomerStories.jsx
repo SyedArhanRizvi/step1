@@ -16,7 +16,7 @@ export default function CustomerStories({ headingLevel = "h2" }) {
         </Heading>
         <p className="mp-para mt-5 max-w-3xl theme-text-muted">
           Websites and campaigns we have delivered for businesses in Delhi
-          NCR — what was built, what was run, and the enquiries it was
+          NCR - what was built, what was run, and the enquiries it was
           planned around. No invented ratings, no borrowed numbers.
         </p>
 

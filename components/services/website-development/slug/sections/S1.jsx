@@ -152,7 +152,7 @@ export default function S1({
                 {heroVisualImage && (
                   <img loading="lazy" decoding="async"
                     src={heroVisualImage}
-                    alt={`${titlePrefix || "Website development"} services in Greater Noida, Delhi NCR — Marketing Potter`} title={titlePrefix || "Website development services"}
+                    alt={`${titlePrefix || "Website development"} services in Greater Noida, Delhi NCR - Marketing Potter`} title={titlePrefix || "Website development services"}
                     className="w-full h-full object-cover"
                   />
                 )}

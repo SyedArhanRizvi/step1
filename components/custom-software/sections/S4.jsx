@@ -120,7 +120,7 @@ export default function S4() {
               </em>
             </h3>
             <p className="text-xs sm:text-sm text-white/70 font-light leading-relaxed">
-              Book a scoping call to walk through your current workflow. We will outline a first phase and a written estimate — or tell you if a ready-made product fits better.
+              Book a scoping call to walk through your current workflow. We will outline a first phase and a written estimate - or tell you if a ready-made product fits better.
             </p>
           </div>
 

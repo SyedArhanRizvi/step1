@@ -290,7 +290,7 @@ export default function S4({ serviceData }) {
                   <div className="relative overflow-hidden rounded-[20px] bg-[#0a211f]/[0.03] shadow-md group">
                     <img loading="lazy" decoding="async"
                       src={phases[activeTab].imageTag}
-                      alt={`${phases[activeTab].imageAlt} — mobile app development in Greater Noida`} title={phases[activeTab].imageAlt}
+                      alt={`${phases[activeTab].imageAlt} - mobile app development in Greater Noida`} title={phases[activeTab].imageAlt}
                       className="h-64 sm:h-80 w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute bottom-4 left-4 right-4">
@@ -318,7 +318,7 @@ export default function S4({ serviceData }) {
                   <div className="relative h-40 w-full overflow-hidden bg-[#0a211f]/[0.03]">
                     <img loading="lazy" decoding="async"
                       src={phase.imageTag}
-                      alt={`${phase.imageAlt} — app development process by Marketing Potter`} title={phase.imageAlt}
+                      alt={`${phase.imageAlt} - app development process by Marketing Potter`} title={phase.imageAlt}
                       className="h-full w-full object-cover"
                     />
                     <div className="absolute top-3 right-3 rounded-full bg-white/90 backdrop-blur px-3 py-1 text-[10px] font-semibold normal-text shadow-sm">

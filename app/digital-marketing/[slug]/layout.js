@@ -40,7 +40,7 @@ export default async function DigitalMarketingSlugLayout({ children, params }) {
     notFound();
   }
 
-  // FAQ schema uses service.faqs — the same array DMSlugPage renders
+  // FAQ schema uses service.faqs - the same array DMSlugPage renders
   // visibly, so schema and page content always match.
   const schemaGraph = serviceSchemaGraph({
     title: service.metaTitle,
