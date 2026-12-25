@@ -19,7 +19,7 @@ export default function S4({
 
         {/* TOP SECTION HEADER */}
         {(eyebrow || titlePrefix || titleItalic || titleSuffix || description || primaryCtaText) && (
-          <div className="flex flex-col items-center text-center max-w-5xl mx-auto space-y-5 mb-16 sm:mb-24">
+          <div className="flex flex-col items-center text-center max-w-5xl mx-auto space-y-5 mb-10 sm:mb-16 md:mb-24">
             {eyebrow && (
               <span className="text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase theme-text-primary">
                 {eyebrow}
@@ -79,12 +79,12 @@ export default function S4({
               return (
                 <div
                   key={cardId}
-                  className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-14 items-center py-12 sm:py-16 md:py-20 border-t border-gray-200 first:border-t-0"
+                  className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-14 items-center py-10 sm:py-16 md:py-20 border-t border-gray-200 first:border-t-0"
                 >
                   {/* Image Column */}
                   <div
                     className={
-                      "md:col-span-5 relative w-full aspect-[4/3] sm:aspect-[4/5] overflow-hidden rounded-[20px] bg-gray-100 shadow-sm border border-gray-200/80 " +
+                      "md:col-span-5 relative w-full self-center md:self-auto md:aspect-[4/5] overflow-hidden rounded-[20px] bg-gray-100 shadow-sm border border-gray-200/80 " +
                       (isReversed ? "md:order-2" : "md:order-1")
                     }
                   >
@@ -93,7 +93,7 @@ export default function S4({
                         src={cardImage}
                         alt={`${cardTitle || "Website development"} services in Delhi NCR - Marketing Potter`}
                         title={cardTitle || "Service visual"}
-                        className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                        className="block w-full h-auto md:absolute md:inset-0 md:h-full md:object-cover transition-transform duration-700 md:hover:scale-105"
                       />
                     )}
 

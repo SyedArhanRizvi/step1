@@ -74,37 +74,37 @@ export default function S10({ faqs = FAQ_ITEMS }) {
     return (
       <div
         key={faq.id}
-        className="border-b border-white/15 py-5 sm:py-6 transition-colors"
+        className="border-b border-[#011120]/15 transition-colors"
       >
         <button
+          type="button"
           onClick={() => toggleFAQ(faq.id)}
-          className="w-full flex items-center justify-between text-left gap-4 group focus:outline-none"
+          className="w-full py-4 sm:py-5 lg:py-6 flex items-start sm:items-center justify-between text-left gap-3 sm:gap-4 group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
           aria-expanded={isOpen}
         >
-          <h3 className="text-base sm:text-lg lg:text-xl font-medium text-[var(--text-light)] group-hover:text-[var(--color-secondary)] transition-colors leading-snug text-left">
+          <h3 className="mp-h3 !font-[var(--font-inter)] !font-medium text-[var(--text-dark)] group-hover:text-[var(--color-primary)] transition-colors duration-200 leading-snug text-left pr-2">
             {faq.question}
           </h3>
           <span
-            className={`text-2xl font-light text-[var(--text-light)]/80 transition-transform duration-300 shrink-0 ${
+            aria-hidden="true"
+            className={`text-2xl sm:text-3xl font-light leading-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] shrink-0 mt-0.5 sm:mt-0 select-none ${
               isOpen
-                ? "rotate-45 text-[var(--color-secondary)]"
-                : "rotate-0 text-[var(--text-light)]/60"
+                ? "rotate-45 text-[var(--color-primary)]"
+                : "rotate-0 text-[var(--text-dark)]/50 group-hover:text-[var(--color-primary)]"
             }`}
           >
             +
           </span>
         </button>
 
-        {/* Animated Accordion Content */}
+        {/* Smooth Jitter-Free Accordion Content (No padding transition on grid container) */}
         <div
-          className={`grid transition-all duration-300 ease-in-out ${
-            isOpen
-              ? "grid-rows-[1fr] opacity-100 pt-3"
-              : "grid-rows-[0fr] opacity-0 pt-0"
+          className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-[grid-template-rows,opacity] ${
+            isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
           }`}
         >
           <div className="overflow-hidden">
-            <p className="text-sm sm:text-base text-[var(--text-light)]/70 font-normal leading-relaxed">
+            <p className="mp-body font-inter text-[var(--text-muted)] pb-4 sm:pb-5 lg:pb-6 pr-4 sm:pr-8">
               {faq.answer}
             </p>
           </div>
@@ -114,26 +114,26 @@ export default function S10({ faqs = FAQ_ITEMS }) {
   };
 
   return (
-    <section className="w-full bg-[var(--bg-dark)] font-inter-tight text-[var(--text-light)] py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 overflow-hidden relative">
-      {/* Background Radial Accent Glow */}
-      <div className="absolute inset-0 theme-hero-radial pointer-events-none" />
+    <section className="w-full theme-bg-light font-inter text-[var(--text-dark)] py-14 sm:py-20 lg:py-28 overflow-x-clip relative">
+      {/* Subtle Background Radial Accent Glow */}
+      <div className="absolute inset-0 theme-hero-radial opacity-70 pointer-events-none" />
 
-      <div className="mx-auto w-full mp-container relative z-10">
+      <div className="mp-container relative z-10">
         {/* Section Header */}
-        <div className="mb-12 sm:mb-16 max-w-3xl">
-          <span className="text-xs uppercase tracking-widest font-semibold text-[var(--color-secondary)] block mb-3">
+        <div className="mb-10 sm:mb-14 lg:mb-16 max-w-3xl">
+          <span className="font-inter text-xs uppercase tracking-[0.14em] font-semibold theme-text-primary block mb-2.5 sm:mb-3">
             FAQS
           </span>
-          <h2 className="text-3xl sm:text-5xl lg:text-7xl font-light tracking-tight text-[var(--text-light)] leading-[1.1]">
+          <h2 className="mp-h2 font-montserrat text-[var(--text-dark)] tracking-tight leading-[1.15]">
             Frequently asked{" "}
-            <em className="font-instrument-serif italic font-normal text-[var(--color-secondary)]">
+            <em className="font-instrument-serif italic font-normal theme-gradient-text">
               questions
             </em>
           </h2>
         </div>
 
         {/* 2-Column Responsive FAQ Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-12 lg:gap-x-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-10 xl:gap-x-16 items-start">
           <div className="flex flex-col">{leftColFaqs.map(renderFaqItem)}</div>
           <div className="flex flex-col">{rightColFaqs.map(renderFaqItem)}</div>
         </div>

@@ -51,44 +51,6 @@ const COLUMNS = [
   },
 ];
 
-const ALL_LINKS = COLUMNS.flatMap((column) => column.cards);
-const ROWS = [ALL_LINKS.slice(0, 5), ALL_LINKS.slice(5)];
-
-/* Phones and tablets: text links only, pure CSS slider (smooth on iOS Safari) */
-function LinkSlider() {
-  return (
-    <nav aria-label="Our services" className="flex min-w-0 flex-col gap-3 lg:hidden">
-      <style>{`
-        @keyframes s1-slide { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
-        .s1-track { display: flex; width: max-content; animation: s1-slide 30s linear infinite; }
-        .s1-row:active .s1-track, .s1-row:focus-within .s1-track { animation-play-state: paused; }
-        @media (prefers-reduced-motion: reduce) {
-          .s1-row { overflow-x: auto; }
-          .s1-track { animation: none !important; }
-          .s1-clone { display: none; }
-        }
-      `}</style>
-      {ROWS.map((row, i) => (
-        <div key={i} className="s1-row w-full overflow-hidden">
-          <div className="s1-track" style={i ? { animationDirection: "reverse" } : undefined}>
-            {[false, true].map((isClone) => (
-              <ul key={String(isClone)} aria-hidden={isClone || undefined} className={`flex shrink-0 gap-3 pr-3 ${isClone ? "s1-clone" : ""}`}>
-                {row.map((item) => (
-                  <li key={item.id}>
-                    <Link href={item.link} target="_blank" tabIndex={isClone ? -1 : undefined} className="block whitespace-nowrap rounded-full border theme-border-accent bg-white/5 px-5 py-3 text-sm font-semibold theme-text-light">
-                      {item.title} <span aria-hidden="true" className="theme-text-secondary">→</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            ))}
-          </div>
-        </div>
-      ))}
-    </nav>
-  );
-}
-
 /* Desktop image columns, driven by the GSAP ticker */
 const Slider = memo(function Slider() {
   const trackRefs = useRef([]);
@@ -204,7 +166,6 @@ export default function S1() {
           </div>
         </div>
 
-        <LinkSlider />
         <Slider />
       </div>
     </section>

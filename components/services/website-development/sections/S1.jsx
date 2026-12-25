@@ -1,77 +1,75 @@
 "use client";
 
-import React from "react";
-import Link from "next/link";
-import { useContext } from "react";
+import React, { useContext } from "react";
 import { PopupFormContext } from "@/context/Form.Context";
 
 export default function S1() {
   const { openPopup } = useContext(PopupFormContext);
+
   return (
-    <section className="relative w-full min-h-[90vh] lg:min-h-screen bg-black text-white flex items-center overflow-hidden">
-      {/* Background Image Layer with Dark Overlay & Lighting Gradients */}
-      <div className="absolute inset-0 z-0">
-        <img loading="lazy" decoding="async"
+    <section className="relative isolate flex w-full flex-col lg:min-h-[100svh] overflow-hidden bg-black text-white lg:justify-center">
+      {/* Background image: sabhi screens par */}
+      <div className="absolute inset-0 -z-10">
+        <img
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
           src="/website-development/service/best-web-development.jpg"
           alt="Website development services by Marketing Potter, creating responsive, SEO-friendly websites for businesses in Greater Noida, Delhi NCR."
           title="Website Development Company in Greater Noida | Marketing Potter"
-          className="w-full h-full object-cover object-center opacity-70 filter brightness-[0.75] contrast-[1.1]"
+          className="block h-full! w-full object-cover object-[70%_center] brightness-[0.8] contrast-[1.05] lg:object-[75%_center]"
         />
 
-        {/* Left-side dark gradient overlay to ensure high contrast for typography */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent w-full md:w-[75%] lg:w-[60%]" />
+        {/* Mobile/tablet: text readable rakhne ke liye overlay */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black from-25% via-black/85 via-65% to-black/40 lg:hidden" />
 
-        {/* Top and Bottom soft vignetting for smooth layout integration */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/40" />
+        {/* Desktop: left side dark overlay */}
+        <div className="absolute inset-0 hidden bg-gradient-to-r from-black via-black/70 to-transparent lg:block" />
+        <div className="absolute inset-0 hidden bg-gradient-to-t from-black/80 via-transparent to-black/30 lg:block" />
       </div>
 
-      {/* Main Content Area */}
-      <div className="relative z-10 mx-auto w-full mp-container py-20 lg:py-28 flex flex-col justify-between">
-        <div className="max-w-xl xl:max-w-2xl">
-          {/* Subtitle / Category Label */}
-          <span className="block text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-white/70 mb-4 sm:mb-6">
-            WEBSITE DEVELOPMENT SERVICES
+      {/* Content */}
+      <div className="mp-container relative mx-auto w-full py-16 sm:py-20 lg:py-28">
+        <div className="max-w-2xl lg:max-w-xl xl:max-w-2xl">
+          <span className="mb-4 block text-[11px] font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-sm sm:tracking-[0.25em]">
+            Website Development Services
           </span>
 
-          {/* Main Hero Heading */}
-          <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-7xl font-normal leading-[1.05] tracking-tight mb-6 sm:mb-8">
+          <h1 className="mb-5 text-[clamp(2.25rem,6vw,4.5rem)] font-normal leading-[1.08] tracking-tight sm:mb-7">
             Website Development Company in{" "}
-            <span className="font-serif italic font-light text-white">
+            <span className="font-serif font-light italic text-white">
               Greater Noida
             </span>
           </h1>
 
-          {/* Description Paragraph */}
-          <p className="text-base sm:text-lg text-white/80 font-normal leading-relaxed mb-8 sm:mb-10 max-w-lg sm:max-w-xl">
+          <p className="mb-8 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
             Great code disappears into the experience. As a{" "}
             <strong>website development company</strong> built on SEO-first
             architecture, we blend fast-loading, search-optimized builds with
-            clean design, so your website is fast, mobile-first and
-            built to support calls, WhatsApp chats and genuine enquiries
-            across Delhi NCR and India.
+            clean design, so your website is fast, mobile-first and built to
+            support calls, WhatsApp chats and genuine enquiries across Delhi NCR
+            and India.
           </p>
 
-          {/* Primary Call to Action Button */}
-          <div>
-            <button
-              onClick={openPopup}
-              className="inline-flex items-center justify-center rounded-full theme-gradient-btn px-8 py-3.5 text-sm sm:text-base font-semibold text-[#111111] "
-            >
-              Book a Website Audit
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={openPopup}
+            className="theme-gradient-btn inline-flex w-full cursor-pointer items-center justify-center rounded-full px-8 py-3.5 text-sm font-semibold text-[#111111] sm:w-auto sm:text-base"
+          >
+            Book a Website Audit
+          </button>
         </div>
+      </div>
 
-        {/* Floating Subtle Side Watermark */}
-        <div className="hidden md:flex absolute right-12 lg:right-20 top-1/2 -translate-y-1/2 items-center gap-4 text-white/70 font-light text-xs sm:text-sm tracking-widest uppercase">
-          <span className="w-12 h-[1px] bg-white inline-block" />
-          <span>
-            BUILT WITH CODE,{" "}
-            <em className="font-serif italic font-normal text-white">
-              OPTIMIZED FOR SEARCH
-            </em>
-          </span>
-        </div>
+      {/* Side tagline: sirf badi screens par, taaki text se overlap na ho */}
+      <div className="absolute bottom-10 right-12 hidden items-center gap-4 text-sm font-light uppercase tracking-widest text-white/70 xl:flex">
+        <span className="inline-block h-px w-12 bg-white" />
+        <span>
+          Built with code,{" "}
+          <em className="font-serif font-normal italic text-white">
+            optimized for search
+          </em>
+        </span>
       </div>
     </section>
   );

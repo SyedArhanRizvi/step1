@@ -13,7 +13,7 @@ const SERVICES_DATA = [
       "Establish a strong, SEO-ready online presence built to drive credibility and attract qualified clients, designed to rank locally and convert visitors into enquiries.",
     href: "/website-devlopment/business-website",
     image:
-      "/website-development/service/application-development-agency.jpg",
+      "/website-development/service/best-web-development.jpg",
     imageAlt:
       "Business website development services for responsive, SEO-friendly websites that help Delhi NCR businesses attract qualified clients.",
     imageTitle:
@@ -137,119 +137,73 @@ const SERVICES_DATA = [
     gridClass: "lg:col-span-6 min-h-[280px] lg:min-h-[300px]",
   },
 ];
+// Apni file mein "export default function S4()" se end tak is code se replace karein.
+// Imports aur SERVICES_DATA same rahenge.
 
 export default function S4() {
   return (
-    <section className="w-full background-color font-inter-tight py-16 sm:py-24 px-4 sm:px-8 lg:px-12 overflow-hidden">
+    <section className="w-full overflow-hidden background-color font-inter-tight px-4 py-12 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
       <div className="mx-auto w-full mp-container">
-        {/* Section Header */}
-        <div className="text-center mb-12 sm:mb-16">
-          <h2 className="text-4xl sm:text-6xl lg:text-7xl theme-text-dark font-light tracking-tight mb-4">
+        {/* Header */}
+        <div className="mb-8 flex flex-col gap-3 border-b theme-border-accent pb-6 sm:mb-12 lg:flex-row lg:items-end lg:justify-between">
+          <h2 className="text-4xl font-light tracking-tight theme-text-dark sm:text-6xl lg:text-7xl">
             Website{" "}
-            <em className="font-instrument-serif italic font-normal theme-text-primary highlight-text">
+            <em className="font-instrument-serif font-normal italic theme-text-primary highlight-text">
               services
             </em>
           </h2>
-          <p className="theme-text-dark text-sm sm:text-base max-w-xl mx-auto font-normal">
+          <p className="max-w-sm text-sm theme-text-dark sm:text-base">
             Scalable, fast, and high-converting web solutions built for growth.
           </p>
         </div>
 
-        {/* Bento Grid Layout holding all 6 items */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-5">
-          {SERVICES_DATA.map((service) => {
-            if (service.type === "image-card") {
-              return (
-                <Link
-                  key={service.id}
-                  href={service.href}
-                  className={`group relative flex flex-col justify-between overflow-hidden rounded-[14px] p-6 sm:p-8 ${service.gridClass}`}
-                >
-                  {/* Background Image Overlay */}
-                  <div className="absolute inset-0 z-0 overflow-hidden">
-                    <img loading="lazy" decoding="async"
-                      src={service.image}
-                      alt={service.imageAlt}
-                      title={service.imageTitle}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80" />
-                  </div>
+        {/* Cards: mobile 1, tablet/lg 2, xl 3 columns */}
+        <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 xl:grid-cols-3">
+          {SERVICES_DATA.map((service, index) => {
+            // Web Application card ke liye uski pehli visual image
+            const asset = service.visualAssets?.find((a) => a.type === "image");
 
-                  {/* Header Text Overlay */}
-                  <div className="relative z-10 max-w-sm">
-                    <div className="flex items-center gap-2 mb-2">
-                      <h3 className="text-2xl sm:text-3xl font-medium tracking-tight text-white">
-                        {service.label}
-                      </h3>
-                      {service.badge && (
-                        <span className="rounded-full bg-[#c9f06a] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#183319]">
-                          {service.badge}
-                        </span>
-                      )}
-                    </div>
-                    <p className="text-xs sm:text-sm text-white/90 font-normal leading-relaxed">
-                      {service.subtitle}
-                    </p>
-                  </div>
-
-                  {/* Link CTA */}
-                  <div className="relative z-10 mt-8 flex items-center gap-1 text-xs sm:text-sm font-normal text-white group-hover:underline">
-                    <span>Learn More</span>
-                    <FiArrowUpRight className="h-4 w-4" />
-                  </div>
-                </Link>
-              );
-            }
-
-            // Custom Web Applications Card
             return (
               <Link
                 key={service.id}
                 href={service.href}
-                className={`group relative flex flex-col justify-between overflow-hidden rounded-[14px] bg-[#070b0e] p-6 sm:p-8 border border-white/10 ${service.gridClass}`}
+                className="group relative isolate flex aspect-[4/3] min-h-[270px] w-full min-w-0 flex-col justify-between overflow-hidden rounded-3xl bg-[#070b0e] p-3 sm:p-4"
               >
-                <div className="grid grid-cols-1 lg:grid-cols-12 h-full gap-6 items-between">
-                  {/* Left Column: Text Content */}
-                  <div className="lg:col-span-5 flex flex-col justify-between h-full z-10">
-                    <div>
-                      <h3 className="text-2xl sm:text-3xl font-medium tracking-tight text-white mb-2">
-                        {service.label}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-white/70 font-normal leading-relaxed max-w-xs">
-                        {service.subtitle}
-                      </p>
-                    </div>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src={service.image || asset?.url}
+                  alt={service.imageAlt || asset?.alt}
+                  title={service.imageTitle || asset?.title}
+                  className="absolute inset-0 -z-20 h-full! w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/20 to-black/30" />
 
-                    <div className="mt-8 flex items-center gap-1 text-xs sm:text-sm font-normal text-white group-hover:underline">
-                      <span>Learn More</span>
-                      <FiArrowUpRight className="h-4 w-4" />
-                    </div>
+                {/* Top row: number, badge, arrow */}
+                <div className="flex items-start justify-between gap-3">
+                  <div className="flex items-center gap-2">
+                    <span className="rounded-full bg-black/50 px-3 py-1 text-xs text-white backdrop-blur-md">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    {service.badge && (
+                      <span className="rounded-full bg-[#c9f06a] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#183319]">
+                        {service.badge}
+                      </span>
+                    )}
                   </div>
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-black transition-transform duration-300 group-hover:rotate-45">
+                    <FiArrowUpRight className="h-5 w-5" />
+                  </span>
+                </div>
 
-                  {/* Right Column: Floating Graphic Assets Grid */}
-                  <div className="lg:col-span-7 relative flex flex-wrap gap-3 items-center justify-end overflow-hidden opacity-95">
-                    {service.visualAssets?.map((asset, index) => {
-                      if (asset.type === "image") {
-                        return (
-                          <img loading="lazy" decoding="async"
-                            key={index}
-                            src={asset.url}
-                            alt={asset.alt}
-                            title={asset.title}
-                            className={asset.class}
-                          />
-                        );
-                      }
-                      return (
-                        <div key={index} className={asset.class}>
-                          <p className="text-xs font-semibold leading-snug">
-                            {asset.title}
-                          </p>
-                        </div>
-                      );
-                    })}
-                  </div>
+                {/* Bottom glass panel */}
+                <div className="rounded-2xl border border-white/15 bg-black/50 p-4 backdrop-blur-md">
+                  <h3 className="text-lg font-medium leading-snug tracking-tight text-white sm:text-xl">
+                    {service.label}
+                  </h3>
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-white/80 sm:text-sm">
+                    {service.subtitle}
+                  </p>
                 </div>
               </Link>
             );

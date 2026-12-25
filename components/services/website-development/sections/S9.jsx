@@ -31,53 +31,49 @@ const STATS = [
 
 export default function S9({ statsData = STATS }) {
   return (
-    <section className="w-full bg-[var(--bg-dark)] font-inter-tight text-[var(--text-light)] py-16 sm:py-24 lg:py-32 px-5 sm:px-10 lg:px-16 overflow-hidden relative">
-      {/* Optional Theme Radial Background Glow */}
-      <div className="absolute inset-0 theme-hero-radial pointer-events-none" />
+    // Side padding .mp-container se aata hai
+    <section className="relative w-full border border-[#c1c1c16e] overflow-hidden theme-bg-light theme-text-dark py-12 sm:py-20 lg:py-28">
+      <div className="pointer-events-none absolute inset-0 theme-hero-radial" />
 
-      <div className="mx-auto w-full mp-container relative z-10">
-        
-        {/* Section Header / Value Proposition (Centered) */}
-        <div className="mb-14 sm:mb-20 max-w-2xl mx-auto text-center">
-          <span className="text-xs uppercase tracking-widest font-semibold text-[var(--color-secondary)] block mb-3">
+      <div className="mp-container relative z-10">
+        {/* Header */}
+        <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-14 lg:mb-16">
+          <span className="mb-3 block text-[11px] font-semibold uppercase tracking-[0.16em] theme-text-primary sm:text-xs">
             Why Businesses Choose Marketing Potter
           </span>
 
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight text-[var(--text-light)] leading-[1.15]">
+          <h2 className="text-balance theme-text-dark">
             Built for performance,{" "}
-            <em className="font-instrument-serif italic font-normal text-[var(--color-secondary)]">
+            <em className="font-instrument-serif italic theme-gradient-text">
               designed for growth.
             </em>
           </h2>
 
-          <p className="mt-5 text-base sm:text-lg leading-relaxed text-[var(--text-light)]/70 max-w-2xl mx-auto">
-            We combine website development, technical SEO, and conversion-focused
-            design to help businesses build a stronger digital presence. From
-            strategy to launch, every decision is guided by your business goals,
-            customer experience, and long-term growth.
+          <p className="mt-4 text-base theme-text-muted sm:mt-5 sm:text-lg">
+            We combine website development, technical SEO, and
+            conversion-focused design to help businesses build a stronger
+            digital presence. From strategy to launch, every decision is guided
+            by your business goals, customer experience, and long-term growth.
           </p>
         </div>
 
-        {/* Stats Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 lg:gap-x-20 gap-y-10 sm:gap-y-16">
+        {/* Mobile: 1 column, tablet aur desktop: 2x2 */}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:gap-6">
           {statsData.map((item) => (
             <div
               key={item.id}
-              className="flex flex-col items-start justify-between border-b border-white/15 pb-8 sm:pb-10 group gap-4"
+              className="group flex min-w-0 flex-col gap-3 rounded-3xl border theme-border-accent bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg lg:p-9"
             >
-              {/* Big Serif Stat Callout */}
-              <span className="font-instrument-serif text-5xl sm:text-6xl lg:text-7xl font-normal text-[var(--color-secondary)] tracking-tight leading-none shrink-0">
+              <span className="h-1 w-10 rounded-full bg-[image:var(--gradient-primary)] transition-all duration-300 group-hover:w-20" />
+
+              <span className="font-instrument-serif theme-gradient-text self-start text-[clamp(2rem,5vw,3.75rem)] leading-none">
                 {item.stat}
               </span>
 
-              {/* Stat Description Label */}
-              <p className="text-[var(--text-light)]/70 text-sm sm:text-base lg:text-lg font-normal leading-relaxed group-hover:text-[var(--text-light)] transition-colors">
-                {item.label}
-              </p>
+              <p className="text-base theme-text-muted">{item.label}</p>
             </div>
           ))}
         </div>
-
       </div>
     </section>
   );
