@@ -9,10 +9,6 @@ const userSchema = new mongoose.Schema(
     role: { type: String, enum: ["admin", "editor"], default: "editor", index: true },
     userBackground: { type: String, trim: true },
     password: { type: String, required: true, select: false },
-    // OTP verification (hashed, never stored in plain text)
-    otpHash: { type: String, select: false },
-    otpExpiresAt: { type: Date, select: false },
-    otpAttempts: { type: Number, default: 0, select: false },
     lastLoginAt: { type: Date },
     isActive: { type: Boolean, default: true },
   },
