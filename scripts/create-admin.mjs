@@ -1,4 +1,5 @@
-// Creates/updates the admin user. Usage (values from your .env.local):
+// Optional: creates/updates a database admin user (not required —
+// the ADMIN_EMAIL/ADMIN_PASSWORD env login works without a DB account). Usage (values from your .env.local):
 //   node --env-file=.env.local scripts/create-admin.mjs
 // Required env: MONGODB_URL, ADMIN_NAME, ADMIN_EMAIL, ADMIN_PASSWORD
 import mongoose from "mongoose";
@@ -17,5 +18,5 @@ await User.updateOne(
   { $set: { fullName: ADMIN_NAME || "Admin", email: ADMIN_EMAIL.toLowerCase(), phone: ADMIN_PHONE || "", role: "admin", password, isActive: true } },
   { upsert: true }
 );
-console.log(`Admin ready: ${ADMIN_EMAIL} (role: admin). Log in at /admin/login - an OTP will be emailed.`);
+console.log(`Admin ready: ${ADMIN_EMAIL} (role: admin). Log in at /admin/login with ADMIN_EMAIL + ADMIN_PASSWORD.`);
 await mongoose.disconnect();

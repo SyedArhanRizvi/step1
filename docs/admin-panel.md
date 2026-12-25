@@ -1,7 +1,7 @@
 # Marketing Potter Admin Panel
 
 ## URLs
-- Login: `/admin/login` (email + password, then OTP emailed via Nodemailer)
+- Login: `/admin/login` (email + password, simple JWT — no OTP)
 - Dashboard + traffic: `/admin`
 - Blogs: `/admin/blogs`, write: `/admin/blogs/new`, edit: `/admin/blogs/<id>/edit`
 
@@ -9,23 +9,24 @@
 - **admin** - write, edit, publish/unpublish and delete blogs (deleting also removes the Cloudinary image).
 - **editor** - write and edit own blogs, saved as **drafts only**; admin publishes.
 
-## Security
-- Passwords hashed with bcrypt (12 rounds). OTPs are 6 digits, hashed in MongoDB, expire in 10 minutes, max 5 attempts.
-- After OTP verification a JWT cookie (`httpOnly`, `sameSite=lax`, `secure` in production) keeps the login for **7 days**.
-- Every login requires a fresh OTP.
+## Login & security
+- There is no sign-up/account creation and no OTP step.
+- The admin logs in with `ADMIN_EMAIL` + `ADMIN_PASSWORD` from environment
+  variables — no database account is created for this login.
+- Existing database users (admin/editor, if any) can also log in with their
+  email + password; database passwords are hashed with bcrypt (12 rounds).
+- On login a JWT cookie (`httpOnly`, `sameSite=lax`, `secure` in production)
+  keeps the session for **7 days**. `JWT_SECRET` must be set.
+- Failed logins are throttled: 5 failures locks that email+IP for 15 minutes.
 
 ## Environment variables (set in Vercel + `.env.local`)
-See `.env.example`: `MONGODB_URL`, `CLOUDINARY_URL`, `JWT_SECRET`,
-`SMTP_HOST/PORT/USER/PASS/FROM`, `ADMIN_NAME/EMAIL/PASSWORD/PHONE`.
+See `.env.example`: `JWT_SECRET`, `ADMIN_NAME/EMAIL/PASSWORD/PHONE` for login;
+`MONGODB_URL` and `CLOUDINARY_URL` for blogs/images/traffic.
+No SMTP variables are needed anymore.
 
-For Gmail OTP mail, enable 2-Step Verification and create an **App Password**;
-use it as `SMTP_PASS` (your normal Gmail password will not work).
-
-## Creating the admin user
-Option A (automatic): set the `ADMIN_*` env vars, deploy, and log in once at
-`/admin/login` with that email/password - the admin account is created if no
-users exist yet, then the OTP is emailed.
-Option B (script): `node --env-file=.env.local scripts/create-admin.mjs`
+## Optional: database admin user
+Not required for login. If you want a database user record as well, run:
+`node --env-file=.env.local scripts/create-admin.mjs`
 
 ## Blogs & images
 - Blog images upload to Cloudinary folder `marketing-potter/blogs`; the returned
