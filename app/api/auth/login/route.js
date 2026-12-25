@@ -45,6 +45,15 @@ function recordFailure(key) {
 // database users (admin/editor) log in with their bcrypt password.
 export async function POST(req) {
   try {
+    // Fail fast with a clear message: without JWT_SECRET no login token
+    // can be signed, even with correct credentials.
+    if (!process.env.JWT_SECRET) {
+      console.error("login error: JWT_SECRET is not set");
+      return NextResponse.json(
+        { error: "Server misconfiguration: JWT_SECRET is not set. Add it in Vercel (Production) and redeploy." },
+        { status: 500 }
+      );
+    }
     const { email, password } = await req.json();
     if (!email || !password) {
       return NextResponse.json({ error: "Email and password are required" }, { status: 400 });

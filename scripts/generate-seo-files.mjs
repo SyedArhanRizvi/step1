@@ -13,7 +13,16 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE_URL = (process.env.SITE_URL || "https://marketingpotter.com").replace(/\/$/, "");
+// A localhost SITE_URL (copied from local dev into Vercel) must never
+// reach the generated sitemap/robots/llms — fall back to the real domain.
+const rawSiteUrl = (process.env.SITE_URL || "").replace(/\/$/, "");
+const SITE_URL =
+  rawSiteUrl && !/localhost|127\.0\.0\.1/.test(rawSiteUrl)
+    ? rawSiteUrl
+    : "https://marketingpotter.com";
+if (rawSiteUrl && rawSiteUrl !== SITE_URL) {
+  console.warn(`[seo] ignoring local SITE_URL "${rawSiteUrl}", using ${SITE_URL}`);
+}
 const today = new Date().toISOString().slice(0, 10);
 
 const EXCLUDED_BLOG_SLUGS = new Set([
