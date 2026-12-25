@@ -17,7 +17,7 @@ import { PopupFProvider } from "@/context/Form.Context";
 import SiteChrome from "@/components/SiteChrome";
 import TrafficTracker from "@/components/TrafficTracker";
 
-const SITE_URL = "https://marketingpotter.com";
+import { SITE_URL, OG_IMAGE } from "@/lib/site-url";
 
 export const HOMEPAGE_FAQS = [
   {
@@ -192,15 +192,7 @@ export const metadata = {
     description:
       "Grow your business with strategic digital marketing and technology solutions. Explore SEO, web development, paid advertising, lead generation, and AI services by Marketing Potter.",
     locale: "en_IN",
-    images: [
-      {
-        url: "/marketing-potter-og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Marketing Potter - Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
-        type: "image/jpeg",
-      },
-    ],
+    images: [OG_IMAGE],
   },
 
   twitter: {
@@ -209,12 +201,7 @@ export const metadata = {
       "Digital Marketing & Engineering Agency in Delhi NCR | Marketing Potter",
     description:
       "Grow your business with SEO, website development, Google Ads, Meta Ads, social media marketing, lead generation, and AI solutions.",
-    images: [
-      {
-        url: "/marketing-potter-og.jpg",
-        alt: "Marketing Potter - Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
-      },
-    ],
+    images: [OG_IMAGE],
   },
 
   category: "Technology and Digital Marketing",

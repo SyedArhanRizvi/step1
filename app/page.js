@@ -2,8 +2,7 @@ import Home from "@/components/home/Home";
 import React from "react";
 import { HOME_FAQS } from "@/lib/home-faqs";
 
-const SITE_URL = process.env.SITE_URL || "https://marketingpotter.com";
-const LOGO_URL = `${SITE_URL}/logo/marketing-potter.jpg`;
+import { SITE_URL, LOGO_URL, OG_IMAGE } from "@/lib/site-url";
 const TITLE = "Digital Marketing Agency in Greater Noida | SEO, Google Ads & Meta Ads | Marketing Potter";
 const DESCRIPTION =
   "Marketing Potter is a digital marketing agency in Greater Noida, Delhi NCR helping small businesses get more calls, WhatsApp chats and enquiries with SEO services, Google Ads, Meta Ads and landing pages. Transparent pricing, enquiries tracked, no false guarantees.";
@@ -36,20 +35,13 @@ export const metadata = {
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [
-      {
-        url: LOGO_URL,
-        width: 627,
-        height: 150,
-        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, web, apps and AI",
-      },
-    ],
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [OG_IMAGE],
   },
 };
 

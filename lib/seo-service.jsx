@@ -3,8 +3,8 @@
 // (WebPage, Service, ProfessionalService, BreadcrumbList, FAQPage).
 import { SOCIAL_LINKS } from "@/lib/socials";
 
-export const SITE_URL = process.env.SITE_URL || "https://marketingpotter.com";
-export const LOGO_URL = `${SITE_URL}/logo/marketing-potter.jpg`;
+import { SITE_URL, LOGO_URL, OG_IMAGE } from "@/lib/site-url";
+export { SITE_URL, LOGO_URL };
 export const PHONE = "+91-76683-62967";
 export const EMAIL = "contact.marketingpotter@gmail.com";
 
@@ -28,13 +28,13 @@ export function serviceMetadata({ title, description, keywords, path, ogTitle, o
       siteName: "Marketing Potter",
       type: "website",
       locale: "en_IN",
-      images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter — digital tech agency in Greater Noida, Delhi NCR" }],
+      images: [OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title: ogTitle || title,
       description: ogDescription || description,
-      images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+      images: [OG_IMAGE],
     },
   };
 }
@@ -71,7 +71,7 @@ export function organizationSchema(description) {
   };
 }
 
-// faqs: [{question, answer}] — must match visible FAQ content on the page.
+// faqs: [{question, answer}] - must match visible FAQ content on the page.
 // breadcrumbs: [{name, path}]
 export function serviceSchemaGraph({ title, description, path, serviceName, serviceType, faqs = [], breadcrumbs = [] }) {
   const url = `${SITE_URL}${path}`;
