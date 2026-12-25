@@ -15,6 +15,10 @@ script[type="application/ld+json"] {
 
 /* ---------------- Global Theme Color Variables ---------------- */
 :root {
+  --font-inter: "Inter";
+  --font-montserrat: "Montserrat";
+  --font-instrument-serif: "Instrument Serif";
+  --font-manrope: "Manrope";
   --bg-dark: #011120;
   --bg-light: #F7F9F2;
   --bg-alt: #f7f9f2;
