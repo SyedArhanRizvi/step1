@@ -1,17 +1,13 @@
 // Server Component (no hooks, no "use client").
 import Link from "next/link";
-import { Manrope } from "next/font/google";
 import { FiCheck, FiArrowUpRight, FiLayers } from "react-icons/fi";
 
-/*
-  One clean, modern family replaces Inter Tight + Instrument Serif + the monospace.
-  next/font self-hosts it at build time: no external request, no layout shift.
-*/
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-});
+/* Manrope self-hosted via Fontsource; imported here so only this section loads it. */
+import "@fontsource/manrope/400.css";
+import "@fontsource/manrope/500.css";
+import "@fontsource/manrope/600.css";
+import "@fontsource/manrope/700.css";
+import "@fontsource/manrope/800.css";
 
 export default function S3({ serviceData }) {
   const {
@@ -29,7 +25,8 @@ export default function S3({ serviceData }) {
 
   return (
     <section
-      className={`${manrope.className} relative w-full overflow-clip border-t py-16 antialiased sm:py-24 lg:py-32 theme-bg-light theme-text-dark theme-border-accent`}
+      style={{ fontFamily: "Manrope, system-ui, sans-serif" }}
+      className={`relative w-full overflow-clip border-t py-16 antialiased sm:py-24 lg:py-32 theme-bg-light theme-text-dark theme-border-accent`}
     >
       <div className="mx-auto w-full mp-container">
         {/* ================= HEADER ================= */}

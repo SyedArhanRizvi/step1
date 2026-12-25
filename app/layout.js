@@ -1,30 +1,21 @@
-import { Inter, Montserrat, Instrument_Serif } from "next/font/google";
+/* Self-hosted fonts via Fontsource (npm packages, no build-time Google fetch).
+   next/font/google broke the Vercel build in Next 16.3.1 (Turbopack module
+   resolution, then webpack loader null-match). Same families/weights as before:
+   Inter 400-700 body, Montserrat 500-700 headings, Instrument Serif 400 accent. */
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/700.css";
+import "@fontsource/montserrat/500.css";
+import "@fontsource/montserrat/600.css";
+import "@fontsource/montserrat/700.css";
+import "@fontsource/instrument-serif/400.css";
+import "@fontsource/instrument-serif/400-italic.css";
 
 import "./globals.css";
 import { PopupFProvider } from "@/context/Form.Context";
 import SiteChrome from "@/components/SiteChrome";
 import TrafficTracker from "@/components/TrafficTracker";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  display: "swap",
-});
-
-const instrumentSerif = Instrument_Serif({
-  variable: "--font-instrument-serif",
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
 
 const SITE_URL = "https://marketingpotter.com";
 
@@ -206,7 +197,7 @@ export const metadata = {
         url: "/marketing-potter-og.jpg",
         width: 1200,
         height: 630,
-        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
+        alt: "Marketing Potter - Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
         type: "image/jpeg",
       },
     ],
@@ -221,7 +212,7 @@ export const metadata = {
     images: [
       {
         url: "/marketing-potter-og.jpg",
-        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
+        alt: "Marketing Potter - Digital Tech Agency in Greater Noida for SEO, ads, websites, apps and AI",
       },
     ],
   },
@@ -240,13 +231,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`
-        ${inter.variable}
-        ${montserrat.variable}
-        ${instrumentSerif.variable}
-        h-full
-        antialiased
-      `}
+      className="h-full antialiased"
     >
       <body className="min-h-full flex flex-col">
         <PopupFProvider>
