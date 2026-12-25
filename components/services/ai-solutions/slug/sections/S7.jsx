@@ -235,7 +235,7 @@ export default function S7({
                     id="name"
                     name="name"
                     required
-                    placeholder="e.g. Arhan Rizvi"
+                    placeholder="e.g. Arhan Sabzwari"
                     value={formData.name}
                     onChange={handleChange}
                     className="w-full bg-transparent text-base sm:text-lg text-[#091e1c] outline-none placeholder:text-[#091e1c]/30 py-1"

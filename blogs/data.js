@@ -61,7 +61,7 @@ const blogs = [
     type: "blog",
     tags: ["Web Development", "React", "Next.js", "JavaScript"],
     author: JSON.stringify({
-      name: "Arhan Rizvi",
+      name: "Arhan Sabzwari",
       image:
         "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80",
       profession: "Full Stack Engineer",

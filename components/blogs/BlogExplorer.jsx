@@ -44,8 +44,6 @@ export default function BlogExplorer({ blogs }) {
     .sort((a, b) => (f.sort === "new" ? 1 : -1) * b.publishedAt.localeCompare(a.publishedAt));
 
   const filtered = f.query || f.category !== "All" || f.range !== "all";
-  const featured = !filtered && f.sort === "new" ? results[0] : null;
-  const grid = featured ? results.slice(1) : results;
 
   return (
     <>
@@ -118,11 +116,9 @@ export default function BlogExplorer({ blogs }) {
             </div>
           </div>
 
-          {featured && <div className="mt-10"><BlogCard blog={featured} featured /></div>}
-
-          {grid.length > 0 && (
-            <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {grid.map((b) => <BlogCard key={b.slug} blog={b} />)}
+          {results.length > 0 && (
+            <div className="mt-10 grid w-full grid-cols-1 gap-6 md:grid-cols-3 md:gap-4 lg:gap-6 xl:gap-8">
+              {results.map((b) => <BlogCard key={b.slug} blog={b} />)}
             </div>
           )}
 

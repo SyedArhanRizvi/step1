@@ -24,7 +24,7 @@ const blogs = [
     subCategory: ["Digital Marketing", "AI Solutions"],
     type: "blog",
     tags: ["Marketing Potter", "Digital Tech Agency", "Greater Noida", "SEO", "AI Automation"],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 7,
     highlightImage: "/blogs/banners/marketing-potter-digital-tech-agency.svg",
     imageAlt:
@@ -102,7 +102,7 @@ const blogs = [
     subCategory: ["Digital Marketing"],
     type: "blog",
     tags: ["Digital Agency", "SEO", "Google Ads", "Meta Ads", "Delhi NCR"],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 6,
     highlightImage: "/blogs/banners/what-does-digital-tech-agency-do.svg",
     imageAlt:
@@ -187,7 +187,7 @@ const blogs = [
     subCategory: ["Lead Generation", "Web Development"],
     type: "blog",
     tags: ["Lead Generation", "Enquiries", "WhatsApp", "Marketing Potter"],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 6,
     highlightImage: "/blogs/banners/marketing-technology-under-one-roof.svg",
     imageAlt:
@@ -268,7 +268,7 @@ const blogs = [
     subCategory: ["Google Ads", "Meta Ads", "Lead Generation"],
     type: "blog",
     tags: ["Google Ads", "Meta Ads", "Lead Generation", "WhatsApp Ads"],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 7,
     highlightImage: "/blogs/banners/google-ads-vs-meta-ads-enquiries.svg",
     imageAlt:
@@ -352,7 +352,7 @@ const blogs = [
     subCategory: ["Business Website", "Landing Pages"],
     type: "blog",
     tags: ["Web Development", "Business Website", "SEO", "Enquiries"],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 7,
     highlightImage: "/blogs/banners/business-website-that-brings-enquiries.svg",
     imageAlt:

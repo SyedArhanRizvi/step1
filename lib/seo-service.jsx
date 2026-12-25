@@ -50,7 +50,7 @@ export function organizationSchema(description) {
     description,
     email: EMAIL,
     telephone: PHONE,
-    founder: { "@type": "Person", name: "Arhan Rizvi", jobTitle: "Founder" },
+    founder: { "@type": "Person", name: "Arhan Sabzwari", jobTitle: "Founder" },
     address: { "@type": "PostalAddress", addressLocality: "Greater Noida", addressRegion: "Delhi NCR", addressCountry: "IN" },
     areaServed: ["Greater Noida", "Noida", "Ghaziabad", "Delhi NCR", "India"],
     openingHoursSpecification: {

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }) {
       url: `${SITE_URL}/${slug}`,
       type: "article",
       publishedTime: blog.publishedAt || undefined,
-      authors: [blog.author || "Arhan Rizvi"],
+      authors: [blog.author || "Arhan Sabzwari"],
       images: [{ url: image, alt: blog.imageAlt || title }],
     },
     twitter: {
@@ -107,7 +107,7 @@ export default async function BlogDetailPage({ params }) {
         headline: blog.longTitle || blog.shortTitle,
         description: blog.metaDescription || blog.highlight,
         image,
-        author: { "@type": "Person", name: blog.author || "Arhan Rizvi" },
+        author: { "@type": "Person", name: blog.author || "Arhan Sabzwari" },
         publisher: {
           "@type": "Organization",
           name: "Marketing Potter",

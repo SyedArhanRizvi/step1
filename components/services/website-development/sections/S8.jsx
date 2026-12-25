@@ -9,7 +9,7 @@ const DUMMY_ARTICLES = [
     title: "10 Essential Web Design Trends Shaping High-Converting Websites",
     description:
       "Explore modern UI/UX practices, micro-animations, and layout strategies that boost user engagement and modern brand perception.",
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: "6 min read",
     image:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",

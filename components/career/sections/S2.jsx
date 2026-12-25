@@ -277,7 +277,7 @@ export default function S2() {
                       <input
                         type="text"
                         required
-                        placeholder="e.g. Arhan Rizvi"
+                        placeholder="e.g. Arhan Sabzwari"
                         value={formData.name}
                         onChange={(e) =>
                           setFormData({ ...formData, name: e.target.value })

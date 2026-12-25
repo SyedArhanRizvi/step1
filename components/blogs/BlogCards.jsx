@@ -8,43 +8,30 @@ const formatDate = (d) =>
     timeZone: "UTC",
   });
 
-export function BlogCard({ blog, featured = false }) {
+export function BlogCard({ blog }) {
   return (
-    <article className={`group relative flex h-full flex-col overflow-hidden rounded-3xl border border-[#011120]/10 bg-white transition duration-300 hover:border-[#ad459e]/50 hover:shadow-xl hover:shadow-[#ad459e]/10 focus-within:ring-2 focus-within:ring-[#ad459e] ${featured ? "lg:grid lg:grid-cols-[1.25fr_1fr]" : ""}`}>
-      <div className={`relative aspect-[16/9] overflow-hidden bg-[#011120] ${featured ? "lg:aspect-auto lg:min-h-[360px]" : ""}`}>
+    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-[#011120]/10 bg-[linear-gradient(165deg,#ffffff_55%,#fdf1f8_80%,#fff3ea)] transition duration-300 hover:-translate-y-1 hover:border-[#ad459e]/60 focus-within:ring-2 focus-within:ring-[#ad459e]">
+      {/* Image keeps its own ratio: full width, nothing cut */}
+      <div className="border-b border-[#011120]/10">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          loading={featured ? "eager" : "lazy"}
-          decoding="async"
-          src={blog.highlightImage}
-          alt={blog.imageAlt || `${blog.shortTitle} - Marketing Potter blog`}
-          title={blog.imageTitle || blog.shortTitle}
-          className="absolute inset-0 h-full! w-full object-cover transition duration-500 group-hover:scale-105"
-        />
+        <img loading="lazy" decoding="async" src={blog.highlightImage} alt={blog.imageAlt || `${blog.shortTitle} - Marketing Potter blog`} title={blog.imageTitle || blog.shortTitle} className="block h-auto w-full" />
       </div>
-      <div className={`flex flex-1 flex-col p-5 sm:p-6 ${featured ? "justify-center lg:p-10" : ""}`}>
-        <div className="flex flex-wrap items-center gap-3 text-xs text-[#495464]">
-          <span className="rounded-full bg-[#ad459e]/10 px-3 py-1 font-semibold text-[#ad459e]">{blog.category}</span>
+
+      <div className="flex flex-1 flex-col p-4 lg:p-5">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-[#495464]">
+          <span className="rounded-md bg-[#ad459e]/10 px-2.5 py-1 font-semibold text-[#ad459e]">{blog.category}</span>
           {blog.readTime && <span>{blog.readTime} min read</span>}
         </div>
-        {featured ? (
-          <h2 className="mt-4 text-[#011120]">
-            <Link href={`/${blog.slug}`} className="after:absolute after:inset-0">{blog.shortTitle}</Link>
-          </h2>
-        ) : (
-          <h3 className="mt-3 text-[#011120] group-hover:text-[#ad459e]">
-            <Link href={`/${blog.slug}`} className="after:absolute after:inset-0">{blog.shortTitle}</Link>
-          </h3>
-        )}
-        <p className="mt-3 line-clamp-3 text-sm text-[#495464]">{blog.highlight}</p>
+        <h3 className="mt-3 line-clamp-3 text-[#011120] transition-colors group-hover:text-[#ad459e]">
+          <Link href={`/${blog.slug}`} className="after:absolute after:inset-0">{blog.shortTitle}</Link>
+        </h3>
+        <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[#495464]">{blog.highlight}</p>
         <div className="mt-auto flex items-center justify-between gap-3 pt-5 text-xs text-[#495464]">
-          <span>
-            {blog.author}
-            {blog.publishedAt && <time dateTime={blog.publishedAt} className="block">{formatDate(blog.publishedAt)}</time>}
+          <span className="min-w-0 border-l-2 border-[#fa9756] pl-3">
+            <span className="block font-semibold text-[#011120]">{blog.author}</span>
+            {blog.publishedAt && <time dateTime={blog.publishedAt}>{formatDate(blog.publishedAt)}</time>}
           </span>
-          <span className="shrink-0 rounded-full bg-[#011120] px-4 py-2 font-semibold text-white transition group-hover:bg-[#ad459e]">
-            Read article
-          </span>
+          <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#011120] text-lg text-white transition duration-500 group-hover:rotate-45 group-hover:bg-[#ad459e]">↗</span>
         </div>
       </div>
     </article>
@@ -58,7 +45,7 @@ export default function BlogCards({ blogs, heading, eyebrow, intro }) {
         {eyebrow && <p className="text-xs font-semibold text-[#ad459e]">{eyebrow}</p>}
         <h2 className="mt-3 max-w-3xl text-[#011120]">{heading}</h2>
         {intro && <p className="mt-4 max-w-3xl text-[#495464]">{intro}</p>}
-        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid w-full grid-cols-1 gap-6 md:grid-cols-3 md:gap-4 lg:gap-6 xl:gap-8">
           {blogs.map((blog) => <BlogCard key={blog.slug} blog={blog} />)}
         </div>
       </div>

@@ -61,7 +61,7 @@ export default function BlogDetail({ blog, dynamicCategories = [], latestBlogs =
   const raw = parse(blog.author);
   const obj = raw && typeof raw === "object" ? raw : {};
   const author = {
-    name: obj.name || obj.author_name || (typeof raw === "string" && raw.trim()) || "Arhan Rizvi",
+    name: obj.name || obj.author_name || (typeof raw === "string" && raw.trim()) || "Arhan Sabzwari",
     image: obj.image || obj.avatar || blog.authorImage,
     role: obj.role || obj.profession || blog.authorRole || blog.profession || "Full Stack Engineer",
   };

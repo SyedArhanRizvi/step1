@@ -23,7 +23,7 @@ export default function S4() {
       descColor: "theme-text-muted2",
       borderColor: "border-white/10",
       img: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop",
-      author: "Arhan Rizvi",
+      author: "Arhan Sabzwari",
       role: "Lead Systems Architect",
       reverse: false, // Text Left, Image Right
     },

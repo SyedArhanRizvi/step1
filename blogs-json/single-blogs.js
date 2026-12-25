@@ -417,7 +417,7 @@ const blogsData = [
       "React Development",
       "Business Website Design",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 10,
     highlightImage:
       "https://images.unsplash.com/photo-1678690832311-bb6e361989ca?q=80&w=1224&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -1023,7 +1023,7 @@ const blogsData = [
       "App Store Optimization",
       "Mobile UX Design",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 12,
     highlightImage:
       "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80",
@@ -1516,7 +1516,7 @@ const blogsData = [
     "Chatbot Development",
     "Delhi NCR Agency",
   ],
-  author: "Arhan Rizvi",
+  author: "Arhan Sabzwari",
   readTime: 14,
   highlightImage:
     "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
@@ -1929,7 +1929,7 @@ const blogsData = [
       "Delhi NCR Agency",
       "Performance Marketing",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 13,
     highlightImage:
       "https://images.unsplash.com/photo-1557838923-2985c318be48?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZGlnaXRhbCUyMG1hcmtldGluZ3xlbnwwfHwwfHx8MA%3D%3D",
@@ -2345,7 +2345,7 @@ const blogsData = [
       "Software Engineering",
       "Business Process Optimization",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 12,
     highlightImage:
       "https://images.unsplash.com/photo-1669023414162-8b0573b9c6b2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGN1c3RvbSUyMHNvZnR3YXJlfGVufDB8fDB8fHww",
@@ -2771,7 +2771,7 @@ const blogsData = [
       "Delhi NCR Agency",
       "Brand Strategy",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 11,
     highlightImage:
       "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGNyZWF0aXZlJTIwYWdlbmN5fGVufDB8fDB8fHww",
@@ -2950,7 +2950,7 @@ const blogsData = [
 
     <div class="quote-box">
       <p>"Your success is our success. Your growth is our growth. Your challenges are our challenges. That is what family means."</p>
-      <span>- Arhan Rizvi, Founder of Marketing Potter</span>
+      <span>- Arhan Sabzwari, Founder of Marketing Potter</span>
     </div>
 
     <h2>What We Actually Do: Our Complete Service Ecosystem</h2>
@@ -3172,7 +3172,7 @@ const blogsData = [
       "Business Growth",
       "Marketing Philosophy",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 10,
     highlightImage:
       "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
@@ -3622,7 +3622,7 @@ const blogsData = [
       "Growth Strategies",
       "Market Expansion",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 12,
     highlightImage:
       "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&q=80",
@@ -4071,7 +4071,7 @@ const blogsData = [
       "Conversion Optimization",
       "Marketing Potter",
     ],
-    author: "Arhan Rizvi",
+    author: "Arhan Sabzwari",
     readTime: 11,
     highlightImage:
       "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80",

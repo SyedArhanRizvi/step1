@@ -12,7 +12,7 @@ import S10 from "./sections/S10";
 import S11 from "./sections/S11";
 import SeoContent from "./sections/SeoContent";
 import CustomerStories from "@/components/customer-stories/CustomerStories";
-import BlogCards from "@/components/blogs/BlogCards";
+import BlogCards from "./sections/BlogCards";
 import staticBlogs from "@/public/blogs/blogs";
 
 function Home() {
@@ -31,7 +31,7 @@ function Home() {
       <CustomerStories />
       <SeoContent></SeoContent>
       <BlogCards
-        blogs={staticBlogs.slice(0, 2)}
+        blogs={staticBlogs.slice(0, 3)}
         eyebrow="From Our Blog"
         heading="Latest insights for growing businesses"
         intro="Practical reading on digital marketing, websites and AI from Marketing Potter in Greater Noida, Delhi NCR."

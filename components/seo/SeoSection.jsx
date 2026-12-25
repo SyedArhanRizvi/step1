@@ -13,7 +13,7 @@ export const seoLinkClass =
 export function SeoShell({ eyebrow, children, className = "" }) {
   return (
     <section
-      className={`relative w-full overflow-hidden bg-[#F7F9F2] font-inter-tight text-[#011120] py-16 lg:py-24 ${className}`}
+      className={`relative w-full overflow-hidden border-t-[1px] border-t-[#cdcdcd60] bg-[#F7F9F2] font-inter-tight text-[#011120] py-16 lg:py-24 ${className}`}
     >
       <div
         aria-hidden="true"

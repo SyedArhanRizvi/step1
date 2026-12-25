@@ -245,14 +245,16 @@ const WHY_US_ITEMS = [
   {
     id: "mp-digital-tech-agency",
     title: "Marketing Potter: Digital Tech Agency in Greater Noida",
-    subtitle: "Who we are, what we do, and how we turn impressions into enquiries",
+    subtitle:
+      "Who we are, what we do, and how we turn impressions into enquiries",
     image: "/blogs/banners/marketing-potter-digital-tech-agency.svg",
     link: "/marketing-potter-digital-tech-agency-greater-noida",
   },
   {
     id: "what-agency-does",
     title: "What Does a Digital Tech Agency Actually Do?",
-    subtitle: "SEO, ads, websites and AI explained simply - plus questions to ask",
+    subtitle:
+      "SEO, ads, websites and AI explained simply - plus questions to ask",
     image: "/blogs/banners/what-does-digital-tech-agency-do.svg",
     link: "/what-does-a-digital-tech-agency-do",
   },
@@ -316,7 +318,7 @@ const LATEST_MEDIA = [
 
 const SIMPLE_LINKS = [
   { label: "Our work", href: "/our-work" },
-  // { label: "Pricing", href: "/pricing" }, 
+  // { label: "Pricing", href: "/pricing" },
   { label: "About Us", href: "/about-us" },
 ];
 
@@ -457,9 +459,12 @@ function WhyUsMegaMenu({ onClose }) {
         >
           <span className="relative block aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img loading="lazy" decoding="async"
+            <img
+              loading="lazy"
+              decoding="async"
               src={item.image}
-              alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
+              alt={`${item.title} services in Greater Noida - Marketing Potter`}
+              title={item.title}
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
             />
           </span>
@@ -535,9 +540,12 @@ function ResourcesMegaMenu({ onClose }) {
             >
               <span className="relative block aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/10">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img loading="lazy" decoding="async"
+                <img
+                  loading="lazy"
+                  decoding="async"
                   src={item.image}
-                  alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
+                  alt={`${item.title} services in Greater Noida - Marketing Potter`}
+                  title={item.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </span>
@@ -555,7 +563,7 @@ function ResourcesMegaMenu({ onClose }) {
 const MENUS = {
   services: { label: "Services", Panel: ServicesMegaMenu },
   whyus: { label: "Why us", Panel: WhyUsMegaMenu },
-  // resources: { label: "Resources", Panel: ResourcesMegaMenu }, 
+  // resources: { label: "Resources", Panel: ResourcesMegaMenu },
 };
 
 // ---------------------------------------------------------------------------
@@ -638,7 +646,8 @@ export default function Navbar() {
           <Link href="/" className="flex shrink-0 items-center cursor-pointer">
             <Image
               src="/logo/marketing-potter-transparent.svg"
-              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter - Digital Tech Agency"
+              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR"
+              title="Marketing Potter - Digital Tech Agency"
               width={200}
               height={46}
               className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
@@ -695,9 +704,13 @@ export default function Navbar() {
 
           {/* Desktop CTA Buttons */}
           <div className="hidden items-center gap-3 lg:flex">
-            <PopupButton className="rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-150 hover:opacity-95 hover:shadow-lg hover:scale-105 cursor-pointer">
+            <Link
+              href={"/contact-us"}
+              title="Contact Marketing Potter"
+              className="rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-150 hover:opacity-95 hover:shadow-lg hover:scale-105 cursor-pointer"
+            >
               Contact Us
-            </PopupButton>
+            </Link>
             <Link
               href="/blogs"
               className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:border-white cursor-pointer"
@@ -719,7 +732,7 @@ export default function Navbar() {
       </header>
 
       {/* Spacer for fixed header */}
-      <div aria-hidden="true" className="h-[65px] sm:h-[73px]" />
+      <div aria-hidden="true" className="h-[65px] lg:h-[73px]" />
 
       {/* Mobile & Tablet Drawer */}
       <div
@@ -737,7 +750,8 @@ export default function Navbar() {
           >
             <Image
               src="/logo/marketing-potter-transparent.svg"
-              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter - Digital Tech Agency"
+              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR"
+              title="Marketing Potter - Digital Tech Agency"
               width={200}
               height={46}
               className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
@@ -794,12 +808,13 @@ export default function Navbar() {
           ))}
 
           <div className="mt-6 flex flex-col gap-3">
-            <PopupButton
-              onClick={() => setMobileOpen(false)}
+            <Link
+              href={"/contact-us"}
+              title="Contact Marketing Potter"
               className="w-full rounded-full bg-gradient-to-r from-[#ad459e] to-[#fa9756] px-5 py-3 text-center text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-95 cursor-pointer"
             >
               Contact Us
-            </PopupButton>
+            </Link>
             <Link
               href="/blogs"
               onClick={() => setMobileOpen(false)}
@@ -872,9 +887,12 @@ function MobileMenuBody({ menuKey, onNavigate }) {
           >
             <span className="relative h-12 w-16 flex-shrink-0 overflow-hidden rounded-lg border border-white/10">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img loading="lazy" decoding="async"
+              <img
+                loading="lazy"
+                decoding="async"
                 src={item.image}
-                alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
+                alt={`${item.title} services in Greater Noida - Marketing Potter`}
+                title={item.title}
                 className="h-full w-full object-cover"
               />
             </span>
@@ -921,9 +939,12 @@ function MobileMenuBody({ menuKey, onNavigate }) {
         >
           <span className="relative h-10 w-14 flex-shrink-0 overflow-hidden rounded-lg border border-white/10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img loading="lazy" decoding="async"
+            <img
+              loading="lazy"
+              decoding="async"
               src={item.image}
-              alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
+              alt={`${item.title} services in Greater Noida - Marketing Potter`}
+              title={item.title}
               className="h-full w-full object-cover"
             />
           </span>

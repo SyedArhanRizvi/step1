@@ -65,7 +65,7 @@ const schemaGraph = {
       description: DESCRIPTION,
       email: "contact.marketingpotter@gmail.com",
       telephone: "+91-76683-62967",
-      founder: { "@type": "Person", name: "Arhan Rizvi", jobTitle: "Founder" },
+      founder: { "@type": "Person", name: "Arhan Sabzwari", jobTitle: "Founder" },
       address: { "@type": "PostalAddress", addressLocality: "Greater Noida", addressRegion: "Delhi NCR", addressCountry: "IN" },
       areaServed: ["Greater Noida", "Noida", "Ghaziabad", "Delhi NCR", "India"],
       openingHoursSpecification: {

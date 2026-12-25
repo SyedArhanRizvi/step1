@@ -653,7 +653,7 @@ User Notes: ${formData.message || "N/A"}
                           <input
                             type="text"
                             required
-                            placeholder="e.g. Arhan Rizvi"
+                            placeholder="e.g. Arhan Sabzwari"
                             value={formData.name}
                             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                             className="w-full px-4 py-3 bg-transparent border-2 border-[#0a211f]/20 rounded-xl focus:outline-none focus:border-[#0a211f] transition-colors text-sm"
