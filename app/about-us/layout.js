@@ -32,13 +32,13 @@ export const metadata = {
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "About Marketing Potter | Digital Marketing Agency in Greater Noida",
     description: "SEO services, Google Ads and Meta Ads for businesses in Greater Noida, Noida and Delhi NCR.",
-    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [{ url: LOGO_URL, alt: "Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
 };
 

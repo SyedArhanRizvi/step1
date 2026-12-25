@@ -5,7 +5,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Form from "@/components/modal/Form";
 
-// Public navbar/footer/popup — hidden inside the admin panel.
+// Public navbar/footer/popup - hidden inside the admin panel.
 export default function SiteChrome({ children }) {
   const pathname = usePathname();
   if (pathname?.startsWith("/admin")) return <>{children}</>;

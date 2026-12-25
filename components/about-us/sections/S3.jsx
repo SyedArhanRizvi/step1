@@ -14,7 +14,7 @@ export default function S3() {
       value: "Calls",
       label: "Enquiry Focus",
       description:
-        "SEO, Meta Ads and Google Ads planned around calls, WhatsApp chats and genuine enquiries — not vanity traffic.",
+        "SEO, Meta Ads and Google Ads planned around calls, WhatsApp chats and genuine enquiries - not vanity traffic.",
     },
     {
       value: "Clear",
@@ -47,7 +47,7 @@ export default function S3() {
             As an SEO agency and paid media partner for businesses in Greater
             Noida, Noida and Delhi NCR, we combine local search optimisation,
             Google Ads and Meta Ads with landing pages and WhatsApp follow-up
-            — so every rupee of ad spend is tracked against calls and
+            - so every rupee of ad spend is tracked against calls and
             enquiries, never just impressions.
           </p>
         </div>

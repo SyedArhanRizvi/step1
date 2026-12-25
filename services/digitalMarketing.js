@@ -76,7 +76,7 @@ const digitalMarketingServices = [
       ctaLink: "/contact-us",
       imageSrc:
               "/digital-marketing/seo-services/Neon SEO Race to Number One.png",
-      imageAlt: "SEO services in Greater Noida — keyword strategy and Google search visibility analysis",
+      imageAlt: "SEO services in Greater Noida - keyword strategy and Google search visibility analysis",
     },
 
     section3: {
@@ -168,7 +168,7 @@ const digitalMarketingServices = [
       ],
       imageSrc:
         "/digital-marketing/seo-services/Neon SEO Growth Strategy Dashboard.png",
-      imageAlt: "SEO services impact — higher Google rankings, calls and enquiries in Delhi NCR",
+      imageAlt: "SEO services impact - higher Google rankings, calls and enquiries in Delhi NCR",
       roiTag: "BUSINESS ROI IMPACT",
       roiImpactText:
         "SEO Measured in Calls, WhatsApp Chats & Enquiries",
@@ -374,7 +374,7 @@ const digitalMarketingServices = [
       ctaLink: "/contact-us",
       imageSrc:
         "/digital-marketing/google-ads-services/Futuristic Google Ads Growth Strategy.png",
-      imageAlt: "Google Ads management in Greater Noida — search campaign strategy for qualified leads",
+      imageAlt: "Google Ads management in Greater Noida - search campaign strategy for qualified leads",
       highlights: [
         "Strategic Campaign Management",
         "Targeted PPC Advertising",
@@ -449,7 +449,7 @@ const digitalMarketingServices = [
       ],
       imageSrc:
         "/digital-marketing/google-ads-services/Neon Google Ads ROI Strategy Dashboard.png",
-      imageAlt: "Google Ads services in Delhi NCR — campaign setup, optimisation and lead tracking",
+      imageAlt: "Google Ads services in Delhi NCR - campaign setup, optimisation and lead tracking",
       roiTag: "BUSINESS ROI IMPACT",
       roiImpactText:
         "Campaigns Optimised Around Cost per Qualified Enquiry",
@@ -647,7 +647,7 @@ const digitalMarketingServices = [
       ctaLink: "/contact-us",
       imageSrc:
           "/digital-marketing/meta-ads/Neon Meta Marketing Funnel Growth.png",
-      imageAlt: "Meta Ads agency in Greater Noida — Facebook and Instagram ads strategy for enquiries",
+      imageAlt: "Meta Ads agency in Greater Noida - Facebook and Instagram ads strategy for enquiries",
       highlights: [
         "Strategic Meta Campaign Management",
         "Facebook & Instagram Audience Targeting",
@@ -727,7 +727,7 @@ const digitalMarketingServices = [
       ],
       imageSrc:
         "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&fit=crop&q=80&w=1200",
-      imageAlt: "Meta Ads management in Delhi NCR — creative, targeting and WhatsApp lead campaigns",
+      imageAlt: "Meta Ads management in Delhi NCR - creative, targeting and WhatsApp lead campaigns",
       roiTag: "OUR APPROACH",
       roiImpactText:
         "Content & Ad Systems Built Around Real Business Goals, Not Just Vanity Metrics",
@@ -979,7 +979,7 @@ const digitalMarketingServices = [
       ],
       imageSrc:
         "/digital-marketing/social-media-marketing/Holographic Social Media Strategy Meeting.png",
-      imageAlt: "Social media management in Delhi NCR — content, reels and community growth",
+      imageAlt: "Social media management in Delhi NCR - content, reels and community growth",
       roiTag: "OUR APPROACH",
       roiImpactText:
         "Tailored Platform Strategies Built Around Your Audience & Business Goals",
@@ -1260,7 +1260,7 @@ const digitalMarketingServices = [
       ],
       imageSrc:
         "/digital-marketing/leads-generation/Teamwork Fuelling the Marketing Funnel.png",
-      imageAlt: "Lead generation agency in Delhi NCR — multi-channel campaigns for calls and WhatsApp chats",
+      imageAlt: "Lead generation agency in Delhi NCR - multi-channel campaigns for calls and WhatsApp chats",
       roiTag: "OUR APPROACH",
       roiImpactText:
         "Full-Stack, Technology-Driven Lead Generation Across Every Customer Touchpoint",

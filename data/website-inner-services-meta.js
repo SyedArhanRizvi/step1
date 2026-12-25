@@ -105,7 +105,7 @@ export const websiteInnerServicesMeta = [
     metaTitle: "Portfolio Website Development in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Portfolio website development in Delhi NCR for freelancers and professionals — showcase your work clearly and make it easy for clients to enquire.",
+      "Portfolio website development in Delhi NCR for freelancers and professionals - showcase your work clearly and make it easy for clients to enquire.",
 
     metaKeywords: [
       "portfolio website development",
@@ -232,7 +232,7 @@ export const websiteInnerServicesMeta = [
     metaTitle: "Ecommerce Website Development in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Ecommerce website development in Delhi NCR and India — mobile-first online stores with UPI payments, shipping and product SEO. Request a scoped quote.",
+      "Ecommerce website development in Delhi NCR and India - mobile-first online stores with UPI payments, shipping and product SEO. Request a scoped quote.",
 
     metaKeywords: [
       "ecommerce development agency in India",
@@ -366,7 +366,7 @@ export const websiteInnerServicesMeta = [
     metaTitle: "Landing Page Design Services in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Landing page design in Delhi NCR for Google Ads and Meta Ads — one offer, fast mobile pages, WhatsApp and tracked enquiry forms. Request a quote.",
+      "Landing page design in Delhi NCR for Google Ads and Meta Ads - one offer, fast mobile pages, WhatsApp and tracked enquiry forms. Request a quote.",
 
     metaKeywords: [
       "landing page development",
@@ -493,7 +493,7 @@ export const websiteInnerServicesMeta = [
       "Custom Web Application Development, Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "Custom web application development in Delhi NCR — dashboards, portals and business software around your workflow. Discuss your requirements with us.",
+      "Custom web application development in Delhi NCR - dashboards, portals and business software around your workflow. Discuss your requirements with us.",
 
     metaKeywords: [
       "software development agency",
@@ -657,7 +657,7 @@ export const websiteInnerServicesMeta = [
     metaTitle: "SaaS Development Company in Delhi NCR | Marketing Potter",
 
     metaDescription:
-      "SaaS development in Delhi NCR and India — MVP, multi-tenant platforms, subscriptions and dashboards, scoped honestly around your product. Talk to us.",
+      "SaaS development in Delhi NCR and India - MVP, multi-tenant platforms, subscriptions and dashboards, scoped honestly around your product. Talk to us.",
 
     metaKeywords: [
       "SaaS development company",

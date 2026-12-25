@@ -11,7 +11,7 @@ import {
 } from "@/components/seo/SeoSection";
 
 // Visible keyword content + FAQs (matches FAQPage schema), designed as a
-// native page section — hidden keyword text would be cloaking.
+// native page section - hidden keyword text would be cloaking.
 export default function SeoContent() {
   return (
     <SeoShell eyebrow="How clients find us">
@@ -21,8 +21,8 @@ export default function SeoContent() {
       </SeoHeading>
       <p className="mp-body mt-4 max-w-3xl text-[#011120]/75">
         Most owners start the same way: a Google search for a service plus
-        their city — “SEO agency in Greater Noida”, “Google Ads agency near
-        me”, “Meta Ads agency in Delhi NCR” — then a shortlist, a few calls,
+        their city - “SEO agency in Greater Noida”, “Google Ads agency near
+        me”, “Meta Ads agency in Delhi NCR” - then a shortlist, a few calls,
         and one deciding question:{" "}
         <strong>who will bring me enquiries I can count?</strong> That is
         exactly how Marketing Potter is built.
@@ -39,7 +39,7 @@ export default function SeoContent() {
               SEO services
             </Link>{" "}
             help your business rank on Google Search and Google Maps for the
-            searches your customers actually type — your service, your area,
+            searches your customers actually type - your service, your area,
             and “near me”. Technical SEO, local SEO, Google Business Profile
             optimisation and content that answers real buyer questions build
             free, compounding enquiries month after month.
@@ -87,7 +87,7 @@ export default function SeoContent() {
             <Link href="/website-devlopment/business-website" className={seoLinkClass}>
               business websites
             </Link>{" "}
-            with click-to-call, WhatsApp and enquiry forms above the fold —
+            with click-to-call, WhatsApp and enquiry forms above the fold -
             then connect every enquiry to tracking you can verify. See{" "}
             <Link href="/pricing" className={seoLinkClass}>
               transparent pricing
@@ -102,7 +102,7 @@ export default function SeoContent() {
       </div>
 
       <SeoHeading className="mt-16">
-        Digital marketing agency FAQs — Greater Noida, Noida &amp; Delhi NCR
+        Digital marketing agency FAQs - Greater Noida, Noida &amp; Delhi NCR
       </SeoHeading>
       <FaqList faqs={HOME_FAQS} />
 
@@ -111,7 +111,7 @@ export default function SeoContent() {
         <a href="mailto:contact.marketingpotter@gmail.com" className="font-semibold text-white underline decoration-[#fa9756] decoration-2 underline-offset-4">
           contact.marketingpotter@gmail.com
         </a>
-        , or send an enquiry — we usually reply within one business day.
+        , or send an enquiry - we usually reply within one business day.
       </CtaPanel>
     </SeoShell>
   );

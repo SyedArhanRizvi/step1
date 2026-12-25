@@ -9,7 +9,7 @@ const EXPECTATIONS = [
   {
     title: "A direct line to your project lead",
     description:
-      "You speak directly with the person leading your work on calls and WhatsApp — no account-manager layers, no chasing for updates.",
+      "You speak directly with the person leading your work on calls and WhatsApp - no account-manager layers, no chasing for updates.",
   },
   {
     title: "Specialists when you need them",

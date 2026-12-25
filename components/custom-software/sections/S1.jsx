@@ -82,7 +82,7 @@ export default function S1() {
 
             {/* SUBTITLE */}
             <p className="text-base sm:text-lg lg:text-xl text-[#0a211f]/75 font-light leading-relaxed max-w-2xl">
-              CRM, ERP, business automation and dashboard development built around your workflows — based in Greater Noida, Delhi NCR, serving businesses across India online or by appointment.
+              CRM, ERP, business automation and dashboard development built around your workflows - based in Greater Noida, Delhi NCR, serving businesses across India online or by appointment.
             </p>
 
             {/* ACTION BUTTONS */}

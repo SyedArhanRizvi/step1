@@ -125,7 +125,7 @@ export default function S2({
             <div className="relative w-full h-[420px] sm:h-[480px] lg:h-[520px] rounded-[24px] overflow-hidden shadow-2xl border border-[#011120]/10">
               <img loading="lazy" decoding="async"
                 src={imageSrc}
-                alt="AI automation for business workflows in Delhi NCR — save time on repetitive tasks" title="AI automation services in Delhi NCR"
+                alt="AI automation for business workflows in Delhi NCR - save time on repetitive tasks" title="AI automation services in Delhi NCR"
                 className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.05]"
               />
               {/* Dark Brand Overlay Gradient */}

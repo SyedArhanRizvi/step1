@@ -1,6 +1,6 @@
 // Static blogs for Marketing Potter (until MongoDB/Cloudinary are connected).
 // Field names match models/Blog.js so these can be migrated to the database later.
-// No analytics fields are used for now — simple blogs, banner and category only.
+// No analytics fields are used for now - simple blogs, banner and category only.
 const blogs = [
   {
     highlight:
@@ -29,7 +29,7 @@ const blogs = [
     highlightImage: "/blogs/banners/marketing-potter-digital-tech-agency.svg",
     imageAlt:
       "Marketing Potter digital tech agency in Greater Noida offering SEO, ads, websites, apps, software and AI",
-    imageTitle: "Marketing Potter — Digital Tech Agency in Greater Noida",
+    imageTitle: "Marketing Potter - Digital Tech Agency in Greater Noida",
     status: "published",
     publishedAt: "2026-12-23",
     faqs: [
@@ -50,28 +50,28 @@ const blogs = [
       },
     ],
     body: `
-<p>Marketing Potter is a digital tech agency based in Greater Noida, in Delhi NCR, built to help businesses grow — locally first, and further afield when the opportunity is right. We work with businesses across India online or by appointment, and our services cover digital and performance marketing, <a href="/website-devlopment">website development</a>, ecommerce development, custom software development, mobile app development, AI automations, RAG-based AI systems and creative services.</p>
+<p>Marketing Potter is a digital tech agency based in Greater Noida, in Delhi NCR, built to help businesses grow - locally first, and further afield when the opportunity is right. We work with businesses across India online or by appointment, and our services cover digital and performance marketing, <a href="/website-devlopment">website development</a>, ecommerce development, custom software development, mobile app development, AI automations, RAG-based AI systems and creative services.</p>
 <p>That is a wide list, so here is the simple version: most businesses do not need more noise online. They need the phone to ring, WhatsApp to buzz, and genuine enquiries to arrive from people who actually want what they sell. Everything we do is planned backwards from that point.</p>
 <h2>Why Marketing Potter Is Different From Other Agencies</h2>
-<p>Many agencies sell services. A package of posts here, a campaign there, a monthly report full of impressions. Marketing Potter starts from outcomes instead — leads, enquiries and actual business growth.</p>
+<p>Many agencies sell services. A package of posts here, a campaign there, a monthly report full of impressions. Marketing Potter starts from outcomes instead - leads, enquiries and actual business growth.</p>
 <p>Bringing traffic to a website is not, by itself, a strategy. Our focus is converting impressions and website visits into real clients. Anyone can run a campaign and show big impression numbers. The harder, more valuable work is deciding which audience your campaign should reach, how it should reach them, and what they should do next. That strategy work comes first here, before a single rupee of ad spend or a single SEO page.</p>
 <h2>How Marketing Potter Converts Impressions and Website Visits Into Clients</h2>
 <p>Whether we are running ads or ranking your keywords on the first page of Google through <a href="/digital-marketing/seo-services">SEO</a>, the foundation is the same: proper planning, research, and a clear understanding of your market and your audience.</p>
-<p>We start by understanding your business — what you sell, who buys it, what they ask before buying, and why they choose one provider over another. Then we find your actual audience, complete keyword research around the searches those buyers really make, and decide the SEO-optimised content and campaign hooks that will speak to them. Only after that do we run your <a href="/digital-marketing/google-ads-services">Google Ads</a>, <a href="/digital-marketing/meta-ads-agency">Meta Ads</a> or SEO work. It sounds slower. In practice, it is how budgets stop leaking.</p>
+<p>We start by understanding your business - what you sell, who buys it, what they ask before buying, and why they choose one provider over another. Then we find your actual audience, complete keyword research around the searches those buyers really make, and decide the SEO-optimised content and campaign hooks that will speak to them. Only after that do we run your <a href="/digital-marketing/google-ads-services">Google Ads</a>, <a href="/digital-marketing/meta-ads-agency">Meta Ads</a> or SEO work. It sounds slower. In practice, it is how budgets stop leaking.</p>
 <h2>AI-Powered SEO, AEO and GEO</h2>
 <p>Traditional SEO is no longer the whole picture. With AI search growing quickly, customers increasingly ask an AI assistant for a recommendation instead of scrolling through ten blue links. The assistant reads sources in moments and names the businesses it can understand and trust.</p>
 <p>That means your business now needs to be visible in AI search answers as well as on Google. User trust is shifting towards these faster answers, so we build strategies, content and technical SEO that keep your website clear, consistent and easy for both search engines and AI engines to recommend. Clear service pages, honest FAQs, structured data and consistent business information all play a part.</p>
 <h2>AI-Powered Campaigns</h2>
 <p>We do not run campaigns the old way and hope for the best. Campaigns at Marketing Potter are planned after market research and audience understanding, then supported by AI tools and automation workflows that help us watch performance, spot waste and keep follow-up moving.</p>
-<p>The goal is always the same: turn site impressions and clicks into actual leads. This combination — human strategy, AI-assisted monitoring and fast WhatsApp or call follow-up — is a big part of what makes our <a href="/digital-marketing/lead-generation">lead generation</a> approach different from a standard ads package.</p>
+<p>The goal is always the same: turn site impressions and clicks into actual leads. This combination - human strategy, AI-assisted monitoring and fast WhatsApp or call follow-up - is a big part of what makes our <a href="/digital-marketing/lead-generation">lead generation</a> approach different from a standard ads package.</p>
 <h2>A Real Tech Background</h2>
 <p>Marketing Potter is a tech-based agency, not only a marketing one. Beyond campaigns and SEO, our software engineering background means we can build the technology your growth needs: <a href="/custom-software">custom software</a>, ecommerce platforms and <a href="/app-development">mobile apps for Android and iOS</a>.</p>
-<p>Need a fast, well-planned ecommerce website with strong content, quality creatives, security and database maintenance? Or a mobile app taken from idea to launch and future maintenance? We provide that tech base end to end — development, delivery and support after launch — so your marketing and your technology stop working against each other.</p>
+<p>Need a fast, well-planned ecommerce website with strong content, quality creatives, security and database maintenance? Or a mobile app taken from idea to launch and future maintenance? We provide that tech base end to end - development, delivery and support after launch - so your marketing and your technology stop working against each other.</p>
 <h2>AI Services and Automation</h2>
-<p>Our use of AI is not limited to SEO or campaigns. The same automation workflows and agents we use ourselves — to monitor campaigns and finish repetitive manual work in hours instead of working days — are services we build for other businesses too.</p>
+<p>Our use of AI is not limited to SEO or campaigns. The same automation workflows and agents we use ourselves - to monitor campaigns and finish repetitive manual work in hours instead of working days - are services we build for other businesses too.</p>
 <p>That includes RAG assistants trained on your own documents, WhatsApp automation, business tool automation and AI services that support lead generation. Explore our <a href="/ai-solutions">AI solutions</a> to see what is possible, all under one roof.</p>
 <h2>Conclusion</h2>
-<p>If you are looking for an agency where your marketing, website, software and AI problems are solved under one roof — with reliability, end-to-end support and a clear focus on growth — Marketing Potter is built for exactly that. No guaranteed rankings, no invented numbers. Just a clear plan, honest reporting and work measured in enquiries.</p>
+<p>If you are looking for an agency where your marketing, website, software and AI problems are solved under one roof - with reliability, end-to-end support and a clear focus on growth - Marketing Potter is built for exactly that. No guaranteed rankings, no invented numbers. Just a clear plan, honest reporting and work measured in enquiries.</p>
 <h3>Contact Marketing Potter</h3>
 <p>Email us at <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a>, or call and WhatsApp us directly on <a href="https://wa.me/917668362967">+91 76683 62967</a>. Tell us what enquiries your business needs, and we will tell you honestly how we would go after them.</p>
 <h2>Frequently Asked Questions</h2>
@@ -106,7 +106,7 @@ const blogs = [
     readTime: 6,
     highlightImage: "/blogs/banners/what-does-digital-tech-agency-do.svg",
     imageAlt:
-      "What a digital tech agency does — SEO, ads, websites and AI services for Delhi NCR businesses",
+      "What a digital tech agency does - SEO, ads, websites and AI services for Delhi NCR businesses",
     imageTitle: "What does a digital tech agency do?",
     status: "published",
     publishedAt: "2026-12-23",
@@ -114,7 +114,7 @@ const blogs = [
       {
         question: "What is the difference between a digital marketing agency and a digital tech agency?",
         answer:
-          "A digital marketing agency focuses on promotion such as SEO and ads. A digital tech agency also builds the technology behind growth — websites, apps, software and AI automation — so marketing and systems work together.",
+          "A digital marketing agency focuses on promotion such as SEO and ads. A digital tech agency also builds the technology behind growth - websites, apps, software and AI automation - so marketing and systems work together.",
       },
       {
         question: "What should I ask before hiring an agency?",
@@ -128,17 +128,17 @@ const blogs = [
       },
     ],
     body: `
-<p>If you run a business in Delhi NCR, you have probably been pitched by agencies before. The words are always similar — SEO, performance marketing, lead generation, growth. But what does a digital tech agency actually do, day to day, for a business like yours? This guide explains it in plain language, and the questions worth asking before you hire anyone, including us.</p>
+<p>If you run a business in Delhi NCR, you have probably been pitched by agencies before. The words are always similar - SEO, performance marketing, lead generation, growth. But what does a digital tech agency actually do, day to day, for a business like yours? This guide explains it in plain language, and the questions worth asking before you hire anyone, including us.</p>
 <h2>First, What Problem Are You Solving?</h2>
 <p>Good agency work starts with your goal, not their service list. For most businesses we meet, the goal is one of these: more calls, more WhatsApp enquiries, more walk-ins, more orders, or better-quality leads for a sales team. If an agency cannot connect its work to one of those outcomes, you are probably buying activity, not growth.</p>
-<p>At <a href="/about-us">Marketing Potter</a>, we plan backwards from enquiries. That decides everything else — which channels to use, what pages to build, and what to measure.</p>
+<p>At <a href="/about-us">Marketing Potter</a>, we plan backwards from enquiries. That decides everything else - which channels to use, what pages to build, and what to measure.</p>
 <h2>The Marketing Side: Being Found and Being Chosen</h2>
 <h3>SEO and Google visibility</h3>
 <p><a href="/digital-marketing/seo-services">SEO</a> helps your business appear when customers search Google and Maps for what you sell. It involves clear service pages, keyword research, technical fixes, content that answers buyer questions, and consistent business information. It is not instant, but it compounds.</p>
 <h3>Google Ads and Meta Ads</h3>
 <p><a href="/digital-marketing/google-ads-services">Google Ads</a> reaches people already searching for your service. <a href="/digital-marketing/meta-ads-agency">Meta Ads</a> on Facebook and Instagram introduce your offer to the right audience while they scroll, and click-to-WhatsApp ads suit how many Indian customers prefer to enquire. A good agency tells you which channel fits your business first, instead of selling both by default.</p>
 <h3>Content and creative</h3>
-<p>Ads and SEO both need words and visuals that make people act — landing page copy, ad creatives, reels, social posts and branding. Our <a href="/creative-services">creative services</a> exist to support enquiries, not just to fill a feed.</p>
+<p>Ads and SEO both need words and visuals that make people act - landing page copy, ad creatives, reels, social posts and branding. Our <a href="/creative-services">creative services</a> exist to support enquiries, not just to fill a feed.</p>
 <h2>The Tech Side: Where Enquiries Are Won or Lost</h2>
 <p>This is where a digital <em>tech</em> agency differs. Traffic is wasted if the website is slow, the form is long, or nobody follows up. So we also build the systems behind the marketing:</p>
 <ul>
@@ -157,11 +157,11 @@ const blogs = [
 </ol>
 <p>And one red flag above all: guaranteed first position on Google, or a fixed number of leads. Nobody controls Google, and honest agencies say so.</p>
 <h2>How Marketing Potter Works</h2>
-<p>We are a focused digital tech agency in Greater Noida, Delhi NCR. You work directly with the person leading your project, with specialists brought in when a project needs them. We have built websites and run Google and Meta campaigns for Delhi NCR businesses including KR Furniture, Sophisticate Decor, Comfortify, Dr Azmaa and Top Medical Equipments — you can read those <a href="/customer-stories">customer stories</a> on our site.</p>
+<p>We are a focused digital tech agency in Greater Noida, Delhi NCR. You work directly with the person leading your project, with specialists brought in when a project needs them. We have built websites and run Google and Meta campaigns for Delhi NCR businesses including KR Furniture, Sophisticate Decor, Comfortify, Dr Azmaa and Top Medical Equipments - you can read those <a href="/customer-stories">customer stories</a> on our site.</p>
 <p>Start with a conversation. Email <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a> or WhatsApp <a href="https://wa.me/917668362967">+91 76683 62967</a>, and tell us what enquiries your business needs.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>What is the difference between a digital marketing agency and a digital tech agency?</h3>
-<p>A digital marketing agency focuses on promotion such as SEO and ads. A digital tech agency also builds the technology behind growth — websites, apps, software and AI automation — so marketing and systems work together.</p>
+<p>A digital marketing agency focuses on promotion such as SEO and ads. A digital tech agency also builds the technology behind growth - websites, apps, software and AI automation - so marketing and systems work together.</p>
 <h3>What should I ask before hiring an agency?</h3>
 <p>Ask what exactly will be delivered each month, who will work on your account, whether accounts stay in your name, and whether reporting shows calls, WhatsApp chats and enquiries rather than only impressions.</p>
 <h3>Can an agency guarantee first position on Google?</h3>
@@ -204,7 +204,7 @@ const blogs = [
       {
         question: "Why combine marketing and technology in one agency?",
         answer:
-          "Because enquiries depend on the full chain — ads and SEO bring people, the website or landing page convinces them, and tracking plus follow-up turns interest into a conversation. One team owning the chain removes gaps.",
+          "Because enquiries depend on the full chain - ads and SEO bring people, the website or landing page convinces them, and tracking plus follow-up turns interest into a conversation. One team owning the chain removes gaps.",
       },
       {
         question: "Does Marketing Potter only work in Greater Noida?",
@@ -213,7 +213,7 @@ const blogs = [
       },
     ],
     body: `
-<p>Here is a sentence we hear often from business owners: "Our website gets visitors, our ads get impressions, but enquiries are not coming." It is frustrating, and it is rarely one single problem. Enquiries happen through a chain — someone finds you, understands your offer, trusts you enough, and takes an easy next step. If any link in that chain is weak, the phone stays quiet.</p>
+<p>Here is a sentence we hear often from business owners: "Our website gets visitors, our ads get impressions, but enquiries are not coming." It is frustrating, and it is rarely one single problem. Enquiries happen through a chain - someone finds you, understands your offer, trusts you enough, and takes an easy next step. If any link in that chain is weak, the phone stays quiet.</p>
 <p>Marketing Potter was set up as a digital tech agency for exactly this reason: marketing and technology under one roof, so the full chain is planned together instead of in pieces.</p>
 <h2>Where the Enquiry Chain Usually Breaks</h2>
 <h3>1. The right people cannot find you</h3>
@@ -221,14 +221,14 @@ const blogs = [
 <h3>2. Visitors cannot tell what you do</h3>
 <p>On a phone, a visitor decides in seconds. Your first screen should answer three questions: what do you offer, who is it for, and where do you work? Vague headlines and stock-photo sliders answer none of them.</p>
 <h3>3. The next step is hard work</h3>
-<p>In India, many customers prefer WhatsApp over forms and email. If contacting you means finding a number in the footer and filling a long form, most people will simply message your competitor instead. Tap-to-call, click-to-WhatsApp and a short form are not decorations — they are the enquiry system.</p>
+<p>In India, many customers prefer WhatsApp over forms and email. If contacting you means finding a number in the footer and filling a long form, most people will simply message your competitor instead. Tap-to-call, click-to-WhatsApp and a short form are not decorations - they are the enquiry system.</p>
 <h3>4. There is no proof</h3>
-<p>Real work, named customers and clear service details build trust. That is why we publish honest <a href="/customer-stories">customer stories</a> — for example, a website and Google campaigns for KR Furniture, Meta and Google campaigns with websites for Sophisticate Decor and Comfortify, a portfolio and Google campaign for Dr Azmaa, and a full ecommerce-type website for Top Medical Equipments.</p>
+<p>Real work, named customers and clear service details build trust. That is why we publish honest <a href="/customer-stories">customer stories</a> - for example, a website and Google campaigns for KR Furniture, Meta and Google campaigns with websites for Sophisticate Decor and Comfortify, a portfolio and Google campaign for Dr Azmaa, and a full ecommerce-type website for Top Medical Equipments.</p>
 <h3>5. Follow-up is slow or lost</h3>
 <p>An enquiry answered after a day is often an enquiry lost. Forms should land somewhere monitored, WhatsApp replies should be quick, and <a href="/ai-solutions/chatbots">chatbots or automation</a> can acknowledge people instantly while your team is busy.</p>
 <h2>How We Connect the Chain</h2>
 <p>Our work usually follows the chain in order. First, audience and keyword research, so we know who we are trying to reach and what they search. Then the destination: a fast, mobile-first <a href="/website-devlopment/landing-pages">landing page</a> or service page with a clear offer and one-tap contact. Then the traffic: SEO for compounding visibility, Google Ads for people ready to buy, <a href="/digital-marketing/meta-ads-agency">Meta Ads</a> for visual offers and WhatsApp conversations. Finally, tracking and follow-up, so you can see which channel produced which enquiry.</p>
-<p>Because the same roof covers <a href="/custom-software">custom software</a>, <a href="/app-development">apps</a> and <a href="/ai-solutions">AI automation</a>, the system can grow with you — from a simple enquiry form today to a CRM or WhatsApp automation when volume rises.</p>
+<p>Because the same roof covers <a href="/custom-software">custom software</a>, <a href="/app-development">apps</a> and <a href="/ai-solutions">AI automation</a>, the system can grow with you - from a simple enquiry form today to a CRM or WhatsApp automation when volume rises.</p>
 <h2>A Simple Check You Can Do Today</h2>
 <ul>
 <li>Search your main service plus your city. Do you appear on Google and Maps?</li>
@@ -236,21 +236,21 @@ const blogs = [
 <li>Count the taps needed to call or WhatsApp you. It should be one.</li>
 <li>Send yourself a test enquiry. How fast, and where, does it reach you?</li>
 </ul>
-<p>If any answer disappoints you, that is the first fix — before spending more on ads.</p>
+<p>If any answer disappoints you, that is the first fix - before spending more on ads.</p>
 <h2>Talk to Marketing Potter</h2>
 <p>We are based in Greater Noida, Delhi NCR, and work with businesses across India online or by appointment. WhatsApp us on <a href="https://wa.me/917668362967">+91 76683 62967</a> or email <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a> and tell us where your chain is breaking.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>Why does my website get visits but no enquiries?</h3>
 <p>Common reasons are slow mobile loading, unclear offer or location, no WhatsApp or tap-to-call option, long forms, weak trust proof and slow follow-up after an enquiry arrives.</p>
 <h3>Why combine marketing and technology in one agency?</h3>
-<p>Because enquiries depend on the full chain — ads and SEO bring people, the website or landing page convinces them, and tracking plus follow-up turns interest into a conversation. One team owning the chain removes gaps.</p>
+<p>Because enquiries depend on the full chain - ads and SEO bring people, the website or landing page convinces them, and tracking plus follow-up turns interest into a conversation. One team owning the chain removes gaps.</p>
 <h3>Does Marketing Potter only work in Greater Noida?</h3>
 <p>Marketing Potter is based in Greater Noida, Delhi NCR, and serves businesses across India online or by appointment.</p>
 `,
   },
   {
     highlight:
-      "Google Ads captures people already searching. Meta Ads creates demand while people scroll. Here is how Delhi NCR businesses should choose — and when to run both.",
+      "Google Ads captures people already searching. Meta Ads creates demand while people scroll. Here is how Delhi NCR businesses should choose - and when to run both.",
     shortTitle: "Google Ads vs Meta Ads: Which Brings More Enquiries?",
     longTitle: "Google Ads vs Meta Ads: Which Brings More Enquiries for Your Business?",
     slug: "google-ads-vs-meta-ads-which-brings-more-enquiries",
@@ -296,8 +296,8 @@ const blogs = [
     body: `
 <p>"Should we run Google Ads or Meta Ads?" It is one of the first questions businesses ask us, and the honest answer is: it depends on how your customers buy. The two platforms do different jobs. Choosing well at the start saves months of wasted spend.</p>
 <h2>The Simple Difference: Capture Demand vs Create Demand</h2>
-<p><a href="/digital-marketing/google-ads-services">Google Ads</a> shows your ad when someone is already searching — "sofa repair near me", "dentist in Greater Noida", "website development company in Delhi". That person has a need right now. Google captures demand that already exists.</p>
-<p><a href="/digital-marketing/meta-ads-agency">Meta Ads</a> show your offer on Facebook and Instagram to people who match your customer profile while they scroll. They were not searching for you, but a strong visual, offer or reel can create interest. Meta creates demand — and its click-to-WhatsApp ads match how many Indian customers like to enquire.</p>
+<p><a href="/digital-marketing/google-ads-services">Google Ads</a> shows your ad when someone is already searching - "sofa repair near me", "dentist in Greater Noida", "website development company in Delhi". That person has a need right now. Google captures demand that already exists.</p>
+<p><a href="/digital-marketing/meta-ads-agency">Meta Ads</a> show your offer on Facebook and Instagram to people who match your customer profile while they scroll. They were not searching for you, but a strong visual, offer or reel can create interest. Meta creates demand - and its click-to-WhatsApp ads match how many Indian customers like to enquire.</p>
 <h2>When Google Ads Is Usually the Better First Channel</h2>
 <ul>
 <li>People search for your service by name, especially with a city or "near me".</li>
@@ -311,18 +311,18 @@ const blogs = [
 <li>Customers do not search for it by name yet, or you are launching something new.</li>
 <li>WhatsApp conversations are your natural sales step.</li>
 </ul>
-<p>Meta leads are often cheaper per lead, but colder. Speed of follow-up decides results — a WhatsApp enquiry answered in minutes is worth far more than one answered tomorrow. Creative also tires quickly, so images and reels need regular refresh.</p>
+<p>Meta leads are often cheaper per lead, but colder. Speed of follow-up decides results - a WhatsApp enquiry answered in minutes is worth far more than one answered tomorrow. Creative also tires quickly, so images and reels need regular refresh.</p>
 <h2>Judge on Cost Per Customer, Not Cost Per Click</h2>
 <p>Cheap clicks that never buy are expensive. Track each channel through to genuine enquiries and, where you can, to customers. A channel with a higher cost per lead can still win if those leads close more often. This is why we set up tracking and a simple enquiry system before scaling spend, as part of our <a href="/digital-marketing/lead-generation">lead generation</a> work.</p>
 <h2>A Practical Way to Decide</h2>
 <ol>
 <li>Ask: do customers type my service into Google? If yes, start with Google Search on your highest-intent keywords.</li>
 <li>Ask: does my offer sell visually or through offers? If yes, start with Meta, ideally click-to-WhatsApp.</li>
-<li>Give the first channel a fair test — enough budget, proper tracking, a few weeks of optimisation.</li>
+<li>Give the first channel a fair test - enough budget, proper tracking, a few weeks of optimisation.</li>
 <li>Once one channel produces enquiries profitably, add the second: Meta for reach and retargeting, Google for high-intent capture, and <a href="/digital-marketing/seo-services">SEO</a> building underneath both.</li>
 </ol>
 <h2>How Marketing Potter Runs Ads</h2>
-<p>We research your audience and keywords first, build or fix the landing page, set up tracking, then launch and optimise. Reporting focuses on calls, WhatsApp chats and enquiries — the numbers your business actually feels. We have run Google and Meta campaigns for Delhi NCR businesses including KR Furniture, Sophisticate Decor and Comfortify.</p>
+<p>We research your audience and keywords first, build or fix the landing page, set up tracking, then launch and optimise. Reporting focuses on calls, WhatsApp chats and enquiries - the numbers your business actually feels. We have run Google and Meta campaigns for Delhi NCR businesses including KR Furniture, Sophisticate Decor and Comfortify.</p>
 <p>Not sure which channel fits you? WhatsApp <a href="https://wa.me/917668362967">+91 76683 62967</a> and tell us what you sell and where. We will give you a straight answer.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>Which is better for lead generation, Google Ads or Meta Ads?</h3>
@@ -341,7 +341,7 @@ const blogs = [
     slug: "business-website-that-brings-enquiries",
     metaTitle: "Business Website That Brings Enquiries | Cost Factors in Delhi NCR",
     metaDescription:
-      "What makes a business website bring enquiries? Mobile-first design, service pages, WhatsApp, speed, SEO and trust — plus what drives website cost in Delhi NCR.",
+      "What makes a business website bring enquiries? Mobile-first design, service pages, WhatsApp, speed, SEO and trust - plus what drives website cost in Delhi NCR.",
     metaKeywords: [
       "business website development Delhi NCR",
       "website development cost India",
@@ -374,24 +374,24 @@ const blogs = [
       {
         question: "Do I need SEO with a new website?",
         answer:
-          "Basic SEO should be built in from day one — page titles, service pages, speed, sitemap and local details — so Google can find and understand the site. Ongoing SEO then builds visibility over time.",
+          "Basic SEO should be built in from day one - page titles, service pages, speed, sitemap and local details - so Google can find and understand the site. Ongoing SEO then builds visibility over time.",
       },
     ],
     body: `
 <p>Many businesses already have a website. It looks fine, it cost money, and yet the phone does not ring because of it. The problem is usually not the colours. It is that the website was built as a brochure, not as an enquiry system.</p>
-<p>Here is what separates a <a href="/website-devlopment/business-website">business website</a> that brings enquiries from one that only sits there — and what actually drives website development cost in Delhi NCR, so you can read any quote with confidence.</p>
+<p>Here is what separates a <a href="/website-devlopment/business-website">business website</a> that brings enquiries from one that only sits there - and what actually drives website development cost in Delhi NCR, so you can read any quote with confidence.</p>
 <h2>1. A Clear Offer in the First Screen</h2>
 <p>A visitor on a phone decides in seconds. Your first screen should say what you do, who it is for and where you work. "Welcome to our website" says none of that. A plain headline with your service and city, plus a visible call or WhatsApp button, does more than any animation.</p>
 <h2>2. A Page for Each Main Service</h2>
-<p>One page trying to cover everything ranks for nothing in particular and convinces nobody. Separate service pages let Google match you to specific searches — and let visitors land exactly on what they need. This is basic <a href="/digital-marketing/seo-services">SEO</a> structure, and it should be planned before design begins.</p>
+<p>One page trying to cover everything ranks for nothing in particular and convinces nobody. Separate service pages let Google match you to specific searches - and let visitors land exactly on what they need. This is basic <a href="/digital-marketing/seo-services">SEO</a> structure, and it should be planned before design begins.</p>
 <h2>3. Mobile-First and Fast</h2>
 <p>Most of your visitors arrive on a phone, often on mobile data. Heavy uncompressed images and slow hosting quietly send them back to the search results. A fast, mobile-first build with compressed images and lazy loading protects every rupee you later spend on <a href="/digital-marketing/google-ads-services">Google Ads</a> or <a href="/digital-marketing/meta-ads-agency">Meta Ads</a>.</p>
 <h2>4. One-Tap Contact: Call, WhatsApp, Short Form</h2>
-<p>In India, WhatsApp is often the easiest first step for a customer. Your website should offer tap-to-call, click-to-WhatsApp with a ready message, and a short form — name, phone, what they need. Every extra field loses people. And enquiries must land somewhere you actually monitor, with fast follow-up.</p>
+<p>In India, WhatsApp is often the easiest first step for a customer. Your website should offer tap-to-call, click-to-WhatsApp with a ready message, and a short form - name, phone, what they need. Every extra field loses people. And enquiries must land somewhere you actually monitor, with fast follow-up.</p>
 <h2>5. Trust Proof</h2>
 <p>Real photographs, named customer work, clear contact details and honest service descriptions. We practise this on our own site with <a href="/customer-stories">customer stories</a> such as Top Medical Equipments, for whom we built a full ecommerce-type website, and Dr Azmaa, whose portfolio website we developed alongside a Google campaign.</p>
 <h2>6. SEO and Tracking From Day One</h2>
-<p>Page titles, meta descriptions, sitemap, Search Console, structured data and enquiry tracking are far cheaper to build in than to bolt on later. Without tracking, you cannot tell which page or campaign produced an enquiry — so you cannot improve what you cannot see.</p>
+<p>Page titles, meta descriptions, sitemap, Search Console, structured data and enquiry tracking are far cheaper to build in than to bolt on later. Without tracking, you cannot tell which page or campaign produced an enquiry - so you cannot improve what you cannot see.</p>
 <h2>What Drives Website Development Cost?</h2>
 <p>Quotes in Delhi NCR vary widely because the work varies. The main cost factors are:</p>
 <ul>
@@ -401,7 +401,7 @@ const blogs = [
 <li><strong>Features and integrations:</strong> payments, booking, catalogue, CRM, WhatsApp alerts, admin panel and user logins each add development and testing time.</li>
 <li><strong>SEO, tracking and maintenance:</strong> setup quality and after-launch support are where cheap quotes often quietly cut corners.</li>
 </ul>
-<p>When comparing quotes, ask what is included under each of these heads — and who owns the domain, website and accounts afterwards. They should be yours.</p>
+<p>When comparing quotes, ask what is included under each of these heads - and who owns the domain, website and accounts afterwards. They should be yours.</p>
 <h2>Build It as an Enquiry System</h2>
 <p>At Marketing Potter, website development sits alongside SEO, ads and <a href="/ai-solutions/ai-automation">AI automation</a>, so your site is planned around how customers find you and how enquiries reach you. Whether you need a business website, an <a href="/website-devlopment/ecommerce-website">ecommerce website</a> or a campaign landing page, start with the outcome.</p>
 <p>WhatsApp us on <a href="https://wa.me/917668362967">+91 76683 62967</a> or email <a href="mailto:contact.marketingpotter@gmail.com">contact.marketingpotter@gmail.com</a> and tell us what your website needs to achieve.</p>
@@ -411,7 +411,7 @@ const blogs = [
 <h3>What drives website development cost in Delhi NCR?</h3>
 <p>Number of pages, custom design versus template, who writes the content, features and integrations such as payments or CRM, SEO and tracking setup, and after-launch maintenance.</p>
 <h3>Do I need SEO with a new website?</h3>
-<p>Basic SEO should be built in from day one — page titles, service pages, speed, sitemap and local details — so Google can find and understand the site. Ongoing SEO then builds visibility over time.</p>
+<p>Basic SEO should be built in from day one - page titles, service pages, speed, sitemap and local details - so Google can find and understand the site. Ongoing SEO then builds visibility over time.</p>
 `,
   },
 ];

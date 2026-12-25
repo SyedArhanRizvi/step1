@@ -58,7 +58,7 @@ const NEXT_STEPS = [
     icon: FiTrendingUp,
     title: "3. A clear plan with honest pricing",
     description:
-      "You get a written scope for SEO, Google Ads or Meta Ads with tracking set up around calls and enquiries — no inflated claims, no pressure to sign.",
+      "You get a written scope for SEO, Google Ads or Meta Ads with tracking set up around calls and enquiries - no inflated claims, no pressure to sign.",
   },
 ];
 
@@ -171,7 +171,7 @@ export default function ContactPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/contact-us/contact-hero.svg"
-                alt="Contact Marketing Potter in Greater Noida for SEO, Google Ads and website enquiries on call or WhatsApp" title="Contact Marketing Potter — digital tech agency in Greater Noida"
+                alt="Contact Marketing Potter in Greater Noida for SEO, Google Ads and website enquiries on call or WhatsApp" title="Contact Marketing Potter - digital tech agency in Greater Noida"
                 width={1200}
                 height={900}
                 loading="eager"
@@ -181,7 +181,7 @@ export default function ContactPage() {
               />
             </div>
             <figcaption className="mt-3 text-center text-xs text-[#0a211f]/60 sm:text-sm">
-              Shaped by hand, grown with data — SEO, Google Ads and Meta Ads
+              Shaped by hand, grown with data - SEO, Google Ads and Meta Ads
               built around real enquiries.
             </figcaption>
           </figure>
@@ -345,7 +345,7 @@ export default function ContactPage() {
               <p className="mt-2 text-sm leading-relaxed text-white/80 sm:text-base">
                 Serving businesses across Noida, Greater Noida, Ghaziabad,
                 Delhi NCR and India. Meetings are held online or by
-                appointment — and you always speak directly with the person
+                appointment - and you always speak directly with the person
                 responsible for your marketing.
               </p>
               <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-5 text-xs font-mono uppercase tracking-widest text-white/60">

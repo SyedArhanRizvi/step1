@@ -272,7 +272,7 @@ export default function Footer() {
           <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
             <Image
               src="/logo/marketing-potter-transparent.svg"
-              alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
+              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter - Digital Tech Agency"
               width={200}
               height={46}
               className="h-auto w-[200px] max-w-[200px] object-contain"

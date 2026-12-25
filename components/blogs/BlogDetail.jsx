@@ -228,7 +228,7 @@ export default function BlogDetail({
             <div className="overflow-hidden rounded-2xl aspect-[16/9] w-full bg-[#0a211f]/5 border border-[#0a211f]/10">
               <img loading="lazy" decoding="async"
                 src={blogImage}
-                alt={blog.imageAlt || `${blogTitle} — Marketing Potter digital marketing blog`} title={blog.imageTitle || blogTitle}
+                alt={blog.imageAlt || `${blogTitle} - Marketing Potter digital marketing blog`} title={blog.imageTitle || blogTitle}
                 className="w-full h-full object-cover"
               />
             </div>
@@ -356,7 +356,7 @@ export default function BlogDetail({
                 <Link href={getBlogHref(relBlog?.slug)} className="block overflow-hidden rounded-2xl relative w-full aspect-[16/10] bg-[#0a211f]/5">
                   <img loading="lazy" decoding="async"
                     src={relImage}
-                    alt={`${relTitle} — related article on the Marketing Potter blog`} title={relTitle}
+                    alt={`${relTitle} - related article on the Marketing Potter blog`} title={relTitle}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                   />
                 </Link>

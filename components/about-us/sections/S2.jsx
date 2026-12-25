@@ -48,7 +48,7 @@ export default function S2() {
 
             {/* DETAILED BODY COPY */}
             <p className="text-sm sm:text-base leading-relaxed theme-text-muted mb-8 max-w-xl">
-              Most business owners in India do not need more traffic reports —
+              Most business owners in India do not need more traffic reports -
               they need the phone to ring. That is why our SEO services,
               Google Ads management and Meta Ads campaigns are planned around
               one outcome: qualified enquiries you can follow up on call and
@@ -57,7 +57,7 @@ export default function S2() {
               are built properly from day one, with SEO experts, paid media
               specialists, designers and copywriters brought in as freelancers
               when your project needs them. Every strategy is built for your
-              market, your budget and your city — never copy-pasted from a
+              market, your budget and your city - never copy-pasted from a
               template.
             </p>
 
@@ -105,7 +105,7 @@ export default function S2() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1200"
-                alt="Digital marketing agency in Greater Noida planning SEO and Google Ads campaigns for local businesses" title="Marketing Potter — SEO and ads agency in Delhi NCR"
+                alt="Digital marketing agency in Greater Noida planning SEO and Google Ads campaigns for local businesses" title="Marketing Potter - SEO and ads agency in Delhi NCR"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
 

@@ -62,7 +62,7 @@ export default function S1() {
               serving businesses across Noida, Delhi NCR and India. We help
               local businesses get more calls, WhatsApp chats and form
               enquiries through SEO services, Google Ads, Meta Ads and fast,
-              conversion-focused websites — without inflated claims or vanity
+              conversion-focused websites - without inflated claims or vanity
               metrics.
             </p>
 
@@ -124,7 +124,7 @@ export default function S1() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img loading="lazy" decoding="async"
                     src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
-                    alt="Marketing Potter team planning SEO, ads and website strategy in Greater Noida, Delhi NCR" title="About Marketing Potter — digital tech agency in Greater Noida"
+                    alt="Marketing Potter team planning SEO, ads and website strategy in Greater Noida, Delhi NCR" title="About Marketing Potter - digital tech agency in Greater Noida"
                     decoding="async"
                     className="h-full w-full object-cover object-center transform-gpu [backface-visibility:hidden] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
                   />

@@ -1478,7 +1478,7 @@ const websiteDevelopmentServices = [
       ctaLink: "#contact",
       imageSrc:
         "/website-development/saas-development/Collaborative SaaS Product Roadmap Meeting.png",
-      imageAlt: "SaaS platform development in India — scalable software product engineering",
+      imageAlt: "SaaS platform development in India - scalable software product engineering",
     },
 
     section4: {

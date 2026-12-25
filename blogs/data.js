@@ -549,7 +549,7 @@ const blogs = [
         into smaller chunks when possible.
       </p>
 
-      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Business website displayed on a laptop — responsive web design" title="Laptop displaying website | Marketing Potter blog" />
+      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Business website displayed on a laptop - responsive web design" title="Laptop displaying website | Marketing Potter blog" />
 
       <h2>Conclusion</h2>
       <p>

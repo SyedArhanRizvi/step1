@@ -3,7 +3,7 @@ import { WORK_FAQS } from "@/lib/work-faqs";
 const SITE_URL = process.env.SITE_URL || "https://marketingpotter.com";
 const PAGE_URL = `${SITE_URL}/our-work`;
 const LOGO_URL = `${SITE_URL}/logo/marketing-potter.jpg`;
-const TITLE = "Our Work | Digital Marketing Portfolio — SEO, Google Ads & Meta Ads | Marketing Potter";
+const TITLE = "Our Work | Digital Marketing Portfolio - SEO, Google Ads & Meta Ads | Marketing Potter";
 const DESCRIPTION =
   "See Marketing Potter's digital marketing work for businesses in Greater Noida, Noida and Delhi NCR: local SEO, Google Ads, Meta Ads, landing pages and business websites tracked by calls, WhatsApp chats and enquiries.";
 
@@ -29,22 +29,22 @@ export const metadata = {
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter work — SEO, websites and apps from Greater Noida, Delhi NCR" }],
+    images: [{ url: LOGO_URL, width: 627, height: 150, alt: "Marketing Potter work - SEO, websites and apps from Greater Noida, Delhi NCR" }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [{ url: LOGO_URL, alt: "Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
 };
 
 const PROJECTS = [
-  "KR Furniture — website and Google Ads campaigns, Delhi NCR",
-  "Sophisticate Decor — interior website with Meta and Google campaigns, Delhi NCR",
-  "Comfortify — website with Meta and Google campaigns, Delhi NCR",
-  "Dr Azmaa — portfolio website and Google campaign, Delhi NCR",
-  "Top Medical Equipments — ecommerce-type website, Delhi NCR",
+  "KR Furniture - website and Google Ads campaigns, Delhi NCR",
+  "Sophisticate Decor - interior website with Meta and Google campaigns, Delhi NCR",
+  "Comfortify - website with Meta and Google campaigns, Delhi NCR",
+  "Dr Azmaa - portfolio website and Google campaign, Delhi NCR",
+  "Top Medical Equipments - ecommerce-type website, Delhi NCR",
 ];
 
 const schemaGraph = {

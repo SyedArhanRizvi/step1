@@ -25,7 +25,7 @@ export default function Page() {
           Guides that help you get enquiries
         </h1>
         <p className="mt-6 text-base sm:text-lg leading-relaxed theme-text-muted max-w-3xl">
-          Plain-language guides for business owners who want calls, WhatsApp chats and form enquiries — not jargon. Start with the service you are considering, then read the related articles on our blog.
+          Plain-language guides for business owners who want calls, WhatsApp chats and form enquiries - not jargon. Start with the service you are considering, then read the related articles on our blog.
         </p>
 
         <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">

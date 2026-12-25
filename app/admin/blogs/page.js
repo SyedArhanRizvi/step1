@@ -29,7 +29,7 @@ export default function AdminBlogsPage() {
       </div>
       {error && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-red-700">{error}</p>}
       {!blogs ? <p>Loading blogs...</p> : blogs.length === 0 ? (
-        <p className="rounded-3xl border border-[#0a211f]/10 bg-white p-8">No blogs yet. Write your first blog — editors save drafts, admin publishes.</p>
+        <p className="rounded-3xl border border-[#0a211f]/10 bg-white p-8">No blogs yet. Write your first blog - editors save drafts, admin publishes.</p>
       ) : (
         <div className="space-y-4">
           {blogs.map((blog) => (

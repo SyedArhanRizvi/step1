@@ -37,7 +37,7 @@ const SERVICES = [
     title: "Digital Marketing",
     category: "SEO, Google Ads & Meta Ads",
     description:
-      "SEO services, Google Ads management and Meta Ads campaigns for lead generation — planned, tracked and reported around real enquiries.",
+      "SEO services, Google Ads management and Meta Ads campaigns for lead generation - planned, tracked and reported around real enquiries.",
     link: "/digital-marketing",
     subLinks: [
       { label: "SEO", href: "/digital-marketing/seo-services" },
@@ -208,7 +208,7 @@ export default function S4() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={SERVICES[0].image}
-              alt="Website development services in Greater Noida — fast, mobile-first business websites by Marketing Potter" title="Website development services in Greater Noida"
+              alt="Website development services in Greater Noida - fast, mobile-first business websites by Marketing Potter" title="Website development services in Greater Noida"
               className="absolute right-0 bottom-0 w-1/2 h-full object-cover opacity-25 group-hover:opacity-35 group-hover:scale-105 transition-all duration-700 pointer-events-none"
             />
           </div>
@@ -248,7 +248,7 @@ export default function S4() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img loading="lazy" decoding="async"
                 src={SERVICES[1].image}
-                alt="Digital marketing services in Delhi NCR — SEO, Google Ads and Meta Ads for more enquiries" title="Digital marketing services in Delhi NCR"
+                alt="Digital marketing services in Delhi NCR - SEO, Google Ads and Meta Ads for more enquiries" title="Digital marketing services in Delhi NCR"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
             </div>

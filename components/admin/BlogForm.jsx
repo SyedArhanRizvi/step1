@@ -114,7 +114,7 @@ export default function BlogForm({ initial, user }) {
             {saving ? "Publishing..." : "Publish blog"}
           </button>
         )}
-        {user?.role !== "admin" && <p className="self-center text-sm text-[#0a211f]/65">Editors save drafts — admin publishes.</p>}
+        {user?.role !== "admin" && <p className="self-center text-sm text-[#0a211f]/65">Editors save drafts - admin publishes.</p>}
       </div>
     </div>
   );

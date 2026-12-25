@@ -363,7 +363,7 @@ export default function S3({
                   >
                     <img loading="lazy" decoding="async"
                       src={blog.image}
-                      alt={`${blog.title} — Marketing Potter digital marketing blog`} title={blog.title}
+                      alt={`${blog.title} - Marketing Potter digital marketing blog`} title={blog.title}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                     />
 

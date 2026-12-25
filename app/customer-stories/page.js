@@ -17,7 +17,7 @@ export default function Page() {
           Customer stories, told honestly
         </h1>
         <p className="mp-para mt-6 theme-text-muted max-w-3xl">
-          These are projects we have completed for clients in Delhi NCR —
+          These are projects we have completed for clients in Delhi NCR -
           the website built, the campaigns run, and the enquiries each was
           planned around. We describe the work in our own words: no
           invented quotes, ratings or result numbers.

@@ -252,7 +252,7 @@ const WHY_US_ITEMS = [
   {
     id: "what-agency-does",
     title: "What Does a Digital Tech Agency Actually Do?",
-    subtitle: "SEO, ads, websites and AI explained simply — plus questions to ask",
+    subtitle: "SEO, ads, websites and AI explained simply - plus questions to ask",
     image: "/blogs/banners/what-does-digital-tech-agency-do.svg",
     link: "/what-does-a-digital-tech-agency-do",
   },
@@ -459,7 +459,7 @@ function WhyUsMegaMenu({ onClose }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={item.image}
-              alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
+              alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
             />
           </span>
@@ -537,7 +537,7 @@ function ResourcesMegaMenu({ onClose }) {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img loading="lazy" decoding="async"
                   src={item.image}
-                  alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
+                  alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </span>
@@ -638,7 +638,7 @@ export default function Navbar() {
           <Link href="/" className="flex shrink-0 items-center cursor-pointer">
             <Image
               src="/logo/marketing-potter-transparent.svg"
-              alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
+              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter - Digital Tech Agency"
               width={200}
               height={46}
               className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
@@ -737,7 +737,7 @@ export default function Navbar() {
           >
             <Image
               src="/logo/marketing-potter-transparent.svg"
-              alt="Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter — Digital Tech Agency"
+              alt="Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" title="Marketing Potter - Digital Tech Agency"
               width={200}
               height={46}
               className="h-auto w-[160px] max-w-[200px] object-contain sm:w-[200px]"
@@ -874,7 +874,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img loading="lazy" decoding="async"
                 src={item.image}
-                alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
+                alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
                 className="h-full w-full object-cover"
               />
             </span>
@@ -923,7 +923,7 @@ function MobileMenuBody({ menuKey, onNavigate }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img loading="lazy" decoding="async"
               src={item.image}
-              alt={`${item.title} services in Greater Noida — Marketing Potter`} title={item.title}
+              alt={`${item.title} services in Greater Noida - Marketing Potter`} title={item.title}
               className="h-full w-full object-cover"
             />
           </span>

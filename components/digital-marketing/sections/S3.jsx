@@ -131,7 +131,7 @@ export default function S3() {
                 <div className="w-full rounded-xl overflow-hidden border border-[#011120]/10 bg-[#011120]/5">
                   <img
                     src={encodeURI(pillar.image)}
-                    alt={`${pillar.title} services in Greater Noida — Marketing Potter digital marketing`} title={`${pillar.title} services`}
+                    alt={`${pillar.title} services in Greater Noida - Marketing Potter digital marketing`} title={`${pillar.title} services`}
                     loading="lazy"
                     decoding="async"
                     className="block w-full h-auto"

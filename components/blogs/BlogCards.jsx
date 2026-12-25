@@ -9,7 +9,7 @@ export function BlogCard({ blog }) {
           loading="lazy"
           decoding="async"
           src={blog.highlightImage}
-          alt={blog.imageAlt || `${blog.shortTitle} — Marketing Potter blog`}
+          alt={blog.imageAlt || `${blog.shortTitle} - Marketing Potter blog`}
           title={blog.imageTitle || blog.shortTitle}
           className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
         />

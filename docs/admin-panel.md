@@ -6,8 +6,8 @@
 - Blogs: `/admin/blogs`, write: `/admin/blogs/new`, edit: `/admin/blogs/<id>/edit`
 
 ## Roles
-- **admin** — write, edit, publish/unpublish and delete blogs (deleting also removes the Cloudinary image).
-- **editor** — write and edit own blogs, saved as **drafts only**; admin publishes.
+- **admin** - write, edit, publish/unpublish and delete blogs (deleting also removes the Cloudinary image).
+- **editor** - write and edit own blogs, saved as **drafts only**; admin publishes.
 
 ## Security
 - Passwords hashed with bcrypt (12 rounds). OTPs are 6 digits, hashed in MongoDB, expire in 10 minutes, max 5 attempts.
@@ -23,7 +23,7 @@ use it as `SMTP_PASS` (your normal Gmail password will not work).
 
 ## Creating the admin user
 Option A (automatic): set the `ADMIN_*` env vars, deploy, and log in once at
-`/admin/login` with that email/password — the admin account is created if no
+`/admin/login` with that email/password - the admin account is created if no
 users exist yet, then the OTP is emailed.
 Option B (script): `node --env-file=.env.local scripts/create-admin.mjs`
 

@@ -23,7 +23,7 @@ export default function SeoContent() {
         Good creative is what makes people stop, understand your offer and
         contact you. Marketing Potter is a focused digital tech agency in
         Greater Noida, Delhi NCR, and our creative design services exist to
-        support marketing — not to sit in a folder. We design the ad
+        support marketing - not to sit in a folder. We design the ad
         creatives, social media posts, reels and brand assets your campaigns
         need, with designer freelancers brought in when a project requires
         them, for businesses across Noida, Greater Noida, Delhi NCR and India.
@@ -60,7 +60,7 @@ export default function SeoContent() {
           <p>
             Starting out or refreshing your look? Our branding services cover
             logo design, colour palette, typography and simple brand
-            guidelines your team can actually follow — then we apply the same
+            guidelines your team can actually follow - then we apply the same
             identity across your ads, social media, website, banners and
             printed material, so customers recognise you everywhere.
           </p>
@@ -68,7 +68,7 @@ export default function SeoContent() {
         <SeoCard title="Graphic design for everyday marketing">
           <p>
             Banners, flyers, brochures, price lists, offer posters and
-            packaging artwork — the everyday graphic design a growing business
+            packaging artwork - the everyday graphic design a growing business
             needs, delivered in print-ready and digital formats. Tell us what
             you need through our{" "}
             <Link href="/contact-us" className={seoLinkClass}>
@@ -80,7 +80,7 @@ export default function SeoContent() {
       </div>
 
       <SeoHeading className="mt-16">
-        Creative services FAQs — Greater Noida, Noida &amp; Delhi NCR
+        Creative services FAQs - Greater Noida, Noida &amp; Delhi NCR
       </SeoHeading>
       <FaqList faqs={CREATIVE_FAQS} />
 
@@ -89,7 +89,7 @@ export default function SeoContent() {
         <a href="mailto:contact.marketingpotter@gmail.com" className="font-semibold text-white underline decoration-[#fa9756] decoration-2 underline-offset-4">
           contact.marketingpotter@gmail.com
         </a>{" "}
-        or send an enquiry — meetings are online or by appointment.
+        or send an enquiry - meetings are online or by appointment.
       </CtaPanel>
     </SeoShell>
   );

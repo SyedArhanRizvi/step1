@@ -17,5 +17,5 @@ await User.updateOne(
   { $set: { fullName: ADMIN_NAME || "Admin", email: ADMIN_EMAIL.toLowerCase(), phone: ADMIN_PHONE || "", role: "admin", password, isActive: true } },
   { upsert: true }
 );
-console.log(`Admin ready: ${ADMIN_EMAIL} (role: admin). Log in at /admin/login — an OTP will be emailed.`);
+console.log(`Admin ready: ${ADMIN_EMAIL} (role: admin). Log in at /admin/login - an OTP will be emailed.`);
 await mongoose.disconnect();

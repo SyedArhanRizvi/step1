@@ -136,7 +136,7 @@ export default function S2() {
             <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[440px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white group">
               <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000"
-                alt="Custom software development process at Marketing Potter — planning, building and testing" title="How Marketing Potter builds custom software"
+                alt="Custom software development process at Marketing Potter - planning, building and testing" title="How Marketing Potter builds custom software"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-[#0a211f]/30 group-hover:bg-[#0a211f]/20 transition-colors duration-300" />
@@ -158,7 +158,7 @@ export default function S2() {
                     Start With One Module
                   </span>
                   <p className="text-xs sm:text-sm font-bold text-[#0a211f]">
-                    CRM, ERP, automation or dashboards — scoped in phases
+                    CRM, ERP, automation or dashboards - scoped in phases
                   </p>
                 </div>
                 <Link
@@ -192,7 +192,7 @@ export default function S2() {
 
             {/* Paragraph Text */}
             <p className="text-base sm:text-lg text-[#0a211f]/80 font-light leading-relaxed">
-              Every system starts with workflow mapping, a written scope for the first phase, and regular demos — so your team tests working software with real data before further modules are added.
+              Every system starts with workflow mapping, a written scope for the first phase, and regular demos - so your team tests working software with real data before further modules are added.
             </p>
 
             {/* Interlinking Bullet Features */}

@@ -17,7 +17,7 @@ const FEATURES = [
     icon: FiZap,
     title: "Built for Enquiries, Not Vanity Metrics",
     description:
-      "Every SEO and advertising plan starts with the enquiries your business needs — calls, WhatsApp chats and form submissions — then works backwards to keywords, ads and landing pages.",
+      "Every SEO and advertising plan starts with the enquiries your business needs - calls, WhatsApp chats and form submissions - then works backwards to keywords, ads and landing pages.",
     highlight: "Lead Generation Focus",
   },
   {
@@ -33,7 +33,7 @@ const FEATURES = [
     icon: FiMapPin,
     title: "Local SEO for Delhi NCR",
     description:
-      "Based in Greater Noida, we understand how customers search in Noida, Greater Noida, Ghaziabad and Delhi — and we optimise your Google Business Profile, local keywords and landing pages for those searches.",
+      "Based in Greater Noida, we understand how customers search in Noida, Greater Noida, Ghaziabad and Delhi - and we optimise your Google Business Profile, local keywords and landing pages for those searches.",
     highlight: "Greater Noida · Delhi NCR",
   },
 ];

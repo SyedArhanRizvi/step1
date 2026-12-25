@@ -29,7 +29,7 @@ export default function AdminDashboardPage() {
       </div>
       <div className="grid gap-6 lg:grid-cols-2">
         <section className={card}>
-          <h2 className="mp-h3 font-bold">Traffic — last 7 days</h2>
+          <h2 className="mp-h3 font-bold">Traffic - last 7 days</h2>
           {stats.daily.length === 0 ? <p className="mt-4 text-sm text-[#0a211f]/65">No visits recorded yet. Views appear here as people browse the website.</p> : (
             <div className="mt-6 flex h-40 items-end gap-2">
               {stats.daily.map((d) => (

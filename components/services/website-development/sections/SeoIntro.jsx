@@ -15,10 +15,10 @@ const CONTENT = {
     heading: "Website development services in Greater Noida, Delhi NCR",
     intro: [
       "Marketing Potter is a focused digital tech agency in Greater Noida, Delhi NCR, serving businesses across India online and by appointment. As a website development company in Greater Noida, we build mobile-first, SEO-friendly websites that support your marketing: clear service pages, click-to-call and WhatsApp buttons, and enquiry forms that make it easy for visitors to contact you.",
-      "Whether you need a business website, an online store, a campaign landing page or custom software, the scope, timeline and quote are agreed around your requirements before development begins — no guaranteed rankings or enquiry numbers, just a sound technical and content foundation.",
+      "Whether you need a business website, an online store, a campaign landing page or custom software, the scope, timeline and quote are agreed around your requirements before development begins - no guaranteed rankings or enquiry numbers, just a sound technical and content foundation.",
     ],
     points: [
-      ["Built for enquiries, not just looks", "Service pages, calls to action and contact options are planned around how your customers actually enquire — by call, WhatsApp or form."],
+      ["Built for enquiries, not just looks", "Service pages, calls to action and contact options are planned around how your customers actually enquire - by call, WhatsApp or form."],
       ["SEO foundations from day one", "One clear heading structure, descriptive titles and metadata, internal links and fast, responsive layouts help search engines understand your pages."],
       ["Honest, scoped quotes", "Website development cost depends on pages, design, integrations and content. Share your requirements and we will scope it before quoting."],
     ],
@@ -37,7 +37,7 @@ const CONTENT = {
       "Because we enter through marketing first, your website is planned alongside SEO, Google Ads and Meta Ads, so visitors from search and campaigns land on pages that explain your offer and make the next step obvious.",
     ],
     points: [
-      ["Pages your customers look for", "Home, about, individual service pages and contact — structured around your services and the searches your customers make."],
+      ["Pages your customers look for", "Home, about, individual service pages and contact - structured around your services and the searches your customers make."],
       ["Mobile-first and search-ready", "Responsive layouts, descriptive headings and metadata, and internal linking give your business website a clean SEO foundation."],
       ["Easy to update and grow", "Editing access, content help and support are agreed during planning, so the site can grow with your business."],
     ],
@@ -52,7 +52,7 @@ const CONTENT = {
     heading: "Portfolio website design and development in Delhi NCR",
     intro: [
       "Your portfolio website is often the first impression a client or employer checks. Marketing Potter designs portfolio websites for freelancers, consultants and creative professionals in Delhi NCR and across India, presenting your projects, skills and experience in one place you control.",
-      "Project galleries and case studies explain not just what you made, but your role and approach — with clear contact and WhatsApp options so interested visitors can enquire without friction.",
+      "Project galleries and case studies explain not just what you made, but your role and approach - with clear contact and WhatsApp options so interested visitors can enquire without friction.",
     ],
     points: [
       ["Show your strongest work", "Selected projects with useful descriptions help visitors judge your expertise quickly, on mobile and desktop."],
@@ -68,7 +68,7 @@ const CONTENT = {
   "ecommerce-website": {
     heading: "Ecommerce website development in Delhi NCR and India",
     intro: [
-      "Selling online in India means UPI and card payments, cash on delivery where suitable, shipping and returns, and product pages customers can find on Google. Marketing Potter builds ecommerce websites for businesses in Greater Noida, Delhi NCR and across India — on Shopify, Magento or custom development, chosen around your catalogue and operations.",
+      "Selling online in India means UPI and card payments, cash on delivery where suitable, shipping and returns, and product pages customers can find on Google. Marketing Potter builds ecommerce websites for businesses in Greater Noida, Delhi NCR and across India - on Shopify, Magento or custom development, chosen around your catalogue and operations.",
       "Ecommerce website development cost in India depends on platform, catalogue size, design and integrations, plus recurring plan, app and payment-gateway fees. We scope the full picture before quoting, and can connect your store with Google Ads and Meta Ads.",
     ],
     points: [
@@ -86,8 +86,8 @@ const CONTENT = {
   "landing-pages": {
     heading: "Landing page design services for Google Ads and Meta Ads",
     intro: [
-      "Sending paid clicks to a general homepage wastes budget: visitors have to hunt for the offer they clicked on. Our landing page design services in Delhi NCR build one focused page per campaign — matching your ad's promise, explaining the offer, and asking for one action: a call, a WhatsApp chat or an enquiry form.",
-      "Pages are mobile-first and fast, with conversion tracking for Google Ads and Meta Pixel set up where scoped, so you can see which campaigns produce enquiries — not just clicks.",
+      "Sending paid clicks to a general homepage wastes budget: visitors have to hunt for the offer they clicked on. Our landing page design services in Delhi NCR build one focused page per campaign - matching your ad's promise, explaining the offer, and asking for one action: a call, a WhatsApp chat or an enquiry form.",
+      "Pages are mobile-first and fast, with conversion tracking for Google Ads and Meta Pixel set up where scoped, so you can see which campaigns produce enquiries - not just clicks.",
     ],
     points: [
       ["Ad-to-page message match", "Headline, offer and call to action repeat what your Google Ads or Meta Ads promised."],
@@ -105,7 +105,7 @@ const CONTENT = {
     heading: "Custom web application development in Delhi NCR",
     intro: [
       "When spreadsheets and ready-made tools stop fitting your process, custom web application development builds software around how your business actually works. Marketing Potter, based in Greater Noida, Delhi NCR, develops dashboards, customer portals, booking systems and internal tools for businesses across India.",
-      "Every application is scoped first — users, roles, data, integrations and security — so cost and timeline are based on defined requirements, with ownership and handover agreed before development begins.",
+      "Every application is scoped first - users, roles, data, integrations and security - so cost and timeline are based on defined requirements, with ownership and handover agreed before development begins.",
     ],
     points: [
       ["Dashboards and portals", "Role-based access, reports and workflows that replace manual copy-paste between tools."],
@@ -125,7 +125,7 @@ const CONTENT = {
       "SaaS development cost in India depends on features, user roles, integrations and infrastructure. We help prioritise the essential first version, then scope phases honestly so you validate with real users before building everything.",
     ],
     points: [
-      ["MVP first, then grow", "Core workflow, authentication, dashboard and one billing path — the smallest useful product."],
+      ["MVP first, then grow", "Core workflow, authentication, dashboard and one billing path - the smallest useful product."],
       ["Multi-tenant foundations", "Organisation workspaces, roles and permissions designed so customer data stays separated."],
       ["Subscriptions and integrations", "Recurring billing, payment gateways and third-party APIs integrated where your product needs them."],
     ],

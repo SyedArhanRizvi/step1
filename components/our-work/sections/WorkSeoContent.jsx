@@ -37,7 +37,7 @@ export default function WorkSeoContent() {
         <Link href="/website-devlopment/business-website" className={seoLinkClass}>
           business websites
         </Link>{" "}
-        into one enquiry system — so a customer who finds you on Google or
+        into one enquiry system - so a customer who finds you on Google or
         Instagram can call, WhatsApp or submit a form in seconds, and you can
         see exactly which channel produced that enquiry.
       </p>
@@ -53,7 +53,7 @@ export default function WorkSeoContent() {
         <SeoCard title="Paid ads with tracking">
           <p>
             Google Search and Meta click-to-WhatsApp campaigns with call and
-            form tracking on every rupee of ad spend — reported as cost per
+            form tracking on every rupee of ad spend - reported as cost per
             enquiry, not impressions.
           </p>
         </SeoCard>
@@ -67,13 +67,13 @@ export default function WorkSeoContent() {
       </div>
 
       <SeoHeading className="mt-16">
-        Our work — frequently asked questions
+        Our work - frequently asked questions
       </SeoHeading>
       <FaqList faqs={WORK_FAQS} />
 
       <CtaPanel heading="Want this kind of enquiry system for your business?">
         Tell us what enquiries your business needs and we will reply with the
-        right plan — meetings are online or by appointment.
+        right plan - meetings are online or by appointment.
       </CtaPanel>
     </SeoShell>
   );

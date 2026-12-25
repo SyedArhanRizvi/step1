@@ -1,4 +1,4 @@
-# Facebook Page setup kit — Marketing Potter
+# Facebook Page setup kit - Marketing Potter
 
 A Facebook Page must be created from Syed's own personal Facebook account
 (Meta requires a real person as admin), so this is a copy-paste kit.
@@ -20,11 +20,11 @@ across the website (footer, contact page, popup form, schema sameAs).
    - Phone / WhatsApp: +91 76683 62967
    - Email: contact.marketingpotter@gmail.com
    - Website: your Marketing Potter domain
-   - Location: Greater Noida, Delhi NCR (service area — do not add your
+   - Location: Greater Noida, Delhi NCR (service area - do not add your
      home address)
 5. Profile photo: Marketing Potter logo. Cover photo: use the website
    hero image or a Canva design with the line
-   "SEO · Google Ads · Meta Ads — Enquiries, Not Just Clicks".
+   "SEO · Google Ads · Meta Ads - Enquiries, Not Just Clicks".
 6. Set the action button to **Send WhatsApp message** (+91 76683 62967).
 7. Claim a username if available, in this order:
    @themarketingpotter, @marketingpotter, @marketingpotter.in
@@ -37,7 +37,7 @@ across the website (footer, contact page, popup form, schema sameAs).
 >
 > We help businesses in Greater Noida, Noida and Delhi NCR get more calls,
 > WhatsApp chats and genuine enquiries through SEO, Google Ads and Meta Ads
-> — with honest reporting and no inflated claims.
+> - with honest reporting and no inflated claims.
 >
 > Running a clinic, salon, gym, furniture store or local service business?
 > Message us on WhatsApp for a free review of your online presence.

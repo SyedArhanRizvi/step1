@@ -14,7 +14,7 @@ export const aiInnerServicesMeta = AI_INNER_SEO.map((service) => ({
   // OG/Twitter use the site logo via lib/seo-service.jsx; the previous
   // per-slug /ai-solutions/<slug>/*-og.jpg files do not exist in public/.
   ogImage: "/logo/marketing-potter.jpg",
-  ogImageAlt: "Marketing Potter — digital tech agency in Greater Noida, Delhi NCR",
+  ogImageAlt: "Marketing Potter - digital tech agency in Greater Noida, Delhi NCR",
   faqs: service.faqs.map((faq, index) => ({ id: index + 1, ...faq })),
 }));
 

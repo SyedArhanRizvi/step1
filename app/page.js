@@ -41,7 +41,7 @@ export const metadata = {
         url: LOGO_URL,
         width: 627,
         height: 150,
-        alt: "Marketing Potter — Digital Tech Agency in Greater Noida for SEO, ads, web, apps and AI",
+        alt: "Marketing Potter - Digital Tech Agency in Greater Noida for SEO, ads, web, apps and AI",
       },
     ],
   },
@@ -49,7 +49,7 @@ export const metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: LOGO_URL, alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [{ url: LOGO_URL, alt: "Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
 };
 

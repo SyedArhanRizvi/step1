@@ -58,7 +58,7 @@ export default function S4({
   eyebrow = "CHOOSE YOUR AI APPROACH",
   titlePrefix = "Your AI,",
   titleItalic = "your rules",
-  description = "Choose fully automated steps for routine work, human-assisted AI where judgement matters, or a mix of both — scoped to your workflow.",
+  description = "Choose fully automated steps for routine work, human-assisted AI where judgement matters, or a mix of both - scoped to your workflow.",
   approaches = DEFAULT_APPROACHES,
 }) {
   return (

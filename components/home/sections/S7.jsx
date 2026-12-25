@@ -296,7 +296,7 @@ export default function S7() {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img loading="lazy" decoding="async"
                         src={item.img}
-                        alt={`${item.title} — Marketing Potter work in Greater Noida, Delhi NCR`} title={item.title}
+                        alt={`${item.title} - Marketing Potter work in Greater Noida, Delhi NCR`} title={item.title}
                         className="h-full w-full object-cover"
                       />
                     </span>

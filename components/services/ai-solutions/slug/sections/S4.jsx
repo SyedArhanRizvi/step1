@@ -126,7 +126,7 @@ export default function S4() {
             <div className="w-full lg:w-1/2 min-h-[380px] sm:min-h-[480px] lg:min-h-[680px] relative overflow-hidden group">
               <img loading="lazy" decoding="async"
                 src={blog.img}
-                alt={`${blog.titlePrefix} — AI insights from Marketing Potter`} title={blog.titlePrefix}
+                alt={`${blog.titlePrefix} - AI insights from Marketing Potter`} title={blog.titlePrefix}
                 className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 opacity-85 group-hover:opacity-100"
               />
               

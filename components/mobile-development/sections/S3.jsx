@@ -51,7 +51,7 @@ export default function S3() {
             <div className="w-full aspect-[4/5] max-h-[520px] rounded-[24px] overflow-hidden shadow-xl border theme-border-accent relative group mx-auto">
               <img loading="lazy" decoding="async"
                 src="/app-development/Neon App Strategy Roadmap.jpg"
-                alt="Mobile app development process in Greater Noida — planning, UI design and Android iOS build" title="Mobile app development process | Marketing Potter"
+                alt="Mobile app development process in Greater Noida - planning, UI design and Android iOS build" title="Mobile app development process | Marketing Potter"
                 onLoad={() => ScrollTrigger.refresh()}
                 className="w-full h-full object-cover object-center filter brightness-[0.95] group-hover:scale-105 transition-transform duration-700 ease-out"
               />

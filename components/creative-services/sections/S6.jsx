@@ -331,7 +331,7 @@ export default function S6() {
             <div className="relative rounded-3xl overflow-hidden border border-[#1E3A8A]/20 shadow-2xl group w-full h-[400px] sm:h-[520px]">
               <img loading="lazy" decoding="async"
                 src="/creative-services/Vibrant Print Advertising Studio Mockup.jpg"
-                alt="Print advertising design — brochures, flyers and banners"
+                alt="Print advertising design - brochures, flyers and banners"
                 title="Print advertising design services"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />

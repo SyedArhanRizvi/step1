@@ -1,4 +1,4 @@
-# Marketing Potter — https://marketingpotter.com
+# Marketing Potter - https://marketingpotter.com
 User-agent: *
 Allow: /
 Disallow: /admin/

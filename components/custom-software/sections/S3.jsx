@@ -42,7 +42,7 @@ const SOFTWARE_SERVICES = [
     label: "Business Automation",
     title: "End-to-End Automation",
     description:
-      "Connect disconnected tools and automate approvals, reminders, sync and reports — with exceptions routed to a person.",
+      "Connect disconnected tools and automate approvals, reminders, sync and reports - with exceptions routed to a person.",
     href: "/custom-software/business-automation",
     icon: FiZap,
     badge: "Efficiency Engine",
@@ -128,7 +128,7 @@ export default function S3() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#0a211f]/80 font-medium max-w-2xl mx-auto pt-1 leading-relaxed">
-            Replace fragmented spreadsheets and tools with software designed around your operational workflow — scoped honestly, built in phases.
+            Replace fragmented spreadsheets and tools with software designed around your operational workflow - scoped honestly, built in phases.
           </p>
 
           {/* Annotation 1 */}
@@ -202,7 +202,7 @@ export default function S3() {
                   <div className="w-full h-[190px] rounded-[16px] overflow-hidden relative my-5 border border-[#0a211f]/10 bg-[#0a211f]/5">
                     <img loading="lazy" decoding="async"
                       src={service.image}
-                      alt={`${service.label} development services in Greater Noida — Marketing Potter`} title={`${service.label} development services`}
+                      alt={`${service.label} development services in Greater Noida - Marketing Potter`} title={`${service.label} development services`}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

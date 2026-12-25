@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { FiChevronDown } from "react-icons/fi";
 
-// Visible FAQs come from data/mobile-app-dev-meta.js — the same array used
+// Visible FAQs come from data/mobile-app-dev-meta.js - the same array used
 // for the FAQPage schema in app/app-development/[slug]/layout.js, so the
 // schema always matches the text on the page.
 export default function S7({ faqs = [], serviceName = "Mobile App Development" }) {

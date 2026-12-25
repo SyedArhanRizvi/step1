@@ -286,7 +286,7 @@ export default function S1({
                       Inquiry Received!
                     </h4>
                     <p className="text-xs sm:text-sm text-white/75 max-w-xs">
-                      Thanks — your enquiry has been received. We will
+                      Thanks - your enquiry has been received. We will
                       reply on the contact details you shared.
                     </p>
                   </div>

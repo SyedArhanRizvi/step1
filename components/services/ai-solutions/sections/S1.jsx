@@ -5,11 +5,11 @@ import Link from "next/link";
 import { FiArrowUpRight, FiCpu } from "react-icons/fi";
 
 export default function S1({
-  category = "GREATER NOIDA, DELHI NCR — SERVING INDIA",
+  category = "GREATER NOIDA, DELHI NCR - SERVING INDIA",
   titlePrefix = "AI Solutions & Automation",
   titleItalic = "Services in India",
   titleSuffix = "",
-  description = "AI automation, AI agents, chatbots, RAG development and LLM integration from Greater Noida, Delhi NCR — built around one real workflow at a time, with human approval where decisions matter.",
+  description = "AI automation, AI agents, chatbots, RAG development and LLM integration from Greater Noida, Delhi NCR - built around one real workflow at a time, with human approval where decisions matter.",
   primaryCtaText = "Discuss Your Workflow",
   primaryCtaHref = "/contact-us",
   badgeText = "AI AUTOMATION & DEVELOPMENT",
@@ -21,7 +21,7 @@ export default function S1({
       <div className="absolute inset-0 z-0 pointer-events-none">
         <img loading="lazy" decoding="async"
           src={bgImage}
-          alt="AI solutions company in Greater Noida — AI automation, chatbots and agents for businesses" title="AI solutions in Greater Noida | Marketing Potter"
+          alt="AI solutions company in Greater Noida - AI automation, chatbots and agents for businesses" title="AI solutions in Greater Noida | Marketing Potter"
           className="w-full h-full object-cover object-right lg:object-center opacity-30 mix-blend-luminosity filter contrast-[1.2]"
         />
 

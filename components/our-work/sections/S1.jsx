@@ -345,7 +345,7 @@ export default function S1() {
         <div className="z-10 flex max-w-2xl flex-col gap-5 sm:gap-6 lg:gap-7">
           <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#ad459e]/25 bg-white/75 px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] theme-text-muted">
             <span className="h-1.5 w-1.5 rounded-full theme-badge-dot" />
-            Our Work — SEO, Ads & Websites
+            Our Work - SEO, Ads & Websites
           </span>
 
           <h1 className=" leading-[1.08] font-semibold tracking-tight theme-text-dark">
@@ -359,7 +359,7 @@ export default function S1() {
           <p className="max-w-lg text-sm leading-relaxed theme-text-muted sm:text-base lg:text-[17px]">
             See how Marketing Potter, a digital marketing agency in Greater
             Noida, Delhi NCR, approaches local SEO, paid advertising, landing
-            pages and business websites — every project tracked by calls,
+            pages and business websites - every project tracked by calls,
             WhatsApp chats and genuine enquiries.
           </p>
 

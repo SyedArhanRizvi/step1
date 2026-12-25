@@ -3,7 +3,7 @@
 // page components render the same `faqs`, so schema always matches the page.
 // Honest positioning only: founder-led, Greater Noida / Delhi NCR, serving
 // businesses across India online or by appointment. No invented metrics,
-// guarantees, testimonials or prices — cost answers explain scope factors.
+// guarantees, testimonials or prices - cost answers explain scope factors.
 
 export const AI_HUB_SEO = {
   slug: "ai-solutions",
@@ -26,7 +26,7 @@ export const AI_HUB_SEO = {
   ],
   h1: "AI Solutions & Automation Services in India",
   intro: [
-    "Marketing Potter is a founder-led digital tech agency in Greater Noida, Delhi NCR. We build practical AI solutions for businesses across India — starting from one real workflow, such as slow lead follow-up, repeated document handling or the same customer questions arriving every day — rather than selling AI for its own sake.",
+    "Marketing Potter is a founder-led digital tech agency in Greater Noida, Delhi NCR. We build practical AI solutions for businesses across India - starting from one real workflow, such as slow lead follow-up, repeated document handling or the same customer questions arriving every day - rather than selling AI for its own sake.",
     "Depending on the problem, that can mean workflow automation, a custom AI agent, a website or WhatsApp chatbot, a RAG system that answers from your own documents, or LLM features inside software you already use. Meetings are online or by appointment, and every build keeps a person in control of decisions that matter.",
   ],
   sections: [
@@ -60,7 +60,7 @@ export const AI_HUB_SEO = {
     {
       question: "How do I know if my business needs AI automation?",
       answer:
-        "Look for work that is repetitive, time-consuming or delayed: copying data between tools, answering the same questions, qualifying leads by hand or searching across documents. Some problems are better solved with ordinary workflow automation and no AI at all — we will say so if that is the case.",
+        "Look for work that is repetitive, time-consuming or delayed: copying data between tools, answering the same questions, qualifying leads by hand or searching across documents. Some problems are better solved with ordinary workflow automation and no AI at all - we will say so if that is the case.",
     },
     {
       question: "Can you integrate AI with our CRM, website or business software?",
@@ -70,7 +70,7 @@ export const AI_HUB_SEO = {
     {
       question: "How much does an AI solution cost in India?",
       answer:
-        "It depends on scope: the number of workflows and integrations, data preparation, the model used, security needs and testing. Budget for two parts — the one-time build and ongoing running costs such as model/API usage, hosting and maintenance. We quote after understanding your use case, rather than publishing a price that may not match your scope.",
+        "It depends on scope: the number of workflows and integrations, data preparation, the model used, security needs and testing. Budget for two parts - the one-time build and ongoing running costs such as model/API usage, hosting and maintenance. We quote after understanding your use case, rather than publishing a price that may not match your scope.",
     },
     {
       question: "How do you reduce wrong answers from AI?",
@@ -136,7 +136,7 @@ export const AI_INNER_SEO = [
       {
         question: "Do I need AI for every automation?",
         answer:
-          "No. Predictable, rule-based steps — moving approved data, sending reminders, updating a status — usually need only standard workflow automation. AI earns its place when the work involves reading documents, understanding messages or drafting context-aware replies.",
+          "No. Predictable, rule-based steps - moving approved data, sending reminders, updating a status - usually need only standard workflow automation. AI earns its place when the work involves reading documents, understanding messages or drafting context-aware replies.",
       },
       {
         question: "Can AI automation connect to our CRM and other tools?",
@@ -156,7 +156,7 @@ export const AI_INNER_SEO = [
       {
         question: "How do we measure whether automation is working?",
         answer:
-          "Against a baseline agreed before the build — for example time per task, manual entries per week, response time or missed follow-ups. We compare the same measures after launch so you can see the change in your own numbers.",
+          "Against a baseline agreed before the build - for example time per task, manual entries per week, response time or missed follow-ups. We compare the same measures after launch so you can see the change in your own numbers.",
       },
     ],
   },
@@ -179,7 +179,7 @@ export const AI_INNER_SEO = [
     ],
     h1: "AI Agent Development Company in India",
     intro: [
-      "An AI agent does more than reply: given a goal, it can look up information, use connected tools and complete several steps — for example checking an enquiry against your catalogue, updating the CRM and drafting a follow-up for your approval.",
+      "An AI agent does more than reply: given a goal, it can look up information, use connected tools and complete several steps - for example checking an enquiry against your catalogue, updating the CRM and drafting a follow-up for your approval.",
       "As a founder-led agency in Greater Noida, Delhi NCR, Marketing Potter builds custom AI agents for businesses across India with clear boundaries: what the agent may do alone, what needs human approval, and when it must hand over to your team.",
     ],
     sections: [
@@ -197,7 +197,7 @@ export const AI_INNER_SEO = [
       },
       {
         h2: "Discuss an AI agent for your workflow",
-        body: "Describe the multi-step task your team repeats. Call or WhatsApp +91 76683 62967, email contact.marketingpotter@gmail.com, or send an enquiry — we will tell you honestly whether an agent, simpler automation or a chatbot fits best.",
+        body: "Describe the multi-step task your team repeats. Call or WhatsApp +91 76683 62967, email contact.marketingpotter@gmail.com, or send an enquiry - we will tell you honestly whether an agent, simpler automation or a chatbot fits best.",
         links: [{ href: "/contact-us", label: "Contact Marketing Potter" }],
       },
     ],
@@ -253,7 +253,7 @@ export const AI_INNER_SEO = [
     ],
     h1: "RAG Development Services in India",
     intro: [
-      "Retrieval-augmented generation (RAG) connects a large language model to your own documents — product guides, policies, FAQs, manuals or internal knowledge — so answers come from your approved content instead of the model's general knowledge.",
+      "Retrieval-augmented generation (RAG) connects a large language model to your own documents - product guides, policies, FAQs, manuals or internal knowledge - so answers come from your approved content instead of the model's general knowledge.",
       "Marketing Potter, a founder-led agency in Greater Noida, Delhi NCR, builds RAG systems for businesses across India: document ingestion, search, cited answers and access controls, tested against real questions from your customers or team.",
     ],
     sections: [
@@ -267,7 +267,7 @@ export const AI_INNER_SEO = [
       },
       {
         h2: "Accuracy, sources and access control",
-        body: "RAG reduces made-up answers but does not eliminate them. We improve reliability with clean document preparation, retrieval tuning, source citations, test question sets and a clear fallback — such as saying the answer is not in the documents and offering human help. Private documents stay behind the same permissions your team already uses.",
+        body: "RAG reduces made-up answers but does not eliminate them. We improve reliability with clean document preparation, retrieval tuning, source citations, test question sets and a clear fallback - such as saying the answer is not in the documents and offering human help. Private documents stay behind the same permissions your team already uses.",
       },
       {
         h2: "Start with your documents",
@@ -327,7 +327,7 @@ export const AI_INNER_SEO = [
     ],
     h1: "AI Chatbot Development in Delhi NCR",
     intro: [
-      "A well-built AI chatbot answers the questions your customers ask again and again — services, prices you choose to publish, timings, location and next steps — and captures an enquiry when someone is ready to talk, including outside your working hours.",
+      "A well-built AI chatbot answers the questions your customers ask again and again - services, prices you choose to publish, timings, location and next steps - and captures an enquiry when someone is ready to talk, including outside your working hours.",
       "Marketing Potter is a founder-led agency in Greater Noida, Delhi NCR, building chatbots for websites and WhatsApp for businesses across India. The chatbot answers from your approved content and hands over to a person whenever a question is complex, sensitive or outside its scope.",
     ],
     sections: [
@@ -368,7 +368,7 @@ export const AI_INNER_SEO = [
       {
         question: "Can the chatbot connect to our CRM or booking system?",
         answer:
-          "Where those systems offer APIs or supported integrations, yes — for example creating a lead record or checking appointment availability. We confirm access and permissions during scoping.",
+          "Where those systems offer APIs or supported integrations, yes - for example creating a lead record or checking appointment availability. We confirm access and permissions during scoping.",
       },
       {
         question: "How much does AI chatbot development cost?",
@@ -407,7 +407,7 @@ export const AI_INNER_SEO = [
     sections: [
       {
         h2: "LLM features we can add to your product",
-        body: "Document and email summarisation, data extraction into your database or CRM, semantic search, content drafting with human review, classification and routing, and conversational interfaces. We choose the model for the task — capability, speed, cost and data terms — rather than defaulting to the biggest option.",
+        body: "Document and email summarisation, data extraction into your database or CRM, semantic search, content drafting with human review, classification and routing, and conversational interfaces. We choose the model for the task - capability, speed, cost and data terms - rather than defaulting to the biggest option.",
         links: [
           { href: "/ai-solutions/rag-development", label: "Ground answers in your documents with RAG" },
           { href: "/ai-solutions/ai-agents", label: "AI agents that act across systems" },
@@ -427,7 +427,7 @@ export const AI_INNER_SEO = [
       {
         question: "What is LLM integration?",
         answer:
-          "It means connecting a large language model to your website, application or internal tools so it can understand and generate text as part of a real feature — such as search, summaries, extraction, classification or chat — with your data and business rules around it.",
+          "It means connecting a large language model to your website, application or internal tools so it can understand and generate text as part of a real feature - such as search, summaries, extraction, classification or chat - with your data and business rules around it.",
       },
       {
         question: "Which LLM should we use?",
@@ -452,7 +452,7 @@ export const AI_INNER_SEO = [
       {
         question: "Can you build an AI-powered application from scratch?",
         answer:
-          "Yes — a focused application around one clear use case, or LLM features inside your existing product. We scope the smallest useful version first, then extend it based on real usage.",
+          "Yes - a focused application around one clear use case, or LLM features inside your existing product. We scope the smallest useful version first, then extend it based on real usage.",
       },
     ],
   },

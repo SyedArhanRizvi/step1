@@ -13,15 +13,15 @@ export const metadata = {
   keywords: ["digital marketing blog", "SEO blog India", "Google Ads vs Meta Ads", "web development blog Delhi NCR"],
   alternates: { canonical: "https://marketingpotter.com/blogs" },
   openGraph: {
-    title: "Marketing Potter Blog — SEO, Ads, Websites & AI",
+    title: "Marketing Potter Blog - SEO, Ads, Websites & AI",
     description: "Practical guidance on turning impressions and website visits into calls, WhatsApp chats and enquiries.",
     url: "https://marketingpotter.com/blogs",
     type: "website",
-    images: [{ url: "https://marketingpotter.com/logo/marketing-potter.jpg", alt: "Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [{ url: "https://marketingpotter.com/logo/marketing-potter.jpg", alt: "Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Marketing Potter Blog — SEO, Ads, Websites & AI",
+    title: "Marketing Potter Blog - SEO, Ads, Websites & AI",
     description: "Practical guidance on turning impressions and website visits into enquiries.",
     images: ["https://marketingpotter.com/logo/marketing-potter.jpg"],
   },
@@ -34,7 +34,7 @@ async function page() {
       <section className="w-full bg-[#011120] py-14 text-white sm:py-20">
         <div className="mx-auto w-full mp-container">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#fa9756]">Our Blog</p>
-          <h1 className="mt-3 max-w-4xl">Digital marketing, websites and AI — explained for business owners</h1>
+          <h1 className="mt-3 max-w-4xl">Digital marketing, websites and AI - explained for business owners</h1>
           <p className="mt-4 max-w-3xl leading-relaxed text-white/75">
             Practical articles from Marketing Potter in Greater Noida, Delhi NCR, focused on one outcome:
             more calls, WhatsApp chats and genuine enquiries for your business.

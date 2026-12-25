@@ -104,7 +104,7 @@ ${[...urls.entries()]
 </urlset>
 `;
 
-const robots = `# Marketing Potter — ${SITE_URL}
+const robots = `# Marketing Potter - ${SITE_URL}
 User-agent: *
 Allow: /
 Disallow: /admin/
@@ -117,7 +117,7 @@ const serviceLines = Object.entries(SERVICE_SLUGS)
   .map(([hub, slugs]) => `- [${hub}](${SITE_URL}/${hub}): ${slugs.map((s) => `[${s}](${SITE_URL}/${hub}/${s})`).join(", ")}`)
   .join("\n");
 
-const llms = `# Marketing Potter — Digital Tech Agency in Greater Noida, Delhi NCR
+const llms = `# Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR
 
 > Marketing Potter is a digital tech agency based in Greater Noida, Delhi NCR, India, serving businesses across India online or by appointment. We help businesses get more calls, WhatsApp chats and genuine enquiries through SEO, Google Ads and Meta Ads, supported by website development, mobile app development, custom software and AI solutions.
 
@@ -145,11 +145,11 @@ ${serviceLines}
 - [Blogs](${SITE_URL}/blogs)
 
 ## Customer stories (Delhi NCR)
-- KR Furniture — website and Google Ads campaigns.
-- Sophisticate Decor — interior website with Meta and Google campaigns.
-- Comfortify — website with Meta and Google campaigns.
-- Dr Azmaa — portfolio website and Google campaign.
-- Top Medical Equipments — full ecommerce-type website.
+- KR Furniture - website and Google Ads campaigns.
+- Sophisticate Decor - interior website with Meta and Google campaigns.
+- Comfortify - website with Meta and Google campaigns.
+- Dr Azmaa - portfolio website and Google campaign.
+- Top Medical Equipments - full ecommerce-type website.
 
 ## Contact
 - Phone / WhatsApp: +91 76683 62967
