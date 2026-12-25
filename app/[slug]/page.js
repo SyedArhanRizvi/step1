@@ -6,7 +6,7 @@ import { getPublishedDbBlogs, getPublishedDbBlog } from "@/lib/public-blogs";
 
 export const dynamic = "force-dynamic";
 
-const SITE_URL = (process.env.SITE_URL || "https://marketingpotter.com").replace(/\/$/, "");
+import { SITE_URL, OG_IMAGE_URL } from "@/lib/site-url";
 
 async function findBlog(slug) {
   return (
@@ -22,11 +22,15 @@ export async function generateMetadata({ params }) {
   if (!blog) return { title: "Blog Not Found" };
   const title = blog.metaTitle || blog.longTitle || blog.shortTitle || `${blog.title} | Blog`;
   const description = blog.metaDescription || blog.highlight || blog.excerpt || blog.description || "Read our latest insights";
-  const image = blog.highlightImage
-    ? blog.highlightImage.startsWith("http")
-      ? blog.highlightImage
-      : `${SITE_URL}${blog.highlightImage}`
-    : `${SITE_URL}/logo/marketing-potter.jpg`;
+  // Social scrapers reject SVG og:images; blog banners are SVG, so fall
+  // back to the generated 1200x630 PNG unless the banner is a raster image.
+  const rawImage = blog.highlightImage || "";
+  const image =
+    rawImage && !/\.svg(\?|$)/i.test(rawImage)
+      ? rawImage.startsWith("http")
+        ? rawImage
+        : `${SITE_URL}${rawImage}`
+      : OG_IMAGE_URL;
   return {
     title,
     description,
@@ -84,11 +88,15 @@ export default async function BlogDetailPage({ params }) {
   const finalRelatedBlogs =
     relatedBlogs.length > 0 ? relatedBlogs : allBlogs.filter((b) => b.slug !== slug).slice(0, 3);
 
-  const image = blog.highlightImage
-    ? blog.highlightImage.startsWith("http")
-      ? blog.highlightImage
-      : `${SITE_URL}${blog.highlightImage}`
-    : `${SITE_URL}/logo/marketing-potter.jpg`;
+  // Social scrapers reject SVG og:images; blog banners are SVG, so fall
+  // back to the generated 1200x630 PNG unless the banner is a raster image.
+  const rawImage = blog.highlightImage || "";
+  const image =
+    rawImage && !/\.svg(\?|$)/i.test(rawImage)
+      ? rawImage.startsWith("http")
+        ? rawImage
+        : `${SITE_URL}${rawImage}`
+      : OG_IMAGE_URL;
 
   const schemaGraph = {
     "@context": "https://schema.org",

@@ -1,4 +1,4 @@
-const SITE_URL = process.env.SITE_URL || "https://marketingpotter.com";
+import { SITE_URL, OG_IMAGE } from "@/lib/site-url";
 const PAGE_URL = `${SITE_URL}/contact-us`;
 
 export const metadata = {
@@ -23,7 +23,13 @@ export const metadata = {
     siteName: "Marketing Potter",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/contact-us/contact-hero.svg", width: 1200, height: 900, alt: "Contact Marketing Potter in Greater Noida for SEO, ads and website enquiries" }],
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Marketing Potter | Greater Noida, Delhi NCR",
+    description: "Call or WhatsApp +91 76683 62967 for SEO, Google Ads and Meta Ads that generate real enquiries.",
+    images: [OG_IMAGE],
   },
 };
 

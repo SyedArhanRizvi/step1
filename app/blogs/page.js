@@ -1,6 +1,7 @@
 import { getPublishedDbBlogs } from "@/lib/public-blogs";
 import staticBlogs from "@/public/blogs/blogs";
 import BlogExplorer from "@/components/blogs/BlogExplorer";
+import { OG_IMAGE } from "@/lib/site-url";
 
 export const dynamic = "force-dynamic";
 
@@ -15,13 +16,13 @@ export const metadata = {
     description: "Practical guidance on turning impressions and website visits into calls, WhatsApp chats and enquiries.",
     url: "https://marketingpotter.com/blogs",
     type: "website",
-    images: [{ url: "https://marketingpotter.com/logo/marketing-potter.jpg", alt: "Marketing Potter - Digital Tech Agency in Greater Noida, Delhi NCR" }],
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "Marketing Potter Blog - SEO, Ads, Websites & AI",
     description: "Practical guidance on turning impressions and website visits into enquiries.",
-    images: ["https://marketingpotter.com/logo/marketing-potter.jpg"],
+    images: [OG_IMAGE],
   },
 };
 
