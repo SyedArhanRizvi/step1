@@ -21,7 +21,7 @@ function AboutUsPage() {
     <S9></S9>
     <S6 servicesOptions={GENERAL_SERVICES} source="general-enquiry" selectPlaceholder="Select a service"></S6>
     <S7></S7>
-    <S8></S8>
+    {/* <S8></S8>  */}
     </>
   )
 }
